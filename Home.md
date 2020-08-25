@@ -1,1 +1,1 @@
-Welcome to the LEWG wiki!
+Welcome to the Library Evolution Wiki!
