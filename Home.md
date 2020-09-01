@@ -1,1 +1,1 @@
-Welcome to the Library Evolution Wiki!
+Welcome to the C++ Library Evolution Wiki! This wiki contains logistical information for the C++ Library Evolution group.
