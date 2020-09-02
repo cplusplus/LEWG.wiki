@@ -7,7 +7,7 @@
 <th>Chair
 <th>Date
 <tr>
-<td><a href="https://wg21.link/P1255R6">P1255R6</a>: =std::views::maybe=
+<td><a href="https://wg21.link/P1255R6">P1255R6</a>: <code>std::views::maybe</code>
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1255">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-04-06
@@ -39,17 +39,17 @@
 <td>Bryce Adelstein Lelbach
 <td>2020-05-12
 <tr>
-<td><a href="https://wg21.link/P1056R1">P1056R1</a>: =std::lazy=
+<td><a href="https://wg21.link/P1056R1">P1056R1</a>: <code>std::lazy</code>
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1056">Minutes</a>
 <td>Fabio Fracassi
 <td>2020-05-18
 <tr>
-<td><a href="https://wg21.link/P2168R0">P2168R0</a>: =std::generator=
+<td><a href="https://wg21.link/P2168R0">P2168R0</a>: <code>std::generator</code>
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2168">P2168 Minutes</a>
 <td>Nevin Liber
 <td>2020-05-26
 <tr>
-<td><a href="https://wg21.link/P1478R3">P1478R3</a>: Byte-wise atomic memcpy
+<td><a href="https://wg21.link/P1478R3">P1478R3</a>: Byte-wise atomic <code>memcpy</code>
 <br/><a href="https://wg21.link/P1641R3">P1641R3</a>: Freestanding Library: Rewording the Status Quo
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478">P1478 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1641">P1641 Minutes</a>
@@ -95,7 +95,7 @@
 <td>Nevin Liber
 <td>2020-07-21
 <tr>
-<td><a href="https://wg21.link/LWG3454">LWG3454</a>: pointer_traits::pointer_to should be constexpr
+<td><a href="https://wg21.link/LWG3454">LWG3454</a>: <code>pointer_traits::pointer_to</code> should be <code>constexpr</code>
 <br/><a href="https://wg21.link/LWG1396">LWG1396</a>: regex should support allocators
 <br/><a href="https://wg21.link/LWG3451">LWG3451</a>: inconsistently explicit deduction guides
 <br/><a href="https://wg21.link/P2183R0">P2183R0</a>: Executors: Properties Review Report
@@ -107,7 +107,7 @@
 <td>2020-07-27
 <tr>
 <td><a href="https://wg21.link/P2183R0">P2183R0</a>: Executors: Properties Review Report
-<br/><a href="https://wg21.link/P2162R1): Inheriting from std::variant (resolving LWG3052">P2162R1</a>
+<br/><a href="https://wg21.link/P2162R1): Inheriting from <code>std::variant</code> (resolving LWG3052">P2162R1</a>
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2183#Library-Evolution-2020-08-04">P2183 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2162">P2162 Minutes</a>
 <td>Billy Baker
@@ -126,7 +126,7 @@
 <td>2020-08-18
 <tr>
 <td><a href="https://wg21.link/P2206R0">P2206R0</a>: Executors: Static Thread Pool Review Report
-<br/><a href="https://wg21.link/LWG3430">LWG3430</a>: std::fstream & co. should be constructible from string_view
+<br/><a href="https://wg21.link/LWG3430">LWG3430</a>: <code>std::fstream</code> & co. should be constructible from <code>std::string_view</code>
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2206">P2206 Minutes]</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG3430">LWG3430 Minutes</a>
 <td>Nevin Liber
