@@ -15,7 +15,7 @@
 # Scheduled
 
 |Subject|Priority|Review Manager|Started On|Remarks|
-|-------|-------|--------|--------------|----------|-------|
+|-------|--------|--------------|----------|-------|
 |[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|2020-09-14|Inbal Levi||
 |[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|2020-09-07|Corentin Jabot||
 
