@@ -49,7 +49,7 @@
 |[P1935](https://wg21.link/P1935)|A C++ Approach to Physical Units|P2|Numerics TS v1|
 |[P1889](https://wg21.link/P1889)|C++ Numerics Work in Progress|P2|Numerics TS v1|
 
-# Completed
+# Past
 
 |Paper #|Paper Title|Review Manager|Started On|Remarks|
 |-------|-----------|--------------|----------|-------|
