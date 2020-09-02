@@ -1,55 +1,55 @@
 # Ongoing
 
-|Paper|Subject|Priority|Review Manager|Started On|Remarks|
-|-----|-------|--------|--------------|----------|-------|
-|[P2164](https://wg21.link/P2164)|`views::enumerate`|P2|Inbal Levi|2020-08-31||
-|[P0870](https://wg21.link/P0870)|A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
-|[P0205](https://wg21.link/P0205)|Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
-|[P1709](https://wg21.link/P1709)|Graph Data Structures|P2|Corentin Jabot|2020-07-13||
-|[P0952](https://wg21.link/P0952)|A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||
-|[P2146](https://wg21.link/P2146)|Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||
-|[P1924](https://wg21.link/P1924)|Making `std::stack` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
-|[P1925](https://wg21.link/P1925)|Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
-|[P1926](https://wg21.link/P1926)|Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
+|Subject|Priority|Review Manager|Started On|Remarks|
+|-------|--------|--------------|----------|-------|
+|[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31||
+|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
+|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
+|[P1709](https://wg21.link/P1709): Graph Data Structures|P2|Corentin Jabot|2020-07-13||
+|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||
+|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||
+|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
+|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
+|[P1926](https://wg21.link/P1926): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
 
 # Scheduled
 
-|Paper #|Subject|Priority|Review Manager|Started On|Remarks|
+|Subject|Priority|Review Manager|Started On|Remarks|
 |-------|-------|--------|--------------|----------|-------|
-|[P2165R1](https://wg21.link/P2165R1)|Comparing pair and tuples|P1|2020-09-14|Inbal Levi||
-|[P2166](https://wg21.link/P2166)|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|2020-09-07|Corentin Jabot||
+|[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|2020-09-14|Inbal Levi||
+|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|2020-09-07|Corentin Jabot||
 
 # Unscheduled
 
-|Paper|Subject|Priority|Remarks|
-|-----|-------|--------|-------|
-|[P2212](https://wg21.link/P2212)|Relax Requirements for `time_point::clock`|P1|
-|[P2186](https://wg21.link/P2186)|Removing Garbage Collection Support|P1||
-|[P2047](https://wg21.link/P2047)|An allocator-aware optional type|P1||
-|[P1944](https://wg21.link/P1944)|Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1|`constexpr`ification|
-|[P1990](https://wg21.link/P1990)|Add `operator[]` to `std::initializer_list`|P1||
-|[P2199](https://wg21.link/P2199)|Concepts to differentiate types|P2||
-|[P2192](https://wg21.link/P2192)|`std::valstat` - function return type|P2||
-|[P2187](https://wg21.link/P2187)|`std::swap_if`, `std::predictable`|P2||
-|[P2196](https://wg21.link/P2196)|A lifetime-extending forwarder|P2||
-|[P1950](https://wg21.link/P1950)|An indirect value-type for C++|P2||
-|[P1885](https://wg21.link/P1885)|Naming Text Encodings to Demystify Them|P2||
-|[P1160](https://wg21.link/P1160)|Add Test Polymorphic Memory Resource To The Standard Library|P2||
-|[P0468](https://wg21.link/P0468)|An Intrusive Smart Pointer|P2||
-|[P0447](https://wg21.link/P0447)|`std::colony`|P2||
-|[P0350](https://wg21.link/P0350)|Integrating SIMD with Parallel Algorithms|P2|Concurrency and Parallelism|
-|[P1068](https://wg21.link/P1068)|Vector API for Random Number Generation|P2|Concurrency and Parallelism|
-|[P2155](https://wg21.link/P2155)|Policy property for describing adjacency|P2|Concurrency and Parallelism|
-|[P0261](https://wg21.link/P0261)|C++ Distributed Counters|P2|Concurrency TS v2|
-|[P1385](https://wg21.link/P1385)|A proposal to add linear algebra support to the C++ standard library|P2||
-|[P2159](https://wg21.link/P2159)|An Unbounded Decimal Floating-Point Type|P2|Numerics TS v1|
-|[P2010](https://wg21.link/P2010)|Remove iostream operators from P1889|P2|Numerics TS v1|
-|[P2004](https://wg21.link/P2004)|Numbers and their Scopes|P2|Numerics TS v1|
-|[P0870](https://wg21.link/P0539)|A proposal to add `wide_int`|P2|Numerics TS v1|
-|[P1935](https://wg21.link/P1935)|A C++ Approach to Physical Units|P2|Numerics TS v1|
-|[P1889](https://wg21.link/P1889)|C++ Numerics Work in Progress|P2|Numerics TS v1|
+|Subject|Priority|Remarks|
+|-------|--------|-------|
+|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|
+|[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1||
+|[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1||
+|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1|`constexpr`ification|
+|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|P1||
+|[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2||
+|[P2192](https://wg21.link/P2192): `std::valstat` - function return type|P2||
+|[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|P2||
+|[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|P2||
+|[P1950](https://wg21.link/P1950): An indirect value-type for C++|P2||
+|[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|P2||
+|[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|P2||
+|[P0468](https://wg21.link/P0468):  An Intrusive Smart Pointer|P2||
+|[P0447](https://wg21.link/P0447): `std::colony`|P2||
+|[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|P2|Concurrency and Parallelism|
+|[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|P2|Concurrency and Parallelism|
+|[P2155](https://wg21.link/P2155): Policy property for describing adjacency|P2|Concurrency and Parallelism|
+|[P0261](https://wg21.link/P0261): C++ Distributed Counters|P2|Concurrency TS v2|
+|[P1385](https://wg21.link/P1385): A proposal to add linear algebra support to the C++ standard library|P2||
+|[P2159](https://wg21.link/P2159): An Unbounded Decimal Floating-Point Type|P2|Numerics TS v1|
+|[P2010](https://wg21.link/P2010): Remove iostream operators from P1889|P2|Numerics TS v1|
+|[P2004](https://wg21.link/P2004): Numbers and their Scopes|P2|Numerics TS v1|
+|[P0870](https://wg21.link/P0539): A proposal to add `wide_int`|P2|Numerics TS v1|
+|[P1935](https://wg21.link/P1935): A C++ Approach to Physical Units|P2|Numerics TS v1|
+|[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|P2|Numerics TS v1|
 
 # Past
 
-|Paper|Subject|Review Manager|Started On|Remarks|
-|-----|-------|--------------|----------|-------|
+|Subject|Review Manager|Started On|Remarks|
+|-------|--------------|----------|-------|
