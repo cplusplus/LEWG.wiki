@@ -1,139 +1,245 @@
+# Scheduled
+
+<table>
+<tr>
+<th>Subject
+<th>Priority
+<th>Minutes
+<th>Chair
+<th>Date & Time
+<tr>
+<td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
+<br/><a href="https://wg21.link/P1888">P1888</a>: Executors without Exception Handling Support</a>
+<td>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213">P2213 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1888">P1888 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-09-08 10:00 Pacific
+<tr>
+<td>Executors Review Summary and Poll Preparation
+<td>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-09-15 10:00AM Pacific
+<tr>
+<td>Prioritization of Forwarded Library Proposals
+<td>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfForwardedLibraryProposals">Minutes</a>
+<td>Ben Craig
+<td>2020-09-21 8:00AM Pacific
+<tr>
+<td><a href="https://wg21.link/P2093">P2093</a>: Formatted output</a>
+<br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
+<td>P1
+<br/>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2093">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
+<td>Fabio Fracassi
+<td>2020-09-29 10:00AM Pacific
+<tr>
+<td><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
+<br/><a href="https://wg21.link/P2197">P2193</a>: Reviewing Deprecated Facilities for C++23</a>
+<td>P1
+<br/>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2139#Library-Evolution-2020-09-29">P2139 Minutes</a>
+<td>Billy Baker
+<td>2020-10-05 8:00AM Pacific
+</table>
+
+# Unscheduled
+
+<table>
+<tr>
+<th>Subject
+<th>Priority
+<tr>
+<td><a href="https://wg21.link/P2136">P2136</a>: <code>invoke&lt;R&gt;</code></a>
+<td>P1
+<tr>
+<td><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
+<td>P1
+<tr>
+<td><a href="https://wg21.link/P2123">P1478</a>: Byte-wise atomic <code>memcpy</code></a>
+<td>P1
+<tr>
+<td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
+<td>P1
+<tr>
+<td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facilitiy to Manage ABI/API Evolution</a>
+<td>P2
+</table>
+
 # Past
 
 <table>
 <tr>
-<th>Agenda
+<th>Subject
+<th>Priority
 <th>Minutes
 <th>Chair
-<th>Date
+<th>Date & Time
 <tr>
 <td><a href="https://wg21.link/P1255R6">P1255R6</a>: <code>std::views::maybe</code>
+<td>P2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1255">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-04-06
+<td>2020-04-06 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P0581R1">P0581R1</a>: Standard Library Modules
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0581">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-04-14
+<td>2020-04-14 10:00 Pacific
 <tr>
 <td>Coroutine Library Support Overview
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/CoroutineLibraryRoadmap">Minutes</a>
 <td>Fabio Fracassi
-<td>2020-04-20
+<td>2020-04-20 8:00 Pacific
 <tr>
 <td>Library Evolution Issues
+<td>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LibraryEvolutionIssues">Minutes</a>
 <td>Billy Baker
-<td>2020-04-28
+<td>2020-04-28 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2098R1">P2098R1</a>: <code>std::is_specialization_of</code>
 <br/><a href="https://wg21.link/P2136R0">P2136R0</a>: <code>std::invoke&lt;R&gt;</code>
+<td>P2
+<br/>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2098">P2098 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136">P2136 Minutes</a>
 <td>Nevin Liber
-<td>2020-05-04
+<td>2020-05-04 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1288R0">P1288R0</a>: Coroutine Concepts and Metafunctions
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1288">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-05-12
+<td>2020-05-12 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1056R1">P1056R1</a>: <code>std::lazy</code>
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1056">Minutes</a>
 <td>Fabio Fracassi
-<td>2020-05-18
+<td>2020-05-18 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2168R0">P2168R0</a>: <code>std::generator</code>
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2168">P2168 Minutes</a>
 <td>Nevin Liber
-<td>2020-05-26
+<td>2020-05-26 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1478R3">P1478R3</a>: Byte-wise atomic <code>memcpy</code>
 <br/><a href="https://wg21.link/P1641R3">P1641R3</a>: Freestanding Library: Rewording the Status Quo
+<td>P2
+<br/>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478">P1478 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1641">P1641 Minutes</a>
 <td>Billy Baker
-<td>2020-06-01
+<td>2020-06-01 8:00 Pacific
 <tr>
-<td><a href="[https://wg21.link/P1642R3">P1642R3]]: Freestanding [utilities], [ranges], and [iterators</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">P1642 Minutes</a>
+<td><a href="[https://wg21.link/P1642R3">P1642R3]]: Freestanding [utilities], [ranges], and [iterators]</a>
+<td>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-06-09
+<td>2020-06-09 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1673R2">P1673R2</a>: BLAS Linear algebra
+<td>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1673">Minutes</a>
 <td>Fabio Fracassi
-<td>2020-06-15
+<td>2020-06-15 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/LWG3440">LWG3440</a>: Aggregate-paren-init breaks direct-initializing a tuple or optional from {aggregate-member-value}
 <br/><a href="https://wg21.link/P2172R0">P2172R0</a>: What do we want from a modularized Standard Library?
+<td>P1
+<br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG3440">LWG3440 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2172R0">P2172R0 Minutes</a>
 <td>Ben Craig
-<td>2020-06-23
+<td>2020-06-23 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2202R0">D2202R0</a>: Executors: Senders/Receivers Review Report
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2202">Minutes</a></a>
 <td>Nevin Liber
-<td>2020-06-29
+<td>2020-06-29 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2202R0">P2202R0</a>: Executors: Senders/Receivers Review Report
 <br/><a href="https://wg21.link/P2203R0">P2203R0</a>: Executors: Customization Points Review Report
+<td>P0
+<br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2202">P2202 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2203">P2203 Minutes</a>
 <td>Fabio Fracassi
-<td>2020-07-07
+<td>2020-07-07 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2139R1">P2139R1</a>: Reviewing Deprecated Facilities for C++23
+<td>P0
+<br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2139">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-07-13
+<td>2020-07-13 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2207R0">D2207R0</a>: Executors: Executor Concept Review Report
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2207">P2207 Minutes</a>
 <td>Nevin Liber
-<td>2020-07-21
+<td>2020-07-21 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/LWG3454">LWG3454</a>: <code>pointer_traits::pointer_to</code> should be <code>constexpr</code>
 <br/><a href="https://wg21.link/LWG1396">LWG1396</a>: regex should support allocators
 <br/><a href="https://wg21.link/LWG3451">LWG3451</a>: inconsistently explicit deduction guides
 <br/><a href="https://wg21.link/P2183R0">P2183R0</a>: Executors: Properties Review Report
+<td>P1
+<br/>P1
+<br/>P1
+<br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG3454">LWG3454 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG1396">LWG1396 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG3451">LWG3451 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2183">P2183 Minutes</a>
 <td>Ben Craig
-<td>2020-07-27
+<td>2020-07-27 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2183R0">P2183R0</a>: Executors: Properties Review Report
 <br/><a href="https://wg21.link/P2162R1): Inheriting from <code>std::variant</code> (resolving LWG3052">P2162R1</a>
+<td>P0
+<br/>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2183#Library-Evolution-2020-08-04">P2183 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2162">P2162 Minutes</a>
 <td>Billy Baker
-<td>2020-08-04
+<td>2020-08-04 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1467R4">P1467R4</a>: Extended floating-point types
+<td>P2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1467">Minutes</a>
 <td>Ben Craig
-<td>2020-08-10
+<td>2020-08-10 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2161R2">P2161R2</a>: Remove Default Candidate Executor
 <br/><a href="https://wg21.link/P2205R0">P2205R0</a>: Executors: Polymorphic Executor Review Report
+<td>P0
+<br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2161">P2161 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2205">P2205 Minutes</a>
 <td>Fabio Fracassi
-<td>2020-08-18
+<td>2020-08-18 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2206R0">P2206R0</a>: Executors: Static Thread Pool Review Report
 <br/><a href="https://wg21.link/LWG3430">LWG3430</a>: <code>std::fstream</code> & co. should be constructible from <code>std::string_view</code>
+<td>P0
+<br/>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2206">P2206 Minutes]</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG3430">LWG3430 Minutes</a>
 <td>Nevin Liber
-<td>2020-08-24
+<td>2020-08-24 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2037R0">P2037R1</a>: String's gratuitous assignment
+<td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2037">Minutes</a>
 <td>Nevin Liber
-<td>2020-09-01
+<td>2020-09-01 10:00 Pacific
 </table>
