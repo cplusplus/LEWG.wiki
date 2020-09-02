@@ -1,7 +1,7 @@
 # Ongoing
 
-|Paper #|Subject|Priority|Review Manager|Started On|Remarks|
-|-------|-------|--------|--------------|----------|-------|
+|Paper|Subject|Priority|Review Manager|Started On|Remarks|
+|-----|-------|--------|--------------|----------|-------|
 |[P2164](https://wg21.link/P2164)|`views::enumerate`|P2|Inbal Levi|2020-08-31||
 |[P0870](https://wg21.link/P0870)|A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
 |[P0205](https://wg21.link/P0205)|Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
