@@ -17,12 +17,13 @@
 |Paper #|Subject|Priority|Review Manager|Started On|Remarks|
 |-------|-------|--------|--------------|----------|-------|
 |[P2165R1](https://wg21.link/P2165R1)|P1|Comparing pair and tuples|2020-09-14|Inbal Levi||
+|[P2166](https://wg21.link/P2166)|P1|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|2020-09-07|Corentin Jabot||
 
 # Unscheduled
 
-|Paper|Subject|Priority|Remarks|
+|Paper|Subject|Priority|Remarks|Inbal Levi||
 |-----|-------|--------|-------|
-|[P2166](https://wg21.link/P2166)|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|
+
 |[P2212](https://wg21.link/P2212)|Relax Requirements for `time_point::clock`|P1|
 |[P2186](https://wg21.link/P2186)|Removing Garbage Collection Support|P1||
 |[P2047](https://wg21.link/P2047)|An allocator-aware optional type|P1||
