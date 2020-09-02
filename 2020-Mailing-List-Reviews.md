@@ -16,8 +16,8 @@
 
 |Paper #|Subject|Priority|Review Manager|Started On|Remarks|
 |-------|-------|--------|--------------|----------|-------|
-|[P2165R1](https://wg21.link/P2165R1)|P1|Comparing pair and tuples|2020-09-14|Inbal Levi||
-|[P2166](https://wg21.link/P2166)|P1|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|2020-09-07|Corentin Jabot||
+|[P2165R1](https://wg21.link/P2165R1)|Comparing pair and tuples|P1|2020-09-14|Inbal Levi||
+|[P2166](https://wg21.link/P2166)|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|2020-09-07|Corentin Jabot||
 
 # Unscheduled
 
