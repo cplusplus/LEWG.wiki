@@ -1,7 +1,7 @@
 # Ongoing
 
-|Paper #|Paper Title|Priority|Review Manager|Started On|Remarks|
-|-------|-----------|--------|--------------|----------|-------|
+|Paper #|Subject|Priority|Review Manager|Started On|Remarks|
+|-------|-------|--------|--------------|----------|-------|
 |[P2164](https://wg21.link/P2164)|`views::enumerate`|P2|Inbal Levi|2020-08-31||
 |[P0870](https://wg21.link/P0870)|A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
 |[P0205](https://wg21.link/P0205)|Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
@@ -14,14 +14,14 @@
 
 # Scheduled
 
-|Paper #|Paper Title|Priority|Review Manager|Started On|Remarks|
-|-------|-----------|--------|--------------|----------|-------|
+|Paper #|Subject|Priority|Review Manager|Started On|Remarks|
+|-------|-------|--------|--------------|----------|-------|
 |[P2165R1](https://wg21.link/P2165R1)|P1|Comparing pair and tuples|2020-09-14|Inbal Levi||
 
 # Unscheduled
 
-|Paper #|Paper Title|Priority|Remarks|
-|-------|-----------|--------|-------|
+|Paper #|Subject|Priority|Remarks|
+|-------|-------|--------|-------|
 |[P2166](https://wg21.link/P2166)|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|
 |[P2212](https://wg21.link/P2212)|Relax Requirements for `time_point::clock`|P1|
 |[P2186](https://wg21.link/P2186)|Removing Garbage Collection Support|P1||
@@ -51,5 +51,5 @@
 
 # Past
 
-|Paper #|Paper Title|Review Manager|Started On|Remarks|
-|-------|-----------|--------------|----------|-------|
+|Paper #|Subject|Review Manager|Started On|Remarks|
+|-------|-------|--------------|----------|-------|
