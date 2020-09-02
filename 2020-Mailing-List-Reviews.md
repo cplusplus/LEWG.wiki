@@ -51,5 +51,5 @@
 
 # Past
 
-|Subject|Review Manager|Started On|Remarks|
-|-------|--------------|----------|-------|
+|Subject|Priority|Review Manager|Started On|Remarks|
+|-------|--------|--------------|----------|-------|
