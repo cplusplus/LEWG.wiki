@@ -1,5 +1,3 @@
-*Author:* @brycelelbach
-
 ## Chairing Theory
 
 ### Discussion Drives Decisions
