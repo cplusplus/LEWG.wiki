@@ -21,9 +21,8 @@
 
 # Unscheduled
 
-|Paper|Subject|Priority|Remarks|Inbal Levi||
+|Paper|Subject|Priority|Remarks|
 |-----|-------|--------|-------|
-
 |[P2212](https://wg21.link/P2212)|Relax Requirements for `time_point::clock`|P1|
 |[P2186](https://wg21.link/P2186)|Removing Garbage Collection Support|P1||
 |[P2047](https://wg21.link/P2047)|An allocator-aware optional type|P1||
