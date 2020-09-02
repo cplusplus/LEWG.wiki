@@ -140,7 +140,7 @@
 <td>Billy Baker
 <td>2020-06-01 8:00 Pacific
 <tr>
-<td><a href="[https://wg21.link/P1642R3">P1642R3]]: Freestanding [utilities], [ranges], and [iterators]</a>
+<td><a href="https://wg21.link/P1642R3">P1642R3</a>: Freestanding [utilities], [ranges], and [iterators]</a>
 <td>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">Minutes</a>
 <td>Bryce Adelstein Lelbach
