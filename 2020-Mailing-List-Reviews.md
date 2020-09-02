@@ -20,8 +20,8 @@
 
 # Unscheduled
 
-|Paper #|Subject|Priority|Remarks|
-|-------|-------|--------|-------|
+|Paper|Subject|Priority|Remarks|
+|-----|-------|--------|-------|
 |[P2166](https://wg21.link/P2166)|A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|
 |[P2212](https://wg21.link/P2212)|Relax Requirements for `time_point::clock`|P1|
 |[P2186](https://wg21.link/P2186)|Removing Garbage Collection Support|P1||
@@ -51,5 +51,5 @@
 
 # Past
 
-|Paper #|Subject|Review Manager|Started On|Remarks|
-|-------|-------|--------------|----------|-------|
+|Paper|Subject|Review Manager|Started On|Remarks|
+|-----|-------|--------------|----------|-------|
