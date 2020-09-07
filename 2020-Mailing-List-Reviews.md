@@ -18,12 +18,13 @@
 |-------|--------|--------------|----------|-------|
 |[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| |
 |[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| |
+|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| |
+|[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1|Inbal Levi|2020-09-28| |
 
 # Unscheduled
 
 |Subject|Priority|Remarks|
 |-------|--------|-------|
-|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|
 |[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1||
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1||
 |[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1|`constexpr`ification|
