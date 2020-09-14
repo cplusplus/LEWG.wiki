@@ -5,14 +5,6 @@
 |[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| |
 |[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| |
 |[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31||
-|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
-|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
-|[P1709](https://wg21.link/P1709): Graph Data Structures|P2|Corentin Jabot|2020-07-13||
-|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||
-|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||
-|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
-|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
-|[P1926](https://wg21.link/P1926): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
 
 # Scheduled
 
@@ -53,3 +45,11 @@
 
 |Subject|Priority|Review Manager|Started On|Remarks|
 |-------|--------|--------------|----------|-------|
+|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
+|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
+|[P1709](https://wg21.link/P1709): Graph Data Structures|P2|Corentin Jabot|2020-07-13||
+|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||
+|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||
+|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
+|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
+|[P1926](https://wg21.link/P1926): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
