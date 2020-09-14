@@ -2,6 +2,8 @@
 
 |Subject|Priority|Review Manager|Started On|Remarks|
 |-------|--------|--------------|----------|-------|
+|[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| |
+|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| |
 |[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31||
 |[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
 |[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
@@ -16,18 +18,15 @@
 
 |Subject|Priority|Review Manager|Started On|Remarks|
 |-------|--------|--------------|----------|-------|
-|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| |
-|[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| |
 |[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| |
 |[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1|Inbal Levi|2020-09-28| |
+|[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-05| |
+|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1| Inbal Levi|2020-10-12|`constexpr`ification|
 
 # Unscheduled
 
 |Subject|Priority|Remarks|
 |-------|--------|-------|
-|[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1||
-|[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1||
-|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1|`constexpr`ification|
 |[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|P1||
 |[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2||
 |[P2192](https://wg21.link/P2192): `std::valstat` - function return type|P2||
