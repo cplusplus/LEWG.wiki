@@ -1,3 +1,5 @@
+History, status, and review outcomes can be found by visiting the GitHub Issue for the paper: `wg21.link/PNNNN/github`.
+
 ## Ongoing
 
 |Subject|Priority|Review Manager|Started On|Remarks|
