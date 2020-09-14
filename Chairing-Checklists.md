@@ -1,4 +1,4 @@
-# Pre-Meeting Checklist
+## Pre-Meeting Checklist
 
 0. Make an agenda.
 0. Assign each agenda item a time budget.
@@ -6,7 +6,7 @@
 0. Distribute a draft agenda at least two weeks ahead of time.
 0. Send a reminder about the meeting 24 to 48 hours before the meeting.
 
-# Start-of-Meeting Checklist
+## Start-of-Meeting Checklist
 
 0. Start a chair notes document (see templates below).
 0. Find a minute taker.
@@ -19,7 +19,7 @@
 0. Remind everyone about ongoing mailing list reviews; mention the specific topics under consideration.
 0. Remind everyone about ongoing electronic polls; mention the specific topics under consideration.
 
-# Polling Checklist
+## Polling Checklist
 
 0. Draft wording for a statement (not a question) that you wish to poll on.
 0. Describe the intent of your poll.
@@ -44,7 +44,7 @@
    * Weak consensus against.
    * No consensus.
 
-# Post-Meeting Checklist
+## Post-Meeting Checklist
 
 0. Acquire the minutes from the minute taker.
 0. Finalize chair notes.
