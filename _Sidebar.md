@@ -6,3 +6,4 @@
   * [Theory](https://github.com/cplusplus/LEWG/wiki/Chairing-Theory)
   * [Checklists](https://github.com/cplusplus/LEWG/wiki/Chairing-Checklists)
   * [Templates](https://github.com/cplusplus/LEWG/wiki/Chairing-Templates)
+  * [GitHub Issue Queries](https://github.com/cplusplus/LEWG/wiki/Chairing-GitHub-Issue-Queries)
