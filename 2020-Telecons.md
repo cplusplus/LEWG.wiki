@@ -1,3 +1,5 @@
+History, status, and review outcomes can be found by visiting the GitHub Issue for the paper: `wg21.link/PNNNN/github`.
+
 ## Scheduled
 
 <table>
