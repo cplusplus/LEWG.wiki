@@ -1,4 +1,4 @@
-# Ongoing
+## Ongoing
 
 |Subject|Priority|Review Manager|Started On|Remarks|
 |-------|--------|--------------|----------|-------|
@@ -6,7 +6,7 @@
 |[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| |
 |[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31||
 
-# Scheduled
+## Scheduled
 
 |Subject|Priority|Review Manager|Started On|Remarks|
 |-------|--------|--------------|----------|-------|
@@ -41,7 +41,7 @@
 |[P1935](https://wg21.link/P1935): A C++ Approach to Physical Units|P2|Numerics TS v1|
 |[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|P2|Numerics TS v1|
 
-# Past
+## Past
 
 |Subject|Priority|Review Manager|Started On|Remarks| Status |
 |-------|--------|--------------|----------|-------|-------|
