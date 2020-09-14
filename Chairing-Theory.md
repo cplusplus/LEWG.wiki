@@ -1,7 +1,3 @@
-*Author:* @brycelelbach
-
-## Chairing Theory
-
 ### Discussion Drives Decisions
 
 Your role as chair is to ensure that we efficiently use our time to build consensus and make clear, concise and actionable decisions. "Decision" here is a broad term that encompasses design selection, feedback, guidance, requests to investigate or explore.
