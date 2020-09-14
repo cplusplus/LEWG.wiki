@@ -11,16 +11,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 <tr>
 <td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
-<br/><a href="https://wg21.link/P1888">P1888</a>: Executors without Exception Handling Support</a>
+<br/>Executors Review Summary and Poll Preparation
 <td>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213">P2213 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1888">P1888 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2020-09-08 10:00 Pacific
-<tr>
-<td>Executors Review Summary and Poll Preparation
-<td>P0
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-09-15 10:00 Pacific
 <tr>
