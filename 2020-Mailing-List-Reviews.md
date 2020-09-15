@@ -45,10 +45,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## Past
 
-|Subject|Priority|Review Manager|Started On|Remarks| Status |
-|-------|--------|--------------|----------|-------|-------|
-|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|Author have implemented changes in [D0870R4](https://www.kdab.com/~peppe/cpp_proposals/p0870/d0870r4.html), R4 expected in Sep ML|
-|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27|| Requires re-base on the working draft, Changes suggested waiting for author|
+|Subject|Priority|Review Manager|Started On|Remarks|
+|-------|--------|--------------|----------|-------|
+|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
+|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
 |[P1709](https://wg21.link/P1709): Graph Data Structures|P2|Corentin Jabot|2020-07-13||
 |[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||
 |[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||
