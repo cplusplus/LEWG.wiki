@@ -10,8 +10,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2220">D2220</a>: Redefine Properties in P0443</a>
-<br/><a href="https://wg21.link/P2221">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
+<td><a href="https://github.com/kirkshoop/published/blob/master/generated/usetaginvokein443.pdf">D2220</a>: Redefine Properties in P0443</a>
+<br/><a href="https://github.com/kirkshoop/published/blob/master/generated/0443cpos.pdf">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
 <td>P0
 <br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220">P2220 Minutes</a>
