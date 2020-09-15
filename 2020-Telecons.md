@@ -11,9 +11,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 <tr>
 <td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
+<br/><a href="https://wg21.link/P2220">D2220</a>: Redefine Properties in P0443</a>
+<br/><a href="https://wg21.link/P2221">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
 <br/>Executors Review Summary and Poll Preparation
 <td>P0
+<br/>P0
+<br/>P0
+<br/>P0
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213">P2213 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220">P2220 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221">P2221 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-09-15 10:00 Pacific
