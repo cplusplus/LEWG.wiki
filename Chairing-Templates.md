@@ -51,7 +51,7 @@ __Outcome:__
 ```
 __POLL: Send PNNNNRM (<FEATURE>) to LEWG for C++XY, with priority PP.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
 | | | | | |
 
@@ -69,7 +69,7 @@ __Outcome:__
 ```
 __POLL: We should promise more committee time to pursuing <FEATURE>, knowing that our time is scarce and this will leave less time for other work.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
 | | | | | |
 
@@ -113,7 +113,7 @@ INSERT MINUTES HERE
 
 __POLL: Example poll wording.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
 | | | | | |
 
