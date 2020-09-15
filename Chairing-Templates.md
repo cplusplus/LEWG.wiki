@@ -182,6 +182,10 @@ Does this proposal have:
    * Discussion of prior art?
    * Wording?
 
+Pros:
+
+Cons:
+
 __End:__ HH:MM
 
 __SUMMARY:__ 
