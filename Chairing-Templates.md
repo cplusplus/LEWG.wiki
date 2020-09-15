@@ -172,7 +172,7 @@ __Champion:__
 
 __Minute Taker:__
 
-__Start:__ YYYY-MM-DD HOUR:MINUTE TIMEZONE
+__Start:__ YYYY-MM-DD HH:MM TIMEZONE
 
 Does this proposal have:
    * Examples?
@@ -182,7 +182,7 @@ Does this proposal have:
    * Discussion of prior art?
    * Wording?
 
-__End:__ HOUR:MINUTE
+__End:__ HH:MM
 
 __SUMMARY:__ 
 
