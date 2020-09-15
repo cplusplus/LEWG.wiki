@@ -15,7 +15,7 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 ```
 __POLL:__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
 | | | | | |
 
