@@ -1,8 +1,8 @@
-Mailing List Reviews
-* [2020](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews)
-
 Telecons
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Telecons)
+
+Mailing List Reviews
+* [2020](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews)
 
 Chairing Guide
 * [Theory](https://github.com/cplusplus/LEWG/wiki/Chairing-Theory)
