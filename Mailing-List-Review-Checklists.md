@@ -9,7 +9,8 @@
 ## Start-of-Mailing-List Checklist
 
 0. Phrase and send an email which contains: 
-   * The date of the end of the review. 
+   * The date of the end of the review.
+   * Status of the paper and of previous discussions if applicable 
    * Summary of the essence of the proposal.
    * Requests for specific feedback, either collected from the paper or explicitly defined by the authors.
 0. Update the paper's status (move to Ongoing section) on [Mailing List Reviews](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews).
