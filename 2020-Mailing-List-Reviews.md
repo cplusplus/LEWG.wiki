@@ -6,12 +6,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|--------|--------------|----------|-------|
 |[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| |
 |[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31||
+|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| |
+
 
 ## Scheduled
 
 |Subject|Priority|Review Manager|Started On|Remarks|
 |-------|--------|--------------|----------|-------|
-|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| |
 |[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1|Inbal Levi|2020-09-28| |
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-05| |
 |[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1| Inbal Levi|2020-10-12|`constexpr`ification|
