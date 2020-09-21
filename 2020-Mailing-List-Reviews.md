@@ -2,16 +2,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## Ongoing
 
-|Subject|Priority|Review Manager|Started On|Remarks|Issue|
+|Subject|Priority|Review Manager|Started On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
-|[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| | [Issue](https://wg21.link/P2165/github) |
-|[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31|| [Issue](https://wg21.link/P2164/github) |
 |[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| | [Issue](https://wg21.link/P2212/github) |
+|[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| | [Issue](https://wg21.link/P2165/github) |
 
 
 ## Scheduled
 
-|Subject|Priority|Review Manager|Started On|Remarks|Issue|
+|Subject|Priority|Review Manager|Started On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
 |[P2186](https://wg21.link/P2186): Removing Garbage Collection Support|P1|Inbal Levi|2020-09-28| | [Issue](https://wg21.link/P2186/github) |
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-05| |  [Issue](https://wg21.link/P2047/github) |
@@ -19,7 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## Unscheduled
 
-|Subject|Priority|Remarks|Issue|
+|Subject|Priority|Remarks|Status|
 |-------|--------|-------|-----|
 |[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|P1|| [Issue](https://wg21.link/P1990/github) |
 |[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2|| [Issue](https://wg21.link/P2199/github) |
@@ -45,14 +44,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## Past
 
-|Subject|Priority|Review Manager|Started On|Remarks|
-|-------|--------|--------------|----------|-------|
-|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| |
-|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|
-|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||
-|[P1709](https://wg21.link/P1709): Graph Data Structures|P2|Corentin Jabot|2020-07-13||
-|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||
-|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||
-|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
-|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
-|[P1926](https://wg21.link/P1926): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|
+|Subject|Priority|Review Manager|Started On|Remarks|Status|
+|-------|--------|--------------|----------|-------|-----|
+|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| | [Issue](https://wg21.link/P2166/github) |
+|[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31|| [Issue](https://wg21.link/P2164/github) |
+|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|P2|Corentin Jabot|2020-08-24|Numerics TS v1|[Issue](https://wg21.link/P0870/github) |
+|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|P1|Corentin Jabot|2020-07-27||[Issue](https://wg21.link/P0205/github) |
+|[P1709](https://wg21.link/P1709): Graph Data Structures|P2|Corentin Jabot|2020-07-13||[Issue](https://wg21.link/P1709/github) |
+|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|P1|Corentin Jabot|2020-06-29||[Issue](https://wg21.link/P0952/github) |
+|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|P2|Corentin Jabot|2020-06-22||[Issue](https://wg21.link/P2146/github) |
+|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1924/github) |
+|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1925/github) |
+|[P1926](https://wg21.link/P1926): Making `std::queue` constexpr|P1|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1926/github) |
