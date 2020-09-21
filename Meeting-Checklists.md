@@ -17,7 +17,7 @@
 0. Remind everyone about the [patent and IP policies](https://www.iso.org/iso-standards-and-patents.html).
 0. Remind everyone about the recording policies.
 0. Remind everyone about the [Code of Conduct](https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100397.pdf).
-0. Remind everyone about ongoing mailing list reviews; mention the specific topics under consideration.
+0. Remind everyone about ongoing [mailing list reviews](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews); mention the specific topics under consideration.
 0. Remind everyone about ongoing electronic polls; mention the specific topics under consideration.
 
 ## Polling Checklist
