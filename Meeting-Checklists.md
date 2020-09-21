@@ -14,7 +14,7 @@
 0. Record attendance.
 0. Record the agenda, date, time, and minute taker identity.
 0. Ensure you have sufficient quorum (# of attendees + relevant stakeholders).
-0. Remind everyone about the patent and IP policies.
+0. Remind everyone about the [patent and IP policies](https://www.iso.org/iso-standards-and-patents.html).
 0. Remind everyone about the recording policies.
 0. Remind everyone about the [Code of Conduct](https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100397.pdf).
 0. Remind everyone about ongoing mailing list reviews; mention the specific topics under consideration.
