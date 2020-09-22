@@ -10,17 +10,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## Scheduled
 
-|Subject|Priority|Review Manager|Started On|Remarks|Status|
+|Subject|Priority|Review Manager|Starts On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
+|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|P1| Inbal Levi|2020-09-28| |[Issue](https://wg21.link/P1990/github) |
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-05| |  [Issue](https://wg21.link/P2047/github) |
 |[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1| Inbal Levi|2020-10-12|`constexpr`ification| [Issue](https://wg21.link/P1944/github) |
+|[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2|Corentin Jabot|2020-10-19 | |[Issue](https://wg21.link/P2199/github) |
 
 ## Unscheduled
 
 |Subject|Priority|Remarks|Status|
 |-------|--------|-------|-----|
-|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|P1|| [Issue](https://wg21.link/P1990/github) |
-|[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2|| [Issue](https://wg21.link/P2199/github) |
 |[P2192](https://wg21.link/P2192): `std::valstat` - function return type|P2|| [Issue](https://wg21.link/P2192/github) |
 |[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|P2|| [Issue](https://wg21.link/P2187/github) |
 |[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|P2|| [Issue](https://wg21.link/P2196/github) |
