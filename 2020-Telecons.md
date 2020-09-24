@@ -51,6 +51,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186">P2186 Minutes</a>
 <td>Billy Baker
 <td>2020-10-05 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2214">P2214</a>: A Plan for C++23 Ranges</a>
+<td>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214">P2214 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-10-19 8:00 Pacific
 </table>
 
 ## Unscheduled
