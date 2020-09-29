@@ -10,53 +10,35 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://github.com/kirkshoop/published/blob/master/generated/usetaginvokein443.pdf">D2220</a>: Redefine Properties in P0443</a>
-<br/><a href="https://github.com/kirkshoop/published/blob/master/generated/0443cpos.pdf">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
-<td>P0
-<br/>P0
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220">P2220 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221">P2221 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2020-09-15 10:00 Pacific
-<tr>
-<td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
-<br/>Executors Review Summary and Poll Preparation
-<br/>Prioritization of Library Proposals
-<td>P0
-<br/>P0
-<br/>P0
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213">P2213 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
-<td>Ben Craig
-<td>2020-09-21 8:00 Pacific
-<tr>
-<td><a href="https://wg21.link/P2093">P2093</a>: Formatted output</a>
-<br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
-<td>P1
-<br/>P1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2093">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
-<td>Fabio Fracassi
-<td>2020-09-29 10:00 Pacific
-<tr>
-<td><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
-<br/><a href="https://wg21.link/P2197">P2193</a>: Reviewing Deprecated Facilities for C++23</a>
+<td><a href="https://wg21.link/P2197">P2193</a>: Reviewing Deprecated Facilities for C++23</a>
 <br/><a href="https://wg21.link/P2186">P2186</a>: Removing Garbage Collection Support
 <td>P1
 <br/>P1
-<br/>P?
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2139#Library-Evolution-2020-09-29">P2139 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2139#Library-Evolution-2020-09-29">P2139 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186">P2186 Minutes</a>
 <td>Billy Baker
 <td>2020-10-05 8:00 Pacific
+<tr>
+<td>Prioritization of Library Proposals
+<td>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
+<td>Ben Craig
+<td>2020-10-13 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
+<br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
+<td>P1
+<br/>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
+<td>Nevin Liber
+<td>2020-10-19 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2214">P2214</a>: A Plan for C++23 Ranges</a>
 <td>P1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214">P2214 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-10-19 8:00 Pacific
+<td>2020-10-27 10:00 Pacific
 </table>
 
 ## Unscheduled
@@ -254,4 +236,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2037">Minutes</a>
 <td>Nevin Liber
 <td>2020-09-01 10:00 Pacific
+<tr>
+<td><a href="https://github.com/kirkshoop/published/blob/master/generated/usetaginvokein443.pdf">D2220</a>: Redefine Properties in P0443</a>
+<br/><a href="https://github.com/kirkshoop/published/blob/master/generated/0443cpos.pdf">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
+<td>P0
+<br/>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220">P2220 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221">P2221 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-09-15 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
+<br/>Executors Review Summary and Poll Preparation
+<td>P0
+<br/>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213">P2213 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-09-21">P0443 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-09-21 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2093">P2093</a>: Formatted output</a>
+<br/>Executors Review Summary and Poll Preparation
+<td>P1
+<br/>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2093">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-09-29">P0443 Minutes</a>
+<td>Fabio Fracassi
+<td>2020-09-29 10:00 Pacific
 </table>
