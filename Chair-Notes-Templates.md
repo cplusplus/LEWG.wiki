@@ -32,8 +32,12 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 ## Agenda
 
-   * Code of Conduct reminder.
    * Find minute taker.
+   * Patent and IP policy reminder.
+   * Meeting recording reminder.
+   * Code of Conduct reminder.
+   * Electronic polling reminder.
+   * Mailing list review reminder.
 
 ## PNNNNRM: DESCRIPTION
 
