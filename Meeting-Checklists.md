@@ -51,4 +51,10 @@
 0. Finalize chair notes.
 0. Create a wiki page for the discussion (see templates below).
 0. Post the attendance, minutes, and chair notes to the wiki.
-0. Update the relevant GitHub issues. The issues must be either closed or marked with the "needs-revision" tag unless the outcome of the discussion was inconclusive and the same topic needs to be discussed again without any new information.
+0. Update the relevant GitHub issues.
+   * The issue should be closed if:
+     * There was consensus to not pursue the proposal.
+     * The authors no longer want to pursue the proposal.
+   * The issue should be moved to another group if it was forwarded without changes.
+   * The issue should be moved to another group and marked "needs-revision" if it was forwarded with changes.
+   * Otherwise, the issue should be marked as "needs-revision"
