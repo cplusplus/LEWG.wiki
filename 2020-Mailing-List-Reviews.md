@@ -4,16 +4,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Priority|Review Manager|Started On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
-|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| | [Issue](https://wg21.link/P2212/github) |
 |[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| | [Issue](https://wg21.link/P2165/github) |
 
 ## Scheduled
 
 |Subject|Priority|Review Manager|Starts On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
-|[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-05| |  [Issue](https://wg21.link/P2047/github) |
 |[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1| Inbal Levi|2020-10-12|`constexpr`ification| [Issue](https://wg21.link/P1944/github) |
 |[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2|Corentin Jabot|2020-10-19 | |[Issue](https://wg21.link/P2199/github) |
+|[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-26| |  [Issue](https://wg21.link/P2047/github) |
+
 
 ## Unscheduled
 
@@ -43,6 +43,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Priority|Review Manager|Started On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
+|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|P1|Corentin Jabot|2020-09-21| | [Issue](https://wg21.link/P2212/github) |
 |[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|P1| Inbal Levi|2020-09-28| |[Issue](https://wg21.link/P1990/github) |
 |[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|P1|Corentin Jabot|2020-09-07| | [Issue](https://wg21.link/P2166/github) |
 |[P2164](https://wg21.link/P2164): `views::enumerate`|P2|Inbal Levi|2020-08-31|| [Issue](https://wg21.link/P2164/github) |
