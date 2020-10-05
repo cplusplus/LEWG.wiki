@@ -5,13 +5,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Priority|Review Manager|Started On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
 |[P2165](https://wg21.link/P2165): Comparing pair and tuples|P1|Inbal Levi|2020-09-14| | [Issue](https://wg21.link/P2165/github) |
+|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1| Corentin Jabot|2020-10-05|`constexpr`ification| [Issue](https://wg21.link/P1944/github) |
+
 
 ## Scheduled
 
 |Subject|Priority|Review Manager|Starts On|Remarks|Status|
 |-------|--------|--------------|----------|-------|-----|
-|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|P1| Inbal Levi|2020-10-12|`constexpr`ification| [Issue](https://wg21.link/P1944/github) |
-|[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2|Corentin Jabot|2020-10-19 | |[Issue](https://wg21.link/P2199/github) |
+|[P2199](https://wg21.link/P2199): Concepts to differentiate types|P2|Inbal Levi|2020-10-12 | |[Issue](https://wg21.link/P2199/github) |
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|P1|Corentin Jabot|2020-10-26| |  [Issue](https://wg21.link/P2047/github) |
 
 
