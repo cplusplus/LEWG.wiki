@@ -1,8 +1,10 @@
-## Priority Levels
+## Buckets
 
-* P0: Things in the official plan, policy questions
-* P1: Bug fixes/enhancements for existing things
-* P2: Things not in the plan
+See [P0592](https://wg21.link/P0592).
+
+* B1: Things in the official plan, policy questions
+* B2: Bug fixes/enhancements for existing things
+* B3: Things not in the plan
 
 ## Ship Vehicles
 
