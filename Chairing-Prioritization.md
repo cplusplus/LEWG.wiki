@@ -20,7 +20,7 @@ See [P0592](https://wg21.link/P0592).
 
 ## Prioritization Polling Strategy
 
-0. Poll to assign the proposal a priority level.
+0. Poll to assign the proposal a bucket.
 1. Poll to assign the proposal a ship vehicle.
 2. Poll to assign the proposal a size.
 3. Pull up the list of prioritized proposals.
