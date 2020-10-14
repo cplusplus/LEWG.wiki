@@ -10,12 +10,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
-<br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
+<td><a href="https://wg21.link/P2212">P2212</a>: Relax Requirements for <code>time_point::clock</code></a><b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://wg21.link/P2166">P2166</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code></a><b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
 <td>B2
 <br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2212">P2212 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166">P2166 Minutes</a>
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
 <td>Nevin Liber
 <td>2020-10-19 8:00 Pacific
 <tr>
@@ -34,22 +37,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2020-11-02 8:00 Pacific
 <tr>
-<td>???
-<td>???
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/???">Minutes</a>
-<td>???
+<td><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
+<td>Fabio Fracassi
 <td>2020-11-10 8:00 Pacific
 <tr>
 <td>???
 <td>???
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/???">Minutes</a>
-<td>???
+<td>Ben Craig
 <td>2020-11-16 8:00 Pacific
 <tr>
 <td>???
 <td>???
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/???">Minutes</a>
-<td>???
+<td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
 </table>
 
