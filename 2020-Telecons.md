@@ -17,8 +17,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2212">P2212 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166">P2166 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166">P2166 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
 <td>Nevin Liber
 <td>2020-10-19 8:00 Pacific
 <tr>
