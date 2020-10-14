@@ -10,21 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2139">P2139</a>: Reviewing Deprecated Facilities for C++23</a>
-<br/><a href="https://wg21.link/P2186">P2186</a>: Removing Garbage Collection Support
-<td>P1
-<br/>P1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2139#Library-Evolution-2020-09-29">P2139 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186">P2186 Minutes</a>
-<td>Billy Baker
-<td>2020-10-05 8:00 Pacific
-<tr>
-<td>Prioritization of Library Proposals
-<td>P0
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
-<td>Ben Craig
-<td>2020-10-13 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
 <br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
 <td>P1
@@ -39,6 +24,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214">P2214 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-10-27 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2139">P2139</a>: Reviewing Deprecated Facilities for C++23</a>
+<br/><a href="https://wg21.link/P2186">P2186</a>: Removing Garbage Collection Support
+<td>P1
+<br/>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2139#Library-Evolution-2020-09-29">P2139 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186">P2186 Minutes</a>
+<td>Billy Baker
+<td>2020-11-02 8:00 Pacific
+<tr>
 </table>
 
 ## Unscheduled
@@ -47,21 +42,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <th>Subject
 <th>Priority
+<th>Minutes
 <tr>
 <td><a href="https://wg21.link/P2136">P2136</a>: <code>invoke&lt;R&gt;</code></a>
 <td>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136">P2136 Minutes</a>
 <tr>
 <td><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
 <td>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">P1642 Minutes</a>
 <tr>
 <td><a href="https://wg21.link/P2123">P1478</a>: Byte-wise atomic <code>memcpy</code></a>
 <td>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478">P1478 Minutes</a>
 <tr>
 <td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
 <td>P1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901">P0901 Minutes</a>
 <tr>
 <td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facilitiy to Manage ABI/API Evolution</a>
 <td>P2
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2123">P2123 Minutes</a>
 </table>
 
 ## Past
@@ -263,4 +264,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-09-29">P0443 Minutes</a>
 <td>Fabio Fracassi
 <td>2020-09-29 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2139">P2139</a>: Reviewing Deprecated Facilities for C++23</a>
+<br/><a href="https://wg21.link/P2186">P2186</a>: Removing Garbage Collection Support
+<td>P1
+<br/>P1
+<td>Postponed
+<td>Billy Baker
+<td>2020-10-05 8:00 Pacific
+<tr>
+<td>Prioritization of Library Proposals
+<td>P0
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
+<td>Ben Craig
+<td>2020-10-13 10:00 Pacific
+<tr>
 </table>
