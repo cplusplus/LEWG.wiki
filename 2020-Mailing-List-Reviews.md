@@ -4,7 +4,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2199](https://wg21.link/P2199): Concepts to differentiate types|B3|Inbal Levi|2020-10-12 | |[Issue](https://wg21.link/P2199/github)|
+|[P2199](https://wg21.link/P2199): Concepts to differentiate types|B3|Inbal Levi|2020-10-12 ||[Issue](https://wg21.link/P2199/github)|
 |[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|B2| Corentin Jabot|2020-10-05|`constexpr`ification|[Issue](https://wg21.link/P1944/github)|
 
 ## Scheduled
@@ -43,10 +43,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|B2| Inbal Levi|2020-09-28| |[Issue](https://wg21.link/P1990/github)|
-|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|B2|Corentin Jabot|2020-09-21| |[Issue](https://wg21.link/P2212/github)|
-|[P2165](https://wg21.link/P2165): Compatibility between tuple and tuple-like objects |B2|Inbal Levi|2020-09-14| |[Issue](https://wg21.link/P2165/github)|
-|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|B2|Corentin Jabot|2020-09-07| |[Issue](https://wg21.link/P2166/github)|
+|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|B2| Inbal Levi|2020-09-28||[Issue](https://wg21.link/P1990/github)|
+|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|B2|Corentin Jabot|2020-09-21||[Issue](https://wg21.link/P2212/github)|
+|[P2165](https://wg21.link/P2165): Compatibility between tuple and tuple-like objects |B2|Inbal Levi|2020-09-14||[Issue](https://wg21.link/P2165/github)|
+|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|B2|Corentin Jabot|2020-09-07||[Issue](https://wg21.link/P2166/github)|
 |[P2164](https://wg21.link/P2164): `views::enumerate`|B3|Inbal Levi|2020-08-31||[Issue](https://wg21.link/P2164/github)|
 |[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|B3|Corentin Jabot|2020-08-24|Numerics TS v1|[Issue](https://wg21.link/P0870/github)|
 |[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|B2|Corentin Jabot|2020-07-27||[Issue](https://wg21.link/P0205/github)|
