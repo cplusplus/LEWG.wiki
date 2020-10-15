@@ -61,8 +61,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2077">P2077</a>: Heterogeneous erasure overloads for associative containers</a>
 <br/><a href="https://wg21.link/P1072">P1072</a>: <code>basic_string::resize_default_init</code></a>
 <td>B2
-<td>B3
-<td>B3
+<br/>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2077">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1072">Minutes</a>
