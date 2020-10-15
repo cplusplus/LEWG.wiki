@@ -12,15 +12,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2212">P2212</a>: Relax Requirements for <code>time_point::clock</code></a><b>(Final Pre-Poll Discussion)</b>
 <br/><a href="https://wg21.link/P2166">P2166</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code></a><b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
+<br/><a href="https://wg21.link/P1919">P1919</a>: Expanding the Rights in the Standard Library Compatibility Standing Document</a><b>(Final Pre-Poll Discussion)</b>
 <td>B2
 <br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2212">P2212 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166">P2166 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1919">P1919 Minutes</a>
 <td>Nevin Liber
 <td>2020-10-19 8:00 Pacific
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a><b>(Final Pre-Poll Discussion)</b>
+</br><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2233_2020_fall_library_evolution_polls/main/2020_fall_library_evolution_polls.bs">P2233</a>: 2020 Fall Library Evolution Polls</a><b>(Final Pre-Poll Discussion)</b>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235">P2235 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2233">P2233 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td><b>2020-10-22 12:00 Pacific (Special Date/Time)</b>
 <tr>
 <td><a href="https://wg21.link/P2214">P2214</a>: A Plan for C++23 Ranges</a>
 <td>B2
@@ -39,11 +47,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2216">P2216</a>: <code>std::format</code> improvements</a>
 <br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
-<br/>
+<br/><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
 <td>B2
 <br/>B2
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2216">P2216 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
 <td>Fabio Fracassi
 <td>2020-11-10 8:00 Pacific
 <tr>
