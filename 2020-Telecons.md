@@ -57,15 +57,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2020-11-10 8:00 Pacific
 <tr>
-<td>???
-<td>???
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/???">Minutes</a>
+<td><a href="https://wg21.link/P2136">P2136</a>: <code>invoke&lt;R&gt;</code></a>
+<br/><a href="https://wg21.link/P2077">P2077</a>: Heterogeneous erasure overloads for associative containers</a>
+<br/><a href="https://wg21.link/P1072">P1072</a>: <code>basic_string::resize_default_init</code></a>
+<td>B2
+<td>B3
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2077">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1072">Minutes</a>
 <td>Ben Craig
 <td>2020-11-16 8:00 Pacific
 <tr>
-<td>???
-<td>???
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/???">Minutes</a>
+<td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
+<td><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
+<br/><a href="https://wg21.link/P1478">P1478</a>: Byte-wise atomic <code>memcpy</code></a>
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901">P0901 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">P1642 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478">P1478 Minutes</a>
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
 </table>
@@ -75,27 +87,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <table>
 <tr>
 <th>Subject
-<th>Priority
-<tr>
-<td><a href="https://wg21.link/P2136">P2136</a>: <code>invoke&lt;R&gt;</code></a>
-<td>B2
-<tr>
-<td><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
-<td>B2
-<tr>
-<td><a href="https://wg21.link/P2123">P1478</a>: Byte-wise atomic <code>memcpy</code></a>
-<td>B2
-<tr>
-<td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
-<td>B2
+<th>Bucket
 <tr>
 <td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facility to Manage ABI/API Evolution</a>
-<td>B3
-<tr>
-<td><a href="https://wg21.link/P2077">P2077</a>: Heterogeneous erasure overloads for associative containers</a>
-<td>B3
-<tr>
-<td><a href="https://wg21.link/P1072">P1072</a>: <code>basic_string::resize_default_init</code></a>
 <td>B3
 </table>
 
@@ -104,7 +98,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <table>
 <tr>
 <th>Subject
-<th>Priority
+<th>Bucket
 <th>Minutes
 <th>Chair
 <th>Date & Time
