@@ -89,7 +89,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
 <td>B2
 <tr>
-<td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facilitiy to Manage ABI/API Evolution</a>
+<td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facility to Manage ABI/API Evolution</a>
+<td>B3
+<tr>
+<td><a href="https://wg21.link/P2077">P2077</a>: Heterogeneous erasure overloads for associative containers</a>
+<td>B3
+<tr>
+<td><a href="https://wg21.link/P1072">P1072</a>: <code>basic_string::resize_default_init</code></a>
 <td>B3
 </table>
 
