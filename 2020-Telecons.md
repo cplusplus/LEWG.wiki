@@ -12,13 +12,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2212">P2212</a>: Relax Requirements for <code>time_point::clock</code></a> <b>(Final Pre-Poll Discussion)</b>
 <br/><a href="https://wg21.link/P2166">P2166</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code></a> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://wg21.link/P1919">P1919</a>: Expanding the Rights in the Standard Library Compatibility Standing Document</a> <b>(Final Pre-Poll Discussion)</b>
+<td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a>
 <td>B2
 <br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2212">P2212 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166">P2166 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1919">P1919 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235">P2235 Minutes</a>
 <td>Nevin Liber
 <td>2020-10-19 8:00 Pacific
 <tr>
