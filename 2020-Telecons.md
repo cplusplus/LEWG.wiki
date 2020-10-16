@@ -294,11 +294,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2020-09-29 10:00 Pacific
 <tr>
 <td>Prioritization of Library Proposals
-<br/>Executors Review Summary and Poll Preparation
 <td>B1
-<br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-09-29">P0443 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
 <td>Ben Craig
 <td>2020-10-13 10:00 Pacific
 </table>
