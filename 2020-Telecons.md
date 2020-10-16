@@ -91,6 +91,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facility to Manage ABI/API Evolution</a>
 <td>B3
+<tr>
+<td><a href="https://wg21.link/P2221R0">D2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
+<td>B1
+<tr>
+<td><a href="https://wg21.link/P2220R0">D2220R0</a>: Redefine Properties in P0443</a>
+<td>B1
 </table>
 
 ## Past
@@ -266,8 +272,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2020-09-01 10:00 Pacific
 <tr>
-<td><a href="https://github.com/kirkshoop/published/blob/master/generated/0443cpos.pdf">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
-<br/><a href="https://github.com/kirkshoop/published/blob/master/generated/usetaginvokein443.pdf">D2220</a>: Redefine Properties in P0443</a>
+<td><a href="https://wg21.link/P2221R0">D2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
+<br/><a href="https://wg21.link/P2220R0">D2220R0</a>: Redefine Properties in P0443</a>
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221">P2221 Minutes</a>
