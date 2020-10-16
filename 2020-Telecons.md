@@ -266,12 +266,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2020-09-01 10:00 Pacific
 <tr>
-<td><a href="https://github.com/kirkshoop/published/blob/master/generated/usetaginvokein443.pdf">D2220</a>: Redefine Properties in P0443</a>
-<br/><a href="https://github.com/kirkshoop/published/blob/master/generated/0443cpos.pdf">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
+<td><a href="https://github.com/kirkshoop/published/blob/master/generated/0443cpos.pdf">D2221</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
+<br/><a href="https://github.com/kirkshoop/published/blob/master/generated/usetaginvokein443.pdf">D2220</a>: Redefine Properties in P0443</a>
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220">P2220 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221">P2221 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221">P2221 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220">P2220 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-09-15 10:00 Pacific
 <tr>
