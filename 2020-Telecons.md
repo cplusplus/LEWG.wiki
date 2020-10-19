@@ -71,14 +71,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2020-11-16 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
-<br/><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
 <br/><a href="https://wg21.link/P1478">P1478</a>: Byte-wise atomic <code>memcpy</code></a>
+<br/><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
 <td>B2
 <br/>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901">P0901 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">P1642 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478">P1478 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642">P1642 Minutes</a>
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
 </table>
