@@ -4,17 +4,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|B3|Corentin Jabot|2020-10-19||[Issue](https://wg21.link/P2187/github)|
 |[P2199](https://wg21.link/P2199): Concepts to differentiate types|B3|Inbal Levi|2020-10-12 ||[Issue](https://wg21.link/P2199/github)|
 |[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|B2| Corentin Jabot|2020-10-05|`constexpr`ification|[Issue](https://wg21.link/P1944/github)|
-|[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|B3|Corentin Jabot|2020-10-19||[Issue](https://wg21.link/P2187/github)|
+
 
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-11-02||[Issue](https://wg21.link/P1160/github)|
 |[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Inbal Levi|2020-10-26||[Issue](https://wg21.link/P2192/github)|
+|[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-11-02||[Issue](https://wg21.link/P1160/github)|
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|B2|Corentin Jabot|2020-11-09||[Issue](https://wg21.link/P2047/github)|
 ## Unscheduled
 
