@@ -56,7 +56,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197">P2197 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210">P2210 Minutes</a>
 <td>Fabio Fracassi
-<td>2020-11-10 8:00 Pacific
+<td>2020-11-10 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2136">P2136</a>: <code>invoke&lt;R&gt;</code></a>
 <br/><a href="https://wg21.link/P2077">P2077</a>: Heterogeneous erasure overloads for associative containers</a>
