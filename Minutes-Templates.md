@@ -58,5 +58,5 @@ __Outcome:__
 <verbatim>
 </verbatim>
 
----+++ Chair Notes and Outcome
+---+++ Chair Summary and Outcome
 ```
