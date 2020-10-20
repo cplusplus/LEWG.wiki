@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2159](https://wg21.link/P2159): An Unbounded Decimal Floating-Point Type|B3|Numerics TS v1|[Issue](https://wg21.link/P2159/github)|
 |[P2010](https://wg21.link/P2010): Remove iostream operators from P1889|B3|Numerics TS v1|[Issue](https://wg21.link/P2010/github)|
 |[P2004](https://wg21.link/P2004): Numbers and their Scopes|B3|Numerics TS v1|[Issue](https://wg21.link/P2004/github)|
-|[P0870](https://wg21.link/P0539): A proposal to add `wide_int`|B3|Numerics TS v1|[Issue](https://wg21.link/P0870/github)|
+|[P0539](https://wg21.link/P0539): A proposal to add `wide_int`|B3|Numerics TS v1|[Issue](https://wg21.link/P0870/github)|
 |[P1935](https://wg21.link/P1935): A C++ Approach to Physical Units|B3|Numerics TS v1|[Issue](https://wg21.link/P1935/github)|
 |[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|B3|Numerics TS v1|[Issue](https://wg21.link/P1889/github)|
 |[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|B3|Numerics TS v1|[Issue](https://wg21.link/P1889/github)|
