@@ -252,7 +252,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/LWG3430">LWG3430</a>: <code>std::fstream</code> & co. should be constructible from <code>std::string_view</code>
 <td>B1
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2206#Library-Evolution-2020-08-24">P2206 Minutes]</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2206#Library-Evolution-2020-08-24">P2206 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/LWG3430#Library-Evolution-2020-08-24">LWG3430 Minutes</a>
 <td>Nevin Liber
 <td>2020-08-24 8:00 Pacific
@@ -274,10 +274,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
 <br/>Executors Review Summary and Poll Preparation
+<br/>Prioritization of Library Proposals
 <td>B1
+<br/>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213#Library-Evolution-2020-09-21">P2213 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-09-21">P0443 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals#Library-Evolution-2020-09-21">Priority Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-09-21 8:00 Pacific
 <tr>
@@ -294,7 +297,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>Prioritization of Library Proposals
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals#Library-Evolution-2020-10-13">Priority Minutes</a>
 <td>Ben Craig
 <td>2020-10-13 10:00 Pacific
 <tr>
