@@ -10,18 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2212">P2212</a>: Relax Requirements for <code>time_point::clock</code></a> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://wg21.link/P2166">P2166</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code></a> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a>
-<td>B2
-<br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2212#Library-Evolution-2020-10-19">P2212 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166#Library-Evolution-2020-10-19">P2166 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235#Library-Evolution-2020-10-19">P2235 Minutes</a>
-<td>Nevin Liber
-<td>2020-10-19 8:00 Pacific
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a> <b>(Final Pre-Poll Discussion)</b>
 <br/><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2233_2020_fall_library_evolution_polls/main/2020_fall_library_evolution_polls.bs">P2233</a>: 2020 Fall Library Evolution Polls</a> <b>(Final Pre-Poll Discussion)</b>
 <td>B1
@@ -309,5 +297,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals">Priority Minutes</a>
 <td>Ben Craig
 <td>2020-10-13 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2212">P2212</a>: Relax Requirements for <code>time_point::clock</code></a> <b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://wg21.link/P2166">P2166</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code></a> <b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a>
+<td>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2212#Library-Evolution-2020-10-19">P2212 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2166#Library-Evolution-2020-10-19">P2166 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235#Library-Evolution-2020-10-19">P2235 Minutes</a>
+<td>Nevin Liber
+<td>2020-10-19 8:00 Pacific
 </table>
 
