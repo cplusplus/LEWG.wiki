@@ -38,6 +38,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|B3|Numerics TS v1|[Issue](https://wg21.link/P1889/github)|
 |[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2||[Issue](https://wg21.link/P2218/github)|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Transactional Memory Light|B3|Transactional Memory TS v2|[Issue](https://wg21.link/P2066)|
+|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|B3|Corentin Jabot|[Issue](https://wg21.link/P2146/github)|
 
 ## Past
 
