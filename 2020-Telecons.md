@@ -274,13 +274,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
 <br/>Executors Review Summary and Poll Preparation
-<br/>Prioritization of Library Proposals
 <td>B1
-<br/>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2213#Library-Evolution-2020-09-21">P2213 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-09-21">P0443 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals#Library-Evolution-2020-09-21">Priority Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-09-21 8:00 Pacific
 <tr>
