@@ -22,7 +22,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|B3||[Issue](https://wg21.link/P2196/github)|
 |[P1950](https://wg21.link/P1950): An indirect value-type for C++|B3||[Issue](https://wg21.link/P1950/github)|
 |[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3||[Issue](https://wg21.link/P1944/github)|
-|[P0468](https://wg21.link/P0468):  An Intrusive Smart Pointer|B3||[Issue](https://wg21.link/P0468/github)|
 |[P0447](https://wg21.link/P0447): `std::colony`|B3||[Issue](https://wg21.link/P0447/github)|
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P1068/github)|
