@@ -10,8 +10,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2233_2020_fall_library_evolution_polls/main/2020_fall_library_evolution_polls.bs">P2233</a>: 2020 Fall Library Evolution Polls</a> <b>(Final Pre-Poll Discussion)</b>
+<td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235R0</a>: Disentangling Schedulers and Executors <b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2233_2020_fall_library_evolution_polls/main/2020_fall_library_evolution_polls.bs">P2233R0</a>: 2020 Fall Library Evolution Polls <b>(Final Pre-Poll Discussion)</b>
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235#Library-Evolution-2020-10-22">P2235 Minutes</a>
@@ -19,16 +19,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td><b>2020-10-22 12:00 Pacific (Special Date/Time)</b>
 <tr>
-<td><a href="https://wg21.link/P2161">P2161</a>: Remove Default Candidate Executor</a> <b>(Final Pre-Poll Discussion)</b>
-<td><a href="https://wg21.link/P2214">P2214</a>: A Plan for C++23 Ranges</a>
+<td><a href="https://wg21.link/P2161R2">P2161R2</a>: Remove Default Candidate Executor <b>(Final Pre-Poll Discussion)</b>
+<td><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2161#Library-Evolution-2020-10-27">P2161 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-10-27 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2221">P2221</a>: Define P0443 CPOs with <code>tag_invoke</code>
-<br/><a href="https://wg21.link/P2220">P2220</a>: Redefine Properties in P0443
+<td><a href="https://wg21.link/P2221R0">P2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code>
+<br/><a href="https://wg21.link/P2220R0">P2220R0</a>: Redefine Properties in P0443
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221#Library-Evolution-2020-11-02">P2221 Minutes</a>
@@ -36,9 +36,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2020-11-02 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2216">P2216</a>: <code>std::format</code> improvements</a>
-<br/><a href="https://wg21.link/P2197">P2197</a>: Formatting for <code>std::complex</code></a>
-<br/><a href="https://wg21.link/P2210">P2210</a>: Superior String Splitting</a>
+<td><a href="https://wg21.link/P2216R0">P2216R0</a>: <code>std::format</code> improvements
+<br/><a href="https://wg21.link/P2197R0">P2197R0</a>: Formatting for <code>std::complex</code>
+<br/><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
 <td>B2
 <br/>B2
 <br/>B3
@@ -48,9 +48,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2020-11-10 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2136">P2136</a>: <code>invoke&lt;R&gt;</code></a>
-<br/><a href="https://wg21.link/P2077">P2077</a>: Heterogeneous erasure overloads for associative containers</a>
-<br/><a href="https://wg21.link/P1072">P1072</a>: <code>basic_string::resize_default_init</code></a>
+<td><a href="https://wg21.link/P2136R1">P2136R1</a>: <code>invoke&lt;R&gt;</code>
+<br/><a href="https://wg21.link/P2077R1">P2077R1</a>: Heterogeneous erasure overloads for associative containers
+<br/><a href="https://wg21.link/P1072R5">P1072R5</a>: <code>basic_string::resize_default_init</code>
 <td>B2
 <br/>B3
 <br/>B3
@@ -60,9 +60,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2020-11-16 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0901">P0901</a>: Size feedback in <code>operator new</code></a>
-<br/><a href="https://wg21.link/P1478">P1478</a>: Byte-wise atomic <code>memcpy</code></a>
-<br/><a href="https://wg21.link/P2123">P1642</a>: Freestanding Library: Easy [utilities]</a>
+<td><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
+<br/><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
+<br/><a href="https://wg21.link/P2123R0">P1642R0</a>: Freestanding Library: Easy [utilities]
 <td>B2
 <br/>B2
 <br/>B2
@@ -80,13 +80,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Subject
 <th>Bucket
 <tr>
-<td><a href="https://wg21.link/P2123">P2123</a>: Interfaces: A Facility to Manage ABI/API Evolution
+<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B3
 <tr>
-<td><a href="https://wg21.link/P2139">P2139</a>: Reviewing Deprecated Facilities for C++23
+<td><a href="https://wg21.link/P2139R2">P2139R2</a>: Reviewing Deprecated Facilities for C++23
 <td>B1
 <tr>
-<td><a href="https://wg21.link/P2186">P2186</a>: Removing Garbage Collection Support
+<td><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
 <td>B1
 </table>
 
@@ -160,7 +160,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2020-06-01 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1642R3">P1642R3</a>: Freestanding [utilities], [ranges], and [iterators]</a>
+<td><a href="https://wg21.link/P1642R3">P1642R3</a>: Freestanding [utilities], [ranges], and [iterators]
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642#Library-Evolution-2020-06-09">Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -225,7 +225,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2020-07-27 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2183R0">P2183R0</a>: Executors: Properties Review Report
-<br/><a href="https://wg21.link/P2162R1">P2162R1</a>: Inheriting from <code>std::variant</code> (resolving LWG3052)</a>
+<br/><a href="https://wg21.link/P2162R1">P2162R1</a>: Inheriting from <code>std::variant</code> (resolving LWG3052)
 <td>B1
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2183#Library-Evolution-2020-08-04">P2183 Minutes</a>
@@ -263,8 +263,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2020-09-01 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2221R0">D2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code></a>
-<br/><a href="https://wg21.link/P2220R0">D2220R0</a>: Redefine Properties in P0443</a>
+<td><a href="https://wg21.link/P2221R0">D2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code>
+<br/><a href="https://wg21.link/P2220R0">D2220R0</a>: Redefine Properties in P0443
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221#Library-Evolution-2020-09-15">P2221 Minutes</a>
@@ -272,7 +272,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2020-09-15 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2213">P2213</a>: Executors Naming</a>
+<td><a href="https://wg21.link/P2213R0">P2213R0</a>: Executors Naming
 <br/>Executors Review Summary and Poll Preparation
 <td>B1
 <br/>B1
@@ -281,7 +281,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2020-09-21 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2093">P2093</a>: Formatted output</a>
+<td><a href="https://wg21.link/P2093R1">P2093R1</a>: Formatted output
 <br/>Executors Review Summary and Poll Preparation
 <td>B2
 <br/>B1
@@ -298,9 +298,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2020-10-13 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2212">P2212</a>: Relax Requirements for <code>time_point::clock</code></a> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://wg21.link/P2166">P2166</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code></a> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors</a>
+<td><a href="https://wg21.link/P2212R1">P2212R1</a>: Relax Requirements for <code>time_point::clock</code> <b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://wg21.link/P2166R1">P2166R1</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code> <b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors
 <td>B2
 <br/>B2
 <br/>B3
