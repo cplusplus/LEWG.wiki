@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><b>2020-10-22 12:00 Pacific (Special Date/Time)</b>
 <tr>
 <td><a href="https://wg21.link/P2161R2">P2161R2</a>: Remove Default Candidate Executor <b>(Final Pre-Poll Discussion)</b>
-<td><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
+<br/><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2161#Library-Evolution-2020-10-27">P2161 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
@@ -294,7 +294,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>Prioritization of Library Proposals
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals#Library-Evolution-2020-10-13">Priority Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-10-13">P0443 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/PrioritizationOfLibraryProposals#Library-Evolution-2020-10-13">Priority Minutes</a>
 <td>Ben Craig
 <td>2020-10-13 10:00 Pacific
 <tr>
