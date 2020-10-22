@@ -1,0 +1,138 @@
+This page created to collect executors related papers by topics.
+
+# Review Papers
+
+<table>
+<tr>
+<th>Paper
+<th>Title
+<th>Description
+<th>Related Topics
+<th>Last Update
+<tr>
+<td><a href="wg21.link/p2024">p2024</a>
+<td>Bloomberg Analysis of Unified Executors
+<td>Use cases, feedback, request for user-experience reports.
+<td>Executors, Thread Pool, Sender, Receiver 
+<td>2020-01-10
+<tr>
+<td><a href="wg21.link/p2183">P2183</a>
+<td>Executors Review: Properties
+<td>Review on usage of properties for customizing executors
+<td>Properties 
+<td>2020-07-14
+<tr>
+<td><a href="wg21.link/p2202">P2202</a>
+<td>Senders / Receivers group Executors review report
+<td>Review on senders, receivers in executors
+<td>Senders, Receivers
+<td>2020-07-15
+<tr>
+<td><a href="wg21.link/p2203">P2203</a>
+<td>LEWG Executors Customization Point Report
+<td>Review on CPO's in executors
+<td>Specialization of executors
+<td>2020-07-15
+<tr>
+<td><a href="wg21.link/P2207">P2207</a>
+<td>Executors review: concepts breakout group report
+<td>Algorithms composing executors 
+<td>Executors, Schedulers, Sender, Receiver 
+<td>2020-08-14
+<tr>
+<td><a href="wg21.link/p2205">P2205</a>
+<td>Executors Review - Polymorphic Executor
+<td>Review on any_executor usage
+<td>Executor wrapper
+<td>2020-08-19
+<tr>
+<td><a href="wg21.link/p2206">P2206</a>
+<td>Executors Thread Pool review report
+<td>Review on thread pool class
+<td>Thread pool
+<td>2020-09-02
+<tr>
+<td><a href="wg21.link/p2219">P2219</a>
+<td>P0443 Executors Issues Needing Resolution
+<td>List of github issues resolved from the work groups
+<td>Executors, Schedulers, Sender, Receiver
+<td>2020-09-10
+</table>
+
+
+# Active Papers
+
+<table>
+<tr>
+<th>Paper
+<th>Title
+<th>Description
+<th>Related Topics
+<th>Last Update
+<tr>
+<td><a href="wg21.link/P0443">P0443</a>
+<td>A Unified Executors Proposal for C++
+<td>Latest proposed Executors library 
+<td>Executors, Schedulers, Sender, Receiver 
+<td>2020-09-15
+<tr>
+<td><a href="wg21.link/P2161">P2161</a>
+<td>Remove Default Candidate Executor
+<td>Default executor
+<td>Executors
+<td>2020-07-14
+<tr>
+<td><a href="wg21.link/P1897">P1897</a>
+<td>Towards C++23 executors: A proposal for an initial set of algorithms
+<td>Algorithms composing executors 
+<td>Executors, Schedulers, Sender, Receiver 
+<td>2020-05-16
+</table>
+
+# Reference Papers
+
+<table>
+<tr>
+<th>Paper
+<th>Title
+<th>Description
+<th>Related Topics
+<th>Last Update
+<tr>
+<td><a href="wg21.link/n4414">n4414</a>
+<td>Executors and schedulers, revision 5
+<td>Early version, defining different types of executors
+<td>Executors
+<td>2015-04-10
+<tr>
+<td><a href="wg21.link/p1341">p1341</a>
+<td>UNIFYING ASYNCHRONOUS APIS IN C++ STANDARD LIBRARY
+<td>Paper addresses the ownership model and relation to coroutine 
+<td>Executors, Schedulers, Sender, Receiver 
+<td>2018-11-25
+</table>
+
+***
+
+# Networking Papers (related to executors)
+
+<table>
+<tr>
+<th>Paper
+<th>Title
+<th>Description
+<th>Related Topics
+<th>Last Update
+<tr>
+<td><a href="wg21.link/P0958">P0958</a>
+<td>Networking TS changes to support proposed Executors TS
+<td>
+<td>Networking, Executors
+<td>2018-08-21
+<tr>
+<td><a href="wg21.link/P1322">P1322</a>
+<td>Networking TS enhancement to enable custom I/O executors
+<td>
+<td>Networking, Executors
+<td>2018-08-21
+</table>
