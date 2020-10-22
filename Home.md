@@ -16,5 +16,5 @@ Chairing Guide
 * [Prioritization](https://github.com/cplusplus/LEWG/wiki/Chairing-Prioritization)
 * [Paper Queries](https://github.com/cplusplus/LEWG/wiki/Chairing-Paper-Queries)
 
-* Discussion Topics 
+Discussion Topics 
   * [Executors Papers](https://github.com/cplusplus/LEWG/wiki/Executors-Papers)
