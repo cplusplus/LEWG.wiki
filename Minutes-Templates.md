@@ -41,7 +41,7 @@ INSERT MINUTES HERE
 
 __POLL: Example poll wording.__
 
-|Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
 | | | | | |
 
