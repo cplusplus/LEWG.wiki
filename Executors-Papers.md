@@ -57,6 +57,12 @@ This page created to collect executors related papers by topics.
 <td>List of github issues resolved from the work groups
 <td>Executors, Schedulers, Sender, Receiver
 <td>2020-09-10
+<tr>
+<td><a href="wg21.link/p2235">p2235</a>
+<td>Disentangling schedulers and executors
+<td>Reasoning for separating Schedulers, executors (keeping both) 
+<td>Executors, Schedulers
+<td>2020-10-15
 </table>
 
 
@@ -70,23 +76,35 @@ This page created to collect executors related papers by topics.
 <th>Related Topics
 <th>Last Update
 <tr>
-<td><a href="wg21.link/P0443">P0443</a>
-<td>A Unified Executors Proposal for C++
-<td>Latest proposed Executors library 
-<td>Executors, Schedulers, Sender, Receiver 
-<td>2020-09-15
+<td><a href="wg21.link/P1393">P1393</a>
+<td>A General Property Customization Mechanism
+<td>Properties heavily used in P0443 for customization
+<td>Properties
+<td>2019-01-13
 <tr>
-<td><a href="wg21.link/P2161">P2161</a>
-<td>Remove Default Candidate Executor
-<td>Default executor
-<td>Executors
-<td>2020-07-14
+<td><a href="wg21.link/P1019">P1019</a>
+<td>Integrating Executors with Parallel Algorithms
+<td>Parallel algorithms implementation by executors
+<td>Executors, Schedulers, Sender, Receiver, Thread poll
+<td>2019-01-21
 <tr>
 <td><a href="wg21.link/P1897">P1897</a>
 <td>Towards C++23 executors: A proposal for an initial set of algorithms
 <td>Algorithms composing executors 
 <td>Executors, Schedulers, Sender, Receiver 
 <td>2020-05-16
+<tr>
+<td><a href="wg21.link/P0443">P0443</a>
+<td>A Unified Executors Proposal for C++
+<td>Latest proposed Executors library 
+<td>Executors, Schedulers, Sender, Receiver 
+<td>2020-09-15
+<tr>
+<td><a href="wg21.link/P1436">P1436</a>
+<td>Executor properties for affinity-based execution
+<td>Affinity for execution resources
+<td>Executors, Schedulers, Sender, Receiver 
+<td>2019-11-23
 </table>
 
 # Reference Papers
@@ -106,7 +124,7 @@ This page created to collect executors related papers by topics.
 <td>2015-04-10
 <tr>
 <td><a href="wg21.link/p1341">p1341</a>
-<td>UNIFYING ASYNCHRONOUS APIS IN C++ STANDARD LIBRARY
+<td>Unifying Asynchronous APIs in C++ Standard Library
 <td>Paper addresses the ownership model and relation to coroutine 
 <td>Executors, Schedulers, Sender, Receiver 
 <td>2018-11-25
@@ -123,6 +141,12 @@ This page created to collect executors related papers by topics.
 <th>Description
 <th>Related Topics
 <th>Last Update
+<tr>
+<td><a href="wg21.link/P2161">P2161</a>
+<td>Remove Default Candidate Executor
+<td>
+<td>Networking, Default executor
+<td>2020-07-14
 <tr>
 <td><a href="wg21.link/P0958">P0958</a>
 <td>Networking TS changes to support proposed Executors TS
