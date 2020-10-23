@@ -58,6 +58,8 @@ __Outcome:__
 <verbatim>
 </verbatim>
 
+---+++ Chair Notes
+
 ---+++ Summary
 
 ---+++ Outcome
