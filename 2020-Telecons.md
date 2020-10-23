@@ -10,15 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235R0</a>: Disentangling Schedulers and Executors <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2233_2020_fall_library_evolution_polls/main/2020_fall_library_evolution_polls.bs">P2233R0</a>: 2020 Fall Library Evolution Polls <b>(Final Pre-Poll Discussion)</b>
-<td>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235#Library-Evolution-2020-10-22">P2235 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2233#Library-Evolution-2020-10-22">P2233 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td><b>2020-10-22 12:00 Pacific (Special Date/Time)</b>
-<tr>
 <td><a href="https://wg21.link/P2161R2">P2161R2</a>: Remove Default Candidate Executor <b>(Final Pre-Poll Discussion)</b>
 <br/><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
 <td>B2
@@ -45,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P221#Library-Evolution-2020-11-10">P2216 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197#Library-Evolution-2020-11-10">P2197 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210#Library-Evolution-2020-11-10">P2210 Minutes</a>
-<td>Fabio Fracassi
+<td>Ben Craig
 <td>2020-11-10 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2136R1">P2136R1</a>: <code>invoke&lt;R&gt;</code>
@@ -57,7 +48,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136#Library-Evolution-2020-11-16">P2136 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2077#Library-Evolution-2020-11-16">P2077 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1072#Library-Evolution-2020-11-16">P1072 Minutes</a>
-<td>Ben Craig
+<td>Fabio Fracassi
 <td>2020-11-16 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
@@ -316,6 +307,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443#Library-Evolution-2020-10-19">P0443 Minutes</a>
 <td>Nevin Liber
 <td>2020-10-19 8:00 Pacific
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2235R0.html">P2235R0</a>: Disentangling Schedulers and Executors <b>(Final Pre-Poll Discussion)</b>
+<br/><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2233_2020_fall_library_evolution_polls/main/2020_fall_library_evolution_polls.bs">P2233R0</a>: 2020 Fall Library Evolution Polls <b>(Final Pre-Poll Discussion)</b>
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235#Library-Evolution-2020-10-22">P2235 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2233#Library-Evolution-2020-10-22">P2233 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td><b>2020-10-22 12:00 Pacific (Special Date/Time)</b>
 </table>
 
 
