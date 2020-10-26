@@ -10,11 +10,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2161R2">P2161R2</a>: Remove Default Candidate Executor <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
+<td><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2161#Library-Evolution-2020-10-27">P2161 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-10-27 10:00 Pacific
 <tr>
