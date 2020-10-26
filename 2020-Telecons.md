@@ -51,7 +51,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
 <br/><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
-<br/><a href="https://wg21.link/P2123R0">P2123R0</a>: Freestanding Library: Easy [utilities], [ranges], and [iterators]
+<br/><a href="https://wg21.link/P1642R4">P1642R4</a>: Freestanding Library: Easy [utilities], [ranges], and [iterators]
 <td>B2
 <br/>B2
 <br/>B2
