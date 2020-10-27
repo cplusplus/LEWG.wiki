@@ -56,14 +56,14 @@
 <th>Minutes
 <th>Last Update
 <tr>
-<td><a href="wg21.link/n4414">n4414</a>
+<td><a href="wg21.link/N4414">N4414</a>
 <td>Executors and schedulers, revision 5
 <td>Early version, defining different types of executors
 <td>Executors
 <td>
 <td>2015-04-10
 <tr>
-<td><a href="wg21.link/p1341">p1341</a>
+<td><a href="wg21.link/P1341">P1341</a>
 <td>Unifying Asynchronous APIs in C++ Standard Library
 <td>Paper addresses the ownership model and relation to coroutine 
 <td>Executors, Schedulers, Sender, Receiver 
