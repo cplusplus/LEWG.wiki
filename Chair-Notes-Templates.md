@@ -72,29 +72,3 @@ __SUMMARY:__
 
 __OUTCOME:__
 ```
-
-## Outcome Templates
-
-### Decline to Pursue
-
-When this outcome is used the GitHub issue should be closed.
-
-```
-__OUTCOME: We will not pursue PNNNNRM (<FEATURE>).__
-```
-
-#### Needs Revision
-
-When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
-
-```
-__OUTCOME: Bring a revision of PNNNNRM (<FEATURE>), with the guidance below, to Library Evolution for further review.__
-```
-
-#### Forward
-
-When this outcome is used the GitHub issue(s) should have the "LEWG" tag removed and the "GGG" tag added.
-
-```
-__OUTCOME: Library Evolution sends PNNNNRM (<FEATURE>), with the guidance below, to GGG, for SHIP.__
-```
