@@ -10,12 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2020-10-27 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2221R0">P2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code>
 <br/><a href="https://wg21.link/P2220R0">P2220R0</a>: Redefine Properties in P0443
 <td>B1
@@ -314,6 +308,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2233#Library-Evolution-2020-10-22">P2233 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td><b>2020-10-22 12:00 Pacific (Special Date/Time)</b>
+<tr>
+<td><a href="https://wg21.link/P2214R0">P2214R0</a>: A Plan for C++23 Ranges
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-10-27 10:00 Pacific
 </table>
 
 
