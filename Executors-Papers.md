@@ -1,5 +1,3 @@
-This page created to collect executors related papers by topics.
-
 # Review Papers
 
 <table>
@@ -11,7 +9,7 @@ This page created to collect executors related papers by topics.
 <th>Minutes
 <th>Last Update
 <tr>
-<td><a href="wg21.link/p2024">p2024</a>
+<td><a href="wg21.link/P2024">P2024</a>
 <td>Bloomberg Analysis of Unified Executors
 <td>Use cases, feedback, request for user-experience reports.
 <td>Executors, Thread Pool, Sender, Receiver 
