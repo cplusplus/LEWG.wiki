@@ -1,0 +1,61 @@
+These templates use syntax that is compatible with both TWiki and GitHub Markdown, so you can paste them to both the meeting wiki and the Github for paper tracking:
+
+```
+   * Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub.
+```
+
+```
+__Double underscores denote bold italics text in TWiki and bold text in GitHub Markdown.__
+```
+
+## Outcome Templates
+
+### Decline to Pursue
+
+When this outcome is used the GitHub issue should be closed.
+
+```
+__OUTCOME:__ We will not pursue PNNNNRM (DESCRIPTION) or this problem space.
+
+__OUTCOME:__ We will not pursue PNNNNRM (DESCRIPTION).
+```
+
+#### Needs Revision
+
+When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
+
+```
+__OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below, to Library Evolution for further direction review.
+
+__OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below, to Library Evolution for further design review.
+```
+
+```
+__OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below, to Library Incubator for further direction review.
+
+__OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below, to Library Incubator for further design review.
+```
+
+#### Forward
+
+When this outcome is used the GitHub issue(s) should have the "LEWG" or "LEWGI" tag removed and the "GGG" tag added.
+
+```
+__OUTCOME:__ Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP.
+
+__OUTCOME:__ Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as a focus (P0592 bucket 1 item).
+
+__OUTCOME:__ Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as an improvement of an existing feature (P0592 bucket 2 item).
+
+__OUTCOME:__ Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as new work (P0592 bucket 3 item).
+```
+
+```
+__OUTCOME:__ Library Incubator sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP.
+
+__OUTCOME:__ Library Incubator sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as a focus (P0592 bucket 1 item).
+
+__OUTCOME:__ Library Incubator sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as an improvement of an existing feature (P0592 bucket 2 item).
+
+__OUTCOME:__ Library Incubator sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as new work (P0592 bucket 3 item).
+```
