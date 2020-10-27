@@ -11,17 +11,58 @@ You should constantly be evaluating whether the current discussion is achieving 
 
 Sometimes, discussion is insufficient to inform the room, because we lack the information. In this case, we still need to make a decision - we need to decide how we will obtain the information needed before the next discussion of the topic.
 
+## Consensus
+
+> It is the responsibility of the chair of the technical committee or subcommittee, in consultation with the secretary of his/her committee and, if necessary, the project leader, to judge whether there is sufficient support.
+> 
+> ISO/IEC Directives, Part 1, 2.5.6
+
+> The responsibility for assessing whether or not consensus has been reached rests entirely with the leadership.
+> 
+> ISO/IEC Directives, Part 1, 2.5.6
+
+> The notion of "concerned interest(s)" will vary depending on the dynamics of the committee and shall therefore be determined by the committee leadership on a case by case basis.
+> 
+> ISO/IEC Directives, Part 1, 2.5.6
+
+We operate by consensus, and chairs determine consensus. Chairs often use polls as a mechanism to help them determine consensus, but we do not make decisions by voting, we make decisions by consensus. The chair’s determination of consensus is authoritative, not the poll results.
+
 ## Always Be Polling
 
 Polls allow you to concretely estimate the consensus decision from the room at a particular point in time with a particular set of information available. Always be thinking about what you should poll on.
 
-Aside from polls that forward a proposal, all polls are non-binding and may be revisited and overturned at a future date when more information or insight is available. Take non-forwarding polls liberally.
+The most common type of poll to take is a direction poll, which provides guidance but is not binding, and may be revisited later, especially if we learn new information. Take direction polls liberally. Some polls make concrete decisions which are hard to unwind, such as forwarding a proposal to another group, adopting a policy, or mandating a particular design direction. We call these decision polls; be more cautious when taking these.
 
 If attendees do not feel that we have information to take a poll, they can vote neutral. It is generally best to not take a poll if you believe the consensus is that the room lacks enough information to take a poll. If it is unclear if the room is sufficiently informed, then just take the poll.
 
 If attendees do not feel that they personally are qualified or attentive enough to participate in a poll, they can choose to note vote.
 
 It is often best for polling to occur right after discussion relevant to the poll, even if there are other matters to discuss on the topic, unless that additional discussion is believed to inform the decision you are polling. You want to poll when the discussion is still in people's mental cache.
+
+If a chair believes the result of a poll does not representation the consensus position of the group, then the poll result are not meaningful. A chair may have reason to believe the poll is not an accurate representation of the stakeholders in the group for a variety of different reasons:
+
+* Lack of participation by certain stakeholders in the group.
+* Disproportionate participation by participants who are not regular participants and stakeholders in the group, even if they are stakeholders on the particular matter at hand.
+* Disproportionate participation by the authors of the proposal under consideration.
+* Large disparities between the positions of regular stakeholders and others participating in the poll.
+* Complexities of stakeholder positions that cannot be accurately expressed in a poll.
+
+For example, suppose we had this result:
+
+__POLL:__ C++ is great.
+
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|8|0|5|0|2|
+
+This poll result might appear to have weak consensus. But, suppose also that:
+
+* All 8 of the people who voted strongly or weakly for the poll were authors of the proposal who are new to the committee and who are not regulars in the group.
+* Most of the 5 people who voted neutral were regular attendees of the group, and noted in their poll comment that they voted neutral because they felt they did not understand the proposal.
+* 1 long time regular member of the group voted strongly against because they read the proposal very thoroughly and provided a lot of feedback to the authors, and mentioned in their comment that they felt no steps had been taken to address their feedback.
+* Another long time regular member of the group voted strongly against because they are knowledgeable about the subject matter and believe the proposal is a mistake.
+
+In this circumstance, a chair may determine that there is no consensus on this matter. Most importantly, the proposal hasn’t achieved absence of sustained opposition. The chair would inform the authors and the group that the poll was inconclusive and would have to be retaken after another round of discussions. They would also provide the authors with some guidance on what steps they might take to improving understanding and increase consensus.
+
 
 ## Record and Distribute Outcomes
 
