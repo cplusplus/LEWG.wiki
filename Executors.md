@@ -90,55 +90,55 @@
 <td>2020-01-10
 <tr>
 <td><a href="wg21.link/p2183">P2183</a>
-<td>Executors Review: Properties
-<td>Review on usage of properties for customizing executors
+<td>Executors Review Report: Properties
+<td>Review of the usage of properties in P0443.
 <td>Properties 
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2183">P2183</a>
 <td>2020-07-14
 <tr>
 <td><a href="wg21.link/p2202">P2202</a>
-<td>Senders / Receivers group Executors review report
-<td>Review on senders, receivers in executors
+<td>Executors Review Report: Senders/Receivers
+<td>Review of the P0443 `sender` and `receiver` concepts.
 <td>Senders, Receivers
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2202">P2202</a>
 <td>2020-07-15
 <tr>
 <td><a href="wg21.link/p2203">P2203</a>
-<td>LEWG Executors Customization Point Report
-<td>Review on CPO's in executors
-<td>Specialization of executors
+<td>Executors Review Report: Customization Points
+<td>Review of CPOs in P0443 Executors
+<td>Specialization of Executors
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2203">P2203</a>
 <td>2020-07-15
 <tr>
 <td><a href="wg21.link/P2207">P2207</a>
-<td>Executors review: concepts breakout group report
-<td>Algorithms composing executors 
+<td>Executors Review Report: Executor Concept
+<td>Review of the P0443 `executor` concept
 <td>Executors, Schedulers, Sender, Receiver 
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2207">P2207</a>
 <td>2020-08-14
 <tr>
-<td><a href="wg21.link/p2205">P2205</a>
-<td>Executors Review - Polymorphic Executor
-<td>Review on any_executor usage
-<td>Executor wrapper
+<td><a href="wg21.link/P2205">P2205</a>
+<td>Executors Review Report: Polymorphic Executor
+<td>Review of P0443's `any_executor` wrapper
+<td>Executors
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2205">P2205</a>
 <td>2020-08-19
 <tr>
-<td><a href="wg21.link/p2206">P2206</a>
-<td>Executors Thread Pool review report
+<td><a href="wg21.link/P2206">P2206</a>
+<td>Executors Review Report: Thread Pool
 <td>Review on thread pool class
-<td>Thread pool
+<td>Thread Pool
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2206">P2206</a>
 <td>2020-09-02
 <tr>
-<td><a href="wg21.link/p2219">P2219</a>
+<td><a href="wg21.link/P2219">P2219</a>
 <td>P0443 Executors Issues Needing Resolution
 <td>List of github issues resolved from the work groups
 <td>Executors, Schedulers, Sender, Receiver
 <td>
 <td>2020-09-10
 <tr>
-<td><a href="wg21.link/p2235">p2235</a>
+<td><a href="wg21.link/P2235">P2235</a>
 <td>Disentangling schedulers and executors
 <td>Reasoning for separating Schedulers, executors (keeping both) 
 <td>Executors, Schedulers
