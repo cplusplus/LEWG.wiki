@@ -72,7 +72,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
 <td>B1
 <tr>
-<td><a href="https://wg21.link/P2164R2">P2164R2</a>: `views::enumerate`
+<td><a href="https://wg21.link/P2164R2">P2164R2</a>: <code>views::enumerate</code>
 <td>B3
 </table>
 
