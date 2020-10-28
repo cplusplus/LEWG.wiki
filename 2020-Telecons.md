@@ -287,7 +287,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2212R1">P2212R1</a>: Relax Requirements for <code>time_point::clock</code> <b>(Final Pre-Poll Discussion)</b>
 <br/><a href="https://wg21.link/P2166R1">P2166R1</a>: Prohibit <code>basic_string[_view]</code> Construction from <code>nullptr</code> <b>(Final Pre-Poll Discussion)</b>
-<br/><a href="https://isocpp.org/files/papers/P2235R0.html">P2235</a>: Disentangling Schedulers and Executors
+<br/><a href="https://isocpp.org/files/papers/P2235R0.html">P2235R0</a>: Disentangling Schedulers and Executors
 <br/>Executors Review Summary and Poll Preparation
 <td>B2
 <br/>B2
