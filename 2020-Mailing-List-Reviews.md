@@ -13,8 +13,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|||Corentin Jabot|2020-11-02|||
-|[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Inbal Levi|2020-11-09||[Issue](https://wg21.link/P2192/github)|
+|[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Corentin Jabot|2020-11-02||[Issue](https://wg21.link/P2192/github)|
+|[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2|Inbal Levi|2020-11-09||[Issue](https://wg21.link/P2218/github)|
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type|B2|Corentin Jabot|2020-11-16||[Issue](https://wg21.link/P2047/github)|
 ## Unscheduled
 
@@ -33,7 +33,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2010](https://wg21.link/P2010): Remove iostream operators from P1889|B3|Numerics TS v1|[Issue](https://wg21.link/P2010/github)|
 |[P2004](https://wg21.link/P2004): Numbers and their Scopes|B3|Numerics TS v1|[Issue](https://wg21.link/P2004/github)|
 |[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|B3|Numerics TS v1|[Issue](https://wg21.link/P1889/github)|
-|[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2||[Issue](https://wg21.link/P2218/github)|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Transactional Memory Light|B3|Transactional Memory TS v2|[Issue](https://wg21.link/P2066)|
 |[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|B3||[Issue](https://wg21.link/P2146/github)|
 |[LWG2432](https://wg21.link/LWG2432): `initializer_list` assignability|B2|Talk to JF for details|[LWG2432](https://wg21.link/LWG2432)|
