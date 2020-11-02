@@ -54,6 +54,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642#Library-Evolution-2020-11-30">P1642 Minutes</a>
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2020-12-08 8:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2020-12-14 8:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2021-01-05 8:00 Pacific
 </table>
 
 ## Unscheduled
