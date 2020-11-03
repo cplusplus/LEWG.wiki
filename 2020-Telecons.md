@@ -55,7 +55,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
 <tr>
-<td>
 <td><a href="https://wg21.link/P0288R7">P0288R7</a>: <code>any_invocable</code>
 <br/><a href="https://wg21.link/P2220R5">P0792R5</a>: <code>function_ref</code>
 <td>B1
