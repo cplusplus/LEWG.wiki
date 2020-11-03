@@ -53,7 +53,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0288#Library-Evolution-2020-12-08">P0288 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0792#Library-Evolution-2020-12-08">P0792 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2020-12-08 8:00 Pacific
+<td>2020-12-08 10:00 Pacific
 <tr>
 <td>TBD
 <td>TBD
@@ -65,7 +65,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>TBD
 <td>TBD
-<td>2021-01-05 8:00 Pacific
+<td>2021-01-05 10:00 Pacific
 </table>
 
 ## Unscheduled
