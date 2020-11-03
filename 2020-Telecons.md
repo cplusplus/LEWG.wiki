@@ -10,15 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2221R0">P2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code>
-<br/><a href="https://wg21.link/P2220R0">P2220R0</a>: Redefine Properties in P0443
-<td>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221#Library-Evolution-2020-11-02">P2221 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220#Library-Evolution-2020-11-02">P2220 Minutes</a>
-<td>Billy Baker
-<td>2020-11-02 8:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2216R0">P2216R0</a>: <code>std::format</code> improvements
 <br/><a href="https://wg21.link/P2197R0">P2197R0</a>: Formatting for <code>std::complex</code>
 <br/><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
@@ -335,6 +326,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2214#Library-Evolution-2020-10-27">P2214 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-10-27 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2221R0">P2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code>
+<br/><a href="https://wg21.link/P2220R0">P2220R0</a>: Redefine Properties in P0443
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2221#Library-Evolution-2020-11-02">P2221 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220#Library-Evolution-2020-11-02">P2220 Minutes</a>
+<td>Billy Baker
+<td>2020-11-02 8:00 Pacific
 </table>
 
 
