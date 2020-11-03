@@ -55,10 +55,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>TBD
+<td>
+<td><a href="https://wg21.link/P0288R7">P0288R7</a>: <code>any_invocable</code>
+<br/><a href="https://wg21.link/P2220R5">P0792R5</a>: <code>function_ref</code>
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0288#Library-Evolution-2020-12-08">P0288 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0792#Library-Evolution-2020-12-08">P0792 Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2020-12-08 8:00 Pacific
 <tr>
 <td>TBD
