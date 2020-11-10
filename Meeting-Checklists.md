@@ -27,6 +27,7 @@
 0. Ensure the minute taker is recording the poll.
 0. Ask the room for input or clarifying questions on the poll.
 0. Decide whether you wish to make any changes to the poll wording based on input.
+0. Clarify who can vote (everyone) and who should vote (those that read the paper that are paying attention).
 0. Inform the room that you are now taking the poll, and discussion must cease until the poll is over.
 0. If applicable, ask if there is any objection to unanimous consent/dissent.
 0. Take the poll.
