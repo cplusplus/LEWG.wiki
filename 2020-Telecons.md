@@ -10,18 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2216R0">P2216R0</a>: <code>std::format</code> improvements
-<br/><a href="https://wg21.link/P2197R0">P2197R0</a>: Formatting for <code>std::complex</code>
-<br/><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
-<td>B2
-<br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P221#Library-Evolution-2020-11-10">P2216 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197#Library-Evolution-2020-11-10">P2197 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210#Library-Evolution-2020-11-10">P2210 Minutes</a>
-<td>Ben Craig
-<td>2020-11-10 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2136R1">P2136R1</a>: <code>invoke&lt;R&gt;</code>
 <br/><a href="https://wg21.link/P2077R1">P2077R1</a>: Heterogeneous erasure overloads for associative containers
 <br/><a href="https://wg21.link/P1072R5">P1072R5</a>: <code>basic_string::resize_default_init</code>
@@ -55,10 +43,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2020-12-08 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210#Library-Evolution-2020-11-10">P2210 Minutes</a>
+<td>Ben Craig
 <td>2020-12-14 8:00 Pacific
 <tr>
 <td>TBD
@@ -335,6 +323,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2220#Library-Evolution-2020-11-02">P2220 Minutes</a>
 <td>Billy Baker
 <td>2020-11-02 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2216R0">P2216R0</a>: <code>std::format</code> improvements
+<br/><a href="https://wg21.link/P2197R0">P2197R0</a>: Formatting for <code>std::complex</code>
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P221#Library-Evolution-2020-11-10">P2216 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197#Library-Evolution-2020-11-10">P2197 Minutes</a>
+<td>Ben Craig
+<td>2020-11-10 10:00 Pacific
 </table>
-
-
