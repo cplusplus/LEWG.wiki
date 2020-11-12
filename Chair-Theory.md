@@ -63,7 +63,7 @@ This poll result might appear to have weak consensus. But, suppose also that:
 
 In this circumstance, a chair may determine that there is no consensus on this matter. Most importantly, the proposal hasn’t achieved absence of sustained opposition. The chair would inform the authors and the group that the poll was inconclusive and would have to be retaken after another round of discussions. They would also provide the authors with some guidance on what steps they might take to improving understanding and increase consensus.
 
-## Look for Field Experience
+## Field Experience Builds Confidence
 
 Our mandate is to standardize existing practice. There is a long lead time on shipping features in Standard C++, and correcting our mistakes can be difficult, so it is important to ensure we have high confidence in the things we standardize.
 
