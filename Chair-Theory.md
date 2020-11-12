@@ -63,6 +63,21 @@ This poll result might appear to have weak consensus. But, suppose also that:
 
 In this circumstance, a chair may determine that there is no consensus on this matter. Most importantly, the proposal hasn’t achieved absence of sustained opposition. The chair would inform the authors and the group that the poll was inconclusive and would have to be retaken after another round of discussions. They would also provide the authors with some guidance on what steps they might take to improving understanding and increase consensus.
 
+## Look for Field Experience
+
+Our mandate is to standardize existing practice. There is a long lead time on shipping features in Standard C++, and correcting our mistakes can be difficult, so it is important to ensure we have high confidence in the things we standardize.
+
+To build confidence in a proposed feature, we need to see field experience with the facility. Field experience consists of three components:
+
+* Implementation experience: Are we confident the thing can actually be built? Has someone built the thing? Has someone built a production quality version of the thing? Has someone tested it?
+* Usage experience: Are we confident the thing is useful and usable? Do we understand all the possible pitfalls? Have people actually used it? Have people used it in production?
+* Deployment experience: How mature is the thing? Have we had implementation experience and usage experience over a long enough period of time to understand the maintenance burden of the thing? Do we have experience making changes and updates to the thing?
+
+Usage experience does not imply implementation experience. Implementation experience doesn't imply usage experience. Implementation experience doesn't imply deployment experience.
+
+## Encourage Examples
+
+If participants cannot understand proposals, they cannot evaluate them. One of the best ways to understand a proposal is through examples. Make sure to encourage proposal authors to add examples.
 
 ## Record and Distribute Outcomes
 
