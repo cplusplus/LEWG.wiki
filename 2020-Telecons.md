@@ -328,7 +328,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2197R0">P2197R0</a>: Formatting for <code>std::complex</code>
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P221#Library-Evolution-2020-11-10">P2216 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2216#Library-Evolution-2020-11-10">P2216 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197#Library-Evolution-2020-11-10">P2197 Minutes</a>
 <td>Ben Craig
 <td>2020-11-10 10:00 Pacific
