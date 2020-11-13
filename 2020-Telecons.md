@@ -43,9 +43,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2020-12-08 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210#Library-Evolution-2020-11-10">P2210 Minutes</a>
+<td><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
+<br/><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
+<br/><a href="https://wg21.link/P2164R2">P2164R2</a>: <code>views::enumerate</code>
+<td>B2
+<br/>B3
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186#Library-Evolution-2020-12-14">P2186 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210#Library-Evolution-2020-12-14">P2210 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2164#Library-Evolution-2020-12-14">P2164 Minutes</a>
 <td>Ben Craig
 <td>2020-12-14 8:00 Pacific
 <tr>
@@ -67,13 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <tr>
 <td><a href="https://wg21.link/P2139R2">P2139R2</a>: Reviewing Deprecated Facilities for C++23
-<td>B1
-<tr>
-<td><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
-<td>B1
-<tr>
-<td><a href="https://wg21.link/P2164R2">P2164R2</a>: <code>views::enumerate</code>
-<td>B3
+<td>B2
 </table>
 
 ## Past
