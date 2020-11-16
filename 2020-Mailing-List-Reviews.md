@@ -5,7 +5,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2|Inbal Levi|2020-11-09||[Issue](https://wg21.link/P2218/github)|
-|[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|B3|Corentin Jabot|2020-11-02||[Issue](https://wg21.link/P2196/github)|
+|[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|B3|Corentin Jabot|2020-11-02|Run until 23 November (low participation)|[Issue](https://wg21.link/P2196/github)|
 |[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-10-26||[Issue](https://wg21.link/P1885/github)|
 
 ## Scheduled
