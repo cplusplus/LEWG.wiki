@@ -10,18 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2136R1">P2136R1</a>: <code>invoke&lt;R&gt;</code>
-<br/><a href="https://wg21.link/P2077R1">P2077R1</a>: Heterogeneous erasure overloads for associative containers
-<br/><a href="https://wg21.link/P1072R5">P1072R5</a>: <code>basic_string::resize_default_init</code>
-<td>B2
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136#Library-Evolution-2020-11-16">P2136 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2077#Library-Evolution-2020-11-16">P2077 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1072#Library-Evolution-2020-11-16">P1072 Minutes</a>
-<td>Fabio Fracassi
-<td>2020-11-16 8:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
 <br/><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
 <br/><a href="https://wg21.link/P1642R4">P1642R4</a>: Freestanding Library: Easy [utilities], [ranges], and [iterators]
@@ -332,4 +320,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2197#Library-Evolution-2020-11-10">P2197 Minutes</a>
 <td>Ben Craig
 <td>2020-11-10 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2136R1">P2136R1</a>: <code>invoke&lt;R&gt;</code>
+<br/><a href="https://wg21.link/P2077R1">P2077R1</a>: Heterogeneous erasure overloads for associative containers
+<br/><a href="https://wg21.link/P1072R5">P1072R5</a>: <code>basic_string::resize_default_init</code>
+<td>B2
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2136#Library-Evolution-2020-11-16">P2136 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2077#Library-Evolution-2020-11-16">P2077 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1072#Library-Evolution-2020-11-16">P1072 Minutes</a>
+<td>Fabio Fracassi
+<td>2020-11-16 8:00 Pacific
 </table>
