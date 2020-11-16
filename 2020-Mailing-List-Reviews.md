@@ -12,7 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2047](https://wg21.link/P2047): An allocator-aware optional type|B2|Corentin Jabot|2020-11-16||[Issue](https://wg21.link/P2047/github)|
 |[LWG2432](https://wg21.link/LWG2432): `initializer_list` assignability|B2|Inbal Levi|2020-11-23|[EWG](https://lists.isocpp.org/lib-ext/2020/05/15334.php), [Lib](https://lists.isocpp.org/lib/2020/10/17760.php)|[LWG2432](https://wg21.link/LWG2432)|
 |[P1950](https://wg21.link/P1950): An indirect value-type for C++|B3|Corentin Jabot|2020-11-30||[Issue](https://wg21.link/P1950/github)|
 |[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2020-12-07||[Issue](https://wg21.link/P1160/github)|
@@ -35,6 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|B3|Numerics TS v1|[Issue](https://wg21.link/P1889/github)|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Transactional Memory Light|B3|Transactional Memory TS v2|[Issue](https://wg21.link/P2066)|
 |[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|B3||[Issue](https://wg21.link/P2146/github)|
+|[P2047](https://wg21.link/P2047): An allocator-aware optional type|B2| Waiting for author's update |[Issue](https://wg21.link/P2047/github)|
 
 ## Past
 
