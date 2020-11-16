@@ -22,7 +22,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
 <tr>
-<td>
 <td><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
 <br/><a href="https://wg21.link/P0288R7">P0288R7</a>: <code>any_invocable</code>
 <br/><a href="https://wg21.link/P2220R5">P0792R5</a>: <code>function_ref</code>
@@ -64,11 +63,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
 <td>B1
 <tr>
+<td><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
+<td>B3
+<tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B3
 <tr>
 <td><a href="https://wg21.link/P2139R2">P2139R2</a>: Reviewing Deprecated Facilities for C++23
 <td>B2
+<tr>
+<td><a href="https://wg21.link/P0870R4">P0870R4</a>: A proposal for a type trait to detect narrowing conversions
+<td>B3
 </table>
 
 ## Past
