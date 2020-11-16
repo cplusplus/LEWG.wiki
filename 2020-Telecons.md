@@ -10,14 +10,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
-<br/><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
+<td><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
+<br/><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
 <br/><a href="https://wg21.link/P1642R4">P1642R4</a>: Freestanding Library: Easy [utilities], [ranges], and [iterators]
 <td>B2
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901#Library-Evolution-2020-11-30">P0901 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478#Library-Evolution-2020-11-30">P1478 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478#Library-Evolution-2020-11-30">P1478 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901#Library-Evolution-2020-11-30">P0901 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642#Library-Evolution-2020-11-30">P1642 Minutes</a>
 <td>Nevin Liber
 <td>2020-11-30 8:00 Pacific
