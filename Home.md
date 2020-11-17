@@ -12,6 +12,7 @@ Chair Guide
 * Checklists
   * [Meeting](https://github.com/cplusplus/LEWG/wiki/Meeting-Checklists)
   * [Mailing List Review](https://github.com/cplusplus/LEWG/wiki/Mailing-List-Review-Checklists)
+  * [Paper Review](https://github.com/cplusplus/LEWG/wiki/Paper-Review-Checklist)
 * Templates
   * [Minutes](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates)
   * [Chair Notes](https://github.com/cplusplus/LEWG/wiki/Chair-Notes-Templates)
