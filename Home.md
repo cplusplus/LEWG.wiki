@@ -4,6 +4,8 @@ Telecons
 Mailing List Reviews
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews)
 
+[Recommended LWG Priorities](https://github.com/cplusplus/LEWG/wiki/LWG-Priorities)
+
 Projects
   * [Executors](https://github.com/cplusplus/LEWG/wiki/Executors)
 
