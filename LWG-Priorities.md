@@ -1,7 +1,7 @@
 To be prioritized
-* [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
-* [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]
-* [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
+* B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
+* B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]
+* B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
 Prioritized
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
