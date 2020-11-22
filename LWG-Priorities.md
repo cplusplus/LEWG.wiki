@@ -1,9 +1,14 @@
-To be prioritized
+LWG papers that are not waiting for a paper revision:
+* [B1](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B1%3A+Focus%22), 
+[B2](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B2%3A+Improvement%22+), 
+[B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
+
+To be prioritized:
 * B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
 * B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]
 * B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
-Prioritized
+Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
 1. B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]
 1. B2: [P1919](https://wg21.link/P1919/github) Expanding the Rights in SD-8 [SD-8]
