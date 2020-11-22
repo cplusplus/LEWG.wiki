@@ -19,4 +19,5 @@ Chair Guide
   * [Poll](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
   * [Outcome](https://github.com/cplusplus/LEWG/wiki/Outcome-Templates)
 * [Prioritization](https://github.com/cplusplus/LEWG/wiki/Prioritization)
+  * [Recommended LWG Priorities](https://github.com/cplusplus/LEWG/wiki/LWG-Priorities)
 * [Paper Queries](https://github.com/cplusplus/LEWG/wiki/Paper-Queries)
