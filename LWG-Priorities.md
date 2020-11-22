@@ -1,4 +1,4 @@
-1. B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]
+1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
 1. B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]
 1. B2: [P1919](https://wg21.link/P1919/github) Expanding the Rights in SD-8 [SD-8]
 1. B2: [P0401](https://wg21.link/P0401/github) Providing size feedback in the Allocator interface [IS]
@@ -23,7 +23,7 @@
 1. B3: [P1223](https://wg21.link/P1223/github) find_backward [IS]
 1. B2: [P2017](https://wg21.link/P2017/github) Conditionally safe ranges [IS]
 1. B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]
-1. B3: [P1679](https://wg21.link/P1679/github) String Contains function [IS]
+1. ~~B3: [P1679](https://wg21.link/P1679/github) String Contains function [IS]~~
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) A polymorphic value-type for C++ [IS]
@@ -49,9 +49,9 @@
 1. B1: [P1393](https://wg21.link/P1393/github) A General Property Customization Mechanism [IS]
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]
-1. B3: [P1048](https://wg21.link/P1048/github) A proposal for a type trait to detect scoped enumerations [IS]
+1. ~~B3: [P1048](https://wg21.link/P1048/github) A proposal for a type trait to detect scoped enumerations [IS]~~
 1. B2: [P1425](https://wg21.link/P1425/github) Iterators pair constructors for stack and queue [IS]
-1. B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]
+1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [LFTS3]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
 1. B3: [P1122](https://wg21.link/P1122/github) Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]
