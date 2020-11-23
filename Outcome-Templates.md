@@ -10,7 +10,7 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 
 ## Outcome Templates
 
-### Decline to Pursue
+#### Decline to Pursue
 
 When this outcome is used the GitHub issue should be closed.
 
