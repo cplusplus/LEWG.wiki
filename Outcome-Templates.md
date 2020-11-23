@@ -20,7 +20,9 @@ __OUTCOME:__ We will not pursue PNNNNRM (DESCRIPTION) or this problem space.
 __OUTCOME:__ We will not pursue PNNNNRM (DESCRIPTION).
 ```
 
-#### Needs Revision
+#### Needs Revision (Non-Binding Guidance)
+
+Use this for weaker consensus or if the polls taken were direction polls, not decision polls.
 
 When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
 
@@ -35,6 +37,25 @@ __OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below,
 
 __OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below, to Library Incubator for further design review.
 ```
+
+#### Needs Revision (Stronger Direction)
+
+Use this when consensus was very clear and the polls taken were decision polls, not direction polls.
+
+When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
+
+```
+__OUTCOME:__ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Evolution for further direction review:
+
+__OUTCOME:__ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Evolution for further design review:
+```
+
+```
+__OUTCOME:__ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Incubator for further direction review:
+
+__OUTCOME:__ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Incubator for further design review:
+```
+
 
 #### Forward
 
