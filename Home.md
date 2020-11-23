@@ -18,7 +18,7 @@ Chair Guide
 * Templates
   * [Minutes](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates)
   * [Chair Notes](https://github.com/cplusplus/LEWG/wiki/Chair-Notes-Templates)
-  * [Poll](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
-  * [Outcome](https://github.com/cplusplus/LEWG/wiki/Outcome-Templates)
+  * [Polls](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
+  * [Outcomes](https://github.com/cplusplus/LEWG/wiki/Outcome-Templates)
 * [Prioritization](https://github.com/cplusplus/LEWG/wiki/Prioritization)
 * [Paper Queries](https://github.com/cplusplus/LEWG/wiki/Paper-Queries)
