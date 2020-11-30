@@ -22,7 +22,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Remarks|Status|
 |-------|------|-------|------|
-|[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3||[Issue](https://wg21.link/P2192/github)|
 |[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3||[Issue](https://wg21.link/P1160/github)|
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P1068/github)|
