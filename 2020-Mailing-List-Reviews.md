@@ -56,4 +56,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|B3|Corentin Jabot|2020-06-22||[Issue](https://wg21.link/P2146/github)|
 |[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1924/github)|
 |[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1925/github)|
-|[P1926](https://wg21.link/P1926): Making `std::queue` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1926/github)|
+|[P1926](https://wg21.link/P1926): Making `std::priority_queue` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1926/github)|
