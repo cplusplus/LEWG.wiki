@@ -26,8 +26,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
 <br/><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186#Library-Evolution-2021-01-05">P2186 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2021-01-05">P2186 Minutes</a>
 <td>Billy Baker
 <td>2021-01-05 10:00 Pacific
 <tr>
@@ -35,14 +35,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2216#Library-Evolution-2021-01-11">P2216 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2093#Library-Evolution-2021-01-11">P2093 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2216#Library-Evolution-2021-01-11">P2216 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-01-11">P2093 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-01-11 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-01-19 10:00 Pacific
 </table>
