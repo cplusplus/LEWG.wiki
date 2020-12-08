@@ -10,34 +10,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
-<br/><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
-<br/><a href="https://wg21.link/P1642R4">P1642R4</a>: Freestanding Library: Easy [utilities], [ranges], and [iterators]
-<td>B2
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478#Library-Evolution-2020-11-30">P1478 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901#Library-Evolution-2020-11-30">P0901 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642#Library-Evolution-2020-11-30">P1642 Minutes</a>
-<td>Nevin Liber
-<td>2020-11-30 8:00 Pacific
-<tr>
-<td><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
-<br/><a href="https://wg21.link/P0288R7">P0288R7</a>: <code>any_invocable</code>
-<br/><a href="https://wg21.link/P2220R5">P0792R5</a>: <code>function_ref</code>
-<br/>Prioritization of Forwarded Papers
-<td>B2
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1951#Library-Evolution-2020-12-08">P1951 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0288#Library-Evolution-2020-12-08">P0288 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0792#Library-Evolution-2020-12-08">P0792 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2020-12-08 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
 <br/><a href="https://wg21.link/P1206R2">P1206R2</a>: <code>ranges::to</code>
 <br/><a href="https://wg21.link/P2164R2">P2164R2</a>: <code>views::enumerate</code>
+<br/>Prioritization of Forwarded Papers
 <td>B2
 <br/>B3
 <br/>B3
@@ -47,11 +23,28 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2020-12-14 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
+<td><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
+<br/><a href="https://wg21.link/P2186R0">P2186R0</a>: Removing Garbage Collection Support
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186#Library-Evolution-2021-01-05">P2186 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186#Library-Evolution-2021-01-05">P2186 Minutes</a>
 <td>Billy Baker
 <td>2021-01-05 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2216R1">P2216R2</a>: `std::format` Improvements
+<br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
+<td>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2216#Library-Evolution-2021-01-11">P2216 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2093#Library-Evolution-2021-01-11">P2093 Minutes</a>
+<td>Fabio Fracassi
+<td>2021-01-11 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-01-19 10:00 Pacific
 </table>
 
 ## Unscheduled
@@ -60,12 +53,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <th>Subject
 <th>Bucket
-<tr>
-<td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
-<td>B1
-<tr>
-<td><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
-<td>B3
 <tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B3
@@ -345,4 +332,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1072#Library-Evolution-2020-11-16">P1072 Minutes</a>
 <td>Fabio Fracassi
 <td>2020-11-16 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P1478R4">P1478R4</a>: Byte-wise atomic <code>memcpy</code>
+<br/><a href="https://wg21.link/P0901R6">P0901R6</a>: Size feedback in <code>operator new</code>
+<br/><a href="https://wg21.link/P1642R4">P1642R4</a>: Freestanding Library: Easy [utilities], [ranges], and [iterators]
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1478#Library-Evolution-2020-11-30">P1478 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0901#Library-Evolution-2020-11-30">P0901 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1642#Library-Evolution-2020-11-30">P1642 Minutes</a>
+<td>Nevin Liber
+<td>2020-11-30 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P0288R7">P0288R7</a>: <code>any_invocable</code> and <a href="https://wg21.link/P2220R5">P0792R5</a>: <code>function_ref</code> naming
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0288andP0792naming#Library-Evolution-2020-12-08">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2020-12-08 10:00 Pacific
 </table>
