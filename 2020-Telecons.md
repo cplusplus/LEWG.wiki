@@ -31,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2021-01-05 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2216R1">P2216R2</a>: `std::format` Improvements
+<td><a href="https://wg21.link/P2216R1">P2216R2</a>: <code>std::format</code> Improvements
 <br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
 <td>B2
 <br/>B3
