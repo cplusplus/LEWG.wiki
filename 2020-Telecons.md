@@ -347,7 +347,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0288R7">P0288R7</a>: <code>any_invocable</code> and <a href="https://wg21.link/P2220R5">P0792R5</a>: <code>function_ref</code> naming
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0288andP0792naming#Library-Evolution-2020-12-08">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0288andP0792Naming#Library-Evolution-2020-12-08">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2020-12-08 10:00 Pacific
 </table>
