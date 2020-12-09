@@ -54,6 +54,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Subject
 <th>Bucket
 <tr>
+<td><a href="https://wg21.link/P2221R0">P2221R0</a>: Define P0443 CPOs with <code>tag_invoke</code>
+<td>B1
+<tr>
+<td><a href="https://wg21.link/P2220R0">P2220R0</a>: Redefine Properties in P0443
+<td>B1
+<tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B3
 <tr>
