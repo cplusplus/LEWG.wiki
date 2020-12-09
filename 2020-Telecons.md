@@ -69,6 +69,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2220R0">P2220R0</a>: Redefine Properties in P0443
 <td>B1
 <tr>
+<td><a href="https://wg21.link/P1974R0">P1974R0</a>: Non-transient constexpr allocation using propconst
+<td>B1
+<tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B3
 <tr>
