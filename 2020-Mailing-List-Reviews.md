@@ -24,6 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Remarks|Status|
 |-------|------|-------|------|
+|[P0849](https://wg21.link/P0849): `auto(x)`: `DECAY_COPY` in the language|B3|EWG asked for a quick check|[Issue](https://wg21.link/P0849/github)|
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P1068/github)|
 |[P2155](https://wg21.link/P2155): Policy property for describing adjacency|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P2155/github)|
 |[P0261](https://wg21.link/P0261): C++ Distributed Counters|B3|Concurrency TS v2|[Issue](https://wg21.link/P0261/github)|
