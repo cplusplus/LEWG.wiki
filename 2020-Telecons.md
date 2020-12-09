@@ -45,6 +45,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-01-19 10:00 Pacific
+<tr>
+<td><b>2021 Winter Library Evolution Polls Final Discussion Telecon</b>
+<td>
+<td>
+<td>Ben Craig
+<td>2021-01-25 8:00 Pacific
 </table>
 
 ## Unscheduled
