@@ -23,6 +23,13 @@
 <td>
 <td>2019-01-21
 <tr>
+<td><a href="https://wg21.link/P1436">P1436</a>
+<td>Executor properties for affinity-based execution
+<td>Affinity for execution resources
+<td>Executors, Schedulers, Sender, Receiver 
+<td>
+<td>2019-11-23
+<tr>
 <td><a href="https://wg21.link/P1897">P1897</a>
 <td>Towards C++23 executors: A proposal for an initial set of algorithms
 <td>Algorithms composing executors 
@@ -36,39 +43,6 @@
 <td>Executors, Schedulers, Sender, Receiver 
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443</a>
 <td>2020-09-15
-<tr>
-<td><a href="https://wg21.link/P1436">P1436</a>
-<td>Executor properties for affinity-based execution
-<td>Affinity for execution resources
-<td>Executors, Schedulers, Sender, Receiver 
-<td>
-<td>2019-11-23
-</table>
-
-# Historical Papers
-
-<table>
-<tr>
-<th>Paper
-<th>Title
-<th>Description
-<th>Related Topics
-<th>Minutes
-<th>Last Update
-<tr>
-<td><a href="https://wg21.link/N4414">N4414</a>
-<td>Executors and schedulers, revision 5
-<td>Early version, defining different types of executors
-<td>Executors
-<td>
-<td>2015-04-10
-<tr>
-<td><a href="https://wg21.link/P1341">P1341</a>
-<td>Unifying Asynchronous APIs in C++ Standard Library
-<td>Paper addresses the ownership model and relation to coroutine 
-<td>Executors, Schedulers, Sender, Receiver 
-<td>
-<td>2018-11-25
 </table>
 
 # Review Papers
@@ -144,6 +118,39 @@
 <td>Executors, Schedulers
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2235">P2235</a>
 <td>2020-10-15
+<tr>
+<td><a href="https://wg21.link/P2235">P2250</a>
+<td>Scheduler vs Executor
+<td>Reasoning for separating Schedulers, executors
+<td>Executors, Schedulers
+<td>Presentation
+<td>2020-11-04
+</table>
+
+# Historical Papers
+
+<table>
+<tr>
+<th>Paper
+<th>Title
+<th>Description
+<th>Related Topics
+<th>Minutes
+<th>Last Update
+<tr>
+<td><a href="https://wg21.link/N4414">N4414</a>
+<td>Executors and schedulers, revision 5
+<td>Early version, defining different types of executors
+<td>Executors
+<td>
+<td>2015-04-10
+<tr>
+<td><a href="https://wg21.link/P1341">P1341</a>
+<td>Unifying Asynchronous APIs in C++ Standard Library
+<td>Paper addresses the ownership model and relation to coroutine 
+<td>Executors, Schedulers, Sender, Receiver 
+<td>
+<td>2018-11-25
 </table>
 
 # Networking Papers (related to executors)
