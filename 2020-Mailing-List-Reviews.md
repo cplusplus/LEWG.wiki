@@ -6,7 +6,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2020-12-07||[Issue](https://wg21.link/P1160/github)|
 |[P1950](https://wg21.link/P1950): An indirect value-type for C++|B3|Inbal Levi|2020-11-30||[Issue](https://wg21.link/P1950/github)|
-|[LWG2432](https://wg21.link/LWG2432): `initializer_list` assignability|B2|Inbal Levi|2020-11-23|[EWG](https://lists.isocpp.org/lib-ext/2020/05/15334.php), [Lib](https://lists.isocpp.org/lib/2020/10/17760.php)|[LWG2432](https://wg21.link/LWG2432)|
 |[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|B3|Corentin Jabot|2020-11-02|Run until 23 November (low participation)|[Issue](https://wg21.link/P2196/github)|
 |[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-10-26||[Issue](https://wg21.link/P1885/github)|
 
@@ -40,6 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[LWG2432](https://wg21.link/LWG2432): `initializer_list` assignability|B2|Inbal Levi|2020-11-23|[EWG](https://lists.isocpp.org/lib-ext/2020/05/15334.php), [Lib](https://lists.isocpp.org/lib/2020/10/17760.php)|[LWG2432](https://wg21.link/LWG2432)|
 |[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2|Inbal Levi|2020-11-09||[Issue](https://wg21.link/P2218/github)|
 |[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|B3|Corentin Jabot|2020-10-19||[Issue](https://wg21.link/P2187/github)|
 |[P2199](https://wg21.link/P2199): Concepts to differentiate types|B3|Inbal Levi|2020-10-12 ||[Issue](https://wg21.link/P2199/github)|
