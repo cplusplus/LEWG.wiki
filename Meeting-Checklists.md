@@ -1,11 +1,17 @@
-
 ## Pre-Meeting Checklist
 
-0. Make an agenda.
+0. Make a draft agenda.
 0. Assign each agenda item a time budget.
-0. Ensure each agenda item has a champion.
-0. Distribute a draft agenda at least two weeks ahead of time.
+0. Identify and confirm the availability of the chair.
+0. Identify and confirm the availability of the champion for each agenda item.
+0. Distribute the agenda at least 2 weeks ahead of time.
 0. Send a reminder about the meeting 24 to 48 hours before the meeting.
+
+## Schedule Change Checklist
+
+0. Make a draft of the proposed changes.
+0. Ask the chairs and champions impacted by the change for consent to make the change.
+0. Distribute the agenda.
 
 ## Start-of-Meeting Checklist
 
