@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 <tr>
 <td><a href="https://wg21.link/P2265R0">P2265R0</a>: <code>any_invocable</code>/<code>function_ref</code> Naming and Headers
-jtd><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
+<br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
 <br/>Prioritization of Forwarded Papers
 <td>B3
 <br/>B2
