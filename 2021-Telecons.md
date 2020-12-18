@@ -49,6 +49,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Subject
 <th>Bucket
 <tr>
+<td><a href="https://wg21.link/P0448R2">P0448R2</a>: <code>spanstream</code> (limited scope: should <code>basic_istringstream</code> accept a <code>span&lt;const charT&gt;</code>)
+<td>B3
+<tr>
 <td><a href="https://wg21.link/P2254R0">P2254R0</a>: Executors Beyond Invocables
 <td>B1
 <tr>
