@@ -4,7 +4,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2020-01-04| Relaunched (due to holidays)|[Issue](https://wg21.link/P1160/github)|
 |[P2196](https://wg21.link/P2196): A lifetime-extending forwarder|B3|Corentin Jabot|2020-11-02|Run until 23 November (low participation)|[Issue](https://wg21.link/P2196/github)|
 |[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-10-26||[Issue](https://wg21.link/P1885/github)|
 
