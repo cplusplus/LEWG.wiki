@@ -9,10 +9,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2020-01-04||[Issue](https://wg21.link/P1759/github)|
+|[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2020-01-04| Relaunch (due to holidays)|[Issue](https://wg21.link/P1160/github)|
 |[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Corentin Jabot|2020-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
-|[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2020-01-18||[Issue](https://wg21.link/P0447/github)|
+|[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2020-01-18||[Issue](https://wg21.link/P1759/github)|
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2020-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
+|[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2020-02-01||[Issue](https://wg21.link/P0447/github)|
+
 
 
 ## Unscheduled
