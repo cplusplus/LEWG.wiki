@@ -289,10 +289,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2210R0">P2210R0</a>: Superior String Splitting
 <br/><a href="https://wg21.link/P1206R2">P1206R2</a>: <code>ranges::to</code>
+<br/><a href="https://wg21.link/P2186R1">P2186R1</a>: Removing Garbage Collection Support
 <td>B2
 <br/>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2210#Library-Evolution-2020-12-14">P2210 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2164#Library-Evolution-2020-12-14">P2106 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P1206#Library-Evolution-2020-12-14">P2106 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2186#Library-Evolution-2020-12-14">P2186 Minutes</a>
 <td>Ben Craig
 <td>2020-12-14 8:00 Pacific
 </table>
