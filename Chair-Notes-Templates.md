@@ -37,9 +37,9 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
      * Code of Conduct reminder.
      * Patent and IP policy reminder.
      * Meeting recording reminder.
-     * Mailing list review reminder.
-     * Meeting reminder.
      * Electronic polling reminder.
+     * Meeting reminder.
+     * Mailing list review reminder.
    * PNNNNRM: DESCRIPTION.
 
 ## PNNNNRM: DESCRIPTION
