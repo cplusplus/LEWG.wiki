@@ -10,16 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2265R0">P2265R0</a>: <code>any_invocable</code>/<code>function_ref</code> Naming and Headers
-<br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
-<br/>Prioritization of Forwarded Papers
-<td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2021-01-05">P2265 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-01-05 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2216R1">P2216R2</a>: <code>std::format</code> Improvements
 <br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
 <td>B2
@@ -29,15 +19,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2021-01-11 8:00 Pacific
 <tr>
+<br/>Prioritization of Forwarded Papers
 <td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
 <td>B1
+<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-01-19 10:00 Pacific
 <tr>
 <td><b>2021 Winter Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
 <td>B1
+<br/>B2
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
 <td>Ben Craig
 <td>2021-01-25 8:00 Pacific
 </table>
@@ -86,4 +81,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
+<tr>
+<td><a href="https://wg21.link/P2265R0">P2265R0</a>: <code>any_invocable</code>/<code>function_ref</code> Naming and Headers
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2021-01-05">P2265 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-01-05 10:00 Pacific
 </table>
