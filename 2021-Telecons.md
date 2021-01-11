@@ -10,7 +10,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2216R1">P2216R2</a>: <code>std::format</code> Improvements
+<td><a href="https://wg21.link/P2216R1">P2216R1</a>: <code>std::format</code> Improvements
 <br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
 <td>B2
 <br/>B3
