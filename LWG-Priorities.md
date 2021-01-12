@@ -49,7 +49,7 @@ Prioritized:
 1. B2: [P1317](https://wg21.link/P1317/github) Remove return type deduction in std::apply [IS]
 1. B1: [P1348](https://wg21.link/P1348/github) An Executor Property for Occupancy of Execution Agents [IS]
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
-1. B2: [P2160](https://wg21.link/P2160/github) Locks lock lockables (wording for LWG 2363) [IS]
+1. ~~B2: [P2160](https://wg21.link/P2160/github) Locks lock lockables (wording for LWG 2363) [IS]~~
 1. B3: [P1272](https://wg21.link/P1272/github) Byteswapping for fun&&nuf [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B3: [P0805](https://wg21.link/P0805/github) Comparing Containers [IS]
