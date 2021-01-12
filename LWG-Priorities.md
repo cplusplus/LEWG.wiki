@@ -42,7 +42,7 @@ Prioritized:
 1. B3: [P1419](https://wg21.link/P1419/github) A SFINAE-friendly trait to determine the extent of statically sized containers [IS]
 1. B3: [P0448](https://wg21.link/P0448/github) A strstream replacement using span as buffer [IS]
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
-1. B1: [P2171](https://wg21.link/P2171/github) Rebasing the Networking TS on C++20 [Paper]
+1. ~~B1: [P2171](https://wg21.link/P2171/github) Rebasing the Networking TS on C++20 [Paper]~~
 1. B2: [P0571](https://wg21.link/P0571/github) Type Requirements for Algorithms [IS]
 1. B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]
 1. B2: [P1518](https://wg21.link/P1518/github) Stop overconstraining allocators in container deduction guides [IS]
@@ -68,6 +68,6 @@ Prioritized:
 1. B3: [P1122](https://wg21.link/P1122/github) Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
-1. B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]
+1. ~~B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]~~ paper dropped by author
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
