@@ -6,7 +6,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2020-01-05| Relaunched (due to holidays)|[Issue](https://wg21.link/P1160/github)|
 |[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Corentin Jabot|2020-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
-|[P0849](https://wg21.link/P0849): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2020-01-18||[Issue](https://wg21.link/P0849/github)|
+|[P0849](https://wg21.link/P0849): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2020-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
 
 
 ## Scheduled
