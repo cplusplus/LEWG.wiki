@@ -4,7 +4,6 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-* B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
 Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
@@ -66,6 +65,7 @@ Prioritized:
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [LFTS3]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
 1. B3: [P1122](https://wg21.link/P1122/github) Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]
+1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
 1. ~~B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]~~ paper dropped by author
