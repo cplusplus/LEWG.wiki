@@ -4,7 +4,6 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-* B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
 * B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]
 * B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
@@ -55,6 +54,7 @@ Prioritized:
 1. B3: [P0805](https://wg21.link/P0805/github) Comparing Containers [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
+1. B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
 1. B3: [P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]
 1. B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor [IS]
 1. B1: [P1393](https://wg21.link/P1393/github) A General Property Customization Mechanism [IS]
