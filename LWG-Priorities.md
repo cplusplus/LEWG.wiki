@@ -4,7 +4,6 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-* B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]
 * B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
 Prioritized:
@@ -61,6 +60,7 @@ Prioritized:
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]
 1. ~~B3: [P1048](https://wg21.link/P1048/github) A proposal for a type trait to detect scoped enumerations [IS]~~
+1. B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]
 1. B2: [P1425](https://wg21.link/P1425/github) Iterators pair constructors for stack and queue [IS]
 1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [LFTS3]
