@@ -19,8 +19,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2021-01-11 8:00 Pacific
 <tr>
-<br/>Prioritization of Forwarded Papers
 <td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
+<br/>Prioritization of Forwarded Papers
 <td>B1
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
