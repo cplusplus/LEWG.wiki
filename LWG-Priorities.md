@@ -8,20 +8,20 @@ To be prioritized:
 Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
 1. B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]
-1. B2: [P1919](https://wg21.link/P1919/github) Expanding the Rights in SD-8 [SD-8]
+1. ~~B2: [P1919](https://wg21.link/P1919/github) Expanding the Rights in SD-8 [SD-8]~~
 1. B2: [P0401](https://wg21.link/P0401/github) Providing size feedback in the Allocator interface [IS]
-1. B2: [P1339](https://wg21.link/P1339/github) Disallowing the friending of names in namespace std [SD-8]
+1. ~~B2: [P1339](https://wg21.link/P1339/github) Disallowing the friending of names in namespace std [SD-8]~~
 1. B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]
 1. B2: [P1989](https://wg21.link/P1989/github) Range constructor for std::string_view 2: Constrain Harder [IS]
 1. B2: [P0932](https://wg21.link/P0932/github) Tightening the constraints on std::function [IS]
 1. B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]
 1. B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
-1. B3: [P1682](https://wg21.link/P1682/github) std::to_underlying [IS]
+1. ~~B3: [P1682](https://wg21.link/P1682/github) std::to_underlying [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
 1. B2: [P1659](https://wg21.link/P1659/github) starts_with and ends_with [IS]
 1. B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]
-1. B2: [P2162](https://wg21.link/P2162/github) Inheriting from std::variant (resolving LWG3052) [IS]
+1. ~~B2: [P2162](https://wg21.link/P2162/github) Inheriting from std::variant (resolving LWG3052) [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) function_ref: a non-owning reference to a Callable [IS]
