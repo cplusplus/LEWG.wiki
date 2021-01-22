@@ -29,7 +29,7 @@ Prioritized:
 1. B2: [P1413](https://wg21.link/P1413/github) Deprecate std::aligned_storage and std::aligned_union [IS]
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) find_backward [IS]
-1. B2: [P2017](https://wg21.link/P2017/github) Conditionally safe ranges [IS]
+1. ~~B2: [P2017](https://wg21.link/P2017/github) Conditionally safe ranges [IS]~~
 1. B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]
 1. ~~B3: [P1679](https://wg21.link/P1679/github) String Contains function [IS]~~
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
