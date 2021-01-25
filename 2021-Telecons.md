@@ -10,14 +10,29 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><b>2021 Winter Library Evolution Polls Final Discussion Telecon</b>
-<br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
-<td>B1
-<br/>B2
+<td>TBD
+<td>TBD
+<td>TBD
+<td>Fabio Fracassi
+<td>2021-02-02 10:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
-<td>Ben Craig
-<td>2021-01-25 8:00 Pacific
+<td>2021-02-09 10:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>
+<td>2021-02-15 10:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>
+<td>2021-02-23 10:00 Pacific
 </table>
 
 ## Unscheduled
@@ -89,4 +104,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2148#Library-Evolution-2021-01-19">P2148 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-01-19 10:00 Pacific
+<tr>
+<td><b>2021 Winter Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
+<td>B1
+<br/>B2
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
+<td>Ben Craig
+<td>2021-01-25 8:00 Pacific
 </table>
