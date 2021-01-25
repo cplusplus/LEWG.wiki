@@ -12,7 +12,7 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 
 #### Decline to Pursue
 
-When this outcome is used the GitHub issue should be closed.
+When this outcome is used the GitHub issue should be closed, and the "scheduled-for-library-evolution" label should be removed.
 
 ```
 __OUTCOME:__ We will not pursue PNNNNRM (DESCRIPTION) or this problem space.
@@ -24,7 +24,7 @@ __OUTCOME:__ We will not pursue PNNNNRM (DESCRIPTION).
 
 Use this for weaker consensus or if the polls taken were direction polls, not decision polls.
 
-When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
+When this outcome is used the GitHub issue(s) should be labeled "needs-revision", and the "scheduled-for-library-evolution" label should be removed.
 
 ```
 __OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below, to Library Evolution for further direction review.
@@ -42,7 +42,7 @@ __OUTCOME:__ Bring a revision of PNNNNRM (DESCRIPTION), with the guidance below,
 
 Use this when consensus was very clear and the polls taken were decision polls, not direction polls.
 
-When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
+When this outcome is used the GitHub issue(s) should be labeled "needs-revision", and the "scheduled-for-library-evolution" label should be removed.
 
 ```
 __OUTCOME:__ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Evolution for further direction review:
@@ -59,7 +59,7 @@ __OUTCOME:__ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Incub
 
 #### Forward
 
-When this outcome is used the GitHub issue(s) should have the "LEWG" or "LEWGI" tag removed and the "GGG" tag added.
+When this outcome is used the GitHub issue(s) should have the "LEWG" or "LEWGI" label and the "scheduled-for-library-evolution" label removed, and the "GGG" label added.
 
 ```
 __OUTCOME:__ Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP.
