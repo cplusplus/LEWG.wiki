@@ -60,9 +60,14 @@
 0. Create a wiki page for the discussion (see templates below).
 0. Post the attendance, minutes, and chair notes to the wiki.
 0. Update the relevant GitHub issues.
-   * The issue should be closed if:
-     * There was consensus to not pursue the proposal.
-     * The authors no longer want to pursue the proposal.
-   * The issue should be moved to another group if it was forwarded without changes.
-   * The issue should be moved to another group and marked "needs-revision" if it was forwarded with changes.
-   * Otherwise, the issue should be marked as "needs-revision"
+
+### GitHub Issue Update Checklist
+
+|Outcome|Action|
+|-------|------|
+| There was consensus to not pursue the proposal or the authors no longer wish to pursue it.       | Remove "scheduled-for-library-evolution" label.<br/>Add "needs-revision" label.<br/>
+| The proposal will return to the same group for the same type of review with changes.             | Remove "scheduled-for-library-evolution" label.<br/>Add "needs-revision".<br/>
+| The proposal will return to the same group for the same type of review with without any changes. | Remove "scheduled-for-library-evolution" label.<br/>Remove "needs-revision" label.<br/> |
+| The proposal was forwarded to another group or another type of review with changes.              | Remove "scheduled-for-library-evolution" label.<br/>Add "needs-revision".<br/>Remove "LEWG" or "LEWGI" label.<br/>Add label of other group and/or new review type.    |
+| The proposal was forwarded to another group or another type of review without any changes.       | Remove "scheduled-for-library-evolution" label.<br/>Remove "needs-revision" label.<br/>Remove review-type and/or "LEWG"/"LEWGI" label.<br/>Add label of other group and new review type. |
+
