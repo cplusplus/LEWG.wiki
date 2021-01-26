@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><b>2021 Winter Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://wg21.link/P1478R6">P1478R6</a>: Byte-wise atomic memcpy
 <br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
-<br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Missing <code>constexpr</code> in <code>optional</code> and <code>variant</code>
+<br/><a href="https://wg21.link/P2231R0">P2231R0</a>: Missing <code>constexpr</code> in <code>optional</code> and <code>variant</code>
 <td>B1
 <br/>B3
 <br/>B2
