@@ -73,9 +73,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><b>2021 Winter Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
 <td>B1
+<br/>B3
+<br/>B2
 <br/>B2
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1478#Library-Evolution-2020-01-05">P1478 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2020-01-05">P1951 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2231#Library-Evolution-2020-01-05">P2231 Minutes</a>
 <td>Ben Craig
 <td>2021-01-25 8:00 Pacific
 </table>
