@@ -8,7 +8,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P0849](https://wg21.link/P0849): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2020-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2020-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
 
-
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
@@ -17,21 +16,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Corentin Jabot|2020-02-08|Concurrency and Parallelism|[Issue](https://wg21.link/P1068/github)|
 |[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2020-02-15||[Issue](https://wg21.link/P1759/github)|
 
-
 ## Unscheduled
 
-|Subject|Bucket|Remarks|Status|
-|-------|------|-------|------|
-|[P2155](https://wg21.link/P2155): Policy property for describing adjacency|B3|Concurrency and Parallelism|[Issue](https://wg21.link/P2155/github)|
-|[P0261](https://wg21.link/P0261): C++ Distributed Counters|B3|Concurrency TS v2|[Issue](https://wg21.link/P0261/github)|
-|[P1385](https://wg21.link/P1385): A proposal to add linear algebra support to the C++ standard library|B3||[Issue](https://wg21.link/P1385/github)|
-|[P2159](https://wg21.link/P2159): An Unbounded Decimal Floating-Point Type|B3|Numerics TS v1|[Issue](https://wg21.link/P2159/github)|
-|[P2010](https://wg21.link/P2010): Remove iostream operators from P1889|B3|Numerics TS v1|[Issue](https://wg21.link/P2010/github)|
-|[P2004](https://wg21.link/P2004): Numbers and their Scopes|B3|Numerics TS v1|[Issue](https://wg21.link/P2004/github)|
-|[P1889](https://wg21.link/P1889): C++ Numerics Work in Progress|B3|Numerics TS v1|[Issue](https://wg21.link/P1889/github)|
-|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Transactional Memory Light|B3|Transactional Memory TS v2|[Issue](https://wg21.link/P2066)|
-|[P2047](https://wg21.link/P2047): An allocator-aware optional type|B2|Waiting for author's update |[Issue](https://wg21.link/P2047/github)|
- 
+[*Ready for Mailing List Review (Unscheduled)*](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
+
 ## Past
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
