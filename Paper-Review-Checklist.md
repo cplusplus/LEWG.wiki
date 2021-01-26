@@ -1,5 +1,3 @@
-## Paper Review Checklist
-
    * Examples?
    * Implementation experience?
    * Usage experience?
