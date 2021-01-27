@@ -10,7 +10,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2210R1">P2093R3</a>: Formatted output
+<td><a href="https://wg21.link/P2093R3">P2093R3</a>: Formatted output
 <br/><a href="https://wg21.link/P2210R1">P2210R1</a>: Superior String Splitting
 <td>B3
 <br/>B2
