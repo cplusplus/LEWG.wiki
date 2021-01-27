@@ -22,11 +22,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <td>2021-02-09 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>
-<td>2021-02-15 10:00 Pacific
+<td><a href="https://wg21.link/P1425R2">P1425R2</a> Iterators pair constructors for `stack` and `queue`
+<br/><a href="https://wg21.link/LWG3506">LWG3506</a> Missing allocator-extended constructors for `priority_queue`
+<br/><a href="https://wg21.link/LWG3452">LWG3452</a> Are views really supposed to have strict 𝒪(1) destruction?
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1425#Library-Evolution-2020-02-09">P1425 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3506#Library-Evolution-2020-02-09">LWG3506 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3452#Library-Evolution-2020-02-09">LWG3452 Minutes</a>
+<td>Billy Baker
+<td>2021-02-16 10:00 Pacific
 <tr>
 <td>TBD
 <td>TBD
