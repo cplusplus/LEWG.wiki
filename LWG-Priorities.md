@@ -9,7 +9,7 @@ Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
 1. B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]
 1. ~~B2: [P1919](https://wg21.link/P1919/github) Expanding the Rights in SD-8 [SD-8]~~
-1. B2: [P0401](https://wg21.link/P0401/github) Providing size feedback in the Allocator interface [IS]
+1. ~~B2: [P0401](https://wg21.link/P0401/github) Providing size feedback in the Allocator interface [IS]~~
 1. ~~B2: [P1339](https://wg21.link/P1339/github) Disallowing the friending of names in namespace std [SD-8]~~
 1. B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]
 1. B2: [P1989](https://wg21.link/P1989/github) Range constructor for std::string_view 2: Constrain Harder [IS]
