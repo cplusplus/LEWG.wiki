@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin</code>, <code>std::ranges::cbegin</code>, and <code>cbegin</code> for <code>span</code> (fix of wrong fix of LWG3320) 
 <br/><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
-<br/<a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
+<br/><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2164#Library-Evolution-2020-02-16">P2164 Minutes</a>
 <td>Nevin Liber
