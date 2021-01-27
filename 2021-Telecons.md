@@ -10,34 +10,42 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P2210R1">P2093R3</a>: Formatted output
+<br/><a href="https://wg21.link/P2210R1">P2210R1</a>: Superior String Splitting
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2020-02-16">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2210#Library-Evolution-2020-02-16">P2210 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-02-02 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>
+<td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin</code>, <code>std::ranges::cbegin</code>, and <code>cbegin</code> for <code>span</code> (fix of wrong fix of LWG3320) 
+<br/><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
+<br/<a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2164#Library-Evolution-2020-02-16">P2164 Minutes</a>
+<td>Nevin Liber
 <td>2021-02-09 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1425R2">P1425R2</a> Iterators pair constructors for `stack` and `queue`
-<br/><a href="https://wg21.link/LWG3506">LWG3506</a> Missing allocator-extended constructors for `priority_queue`
-<br/><a href="https://wg21.link/LWG3452">LWG3452</a> Are views really supposed to have strict 𝒪(1) destruction?
+<td><a href="https://wg21.link/P1425R2">P1425R2</a>: Iterators pair constructors for <code>stack</code> and <code>queue</code>
+<br/><a href="https://wg21.link/LWG3506">LWG3506</a>: Missing allocator-extended constructors for <code>priority_queue</code>
+<br/><a href="https://wg21.link/LWG3452">LWG3452</a>: Are views really supposed to have strict 𝒪(1) destruction?
+<br/><a href="https://wg21.link/P1317R0">P1317R0</a>: Remove return type deduction in <code>apply</code>
 <td>B2
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1425#Library-Evolution-2020-02-09">P1425 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3506#Library-Evolution-2020-02-09">LWG3506 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3452#Library-Evolution-2020-02-09">LWG3452 Minutes</a>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1425#Library-Evolution-2020-02-16">P1425 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3506#Library-Evolution-2020-02-16">LWG3506 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3452#Library-Evolution-2020-02-16">LWG3452 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1317#Library-Evolution-2020-02-16">P1317 Minutes</a>
 <td>Billy Baker
 <td>2021-02-16 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>
+<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2020-02-23">P2168 Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2021-02-23 10:00 Pacific
 </table>
 
