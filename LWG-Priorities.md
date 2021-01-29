@@ -5,6 +5,7 @@ LWG papers that are not waiting for a paper revision:
 
 To be prioritized:
 1. B1: [P2281](https://wg21.link/P2281/github) **Clarifying range adaptor objects [IS]**
+1. B1: [P2216](https://wg21.link/P2216/github) **std::format improvements**
 1. ~~B2: [P2231](https://wg21.link/2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
 
 Prioritized:
