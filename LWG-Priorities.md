@@ -54,7 +54,7 @@ Prioritized:
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
 1. B3: [P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]
-1. B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor [IS]
+1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B1: [P1393](https://wg21.link/P1393/github) A General Property Customization Mechanism [IS]
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]
