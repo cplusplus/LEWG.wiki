@@ -43,7 +43,7 @@ Prioritized:
 1. B2: [P0571](https://wg21.link/P0571/github) Type Requirements for Algorithms [IS]
 1. B2: [P1675](https://wg21.link/P1675/github) `rethrow_exception must be allowed to copy [IS]`
 1. B2: [P1518](https://wg21.link/P1518/github) Stop overconstraining allocators in container deduction guides [IS]
-1. B2: [P1317](https://wg21.link/P1317/github) Remove return type deduction in std::apply [IS]
+1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. B1: [P1348](https://wg21.link/P1348/github) An Executor Property for Occupancy of Execution Agents [IS]
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
 1. ~~B2: [P2160](https://wg21.link/P2160/github) Locks lock lockables (wording for LWG 2363) [IS]~~
