@@ -26,11 +26,11 @@ Prioritized:
 1. B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
-1. B2: [P1413](https://wg21.link/P1413/github) Deprecate std::aligned_storage and std::aligned_union [IS]
+1. B2: [P1413](https://wg21.link/P1413/github) **Deprecate std::aligned_storage and std::aligned_union [IS]**
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. ~~B2: [P2017](https://wg21.link/P2017/github) Conditionally safe ranges [IS]~~
-1. B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]
+1. B3: [P0849](https://wg21.link/P0849/github) `auto(x): DECAY_COPY in the language [IS]`
 1. ~~B3: [P1679](https://wg21.link/P1679/github) String Contains function [IS]~~
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
@@ -47,15 +47,15 @@ Prioritized:
 1. B1: [P1348](https://wg21.link/P1348/github) An Executor Property for Occupancy of Execution Agents [IS]
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
 1. ~~B2: [P2160](https://wg21.link/P2160/github) Locks lock lockables (wording for LWG 2363) [IS]~~
-1. B3: [P1272](https://wg21.link/P1272/github) Byteswapping for fun&&nuf [IS]
+1. B3: [P1272](https://wg21.link/P1272/github) **Byteswapping for fun&&nuf [IS]**
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
-1. B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]
+1. B2: [P2212](https://wg21.link/p2212/github) **Relax Requirements for time_point::clock [IS]**
 1. B3: [P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
-1. B1: [P1393](https://wg21.link/P1393/github) A General Property Customization Mechanism [IS]
+1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]
 1. ~~B3: [P1048](https://wg21.link/P1048/github) A proposal for a type trait to detect scoped enumerations [IS]~~
