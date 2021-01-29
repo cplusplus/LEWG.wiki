@@ -20,7 +20,7 @@ Prioritized:
 1. ~~B3: [P1682](https://wg21.link/P1682/github) std::to_underlying [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
 1. B2: [P1659](https://wg21.link/P1659/github) `starts_with and ends_with [IS]`
-1. B3: [P0533](https://wg21.link/P0533/github) **constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]**
+1. ~~B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2162](https://wg21.link/P2162/github) Inheriting from std::variant (resolving LWG3052) [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114 [IS]`
 1. B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]
