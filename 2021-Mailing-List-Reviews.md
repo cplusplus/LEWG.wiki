@@ -19,12 +19,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <!-- |[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2021-02-15||[Issue](https://wg21.link/P1759/github)| -->
 
-
-
-
-## Unscheduled
-
-[**Ready for Mailing List Review (Unscheduled)**](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
+## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
 
 ## Past
 
