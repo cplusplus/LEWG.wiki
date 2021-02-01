@@ -10,12 +10,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2093R3">P2093R3</a>: Formatted output
-<br/><a href="https://wg21.link/P2210R1">P2210R1</a>: Superior String Splitting
+<td><a href="https://wg21.link/P2210R1">P2210R1</a>: Superior String Splitting
 <td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2020-02-16">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2210#Library-Evolution-2020-02-16">P2210 Minutes</a>
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2210#Library-Evolution-2020-02-16">P2210 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-02-02 10:00 Pacific
 <tr>
