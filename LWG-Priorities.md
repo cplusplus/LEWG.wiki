@@ -5,9 +5,9 @@ LWG papers that are not waiting for a paper revision:
 
 To be prioritized:
 1. B1: [P2281](https://wg21.link/P2281/github) **Clarifying range adaptor objects [IS]**
-1. B1: [P2216](https://wg21.link/P2216/github) **std::format improvements**
+1. ~~B1: [P2216](https://wg21.link/P2216/github) std::format improvements~~
 1. ~~B2: [P2231](https://wg21.link/P2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
-1.  B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor
+1.  B2: [P1951](https://wg21.link/P1951/github) **Default Arguments for pair's Forwarding Constructor**
 
 Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
@@ -56,7 +56,7 @@ Prioritized:
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
-1. B2: [P2212](https://wg21.link/p2212/github) **Relax Requirements for time_point::clock [IS]**
+1. ~~B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]~~
 1. B3: [P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
