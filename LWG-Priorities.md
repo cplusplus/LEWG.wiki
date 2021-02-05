@@ -30,7 +30,7 @@ Prioritized:
 1. B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
-1. B2: [P1413](https://wg21.link/P1413/github) **Deprecate std::aligned_storage and std::aligned_union [IS]**
+1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. ~~B2: [P2017](https://wg21.link/P2017/github) Conditionally safe ranges [IS]~~
