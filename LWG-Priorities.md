@@ -55,7 +55,7 @@ Prioritized:
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
-1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
+1. B3: [P1450](https://wg21.link/P1450/github) **Enriching type modification traits [IS]**
 1. ~~B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]~~
 1. B3: [P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
