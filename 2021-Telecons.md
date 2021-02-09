@@ -45,11 +45,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2021-02-16 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>generator</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2020-02-23">P2168 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-02-23 10:00 Pacific
+<td><a href="https://wg21.link/P2279R0">P2279R0</a>: Language mechanism for customization points <b>(joint session with Evolution)</b>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#2020-02-23">P2279 Minutes</a>
+<td>Bryce Adelstein Lelbach & JF Bastien
+<td>2021-03-02 10:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution)
