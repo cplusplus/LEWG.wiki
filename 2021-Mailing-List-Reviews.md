@@ -4,7 +4,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2021-02-01||[Issue](https://wg21.link/P0447/github)|
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Corentin Jabot|2021-02-08|Concurrency and Parallelism|[Issue](https://wg21.link/P1068/github)|
 |[P2286](https://wg21.link/P2286): Formatting Ranges |B2|Inbal Levi|2021-02-15||[Issue](https://wg21.link/P2286/github)|
 ## Scheduled
@@ -22,6 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2021-02-01||[Issue](https://wg21.link/P0447/github)|
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2021-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
 |[P0849](https://wg21.link/P0849): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2021-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
 |[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Corentin Jabot|2021-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
