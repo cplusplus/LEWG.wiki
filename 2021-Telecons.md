@@ -31,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2021-02-09 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0448R2">P0448R2</a>: `spanstream`
+<td><a href="https://wg21.link/P0448R2">P0448R2</a>: <code>spanstream</code>
 <br/><a href="https://wg21.link/P1425R2">P1425R2</a>: Iterators pair constructors for <code>stack</code> and <code>queue</code>
 <br/><a href="https://wg21.link/LWG3506">LWG3506</a>: Missing allocator-extended constructors for <code>priority_queue</code>
 <br/><a href="https://wg21.link/LWG3452">LWG3452</a>: Are views really supposed to have strict 𝒪(1) destruction?
