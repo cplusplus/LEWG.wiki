@@ -26,7 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
 <br/><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
 <td>B3
-P2276 not discussed
+<b3/>P2276 not discussed
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278">P2278 Minutes</a>
 <td>Nevin Liber
 <td>2021-02-09 10:00 Pacific
