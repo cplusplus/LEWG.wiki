@@ -21,6 +21,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#2020-02-23">P2279 Minutes</a>
 <td>Bryce Adelstein Lelbach & JF Bastien
 <td>2021-03-02 10:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2021-03-08 8:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2021-03-16 10:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2021-03-22 8:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution)
