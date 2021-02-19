@@ -10,18 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin</code>, <code>std::ranges::cbegin</code>, and <code>cbegin</code> for <code>span</code> (fix of wrong fix of LWG3320) 
-<br/><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
-<br/><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
-<td>B3
-<br/>B3
-<br/>B3
-<td>P2276 not discussed
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278">P2278 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2164">P2164 Minutes</a>
-<td>Nevin Liber
-<td>2021-02-09 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P0448R2">P0448R2</a>: <code>spanstream</code>
 <br/><a href="https://wg21.link/P1425R2">P1425R2</a>: Iterators pair constructors for <code>stack</code> and <code>queue</code>
 <br/><a href="https://wg21.link/LWG3506">LWG3506</a>: Missing allocator-extended constructors for <code>priority_queue</code>
@@ -116,4 +104,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2020-02-16">P1885 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-02-02 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
+<br/><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278">P2278 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2164">P2164 Minutes</a>
+<td>Nevin Liber
+<td>2021-02-09 10:00 Pacific
 </table>
