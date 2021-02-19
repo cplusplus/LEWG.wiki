@@ -4,10 +4,10 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. B1: [P2281](https://wg21.link/P2281/github) **Clarifying range adaptor objects [IS]**
+1. ~~B1: [P2281](https://wg21.link/P2281/github) Clarifying range adaptor objects [IS]~~
 1. ~~B1: [P2216](https://wg21.link/P2216/github) std::format improvements~~
 1. ~~B2: [P2231](https://wg21.link/P2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
-1.  ~~B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor~~
+1. ~~B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor~~
 
 Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
@@ -23,7 +23,7 @@ Prioritized:
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
 1. ~~B3: [P1682](https://wg21.link/P1682/github) std::to_underlying [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
-1. B2: [P1659](https://wg21.link/P1659/github) `starts_with and ends_with [IS]`
+1. ~~B2: [P1659](https://wg21.link/P1659/github) starts_with and ends_with [IS]~~
 1. ~~B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2162](https://wg21.link/P2162/github) Inheriting from std::variant (resolving LWG3052) [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114 [IS]`
@@ -63,7 +63,7 @@ Prioritized:
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]
 1. ~~B3: [P1048](https://wg21.link/P1048/github) A proposal for a type trait to detect scoped enumerations [IS]~~
-1. B2: [P2166](https://wg21.link/p2166/github) **A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]**
+1. ~~B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]~~
 1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
 1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [LFTS3]
