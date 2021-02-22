@@ -10,23 +10,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P1950](https://wg21.link/P1950): An indirect value-type for C++|B3|Inbal Levi|2020-11-30||[Issue](https://wg21.link/P1950/github)|
-|[LWG2432](https://wg21.link/LWG2432): `initializer_list` assignability|B2|Inbal Levi|2020-11-23|[EWG](https://lists.isocpp.org/lib-ext/2020/05/15334.php), [Lib](https://lists.isocpp.org/lib/2020/10/17760.php)|[LWG2432](https://wg21.link/LWG2432)|
-|[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2|Inbal Levi|2020-11-09||[Issue](https://wg21.link/P2218/github)|
-|[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-10-26||[Issue](https://wg21.link/P1885/github)|
-|[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|B3|Corentin Jabot|2020-10-19||[Issue](https://wg21.link/P2187/github)|
-|[P2199](https://wg21.link/P2199): Concepts to differentiate types|B3|Inbal Levi|2020-10-12 ||[Issue](https://wg21.link/P2199/github)|
-|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|B2| Corentin Jabot|2020-10-05|`constexpr`ification|[Issue](https://wg21.link/P1944/github)|
-|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|B2| Inbal Levi|2020-09-28||[Issue](https://wg21.link/P1990/github)|
-|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|B2|Corentin Jabot|2020-09-21||[Issue](https://wg21.link/P2212/github)|
-|[P2165](https://wg21.link/P2165): Compatibility between tuple and tuple-like objects |B2|Inbal Levi|2020-09-14||[Issue](https://wg21.link/P2165/github)|
-|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|B2|Corentin Jabot|2020-09-07||[Issue](https://wg21.link/P2166/github)|
-|[P2164](https://wg21.link/P2164): `views::enumerate`|B3|Inbal Levi|2020-08-31||[Issue](https://wg21.link/P2164/github)|
-|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|B3|Corentin Jabot|2020-08-24|Numerics TS v1|[Issue](https://wg21.link/P0870/github)|
-|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|B2|Corentin Jabot|2020-07-27||[Issue](https://wg21.link/P0205/github)|
-|[P1709](https://wg21.link/P1709): Graph Data Structures|B3|Corentin Jabot|2020-07-13||[Issue](https://wg21.link/P1709/github)|
-|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|B2|Corentin Jabot|2020-06-29||[Issue](https://wg21.link/P0952/github)|
-|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|B3|Corentin Jabot|2020-06-22||[Issue](https://wg21.link/P2146/github)|
-|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1924/github)|
-|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1925/github)|
 |[P1926](https://wg21.link/P1926): Making `std::priority_queue` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1926/github)|
+|[P1925](https://wg21.link/P1925): Making `std::queue` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1925/github)|
+|[P1924](https://wg21.link/P1924): Making `std::stack` constexpr|B2|Corentin Jabot|2020-06-15|`constexpr`ification|[Issue](https://wg21.link/P1924/github)|
+|[P2146](https://wg21.link/P2146): Modern `std::byte` stream IO for C++|B3|Corentin Jabot|2020-06-22||[Issue](https://wg21.link/P2146/github)|
+|[P0952](https://wg21.link/P0952): A new specification for `std::generate_canonical`|B2|Corentin Jabot|2020-06-29||[Issue](https://wg21.link/P0952/github)|
+|[P1709](https://wg21.link/P1709): Graph Data Structures|B3|Corentin Jabot|2020-07-13||[Issue](https://wg21.link/P1709/github)|
+|[P0205](https://wg21.link/P0205): Allow Seeding Random Number Engines With `std::random_device`|B2|Corentin Jabot|2020-07-27||[Issue](https://wg21.link/P0205/github)|
+|[P0870](https://wg21.link/P0870): A proposal for a type trait to detect narrowing conversions|B3|Corentin Jabot|2020-08-24|Numerics TS v1|[Issue](https://wg21.link/P0870/github)|
+|[P2164](https://wg21.link/P2164): `views::enumerate`|B3|Inbal Levi|2020-08-31||[Issue](https://wg21.link/P2164/github)|
+|[P2166](https://wg21.link/P2166): A Proposal to Prohibit `std::basic_string` and `std::basic_string_view` construction from nullptr|B2|Corentin Jabot|2020-09-07||[Issue](https://wg21.link/P2166/github)|
+|[P2165](https://wg21.link/P2165): Compatibility between tuple and tuple-like objects |B2|Inbal Levi|2020-09-14||[Issue](https://wg21.link/P2165/github)|
+|[P2212](https://wg21.link/P2212): Relax Requirements for `time_point::clock`|B2|Corentin Jabot|2020-09-21||[Issue](https://wg21.link/P2212/github)|
+|[P1990](https://wg21.link/P1990): Add `operator[]` to `std::initializer_list`|B2| Inbal Levi|2020-09-28||[Issue](https://wg21.link/P1990/github)|
+|[P1944](https://wg21.link/P1944): Add Constexpr Modifiers to Functions in `<cstring>` and `<cwchar>`|B2| Corentin Jabot|2020-10-05|`constexpr`ification|[Issue](https://wg21.link/P1944/github)|
+|[P2199](https://wg21.link/P2199): Concepts to differentiate types|B3|Inbal Levi|2020-10-12 ||[Issue](https://wg21.link/P2199/github)|
+|[P2187](https://wg21.link/P2187): `std::swap_if`, `std::predictable`|B3|Corentin Jabot|2020-10-19||[Issue](https://wg21.link/P2187/github)|
+|[P1885](https://wg21.link/P1885): Naming Text Encodings to Demystify Them|B3|Inbal Levi|2020-10-26||[Issue](https://wg21.link/P1885/github)|
+|[P2218](https://wg21.link/P2218): More flexible `optional::value_or`|B2|Inbal Levi|2020-11-09||[Issue](https://wg21.link/P2218/github)|
+|[LWG2432](https://wg21.link/LWG2432): `initializer_list` assignability|B2|Inbal Levi|2020-11-23|[EWG](https://lists.isocpp.org/lib-ext/2020/05/15334.php), [Lib](https://lists.isocpp.org/lib/2020/10/17760.php)|[LWG2432](https://wg21.link/LWG2432)|
+|[P1950](https://wg21.link/P1950): An indirect value-type for C++|B3|Inbal Levi|2020-11-30||[Issue](https://wg21.link/P1950/github)|
