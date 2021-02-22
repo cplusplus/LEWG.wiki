@@ -15,6 +15,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type ||Inbal Levi|2021-03-01||[Issue](https://wg21.link/P2283/github)|
 |[P2047](https://wg21.link/P2248): Enabling list-initialization for algorithms ||Corentin Jabot|2021-02-08||[Issue](https://wg21.link/P2248/github)|
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-15||[Issue](https://wg21.link/P2255/github)|
+|[P2231](https://wg21.link/P2231): Add further constexpr support for optional/variant |B3|Corentin Jabot|2021-03-22|P2291 + P2231 at the same time|[Issue](https://wg21.link/P2231/github)|
+|[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types ||Corentin Jabot|2021-03-22|P2291 + P2231 at the same time|[Issue](https://wg21.link/P2291/github)|
 
 <!-- |[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2021-02-15||[Issue](https://wg21.link/P1759/github)| -->
 
