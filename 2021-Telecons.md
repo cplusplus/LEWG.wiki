@@ -34,13 +34,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>TBD
 <td>TBD
-<td>TBD
+<td>Ben Craig
 <td>2021-03-16 10:00 Pacific
 <tr>
 <td>TBD
 <td>TBD
 <td>TBD
-<td>TBD
+<td>Fabio Fracassi
 <td>2021-03-22 8:00 Pacific
 </table>
 
