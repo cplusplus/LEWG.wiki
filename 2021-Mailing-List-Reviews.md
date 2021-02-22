@@ -7,11 +7,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Corentin Jabot|2021-02-08|Concurrency and Parallelism|[Issue](https://wg21.link/P1068/github)|
 |[P2286](https://wg21.link/P2286): Formatting Ranges |B2|Inbal Levi|2021-02-15||[Issue](https://wg21.link/P2286/github)|
 |[P2273](https://wg21.link/P2273): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22||[Issue](https://wg21.link/P2273/github)|
-|[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week|[Issue](https://wg21.link/P2283/github)|
+|[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-03-01||[Issue](https://wg21.link/P2283/github)|
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
+|[P2047](https://wg21.link/P2047): An allocator-aware optional type |B2|Inbal Levi|2021-02-22|P2283 + P2273 the same week|[Issue](https://wg21.link/P2283/github)|
+
 <!-- |[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2021-02-15||[Issue](https://wg21.link/P1759/github)| -->
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
