@@ -17,6 +17,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-15||[Issue](https://wg21.link/P2255/github)|
 |[P2231](https://wg21.link/P2231): Add further constexpr support for optional/variant |B3|Corentin Jabot|2021-03-22|P2291 + P2231 at the same time|[Issue](https://wg21.link/P2231/github)|
 |[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types ||Corentin Jabot|2021-03-22|P2291 + P2231 at the same time|[Issue](https://wg21.link/P2291/github)|
+|[P2301](https://wg21.link/P2301): Add a pmr alias for std::stacktrace ||Inbal Levi|2021-03-29|P2301+ P2066 at the same time|[Issue](https://wg21.link/P2301/github)|
+|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory | |Inbal Levi|2021-03-29| Small change|[Issue](https://wg21.link/P2066/github)|
+|[P2162](https://wg21.link/P2162): Inheriting from std::variant (resolving LWG3052) ||Corentin Jabot |2021-04-05||[Issue](https://wg21.link/P2162/github)|
+
 
 <!-- |[P1759](https://wg21.link/P1759): Native handle from file streams|B2|Inbal Levi|2021-02-15||[Issue](https://wg21.link/P1759/github)| -->
 
