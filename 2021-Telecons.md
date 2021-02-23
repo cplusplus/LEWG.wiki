@@ -31,9 +31,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-03-02">P2163 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2020-03-02">P2321 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2020-03-02">P2322 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-03-08">P2163 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2020-03-08">P2321 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2020-03-08">P2322 Minutes</a>
 <td>Nevin Liber
 <td>2021-03-08 8:00 Pacific
 <tr>
@@ -42,15 +42,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: A proposal for a type trait to detect narrowing conversions
 <td>B3
 <br/>B3
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2301#Library-Evolution-2020-03-08">P2301 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2020-03-08">P2251 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0870#Library-Evolution-2020-03-08">P0870 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2301#Library-Evolution-2020-03-16">P2301 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2020-03-16">P2251 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0870#Library-Evolution-2020-03-16">P0870 Minutes</a>
 <td>Ben Craig
 <td>2021-03-16 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0533#Library-Evolution-2020-03-22">P0533 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-03-22 8:00 Pacific
 <tr>
