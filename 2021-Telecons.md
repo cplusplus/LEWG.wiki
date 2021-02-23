@@ -25,9 +25,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach & JF Bastien
 <td>2021-03-02 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
+<br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>zip</code>
+<br/><a href="https://wg21.link/P2322R0">P2322R0</a>: <code>ranges::fold</code>
+<td>B3
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-03-02">P2163 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2020-03-02">P2321 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2020-03-02">P2322 Minutes</a>
 <td>Nevin Liber
 <td>2021-03-08 8:00 Pacific
 <tr>
