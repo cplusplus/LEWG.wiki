@@ -54,9 +54,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Extending the Type System to Provide API and ABI Flexibility
+<td><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
+<br/><a href="https://wg21.link/P2123R0">P2123R0</a>: Extending the Type System to Provide API and ABI Flexibility
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-04-05">P2163 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2020-04-05">P1072 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-04-05">P2163 Minutes</a>
 <td>Bryce Adelstein lelbach
 <td>2021-04-05 10:00 Pacific
 </table>
