@@ -16,10 +16,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach & JF Bastien
 <td>2021-03-02 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>Nevin Liber
+<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2020-03-16">P2186 Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2021-03-08 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code>
@@ -27,9 +27,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: A proposal for a type trait to detect narrowing conversions
 <td>B3
 <br/>B3
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2301#Library-Evolution-2020-03-16">P2301 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2301#Library-Evolution-2020-03-16">P2301 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2020-03-16">P2251 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0870#Library-Evolution-2020-03-16">P0870 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0870#Library-Evolution-2020-03-16">P0870 Minutes</a>
 <td>Ben Craig
 <td>2021-03-16 10:00 Pacific
 <tr>
@@ -51,7 +51,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-03-08">P2163 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2020-03-08">P2321 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2020-03-08">P2322 Minutes</a>
-<td>TBD
+<td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
 <tr>
 <td>TBD
