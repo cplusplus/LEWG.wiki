@@ -60,7 +60,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2020-04-05">P1072 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2020-04-05">P2163 Minutes</a>
-<td>Bryce Adelstein lelbach
+<td>Bryce Adelstein Lelbach
 <td>2021-04-05 10:00 Pacific
 </table>
 
