@@ -43,7 +43,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-03-22 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
-<br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>zip</code>
+<br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>views::zip</code>
 <br/><a href="https://wg21.link/P2322R0">P2322R0</a>: <code>ranges::fold</code>
 <td>B3
 <br/>B3
