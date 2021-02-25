@@ -16,14 +16,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach & JF Bastien
 <td>2021-03-02 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0533#Library-Evolution-2020-03-22">P0533 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1383#Library-Evolution-2020-03-22">P1383 Minutes</a>
+<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2020-03-08">P2186 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-03-08 8:00 Pacific
+<td>2021-03-08 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code>
 <br/><a href="https://wg21.link/P2251R0">P2251R0</a>: Require <code>span</code> & <code>basic_string_view</code> to be Trivially Copyable 
@@ -36,9 +33,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2021-03-16 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2020-03-08">P2186 Minutes</a>
+<td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0533#Library-Evolution-2020-03-22">P0533 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1383#Library-Evolution-2020-03-22">P1383 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-03-22 8:00 Pacific
 <tr>
