@@ -13,7 +13,7 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 ### Five-way Poll
 
 ```
-__POLL:__
+__POLL: __
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -31,7 +31,7 @@ __Outcome:__
 ### Approval Poll
 
 ```
-__POLL:__ (vote for all the options you find acceptable, vote as many times as you like)
+__POLL: (vote for all the options you find acceptable, vote as many times as you like)__
 
 |Options|Votes|
 |-|-|
