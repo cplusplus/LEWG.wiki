@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2021-03-08">P2186 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-03-08">P2168 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-03-08 10:00 Pacific
 <tr>
