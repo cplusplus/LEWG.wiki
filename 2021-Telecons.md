@@ -156,7 +156,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-02-23 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2279R0">P2279R0</a>: Language mechanism for customization points <b>(joint session with Evolution)</b>
+<td><a href="https://wg21.link/P2279R0">P2279R0</a>: Language mechanism for customization points <b>(joint session with Language Evolution)</b>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#2021-03-02">P2279 Minutes</a>
 <td>Bryce Adelstein Lelbach & JF Bastien
