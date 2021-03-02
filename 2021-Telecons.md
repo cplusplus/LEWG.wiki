@@ -57,7 +57,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-05">P1072 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2021-04-05">P2163 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-04-05 10:00 Pacific
+<td>2021-04-05 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-04-13">P2138 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-04-13 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2302R0">P2302R0</a>: Prefer <code>std::ranges::contains</code> over <code>std::basic_string_view::contains</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2302#2021-04-19">P2302 Minutes</a>
+<td>TBD
+<td>2021-04-19 8:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution)
