@@ -8,7 +8,7 @@ To be prioritized:
 1. ~~B1: [P2216](https://wg21.link/P2216/github) std::format improvements~~
 1. ~~B2: [P2231](https://wg21.link/P2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
 1. ~~B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor~~
-1. B2: [P2210](https://wg21.link/P12210/github) Superior String Splitting 
+1. B2: [P2210](https://wg21.link/P2210/github) Superior String Splitting 
 
 Prioritized:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
