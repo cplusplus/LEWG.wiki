@@ -29,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2021-03-16 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0533R6">P0533R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
+<td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
 <br/><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <td>B2
