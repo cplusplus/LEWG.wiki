@@ -10,12 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-03-08">P2168 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-03-08 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code> (small)
 <br/><a href="https://wg21.link/P2251R0">P2251R0</a>: Require <code>span</code> & <code>basic_string_view</code> to be Trivially Copyable (small)
 <br/><a href="https://wg21.link/P2302R0">P2302R0</a>: Prefer <code>std::ranges::contains</code> over <code>std::basic_string_view::contains</code>
@@ -176,4 +170,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#2021-03-02">P2279 Minutes</a>
 <td>Bryce Adelstein Lelbach & JF Bastien
 <td>2021-03-02 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-03-08">P2168 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-03-08 10:00 Pacific
 </table>
