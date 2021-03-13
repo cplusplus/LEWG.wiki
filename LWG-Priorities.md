@@ -11,6 +11,7 @@ To be prioritized:
 1. ~~B2: [P2210](https://wg21.link/P2210/github) Superior String Splitting~~
 1. B2: [P2136](https://wg21.link/P2136/github) invoke_r 
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers
+1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy
 
 
