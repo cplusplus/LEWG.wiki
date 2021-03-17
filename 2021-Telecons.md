@@ -10,8 +10,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code> (small)
-<br/><a href="https://wg21.link/P2251R0">P2251R0</a>: Require <code>span</code> & <code>basic_string_view</code> to be Trivially Copyable (small)
+<td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code>
+<br/><a href="https://wg21.link/P2251R0">P2251R0</a>: Require <code>span</code> & <code>basic_string_view</code> to be Trivially Copyable
 <br/><a href="https://wg21.link/P2302R0">P2302R0</a>: Prefer <code>std::ranges::contains</code> over <code>std::basic_string_view::contains</code>
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: A proposal for a type trait to detect narrowing conversions
 <br/>Prioritization of Forwarded Papers
