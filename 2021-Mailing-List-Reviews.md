@@ -9,12 +9,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2273](https://wg21.link/P2273): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2273/github)|
 |[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type ||Inbal Levi|2021-03-08||[Issue](https://wg21.link/P2283/github)|
+|[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms ||Corentin Jabot|2021-03-15||[Issue](https://wg21.link/P2248/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms ||Corentin Jabot|2021-03-15||[Issue](https://wg21.link/P2248/github)|
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-22||[Issue](https://wg21.link/P2255/github)|
 |[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types ||Corentin Jabot|2021-03-29||[Issue](https://wg21.link/P2291/github)|
 |[P2301](https://wg21.link/P2301): Add a pmr alias for std::stacktrace ||Inbal Levi|2021-04-05|P2301+ P2066 at the same time|[Issue](https://wg21.link/P2301/github)|
