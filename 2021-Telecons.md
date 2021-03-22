@@ -88,14 +88,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution)
 
-<table>
-<tr>
-<th>Subject
-
-<tr>
-<td><a href="http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1068r4.pdf">P1068R4</a>: Vector API for random number generation
-</table>
-
 ## Past
 
 <table>
