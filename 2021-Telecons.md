@@ -10,24 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code>
-<br/><a href="https://wg21.link/P2251R0">P2251R0</a>: Require <code>span</code> & <code>basic_string_view</code> to be Trivially Copyable
-<br/><a href="https://wg21.link/P2302R0">P2302R0</a>: Prefer <code>std::ranges::contains</code> over <code>std::basic_string_view::contains</code>
-<br/><a href="https://wg21.link/P0870R4">P0870R4</a>: A proposal for a type trait to detect narrowing conversions
-<br/>Prioritization of Forwarded Papers
-<td>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2301#Library-Evolution-2021-03-16">P2301 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2021-03-16">P2251 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2302#Library-Evolution-2021-03-16">P2302 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0870#Library-Evolution-2021-03-16">P0870 Minutes</a>
-<br/>&nbsp;
-<td>Ben Craig
-<td>2021-03-16 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
 <br/><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
@@ -201,4 +183,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-03-08">P2168 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-03-08 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2301R0">P2301R0</a>: Add a <code>pmr</code> alias for <code>std::stacktrace</code>
+<br/><a href="https://wg21.link/P2251R0">P2251R0</a>: Require <code>span</code> & <code>basic_string_view</code> to be Trivially Copyable
+<br/><a href="https://wg21.link/P2302R0">P2302R0</a>: Prefer <code>std::ranges::contains</code> over <code>std::basic_string_view::contains</code>
+<br/><a href="https://wg21.link/P0870R4">P0870R4</a>: A proposal for a type trait to detect narrowing conversions
+<br/>Prioritization of Forwarded Papers
+<td>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2301#Library-Evolution-2021-03-16">P2301 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2021-03-16">P2251 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2302#Library-Evolution-2021-03-16">P2302 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0870#Library-Evolution-2021-03-16">P0870 Minutes</a>
+<br/>&nbsp;
+<td>Ben Craig
+<td>2021-03-16 10:00 Pacific
 </table>
