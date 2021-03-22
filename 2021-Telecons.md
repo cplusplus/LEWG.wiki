@@ -43,17 +43,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2021-03-22 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
+<td><a href="https://isocpp.org/files/papers/P2328R0.html">P2328R0</a>: <code>join_view</code> should join all views of ranges
+<br/><a href="https://isocpp.org/files/papers/P2325R1.html">P2325R0</a>: Views should not be required to be default constructible
 <br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>views::zip</code>
 <br/><a href="https://wg21.link/P2322R0">P2322R0</a>: <code>ranges::fold</code>
-<br/>Prioritization of Forwarded Papers
-<td>B3
+<td><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
+<td>B2
+<br/>B2
 <br/>B3
 <br/>B3
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2021-03-30">P2163 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2328#Library-Evolution-2021-03-30">P2328 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2325#Library-Evolution-2021-03-30">P2325 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2021-03-30">P2321 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-03-30">P2322 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2021-03-30">P2163 Minutes</a>
 <br/>&nbsp;
 <td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
