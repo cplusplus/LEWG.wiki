@@ -10,21 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
-<br/><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://isocpp.org/files/papers/D2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code>
-<br/>Prioritization of Forwarded Papers
-<td>B2
-<br/>B2
-<br/>B2
-<br/>B2
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-03-22">P2276 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#Library-Evolution-2021-03-22"><code>constexpr</code> <code>&lt;cmath&gt;</code> Minutes</a>
-<td>Fabio Fracassi
-<td>2021-03-22 8:00 Pacific
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2328R0.html">P2328R0</a>: <code>join_view</code> should join all views of ranges
 <br/><a href="https://isocpp.org/files/papers/P2325R1.html">P2325R1</a>: Views should not be required to be default constructible
 <br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>views::zip</code>
@@ -198,4 +183,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td>Ben Craig
 <td>2021-03-16 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
+<br/><s><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
+<br/><s><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
+<br/><s><a href="https://isocpp.org/files/papers/D2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code></s>
+<br/><s>Prioritization of Forwarded Papers</s>
+<td>B2
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-03-22">P2276 Minutes</a>
+<td>Fabio Fracassi
+<td>2021-03-22 8:00 Pacific
 </table>
