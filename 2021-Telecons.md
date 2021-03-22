@@ -29,17 +29,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P2325R1.html">P2325R1</a>: Views should not be required to be default constructible
 <br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>views::zip</code>
 <br/><a href="https://wg21.link/P2322R0">P2322R0</a>: <code>ranges::fold</code>
-<br/><a href="https://wg21.link/P2164R3">P2164R3</a>: <code>views::enumerate</code>
 <td>B2
 <br/>B2
-<br/>B3
 <br/>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2328#Library-Evolution-2021-03-30">P2328 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2325#Library-Evolution-2021-03-30">P2325 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2021-03-30">P2321 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-03-30">P2322 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2021-03-30">P2163 Minutes</a>
 <td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
 <tr>
