@@ -52,6 +52,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-05">P1072 Minutes</a>
+<td>TBD
 <td>2021-04-27 10:00 Pacific
 </table>
 
