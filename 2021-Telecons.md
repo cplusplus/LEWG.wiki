@@ -25,17 +25,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
-<br/><a href="https://wg21.link/P2123R0">P2123R0</a>: Extending the Type System to Provide API and ABI Flexibility
+<td><s><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
+<br/><s><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
+<br/><s><a href="https://isocpp.org/files/papers/P2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code></s>
 <br/>Prioritization of Forwarded Papers
 <td>B3
 <br/>B3
+<br/>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-05">P1072 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2163#Library-Evolution-2021-04-05">P2163 Minutes</a>
-<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-04-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-04-05 8:00 Pacific
+<td>2021-04-06 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
 <td>B1
@@ -49,10 +49,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2021-04-19 8:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-05">P1072 Minutes</a>
 <td>2021-04-27 10:00 Pacific
 </table>
 
@@ -185,15 +184,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-03-16 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
-<br/><s><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
-<br/><s><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
-<br/><s><a href="https://isocpp.org/files/papers/D2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code></s>
-<br/><s>Prioritization of Forwarded Papers</s>
 <td>B2
-<br/>B2
-<br/>B2
-<br/>B2
-<br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-03-22">P2276 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-03-22 8:00 Pacific
