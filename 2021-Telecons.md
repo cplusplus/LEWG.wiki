@@ -25,9 +25,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
 <tr>
-<td><s><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
-<br/><s><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code></s>
-<br/><s><a href="https://isocpp.org/files/papers/P2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code></s>
+<td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code>
 <br/>Prioritization of Forwarded Papers
 <td>B3
 <br/>B3
@@ -43,15 +43,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-04-13 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-04-13">P2168 Minutes</a>
 <td>TBD
 <td>2021-04-19 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-05">P1072 Minutes</a>
+<td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
+<td>&nbsp;
+<br/>B3
+<td>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
 <td>TBD
 <td>2021-04-27 10:00 Pacific
 </table>
@@ -97,11 +100,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1478R6">P1478R6</a>: Byte-wise atomic memcpy
 <br/><a href="https://wg21.link/P1951R0">P1951R0</a>: Default Arguments for <code>pair</code>'s Forwarding Constructor
 <br/><a href="https://wg21.link/P2231R0">P2231R0</a>: Missing <code>constexpr</code> in <code>optional</code> and <code>variant</code>
-<td>B1
+<td>&nbsp;
 <br/>B3
 <br/>B2
 <br/>B2
-<td>
+<td>&nbsp;
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1478#Library-Evolution-2021-01-05">P1478 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2021-01-05">P1951 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2231#Library-Evolution-2021-01-05">P2231 Minutes</a>
