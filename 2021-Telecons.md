@@ -25,10 +25,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber
 <td>2021-03-30 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>TBD
+<td><i>One year since our first telecon!</i>
+<br/><a href="https://wg21.link/P0323R9">P0323R9</a>: <code>std::expected</code> (only reviewing ship vehicle)
+<br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
+<br/>Prioritization of Forwarded Papers
+<td>&nbsp;
+<br/>B3
+<br/>B3
+<br/>&nbsp;
+<td>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-04-06">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2216#Library-Evolution-2021-01-11">P2216 Minutes</a>
+<br/>&nbsp;
+<td>Fabio Fracassi
 <td>2021-04-06 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
@@ -38,9 +47,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-04-13 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
+<br/>Prioritization of Forwarded Papers
 <td>B1
+<br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-04-13">P2168 Minutes</a>
-<td>TBD
+<br/>&nbsp;
+<td>Bryce Adelstein Lelbach
 <td>2021-04-19 8:00 Pacific
 <tr>
 <td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
@@ -49,19 +61,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td>&nbsp;
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
-<td>TBD
+<td>Ben Craig
 <td>2021-04-27 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">D2337R0</a>: Less constexpr for <code>&lt;cmath&gt;</code>
-<br/>Prioritization of Forwarded Papers
 <td>B3
 <br/>B3
 <br/>B3
-<br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-05-03">Minutes</a>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2021-05-03 8:00 Pacific
 </table>
 
