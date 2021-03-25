@@ -29,7 +29,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>TBD
 <td>TBD
-<td>TBD
 <td>2021-04-06 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
