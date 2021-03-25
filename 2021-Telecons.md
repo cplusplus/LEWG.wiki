@@ -61,7 +61,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td>&nbsp;
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
-<td>Ben Craig
+<td>TBD
 <td>2021-04-27 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
