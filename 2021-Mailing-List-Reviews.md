@@ -5,8 +5,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2286](https://wg21.link/P2286): Formatting Ranges |B2|Inbal Levi|2021-02-15|Relaunched|[Issue](https://wg21.link/P2286/github)|
-|[P2273](https://wg21.link/P2273): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2273/github)|
-|[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type ||Inbal Levi|2021-03-08|Relaunched|[Issue](https://wg21.link/P2283/github)|
 |[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms ||Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
 
@@ -34,4 +32,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2021-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
 |[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2021-02-01||[Issue](https://wg21.link/P0447/github)|
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Inbal Levi|2021-02-08|Concurrency and Parallelism, Relaunched|[Issue](https://wg21.link/P1068/github)|
+|[P2273](https://wg21.link/P2273): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2273/github)|
+|[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
 
