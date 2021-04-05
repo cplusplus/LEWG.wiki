@@ -12,7 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2286](https://wg21.link/P2286): Formatting Ranges |B2|Inbal Levi|2021-02-15|Relaunched|[Issue](https://wg21.link/P2286/github)|
 |[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types ||Corentin Jabot|2021-04-05||[Issue](https://wg21.link/P2291/github)|
 |[P2301](https://wg21.link/P2301): Add a pmr alias for std::stacktrace ||Inbal Levi|2021-04-12|P2301+ P2066 at the same time|[Issue](https://wg21.link/P2301/github)|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory | |Inbal Levi|2021-04-19| Small change|[Issue](https://wg21.link/P2066/github)|
@@ -32,6 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2021-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
 |[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2021-02-01||[Issue](https://wg21.link/P0447/github)|
 |[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Inbal Levi|2021-02-08|Concurrency and Parallelism, Relaunched|[Issue](https://wg21.link/P1068/github)|
+|[P2286](https://wg21.link/P2286): Formatting Ranges |B2|Inbal Levi|2021-02-15|Relaunched|[Issue](https://wg21.link/P2286/github)|
 |[P2273](https://wg21.link/P2273): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2273/github)|
 |[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
 
