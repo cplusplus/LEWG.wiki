@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><i>One year since our first telecon!</i>
 <br/><a href="https://wg21.link/P0323R9">P0323R9</a>: <code>std::expected</code> (only reviewing ship vehicle)
-<br/><a href="https://wg21.link/P2093R2">P2093R2</a>: Formatted Output
+<br/><a href="https://wg21.link/P2093R5">P2093R5</a>: Formatted Output
 <br/>Prioritization of Forwarded Papers
 <td>&nbsp;
 <br/>B3
