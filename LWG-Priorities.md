@@ -8,6 +8,8 @@ To be prioritized:
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
+1. B1: [P2186](https://wg21.link/P2186/github) ** Removing Garbage Collection Support [IS] **
+1. B1: [P1938](https://wg21.link/P1938/github) ** if consteval [IS] **
 
 Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
