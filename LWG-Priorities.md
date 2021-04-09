@@ -4,10 +4,10 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. B2: [P2136](https://wg21.link/P2136/github) `invoke_r [IS]`
-1. B2: [P2077](https://wg21.link/P2077/github) `Heterogeneous erasure overloads for associative containers [IS]`
-1. B2: [P1642](https://wg21.link/P1642/github) `Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]`
-1. B3: [P1478](https://wg21.link/P1478/github) `Byte-wise atomic memcpy [ConcTS2]`
+1. B2: [P2136](https://wg21.link/P2136/github) invoke_r [IS]
+1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
+1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
+1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 
 Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
