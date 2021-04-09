@@ -42,13 +42,13 @@ Prioritized:
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B3: [P1450](https://wg21.link/P1450/github) **Enriching type modification traits [IS]**
-1. B3: [P1121](https://wg21.link/P1121/github) **Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]**
+1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1132](https://wg21.link/P1132/github) **out_ptr - a scalable output pointer abstraction [IS]**
 1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
-1. B3: [P0323](https://wg21.link/P0323/github) std::expected [LFTS3]
+1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
 1. B3: [P1122](https://wg21.link/P1122/github) `Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]`
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
