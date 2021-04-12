@@ -6,12 +6,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms ||Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue](https://wg21.link/P2255/github)|
+|[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types ||Corentin Jabot|2021-04-12||[Issue](https://wg21.link/P2291/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types ||Corentin Jabot|2021-04-12||[Issue](https://wg21.link/P2291/github)|
 |[P2301](https://wg21.link/P2301): Add a pmr alias for std::stacktrace ||Inbal Levi|2021-04-19|P2301+ P2066 at the same time|[Issue](https://wg21.link/P2301/github)|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory | |Inbal Levi|2021-04-26| Small change|[Issue](https://wg21.link/P2066/github)|
 
