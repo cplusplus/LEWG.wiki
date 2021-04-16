@@ -10,42 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2328R0.html">P2328R0</a>: <code>join_view</code> should join all views of ranges
-<br/><a href="https://isocpp.org/files/papers/P2325R1.html">P2325R1</a>: Views should not be required to be default constructible
-<br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>views::zip</code>
-<br/><a href="https://wg21.link/P2322R0">P2322R0</a>: <code>ranges::fold</code>
-<td>B2
-<br/>B2
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2328#Library-Evolution-2021-03-30">P2328 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2325#Library-Evolution-2021-03-30">P2325 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2021-03-30">P2321 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-03-30">P2322 Minutes</a>
-<td>Nevin Liber
-<td>2021-03-30 10:00 Pacific
-<tr>
-<td><i>One year since our first telecon!</i>
-<br/><a href="https://wg21.link/P0323R9">P0323R9</a>: <code>std::expected</code> (only reviewing ship vehicle)
-<br/><a href="https://wg21.link/P2093R5">P2093R5</a>: Formatted Output
-<br/>Prioritization of Forwarded Papers
-<td>&nbsp;
-<br/>B3
-<br/>B3
-<br/>&nbsp;
-<td>&nbsp;
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-04-06">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2216#Library-Evolution-2021-01-11">P2216 Minutes</a>
-<br/>&nbsp;
-<td>Fabio Fracassi
-<td>2021-04-06 10:00 Pacific
-<tr>
-<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-04-13">P2138 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-04-13 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2168R1">P2168R1</a>: <code>std::generator</code>
 <br/>Prioritization of Forwarded Papers
 <td>B1
@@ -208,4 +172,42 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-03-22">P2276 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-03-22 8:00 Pacific
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2328R0.html">P2328R0</a>: <code>join_view</code> should join all views of ranges
+<br/><a href="https://isocpp.org/files/papers/P2325R1.html">P2325R1</a>: Views should not be required to be default constructible
+<br/><a href="https://wg21.link/P2321R0">P2321R0</a>: <code>views::zip</code>
+<br/><a href="https://wg21.link/P2322R0">P2322R0</a>: <code>ranges::fold</code>
+<td>B2
+<br/>B2
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2328#Library-Evolution-2021-03-30">P2328 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2325#Library-Evolution-2021-03-30">P2325 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2321#Library-Evolution-2021-03-30">P2321 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-03-30">P2322 Minutes</a>
+<td>Nevin Liber
+<td>2021-03-30 10:00 Pacific
+<tr>
+<td><i>One year since our first telecon!</i>
+<br/><a href="https://wg21.link/P0323R9">P0323R9</a>: <code>std::expected</code> (only reviewing ship vehicle)
+<br/><a href="https://wg21.link/P2093R5">P2093R5</a>: Formatted Output
+<br/>Prioritization of Forwarded Papers
+<td>&nbsp;
+<br/>B3
+<br/>B3
+<br/>&nbsp;
+<td>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0323#Library-Evolution-2021-04-06">P0323 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-04-06">P2093 Minutes</a>
+<br/>&nbsp;
+<td>Fabio Fracassi
+<td>2021-04-06 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
+<td>B1
+<td> <b>CANCLED</b>
+<td>Bryce Adelstein Lelbach
+<td>2021-04-13 10:00 Pacific
+
 </table>
