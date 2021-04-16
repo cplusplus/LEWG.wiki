@@ -8,9 +8,9 @@ To be prioritized:
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
-1. B1: [P2186](https://wg21.link/P2186/github) **Removing Garbage Collection Support [IS]**
-1. B1: [P1938](https://wg21.link/P1938/github) **if consteval [IS]**
-1. B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **c++20 no wording**
+1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
+1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
+1. B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **c++20 -- needs lewg wording check**
 1. B2: [P2328](https://wg21.link/P2328/github) join_view should join all views of ranges [IS] **c++20**
 1. B3: [P2321](https://wg21.link/P2321/github) zip [IS]
 
