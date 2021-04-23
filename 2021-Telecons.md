@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2021-06-08 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(tentative, joint session with Language Evolution)</b>
+<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-06-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
