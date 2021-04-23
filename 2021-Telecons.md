@@ -51,14 +51,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-05-17 8:00 Pacific
 <tr>
-<td>TBD
+<td><a href="https://wg21.link/P1759">P1759R3</a>: Native handle from file streams (tentative)
+<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code> (tentative)
+<br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <br/>Prioritization of Forwarded Proposals
-<td>TBD
+<td>B3
+<br/>B3
+<br/>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-05-25">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1759#2021-05-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-05-25">Minutes</a>
 <br/>&nbsp;
-<td>TBD
-<br/>&nbsp;
+<td>Nevin Liber (Tentative)
 <td>2021-05-25 10:00 Pacific
 <tr>
 <td>TBD
@@ -68,7 +73,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-01">Minutes</a>
 <br/>&nbsp;
 <td>TBD
-<br/>&nbsp;
 <td>2021-06-01 10:00 Pacific
 <tr>
 <td>TBD
