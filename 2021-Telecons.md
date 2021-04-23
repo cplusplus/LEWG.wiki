@@ -25,13 +25,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2021-04-27 10:00 Pacific
 <tr>
-<td>TBD
+<td><a href="https://wg21.link/P2322R1">P2322R1</a>: <code>ranges::fold</code> (tentative)
 <br/>Prioritization of Forwarded Proposals
-<td>TBD
+<td>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-05-03">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">Minutes</a>
 <br/>&nbsp;
-<td>TBD
+<td>Ben Craig (tentative)
 <br/>&nbsp;
 <td>2021-05-03 8:00 Pacific
 <tr>
