@@ -72,6 +72,12 @@ Pros:
 
 Cons:
 
+Open Questions:
+
+Key Insights:
+
+Topics to Poll:
+
 __End:__ HH:MM
 
 __SUMMARY:__ 
