@@ -31,9 +31,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-05-11 11:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">D2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code> (tentative)
+<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code> (tentative)
+<br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">D2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code> (tentative)
 <td>B3
 <br/>B3
 <br/>B3
