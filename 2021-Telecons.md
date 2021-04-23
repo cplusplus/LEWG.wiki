@@ -26,10 +26,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-04-27 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2322R1">P2322R1</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
 <br/>Other ranges papers
 <td>B3
+<br/>B2
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">P2322 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-04-27">LWG3534 Minutes</a>
 <br/>&nbsp;
 <td>Ben Craig (tentative)
 <br/>&nbsp;
