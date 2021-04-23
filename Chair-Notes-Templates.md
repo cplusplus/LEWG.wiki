@@ -63,7 +63,9 @@ Does this proposal have:
    * Deployment experience?
    * Performance considerations?
    * Discussion of prior art?
+   * Changes Library Evolution previously requested?
    * Wording?
+   * Feature test macro?
 
 Pros:
 
