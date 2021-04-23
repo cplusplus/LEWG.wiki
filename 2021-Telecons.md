@@ -35,9 +35,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td>2021-05-03 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
+<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution (tentative)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-05-11">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-05-11 10:00 Pacific
 <tr>
@@ -66,6 +66,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-01">Minutes</a>
 <td>TBD
 <td>2021-06-01 10:00 Pacific
+<tr>
+<td>TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-08">Minutes</a>
+<td>TBD
+<td>2021-06-08 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(tentative, joint session with Language Evolution)</b>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-06-14">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-06-14 8:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution)
