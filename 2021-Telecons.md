@@ -69,7 +69,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2265R0">P2265R0</a>: <code>any_invocable</code>/<code>function_ref</code> Naming and Headers
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2186#Library-Evolution-2021-01-05">P2265 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2265#Library-Evolution-2021-01-05">P2265 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-01-05 10:00 Pacific
 
