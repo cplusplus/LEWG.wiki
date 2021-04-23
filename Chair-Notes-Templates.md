@@ -40,7 +40,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
      * Electronic polling reminder.
      * Meeting reminder.
      * Mailing list review reminder.
-     * Hand raising tutorial.
+     * Polling tutorial.
    * PNNNNRM: DESCRIPTION.
 
 ## PNNNNRM: DESCRIPTION
