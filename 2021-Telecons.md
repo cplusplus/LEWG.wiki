@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
-<br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers" (tentative)
+<br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers"
 <br/><a href="https://wg21.link/P2264R0">P2264R0</a>: Make <code>assert()</code> macro user friendly for C and C++ (tentative)
 <td>&nbsp;
 <br/>B3
