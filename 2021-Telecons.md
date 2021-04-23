@@ -26,9 +26,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-04-27 10:00 Pacific
 <tr>
 <td>TBD
+<br/>Prioritization of Forwarded Proposals
 <td>TBD
+<br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-05-03">Minutes</a>
+<br/>&nbsp;
 <td>TBD
+<br/>&nbsp;
 <td>2021-05-03 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
@@ -48,9 +52,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-05-17 8:00 Pacific
 <tr>
 <td>TBD
+<br/>Prioritization of Forwarded Proposals
 <td>TBD
+<br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-05-25">Minutes</a>
+<br/>&nbsp;
 <td>TBD
+<br/>&nbsp;
 <td>2021-05-25 10:00 Pacific
 <tr>
 <td>TBD
