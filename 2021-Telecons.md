@@ -123,7 +123,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-02-02">P2278 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2164Library-Evolution-2021-02-02">P2164 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2164#Library-Evolution-2021-02-02">P2164 Minutes</a>
 <td>Nevin Liber
 <td>2021-02-09 10:00 Pacific
 <tr>
