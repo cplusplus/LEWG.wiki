@@ -13,15 +13,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
 <br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers"
-<br/><a href="https://wg21.link/P2264R0">P2264R0</a>: Make <code>assert()</code> macro user friendly for C and C++ (tentative)
 <td>&nbsp;
 <br/>B3
 <br/>B1
-<br/>B2
 <td>&nbsp;
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2264#Library-Evolution-2021-04-27">P2264 Minutes</a>
 <td>Billy Baker
 <td>2021-04-27 10:00 Pacific
 <tr>
