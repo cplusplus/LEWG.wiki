@@ -34,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">P2322 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-04-27">LWG3534 Minutes</a>
 <br/>&nbsp;
-<td>Ben Craig (tentative)
+<td>Ben Craig
 <br/>&nbsp;
 <td>2021-05-03 8:00 Pacific
 <tr>
