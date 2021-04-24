@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-05-17 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1759">P1759R3</a>: Native handle from file streams (tentative)
-<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code> (tentative)
+<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <br/>Prioritization of Forwarded Proposals
 <td>B3
