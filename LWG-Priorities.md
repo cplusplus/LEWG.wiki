@@ -4,7 +4,7 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. B2: [P2136](https://wg21.link/P2136/github) ** invoke_r [IS]**
+1. B2: [P2136](https://wg21.link/P2136/github) **invoke_r [IS]**
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
@@ -51,8 +51,8 @@ Prioritized:
 1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
-1. B3: ~~[P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
-1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
+1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
+1. B3: ~~[P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
 1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
