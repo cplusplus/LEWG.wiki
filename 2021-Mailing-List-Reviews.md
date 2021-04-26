@@ -5,8 +5,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms |B2|Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
-|[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue](https://wg21.link/P2255/github)|
-|[P2301](https://wg21.link/P2301): Add a pmr alias for std::stacktrace |B3|Inbal Levi|2021-04-19||[Issue](https://wg21.link/P2301/github)|
+|[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue]
 
 ## Scheduled
 
