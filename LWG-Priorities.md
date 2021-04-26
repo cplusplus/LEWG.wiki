@@ -4,14 +4,14 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. B2: [P2136](https://wg21.link/P2136/github) invoke_r [IS]
+1. B2: [P2136](https://wg21.link/P2136/github) ** invoke_r [IS]**
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
 1. B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **c++20 -- needs lewg wording check**
-1. B2: [P2328](https://wg21.link/P2328/github) join_view should join all views of ranges [IS] **c++20**
+1. ~~B2: [P2328](https://wg21.link/P2328/github) join_view should join all views of ranges [IS]~~ **c++20**
 1. B3: [P2321](https://wg21.link/P2321/github) zip [IS]
 
 
@@ -25,7 +25,7 @@ Prioritized:
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114 [IS]`
-1. B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]
+1. B3: [P1328](https://wg21.link/P1328/github) ** Making std::type_info::operator== constexpr [IS] **
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
@@ -51,12 +51,12 @@ Prioritized:
 1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
-1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
-1. B3: [P1132](https://wg21.link/P1132/github) **out_ptr - a scalable output pointer abstraction [IS]**
+1. B3: ~~[P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
+1. B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
 1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
-1. B3: [P1122](https://wg21.link/P1122/github) `Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]`
+1. B3: [P1122](https://wg21.link/P1122/github) **Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]**
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
