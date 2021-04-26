@@ -4,14 +4,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms |B2|Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue]
+|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
 |[P2332](https://wg21.link/P2332): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue (https://wg21.link/P2332/github)|
 |[P1339](https://wg21.link/P1339): Disallowing the friending of names in namespace std |-|Corentin Jabo|2021-05-10||[Issue](https://wg21.link/P1339/github)|
 
@@ -46,4 +45,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
 |[P2047](https://wg21.link/P2047): An allocator-aware optional type |-|Inbal Levi|2021-03-08|Relaunched|[Issue](https://wg21.link/P2283/github)|
 |[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types |-|Corentin Jabot|2021-04-12||[Issue](https://wg21.link/P2291/github)|
+|[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms |B2|Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
 
