@@ -5,7 +5,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue]
-|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
+
 
 ## Scheduled
 
@@ -13,6 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|---------|-------|------|
 |[P2332](https://wg21.link/P2332): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue (https://wg21.link/P2332/github)|
 |[P1339](https://wg21.link/P1339): Disallowing the friending of names in namespace std |-|Corentin Jabo|2021-05-10||[Issue](https://wg21.link/P1339/github)|
+|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
