@@ -41,7 +41,7 @@ Prioritized:
 1. B1: [P1348](https://wg21.link/P1348/github) `An Executor Property for Occupancy of Execution Agents [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
 1. B3: [P1272](https://wg21.link/P1272/github) `Byteswapping for fun&&nuf [IS]`
-1. B2: Resize and overwrite
+1. B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
