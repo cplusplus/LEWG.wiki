@@ -6,7 +6,6 @@ LWG papers that are not waiting for a paper revision:
 To be prioritized:
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
 
-
 Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
 1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
@@ -30,6 +29,7 @@ Prioritized:
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. B3: [P0849](https://wg21.link/P0849/github) `auto(x): DECAY_COPY in the language [IS]`
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
+1. B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
