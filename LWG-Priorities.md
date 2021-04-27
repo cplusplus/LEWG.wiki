@@ -1,12 +1,20 @@
-LWG papers that are not waiting for a paper revision:
+# Legend:
+
+**Bold** means that the paper has been scheduled for LWG.
+
+`Monospace` means that LWG is waiting on changes from the author.
+
+~~Strikeout~~ means that LWG is done with the paper.
+
+# LWG papers that are not waiting for a paper revision:
 * [B1](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B1%3A+Focus%22), 
 [B2](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B2%3A+Improvement%22+), 
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
-To be prioritized:
+# To be prioritized:
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
 
-Prioritized:
+# Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
 1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
 1. B2: [P1989](https://wg21.link/P1989/github) `Range constructor for std::string_view 2: Constrain Harder [IS]`
@@ -65,7 +73,7 @@ Prioritized:
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
-Recently culled from the prioritized list:
+# Recently culled from the prioritized list:
 1. ~~B3: [P0881](https://wg21.link/P0881/github) A Proposal to add stacktrace library [IS]~~
 1. ~~B2: [P1919](https://wg21.link/P1919/github) Expanding the Rights in SD-8 [SD-8]~~
 1. ~~B2: [P0401](https://wg21.link/P0401/github) Providing size feedback in the Allocator interface [IS]~~
@@ -86,7 +94,7 @@ Recently culled from the prioritized list:
 1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. ~~B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]~~ paper dropped by author
 
-So high priority that LWG got to them before officially forwarded from LEWG:
+# So high priority that LWG got to them before officially forwarded from LEWG:
 1. ~~B1: [P2281](https://wg21.link/P2281/github) Clarifying range adaptor objects [IS]~~
 1. ~~B1: [P2216](https://wg21.link/P2216/github) std::format improvements~~
 1. ~~B2: [P2231](https://wg21.link/P2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
