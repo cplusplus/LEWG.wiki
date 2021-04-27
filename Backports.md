@@ -1,4 +1,4 @@
-This page tracks status of papers aiming to update the released standard (high priority)
+This page tracks status of papers aiming to update the released standard (high priority).
 
 ## Papers
 
