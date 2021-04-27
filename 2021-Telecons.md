@@ -253,7 +253,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B1
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0323#Library-Evolution-2021-04-27">P0323 Minutes</a>
+<td>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0323#Library-Evolution-2021-04-27">P0323 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
 <td>Billy Baker
