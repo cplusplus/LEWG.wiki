@@ -1,10 +1,13 @@
 This page tracks status of papers aiming to update the released standard (high priority).
 
+* [C++20 Backports from C++23 in Library Evolution](https://github.com/cplusplus/papers/issues?q=is%3Aissue+label%3ALEWG+label%3Ac%2B%2B20+label%3Ac%2B%2B23)
+* [C++20 Backports from C++23 in Library](https://github.com/cplusplus/papers/issues?q=is%3Aissue+label%3ALWG+label%3Ac%2B%2B20+label%3Ac%2B%2B23)
+
 ## Papers
 
 | Title | Changes | Observable Effects | Status |
 |-------|------|------|--------------|
-|[P2216](https://wg21.link/P2216): std::format improvements | - User code change from throwing to ill-formed, etc <br/> - Reducing binary code size of format_to | - Behaviour of existing code <br/> - Binary size | [LWG](https://wg21.link/P2216/github) |
-|[P2328](https://wg21.link/P2328): join_view should join all views of ranges | - join_view no longer default constructs the cached view when constructed. <br/> - join_view iterator increments no longer assigns to the inner view but destroys previous view and emplaces in place instead. | - Behaviour of existing code <br/>| [Electronic Polling](https://wg21.link/P2328/github) |
+|[P2216](https://wg21.link/P2216): `std::format` improvements | - User code change from throwing to ill-formed, etc <br/> - Reducing binary code size of format_to | - Behaviour of existing code <br/> - Binary size | [LWG](https://wg21.link/P2216/github) |
+|[P2328](https://wg21.link/P2328): `join_view` should join all views of ranges | - join_view no longer default constructs the cached view when constructed. <br/> - join_view iterator increments no longer assigns to the inner view but destroys previous view and emplaces in place instead. | - Behaviour of existing code <br/>| [Electronic Polling](https://wg21.link/P2328/github) |
 |[P2325](https://wg21.link/P2325): Views should not be required to be default constructible | - A change in [range.view] concept definition <br/> - Change views in std::ranges | - Behaviour of existing code <br/> | [Electronic Polling](https://wg21.link/P2325/github) |
 |[P2210](https://wg21.link/P2210): Superior String Splitting | - A change in [range.split] <br/> - Change views in std::ranges::split_view | - Behaviour of existing code <br/> | [Electronic Polling](https://wg21.link/P2210/github)  |
