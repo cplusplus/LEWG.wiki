@@ -5,6 +5,7 @@ LWG papers that are not waiting for a paper revision:
 
 To be prioritized:
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
+1. 
 
 Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
@@ -60,6 +61,7 @@ Prioritized:
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
 1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
+1. B3: [P2301](https://wg21.link/P2301/github) Add a pmr alias for std::stacktrace
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
