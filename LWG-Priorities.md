@@ -23,6 +23,7 @@ Prioritized:
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
+1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
 1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
 1. B3: [P2321](https://wg21.link/P2321/github) zip [IS]
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
@@ -52,7 +53,6 @@ Prioritized:
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: ~~[P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
 1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
-1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
 1. B3: [P1122](https://wg21.link/P1122/github) **Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]**
