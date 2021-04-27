@@ -243,7 +243,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-04-19 8:00 Pacific
 <tr>
-<td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
+<td>
+<br/><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2368_2021_spring_library_evolution_polls/main/2021_spring_library_evolution_polls.bs"> D2368R0: </a><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://wg21.link/P0323R9">P0323R9</a>: <code>std::expected</code> (only reviewing ship vehicle)
 <br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
 <br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers"
@@ -254,6 +255,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <br/>&nbsp;
 <td>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2368#Library-Evolution-2021-04-27">P2368 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0323#Library-Evolution-2021-04-27">P0323 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
