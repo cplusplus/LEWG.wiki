@@ -244,14 +244,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-04-19 8:00 Pacific
 <tr>
 <td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P0323R9">P0323R9</a>: <code>std::expected</code> (only reviewing ship vehicle)
 <br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
 <br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers"
 <br/>Prioritization of Forwarded Proposals
 <td>&nbsp;
 <br/>B3
+<br/>B3
 <br/>B1
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/2021SpringPollsFinalDiscussion">2021 Spring Polls Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0323#Library-Evolution-2021-04-27">P0323 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
 <td>Billy Baker
