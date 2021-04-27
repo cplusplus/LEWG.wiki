@@ -13,6 +13,8 @@
 
 # To be prioritized:
 
+* [P2340](https://wg21.link/P2340) Clarifying the status of the "C headers"
+
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
 1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
