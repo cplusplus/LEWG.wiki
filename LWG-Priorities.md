@@ -4,7 +4,6 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
@@ -25,6 +24,7 @@ Prioritized:
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114 [IS]`
 1. B3: [P1328](https://wg21.link/P1328/github) **Making std::type_info::operator== constexpr [IS]**
+1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
