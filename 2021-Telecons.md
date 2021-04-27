@@ -10,20 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
-<br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
-<br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers"
-<br/>Prioritization of Forwarded Proposals
-<td>&nbsp;
-<br/>B3
-<br/>B1
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/2021SpringPollsFinalDiscussion">2021 Spring Polls Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
-<td>Billy Baker
-<td>2021-04-27 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2322R1">P2322R1</a>: <code>ranges::fold</code>
 <br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
 <br/>Other ranges papers
@@ -256,4 +242,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-04-13">P2168 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-04-19 8:00 Pacific
+<tr>
+<td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P1072R7">P1072R7</a>: <code>basic_string::resize_and_overwrite</code>
+<br/><a href="https://wg21.link/P2340R0">P2340R0</a>: Clarifying the status of the "C headers"
+<br/>Prioritization of Forwarded Proposals
+<td>&nbsp;
+<br/>B3
+<br/>B1
+<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/2021SpringPollsFinalDiscussion">2021 Spring Polls Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1072#Library-Evolution-2021-04-27">P1072 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
+<td>Billy Baker
+<td>2021-04-27 10:00 Pacific
 </table>
