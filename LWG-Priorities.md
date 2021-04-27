@@ -5,7 +5,6 @@ LWG papers that are not waiting for a paper revision:
 
 To be prioritized:
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
-1. B3: [P2321](https://wg21.link/P2321/github) zip [IS]
 
 
 Prioritized:
@@ -25,6 +24,7 @@ Prioritized:
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
+1. B3: [P2321](https://wg21.link/P2321/github) zip [IS]
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. B3: [P0849](https://wg21.link/P0849/github) `auto(x): DECAY_COPY in the language [IS]`
