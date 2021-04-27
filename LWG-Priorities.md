@@ -12,7 +12,6 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 # To be prioritized:
-1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
 
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
