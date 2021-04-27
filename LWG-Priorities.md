@@ -4,7 +4,6 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
 1. B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **c++20 -- needs lewg wording check**
@@ -55,6 +54,7 @@ Prioritized:
 1. B3: ~~[P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
 1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
+1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
 1. B3: [P1122](https://wg21.link/P1122/github) **Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]**
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
