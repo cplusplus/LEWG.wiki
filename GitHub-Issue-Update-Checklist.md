@@ -9,6 +9,6 @@ Review type means "needs-library-evolution-meeting-review" or "needs-library-evo
 | There was consensus to not pursue the proposal or the authors no longer wish to pursue it. | <ol><li>Remove "scheduled-for-library-evolution" label.<li>Add "needs-revision" label.<li>Close the issue.</ol> |
 | The proposal will return to the same group for the same type of review. | <ol><li>Remove "scheduled-for-library-evolution" label.<li>Add "needs-revision" if changes are required before further review, and remove "needs-revision" otherwise.</ol> |
 | The proposal was sent to electronic polling. | <ol><li>Remove "scheduled-for-library-evolution" label.<li>Add "needs-revision" if changes are required before further review, and remove "needs-revision" otherwise.<li>Add "ready-for-library-evolution-electronic-poll" label.</ol> |
-| The electronic poll on the proposal has started. | <ol><li>Remove "ready-for-library-evolution-electronic-poll" label.<li>Add "scheduled-for-library-evolution-electronic-poll" label.</ol> |
+| The electronic poll on the proposal has started. | <ol><li>Add "scheduled-for-library-evolution" label.</ol> |
 | The proposal was forwarded to another group or another type of review. | <ol><li>Remove "scheduled-for-library-evolution" label.<li>Remove "ready-for-library-evolution-electronic-poll" label.<li>Add "needs-revision" if changes are required before further review, and remove "needs-revision" otherwise.<li>Remove review type and group label.<li>Add label of new review type and/or group.<li>If the new group is LWG, add "lwg-pending".</ol> |
 
