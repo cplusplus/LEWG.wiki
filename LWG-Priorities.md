@@ -4,7 +4,6 @@ LWG papers that are not waiting for a paper revision:
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 To be prioritized:
-1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
 1. ~~B1: [P1938](https://wg21.link/P1938/github) if consteval [IS]~~
 1. B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **c++20 -- needs lewg wording check**
 1. ~~B2: [P2328](https://wg21.link/P2328/github) join_view should join all views of ranges [IS]~~ **c++20**
@@ -60,6 +59,7 @@ Prioritized:
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
+1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
