@@ -18,7 +18,7 @@
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
 1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
-1. B2: [P1989](https://wg21.link/P1989/github) `Range constructor for std::string_view 2: Constrain Harder [IS]`
+1. ~~B2: [P1989](https://wg21.link/P1989/github) Range constructor for std::string_view 2: Constrain Harder [IS]~~
 1. B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **C++20**
 1. ~~B2: [P2328](https://wg21.link/P2328/github) join_view should join all views of ranges [IS]~~ **C++20**
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
