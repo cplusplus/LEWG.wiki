@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 <tr>
 <td><a href="https://isocpp.org/files/papers/D2372R0.html.">D2372R0</a>: Fixing locale handling in chrono formatters
-<br/><a href="https://wg21.link/P2322R1">P2322R1</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
 <br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
 <br/>Other ranges papers
 <td>B2
