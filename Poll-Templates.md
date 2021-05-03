@@ -46,24 +46,6 @@ __Author Position:__
 __Outcome:__
 ```
 
-### Forwarding Poll
-
-```
-__POLL: Send PNNNNRM (<FEATURE>) to GGG for C++XY, with priority PP.__
-
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
-|-|-|-|-|-|
-| | | | | |
-
-__Attendance:__ 
-
-__# of Authors:__
-
-__Author Position:__
-
-__Outcome:__
-```
-
 ### Direction Poll
 
 ```
@@ -80,4 +62,72 @@ __# of Authors:__
 __Author Position:__
 ```
 
+### Forwarding Polls
 
+#### Via Electronic Poll With Modifications
+
+```
+__POLL: Modify PNNNNRM (<FEATURE>) by X, and then send the revised paper to GGG for C++XY with priority PP (to be confirmed with a Library Evolution electronic poll).__
+
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|-|-|-|-|-|
+
+__Attendance:__
+
+__# of Authors:__
+
+__Author Position:__
+
+__Outcome:__
+```
+
+#### Via Electronic Poll Without Modifications
+
+```
+__POLL: Send PNNNNRM (<FEATURE>) to GGG for C++XY with priority PP (to be confirmed with a Library Evolution electronic poll).__
+
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|-|-|-|-|-|
+
+__Attendance:__
+
+__# of Authors:__
+
+__Author Position:__
+
+__Outcome:__
+```
+
+#### Direct With Modifications
+
+```
+__POLL: Modify PNNNNRM (<FEATURE>) by X, and then send the revised paper to GGG for C++XY with priority PP.__
+
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|-|-|-|-|-|
+
+__Attendance:__
+
+__# of Authors:__
+
+__Author Position:__
+
+__Outcome:__
+```
+
+#### Direct Without Modifications
+
+```
+__POLL: Send PNNNNRM (<FEATURE>) to GGG for C++XY with priority PP.__
+
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|-|-|-|-|-|
+
+__Attendance:__
+
+__# of Authors:__
+
+__Author Position:__
+
+__Outcome:__
+```
