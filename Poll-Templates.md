@@ -49,7 +49,7 @@ __Outcome:__
 ### Forwarding Poll
 
 ```
-__POLL: Send PNNNNRM (<FEATURE>) to LEWG for C++XY, with priority PP.__
+__POLL: Send PNNNNRM (<FEATURE>) to GGG for C++XY, with priority PP.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
