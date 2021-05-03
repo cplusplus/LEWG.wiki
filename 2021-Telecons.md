@@ -26,7 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td>2021-05-03 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution (tentative)
+<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
 <td>Bryce Adelstein Lelbach
