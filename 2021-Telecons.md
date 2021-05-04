@@ -58,7 +58,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>TBD
 <br/>Prioritization of Forwarded Proposals
-<td>TBD
+<td><code>cartesian_product</code>
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-01">Minutes</a>
 <br/>&nbsp;
