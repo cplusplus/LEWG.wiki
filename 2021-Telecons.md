@@ -56,11 +56,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber 
 <td>2021-05-25 10:00 Pacific
 <tr>
-<td>TBD
-<br/>Prioritization of Forwarded Proposals
 <td><code>cartesian_product</code>
+<br/>Other ranges papers
+<br/>Prioritization of Forwarded Proposals
+<td>TD
+<br/>&nbsp;
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-01">Minutes</a>
+<br/>&nbsp;
 <br/>&nbsp;
 <td>TBD
 <td>2021-06-01 10:00 Pacific
