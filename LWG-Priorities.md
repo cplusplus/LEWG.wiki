@@ -27,7 +27,7 @@
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114 [IS]`
-1. B3: [P1328](https://wg21.link/P1328/github) **Making std::type_info::operator== constexpr [IS]**
+1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
 1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
@@ -55,7 +55,7 @@
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
-1. B2: [P2136](https://wg21.link/P2136/github) **invoke_r [IS]**
+1. ~~B2: [P2136](https://wg21.link/P2136/github) **invoke_r [IS]~~
 1. B3: [P1450](https://wg21.link/P1450/github) **Enriching type modification traits [IS]**
 1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
