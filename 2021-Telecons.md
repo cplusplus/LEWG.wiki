@@ -10,20 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2372R0.html">D2372R0</a>: Fixing locale handling in chrono formatters
-<br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
-<br/>Other ranges papers
-<td>B2
-<br/>B3
-<br/>B2
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-05-03">P2372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">P2322 Minutes</a>
-<br/>&nbsp;
-<td>Ben Craig
-<br/>&nbsp;
-<td>2021-05-03 8:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
@@ -264,4 +250,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2340#Library-Evolution-2021-04-27">P2340 Minutes</a>
 <td>Billy Baker
 <td>2021-04-27 10:00 Pacific
+<tr>
+<td><a href="https://isocpp.org/files/papers/D2372R0.html">D2372R0</a>: Fixing locale handling in chrono formatters
+<br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
+<br/>Other ranges papers
+<td>B2
+<br/>B3
+<br/>B2
+<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-05-03">P2372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">P2322 Minutes</a>
+<br/>&nbsp;
+<td>Ben Craig
+<br/>&nbsp;
+<td>2021-05-03 8:00 Pacific
 </table>
