@@ -52,10 +52,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2021-06-01 10:00 Pacific
 <tr>
-<td>TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-08">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P0009R11">P0009R11</a>: `mdspan`
+<br/><a href="https://wg21.link/P2299R2">P2299R2</a>: `mdspan` and CTAD
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">Minutes</a>
+<td>Fabio Fracassi (tentative)
 <td>2021-06-08 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
