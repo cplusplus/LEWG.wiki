@@ -52,8 +52,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2021-06-01 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0009R11">P0009R11</a>: `mdspan`
-<br/><a href="https://wg21.link/P2299R2">P2299R2</a>: `mdspan` and CTAD
+<td><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code>
+<br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code> and CTAD
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">Minutes</a>
