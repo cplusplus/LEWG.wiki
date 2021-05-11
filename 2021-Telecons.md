@@ -10,12 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-05-11 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P0533R6">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">P2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code>
@@ -267,4 +261,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <br/>&nbsp;
 <td>2021-05-03 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-05-11 10:00 Pacific
 </table>
