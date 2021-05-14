@@ -62,7 +62,7 @@
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: ~~[P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
-1. B2: [P1425](https://wg21.link/P1425/github) `Iterators pair constructors for stack and queue [IS]`
+1. B2: ~~[P1425](https://wg21.link/P1425/github) Iterators pair constructors for stack and queue [IS]~~
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
 1. B3: [P1122](https://wg21.link/P1122/github) **Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]**
