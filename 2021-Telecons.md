@@ -10,19 +10,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P0533R7">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">P2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code>
-<td>B3
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-05-17">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-05-17 8:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P1759">P1759R3</a>: Native handle from file streams (tentative)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
+<br/>Prioritization of Forwarded Proposals
 <td>B3
 <br/>B3
 <br/>B3
@@ -60,6 +51,66 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-06-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-06-14 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-22">Minutes</a>
+<td>TBD
+<td>2021-06-22 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-28">Minutes</a>
+<td>TBD
+<td>2021-06-28 8:00 Pacific
+<tr>
+<td>Executors
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-06">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-07-06 10:00 Pacific
+<tr>
+<td>Executors
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-12">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-07-12 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-20">Minutes</a>
+<td>TBD (Bryce is away)
+<td>2021-07-20 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-26">Minutes</a>
+<td>TBD
+<td>2021-07-26 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-03">Minutes</a>
+<td>TBD
+<td>2021-08-03 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-09">Minutes</a>
+<td>TBD (Bryce is away)
+<td>2021-08-09 8:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-17">Minutes</a>
+<td>TBD (Bryce is away)
+<td>2021-08-17 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-23">Minutes</a>
+<td>TBD (Bryce is away)
+<td>2021-08-23 8:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution)
@@ -267,4 +318,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-05-11 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P0533R7">P0533R6</a>: <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-05-17">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-05-17 8:00 Pacific
 </table>
