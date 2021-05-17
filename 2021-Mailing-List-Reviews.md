@@ -7,7 +7,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue](https://wg21.link/P2255/github)|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
 |[P2332](https://wg21.link/P2332): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[No Issue]|
-|[LWG3534](https://wg21.link/LWG3534): ranges::set_intersection and ranges::set_difference algorithm requirements are too strict|-|Inbal Levi|2021-05-03||[No Issue]|
 
 ## Scheduled
 
