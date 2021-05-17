@@ -52,7 +52,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-06-14 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-22">Minutes</a>
 <td>TBD
@@ -78,37 +78,37 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-07-12 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-20">Minutes</a>
-<td>TBD (Bryce is away)
+<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects (tentative)
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-07-20">Minutes</a>
+<td>Nevin Liber (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-26">Minutes</a>
 <td>TBD
 <td>2021-07-26 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-03">Minutes</a>
 <td>TBD
 <td>2021-08-03 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-09">Minutes</a>
 <td>TBD (Bryce is away)
 <td>2021-08-09 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-17">Minutes</a>
 <td>TBD (Bryce is away)
 <td>2021-08-17 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNRM</a>: TBD</b>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-23">Minutes</a>
 <td>TBD (Bryce is away)
