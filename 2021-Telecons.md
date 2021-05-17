@@ -34,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber 
 <td>2021-05-25 10:00 Pacific
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2374R0.html">P2374R0</a>: <code>cartesian_product</code>
+<td><a href="https://isocpp.org/files/papers/P2374R0.html">P2374R0</a>: <code>views::cartesian_product</code>
 <br/>Other ranges papers
 <br/>Prioritization of Forwarded Proposals
 <td>B3
