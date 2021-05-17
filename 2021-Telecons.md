@@ -37,7 +37,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://isocpp.org/files/papers/P2374R0.html">P2374R0</a>: <code>cartesian_product</code>
 <br/>Other ranges papers
 <br/>Prioritization of Forwarded Proposals
-<td>TD
+<td>B3
 <br/>&nbsp;
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-01">Minutes</a>
