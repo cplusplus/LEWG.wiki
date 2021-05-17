@@ -38,6 +38,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
      * Patent and IP policy reminder.
      * Meeting recording reminder.
      * Electronic polling reminder.
+     * Zoom name reminder.
      * Meeting reminder.
      * Mailing list review reminder.
      * Polling tutorial.
