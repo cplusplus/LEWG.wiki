@@ -26,14 +26,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-05-25 10:00 Pacific
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2374R0.html">P2374R0</a>: <code>views::cartesian_product</code>
-<br/>Other ranges papers
-<br/>Prioritization of Forwarded Proposals
+<br/><a href="https://wg21.link/P1664R3">P1664R3</a>: <code>ranges::reconstructible_range</code>
+<br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
+<br/><a href="https://isocpp.org/files/papers/D1206R4.pdf">P1206R4</a>: <code>ranges::to</code>
 <td>B3
-<br/>&nbsp;
-<br/>&nbsp;
+<br/>B3
+<br/>B2
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">Minutes</a>
-<br/>&nbsp;
-<br/>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#2021-06-01">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-06-01">Minutes</a>
 <td>Inbal Levi
 <td>2021-06-01 10:00 Pacific
 <tr>
