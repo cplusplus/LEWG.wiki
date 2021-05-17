@@ -94,7 +94,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">Minutes</a>
 <br/>&nbsp;
 <td>Inbal Levi (Bryce is away)
 <td>2021-07-20 10:00 Pacific
