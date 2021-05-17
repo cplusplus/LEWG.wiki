@@ -20,7 +20,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Transaction Memory Light |B3||||[Issue](https://wg21.link/P2066/github)|
-|[P2155](https://wg21.link/P2155): Policy property for describing adjacency |B3||||[Issue](https://wg21.link/P2155/github)|
 |[P0261](https://wg21.link/P0261): C++ Distributed Counters |B3||||[Issue](https://wg21.link/P0261/github)|
 
 ## Past
