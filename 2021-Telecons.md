@@ -31,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>&nbsp;
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-01">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">Minutes</a>
 <br/>&nbsp;
 <br/>&nbsp;
 <td>Inbal Levi
@@ -52,10 +52,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-06-14 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-06-22">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1673#2021-06-22">Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2021-06-22 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
@@ -63,7 +63,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-06-28">Minutes</a>
-<td>TBD
+<td>Ben Craig (tentative)
 <td>2021-06-28 8:00 Pacific
 <tr>
 <td>Executors
