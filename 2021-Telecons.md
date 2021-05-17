@@ -10,8 +10,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P1759">P1759R3</a>: Native handle from file streams (tentative)
-<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
+<td><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
+<br/><a href="https://wg21.link/P2273R0">P2273R0</a>: Making <code>std::unique_ptr</code> <code>constexpr</code> (tentative)
+<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: More associative containers heterogeneous overloads (tentative)
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <br/>Prioritization of Forwarded Proposals
 <td>B3
@@ -42,10 +43,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code> (reviewing ship vehicle)
 <br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code> and CTAD
+<br/>Prioritization of Forwarded Proposals
 <td>B3
 <br/>B3
+<br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">Minutes</a>
+<br/>&nbsp;
 <td>Fabio Fracassi
 <td>2021-06-08 10:00 Pacific
 <tr>
