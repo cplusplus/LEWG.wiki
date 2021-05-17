@@ -87,9 +87,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-07-12 8:00 Pacific
 <tr>
-<td>Ranges (tentative)
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-20">Minutes</a>
+<td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
+<br/><a href="https://wg21.link/P2232R2">P2232R2</a>: <code>ranges::fold</code>
+<br/>Ranges (tentative)
+<td>B3
+<br/>B3
+<br/>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">Minutes</a>
+<br/>&nbsp;
 <td>Inbal Levi (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 <tr>
