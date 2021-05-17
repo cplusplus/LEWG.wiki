@@ -11,17 +11,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 <tr>
 <td><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
-<br/><a href="https://wg21.link/P2273R0">P2273R0</a>: Making <code>std::unique_ptr</code> <code>constexpr</code> (tentative)
+<br/><a href="https://wg21.link/P2273R0">P2273R0</a>: <code>constexpr</code> <code>std::unique_ptr</code> (tentative)
+<br/><a href="https://wg21.link/P2283R0">P2283R0</a>: <code>constexpr</code> <code>&lt;memory&gt;</code> algorithms (tentative)
 <br/><a href="https://wg21.link/P2363R0">P2363R0</a>: More associative containers heterogeneous overloads (tentative)
-<br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <br/>Prioritization of Forwarded Proposals
 <td>B3
 <br/>B3
 <br/>B3
+<br/>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1759#2021-05-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-05-25">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2283#2021-05-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#2021-05-25">Minutes</a>
 <br/>&nbsp;
 <td>Nevin Liber 
 <td>2021-05-25 10:00 Pacific
