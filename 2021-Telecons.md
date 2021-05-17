@@ -69,40 +69,40 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig (tentative)
 <td>2021-06-28 8:00 Pacific
 <tr>
-<td>Executors
+<td>Executors (tentative)
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-06 10:00 Pacific
 <tr>
-<td>Executors
+<td>Executors (tentative)
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-12 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects (tentative)
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-07-20">Minutes</a>
-<td>Nevin Liber (Bryce is away)
+<td>Ranges (tentative)
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-20">Minutes</a>
+<td>Inbal Levi (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 <tr>
-<td>Executors
+<td>Executors (tentative)
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-26">Minutes</a>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2021-07-26 8:00 Pacific
 <tr>
-<td>Executors
+<td>Executors (tentative)
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-08-03">Minutes</a>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2021-08-03 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-09">Minutes</a>
-<td>TBD (Bryce is away)
+<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects (tentative)
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-08-09">Minutes</a>
+<td>Nevin Liber (Bryce is away)
 <td>2021-08-09 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
