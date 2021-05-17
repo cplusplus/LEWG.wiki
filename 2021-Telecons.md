@@ -84,15 +84,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-07-26">Minutes</a>
+<td>Executors
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-26">Minutes</a>
 <td>TBD
 <td>2021-07-26 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-03">Minutes</a>
+<td>Executors
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-08-03">Minutes</a>
 <td>TBD
 <td>2021-08-03 10:00 Pacific
 <tr>
