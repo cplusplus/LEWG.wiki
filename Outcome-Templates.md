@@ -56,6 +56,21 @@ Revise PNNNNRM (DESCRIPTION) as follows and return to Library Incubator for furt
 Revise PNNNNRM (DESCRIPTION) as follows and return to Library Incubator for further design review:
 ```
 
+#### Forward Pending Electronic Poll
+
+#### Forward
+
+When this outcome is used the GitHub issue(s) should have the "LEWG" or "LEWGI" label and the "scheduled-for-library-evolution" label removed, and the "GGG" label added.
+
+```
+Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP. This will be confirmed via a Library Evolution electronic poll.
+
+Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as a focus (P0592 bucket 1 item). This will be confirmed via a Library Evolution electronic poll.
+
+Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as an improvement of an existing feature (P0592 bucket 2 item). This will be confirmed via a Library Evolution electronic poll.
+
+Library Evolution sends PNNNNRM (DESCRIPTION), with the guidance below, to GGG, for SHIP, classified as new work (P0592 bucket 3 item). This will be confirmed via a Library Evolution electronic poll.
+```
 
 #### Forward
 
