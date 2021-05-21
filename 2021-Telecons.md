@@ -43,13 +43,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2021-06-01 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code> (reviewing ship vehicle)
+<td><a href="https://isocpp.org/files/papers/P2372R1.html">P2372R1</a>: Fixing locale handling in chrono formatters
+<br/><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code> (reviewing ship vehicle)
 <br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code> and CTAD
 <br/>Prioritization of Forwarded Proposals
 <td>B3
 <br/>B3
+<br/>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">Minutes</a>
 <br/>&nbsp;
 <td>Fabio Fracassi
