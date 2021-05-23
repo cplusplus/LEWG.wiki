@@ -33,7 +33,7 @@
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
 1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
-1. B3: [P2321](https://wg21.link/P2321/github) zip [IS]
+1. B3: [P2321](https://wg21.link/P2321/github) *zip [IS]*
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. B3: [P0849](https://wg21.link/P0849/github) `auto(x): DECAY_COPY in the language [IS]`
@@ -55,8 +55,8 @@
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
-1. ~~B2: [P2136](https://wg21.link/P2136/github) **invoke_r [IS]~~
-1. B3: [P1450](https://wg21.link/P1450/github) **Enriching type modification traits [IS]**
+1. ~~B2: [P2136](https://wg21.link/P2136/github) invoke_r [IS]~~
+1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
@@ -65,7 +65,7 @@
 1. B2: ~~[P1425](https://wg21.link/P1425/github) Iterators pair constructors for stack and queue [IS]~~
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
-1. B3: [P1122](https://wg21.link/P1122/github) **Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]**
+1. ~~B3: [P1122](https://wg21.link/P1122/github) Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]~~
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
