@@ -22,7 +22,7 @@
 1. ~~B1: [P2325](https://wg21.link/P2325/github) Views should not be required to be default constructible [IS] **C++20**~~
 1. ~~B2: [P2328](https://wg21.link/P2328/github) join_view should join all views of ranges [IS]~~ **C++20**
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
-1. B3: [P0798](https://wg21.link/P0798/github) `Monadic operations for std::optional [IS]`
+1. B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
