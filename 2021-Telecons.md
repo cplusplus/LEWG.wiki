@@ -62,7 +62,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-06-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-06-14 8:00 Pacific
+<td>2021-06-14 08:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra (tentative)
 <td>B3
@@ -76,7 +76,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-06-28">Minutes</a>
 <td>Ben Craig (tentative)
-<td>2021-06-28 8:00 Pacific
+<td>2021-06-28 08:00 Pacific
 <tr>
 <td>Executors (tentative)
 <td>B1
@@ -88,7 +88,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-07-12 8:00 Pacific
+<td>2021-07-12 08:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
 <br/><a href="https://wg21.link/P2232R2">P2232R2</a>: <code>ranges::fold</code>
@@ -109,7 +109,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-26">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-07-26">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-07-26 8:00 Pacific
+<td>2021-07-26 08:00 Pacific
 <tr>
 <td>Executors (tentative)
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
@@ -124,7 +124,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-08-09">Minutes</a>
 <td>Nevin Liber <br/> (Bryce is away)
-<td>2021-08-09 8:00 Pacific
+<td>2021-08-09 08:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <td>B3
@@ -139,7 +139,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#2021-08-23">Minutes</a>
 <br/>&nbsp;
 <td>Billy Baker (tentative) <br/> (Bryce is away)
-<td>2021-08-23 8:00 Pacific
+<td>2021-08-23 08:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -169,7 +169,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2216#Library-Evolution-2021-01-11">P2216 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-01-11">P2093 Minutes</a>
 <td>Fabio Fracassi
-<td>2021-01-11 8:00 Pacific
+<td>2021-01-11 08:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2148R0">P2148R0</a>: Library Evolution Design Guidelines
 <br/>Prioritization of Forwarded Papers
@@ -192,7 +192,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1951#Library-Evolution-2021-01-05">P1951 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2231#Library-Evolution-2021-01-05">P2231 Minutes</a>
 <td>Ben Craig
-<td>2021-01-25 8:00 Pacific
+<td>2021-01-25 08:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P0849R6">P0849R6</a>: <code>auto(x)</code>: <code>DECAY_COPY</code> in the language
 <br/><a href="https://wg21.link/P2210R1">P2210R1</a>: Superior String Splitting
@@ -274,7 +274,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-03-22">P2276 Minutes</a>
 <td>Fabio Fracassi
-<td>2021-03-22 8:00 Pacific
+<td>2021-03-22 08:00 Pacific
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2328R0.html">P2328R0</a>: <code>join_view</code> should join all views of ranges
@@ -308,7 +308,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-04-13">P2168 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-04-19 8:00 Pacific
+<td>2021-04-19 08:00 Pacific
 <tr>
 <td>
 <br/><a href="https://wg21.link/P2368R0">P2368R0</a>: <b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
@@ -335,7 +335,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-05-03">P2372 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">P2322 Minutes</a>
 <td>Ben Craig
-<td>2021-05-03 8:00 Pacific
+<td>2021-05-03 08:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B1
@@ -347,5 +347,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-05-17">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-05-17 8:00 Pacific
+<td>2021-05-17 08:00 Pacific
 </table>
