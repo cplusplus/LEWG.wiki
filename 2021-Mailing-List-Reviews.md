@@ -6,12 +6,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
 |[P2332](https://wg21.link/P2332): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue](https://wg21.link/P2332/github)|
+|[P1339](https://wg21.link/P1339): Disallowing the friending of names in namespace std |-|Inbal Levi|2021-05-31||[Issue](https://wg21.link/P1339/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1339](https://wg21.link/P1339): Disallowing the friending of names in namespace std |-|Corentin Jabot|2021-05-31||[Issue](https://wg21.link/P1339/github)|
 |[P2226](https://wg21.link/P2226): A function template to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| small |[Issue](https://wg21.link/P2226/github)|
 |[P2249](https://wg21.link/P2249): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
 
