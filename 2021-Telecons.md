@@ -99,7 +99,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">Minutes</a>
 <br/>&nbsp;
-<td>Inbal Levi (Bryce is away)
+<td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 <tr>
 <td>Executors (tentative)
@@ -123,13 +123,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects (tentative)
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-08-09">Minutes</a>
-<td>Nevin Liber (Bryce is away)
+<td>Nevin Liber <br/> (Bryce is away)
 <td>2021-08-09 8:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-17">Minutes</a>
-<td>Fabio Fracassi (tentative; Bryce is away)
+<td>Fabio Fracassi (tentative) <br/> (Bryce is away)
 <td>2021-08-17 10:00 Pacific
 <tr>
 <td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design)
@@ -138,7 +138,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#2021-08-23">Minutes</a>
 <br/>&nbsp;
-<td>Billy Baker (tentative; Bryce is away)
+<td>Billy Baker (tentative) <br/> (Bryce is away)
 <td>2021-08-23 8:00 Pacific
 </table>
 
