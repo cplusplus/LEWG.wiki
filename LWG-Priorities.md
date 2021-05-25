@@ -14,7 +14,7 @@
 # To be prioritized:
 
 * [P2340](https://wg21.link/P2340) Clarifying the status of the "C headers"
-* B1: [P2367](https://wg21.link/P2367/github) Remove misuses of list-initialization from Clause 24 (LWG 3524) [IS] 
+* ~~B1: [P2367](https://wg21.link/P2367/github) Remove misuses of list-initialization from Clause 24 (LWG 3524) [IS] ~~
 
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
