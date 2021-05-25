@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 <tr>
 <td><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
-<br/><a href="https://wg21.link/P2273R0">P2273R0</a>: <code>constexpr</code> <code>std::unique_ptr</code> (tentative)
+<br/><a href="https://wg21.link/P2273R1">P2273R1</a>: <code>constexpr</code> <code>std::unique_ptr</code> (tentative)
 <br/><a href="https://wg21.link/P2283R0">P2283R0</a>: <code>constexpr</code> <code>&lt;memory&gt;</code> algorithms (tentative)
 <br/><a href="https://wg21.link/P2363R0">P2363R0</a>: More associative containers heterogeneous overloads (tentative)
 <br/>Prioritization of Forwarded Proposals
