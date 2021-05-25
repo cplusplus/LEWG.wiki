@@ -4,38 +4,38 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
-|[P2332](https://wg21.link/P2332): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue](https://wg21.link/P2332/github)|
-|[P1339](https://wg21.link/P1339): Disallowing the friending of names in namespace std |-|Inbal Levi|2021-05-31||[Issue](https://wg21.link/P1339/github)|
+|[P2066R7](https://wg21.link/P2066R7): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
+|[P2332R0](https://wg21.link/P2332R0): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue](https://wg21.link/P2332/github)|
+|[P1339R1](https://wg21.link/P1339R1): Disallowing the friending of names in namespace std |-|Inbal Levi|2021-05-31||[Issue](https://wg21.link/P1339/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2226](https://wg21.link/P2226): A function template to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| Small |[Issue](https://wg21.link/P2226/github)|
-|[P2249](https://wg21.link/P2249): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
+|[P2226R0](https://wg21.link/P2226R0): A function template to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| Small |[Issue](https://wg21.link/P2226/github)|
+|[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P0261](https://wg21.link/P0261): C++ Distributed Counters |B3||||[Issue](https://wg21.link/P0261/github)|
+|[P0261R4](https://wg21.link/P0261R4): C++ Distributed Counters |B3||||[Issue](https://wg21.link/P0261/github)|
 
 ## Past
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P1160](https://wg21.link/P1160): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2021-01-05|Deferred for lack of quorum |[Issue](https://wg21.link/P1160/github)|
-|[P2192](https://wg21.link/P2192): `std::valstat` - function return type|B3|Corentin Jabot|2021-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
-|[P0849](https://wg21.link/P0849): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2021-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
-|[P0350](https://wg21.link/P0350): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2021-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
-|[P0447](https://wg21.link/P0447): `std::colony`|B3|Inbal Levi|2021-02-01||[Issue](https://wg21.link/P0447/github)|
-|[P1068](https://wg21.link/P1068): Vector API for Random Number Generation|B3|Inbal Levi|2021-02-08|Concurrency and Parallelism, Relaunched|[Issue](https://wg21.link/P1068/github)|
-|[P2286](https://wg21.link/P2286): Formatting Ranges |B2|Inbal Levi|2021-02-15|Relaunched|[Issue](https://wg21.link/P2286/github)|
-|[P2273](https://wg21.link/P2273): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2273/github)|
-|[P2283](https://wg21.link/P2283): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
-|[P2047](https://wg21.link/P2047): An allocator-aware optional type |-|Inbal Levi|2021-03-08|Relaunched|[Issue](https://wg21.link/P2047/github)|
-|[P2291](https://wg21.link/P2291): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types |-|Corentin Jabot|2021-04-12||[Issue](https://wg21.link/P2291/github)|
-|[P2248](https://wg21.link/P2248): Enabling list-initialization for algorithms |B2|Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
-|[P2255](https://wg21.link/P2255): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue](https://wg21.link/P2255/github)|
+|[P1160R1](https://wg21.link/P1160R1): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2021-01-05|Deferred for lack of quorum |[Issue](https://wg21.link/P1160/github)|
+|[P2192R3](https://wg21.link/P2192R3): `std::valstat` - function return type|B3|Corentin Jabot|2021-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
+|[P0849R6](https://wg21.link/P0849R6): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2021-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
+|[P0350R4](https://wg21.link/P0350R4): Integrating SIMD with Parallel Algorithms|B3|Corentin Jabot|2021-01-25|Concurrency and Parallelism|[Issue](https://wg21.link/P0350/github)|
+|[P0447R12](https://wg21.link/P0447R12): `std::colony`|B3|Inbal Levi|2021-02-01||[Issue](https://wg21.link/P0447/github)|
+|[P1068R5](https://wg21.link/P1068R5): Vector API for Random Number Generation|B3|Inbal Levi|2021-02-08|Concurrency and Parallelism, Relaunched|[Issue](https://wg21.link/P1068/github)|
+|[P2286R0](https://wg21.link/P2286R0): Formatting Ranges |B2|Inbal Levi|2021-02-15|Relaunched|[Issue](https://wg21.link/P2286/github)|
+|[P2273R0](https://wg21.link/P2273R0): Making std::unique_ptr constexpr  |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2273/github)|
+|[P2283R0](https://wg21.link/P2283R0): constexpr for specialized memory algorithms |B2|Corentin Jabot|2021-02-22|P2283 + P2273 the same week, Relaunched|[Issue](https://wg21.link/P2283/github)|
+|[P2047R0](https://wg21.link/P2047R0): An allocator-aware optional type |-|Inbal Levi|2021-03-08|Relaunched|[Issue](https://wg21.link/P2047/github)|
+|[P2291R0](https://wg21.link/P2291R0): Add `constexpr` Modifiers to Functions to_chars and from_chars for Integral Types |-|Corentin Jabot|2021-04-12||[Issue](https://wg21.link/P2291/github)|
+|[P2248R1](https://wg21.link/P2248R1): Enabling list-initialization for algorithms |B2|Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
+|[P2255R1](https://wg21.link/P2255R1): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue](https://wg21.link/P2255/github)|
 
