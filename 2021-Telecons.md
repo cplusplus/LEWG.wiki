@@ -103,14 +103,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-07-20 10:00 Pacific
 <tr>
 <td>Executors (tentative)
+<br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
 <td>B1
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-26">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-07-26">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-26 8:00 Pacific
 <tr>
 <td>Executors (tentative)
+<br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
 <td>B1
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-08-03">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-03">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-08-03 10:00 Pacific
 <tr>
@@ -120,16 +126,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber (Bryce is away)
 <td>2021-08-09 8:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-17">Minutes</a>
-<td>TBD (Bryce is away)
+<td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-17">Minutes</a>
+<td>Fabio Fracassi (tentative; Bryce is away)
 <td>2021-08-17 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-23">Minutes</a>
-<td>TBD (Bryce is away)
+<td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design)
+<br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording)
+<td>B3
+<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#2021-08-23">Minutes</a>
+<br/>&nbsp;
+<td>Billy Baker (tentative; Bryce is away)
 <td>2021-08-23 8:00 Pacific
 </table>
 
