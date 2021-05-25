@@ -12,13 +12,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2226](https://wg21.link/P2226): A function template to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| small |[Issue](https://wg21.link/P2226/github)|
+|[P2226](https://wg21.link/P2226): A function template to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| Small |[Issue](https://wg21.link/P2226/github)|
 |[P2249](https://wg21.link/P2249): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution)
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
-|-------|------|--------------|----------|-------|------|
-|[P2066](https://wg21.link/P2066): Suggested draft TS for C++ Extensions for Transaction Memory Light |B3||||[Issue](https://wg21.link/P2066/github)|
+|-------|------|--------------|----------|-------|------||
 |[P0261](https://wg21.link/P0261): C++ Distributed Counters |B3||||[Issue](https://wg21.link/P0261/github)|
 
 ## Past
