@@ -19,7 +19,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P0261R4](https://wg21.link/P0261R4): C++ Distributed Counters |B3||||[Issue](https://wg21.link/P0261/github)|
 
 ## Past
 
