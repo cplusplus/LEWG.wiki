@@ -10,24 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 <tr>
-<td><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
-<br/><a href="https://wg21.link/P2273R1">P2273R1</a>: <code>constexpr</code> <code>std::unique_ptr</code>
-<br/><a href="https://wg21.link/P2283R0">P2283R0</a>: <code>constexpr</code> <code>&lt;memory&gt;</code> algorithms (to be rescheduled)
-<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: More associative containers heterogeneous overloads (to be rescheduled)
-<br/>Prioritization of Forwarded Proposals
-<td>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2283#2021-05-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#2021-05-25">Minutes</a>
-<br/>&nbsp;
-<td>Nevin Liber 
-<td>2021-05-25 10:00 Pacific
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2374R0.html">P2374R0</a>: <code>views::cartesian_product</code>
 <br/><a href="https://wg21.link/P1664R3">P1664R3</a>: <code>ranges::reconstructible_range</code>
 <br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
@@ -348,4 +330,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-05-17">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-05-17 08:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P1315R7">P1315R7</a>: <code>memset_explicit</code>
+<br/><a href="https://wg21.link/P2273R1">P2273R1</a>: <code>constexpr</code> <code>std::unique_ptr</code>
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">Minutes</a>
+<td>Nevin Liber 
+<td>2021-05-25 10:00 Pacific
 </table>
