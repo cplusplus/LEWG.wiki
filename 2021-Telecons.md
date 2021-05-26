@@ -108,12 +108,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber <br/> (Bryce is away)
 <td>2021-08-09 08:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-17">Minutes</a>
-<td>Fabio Fracassi (tentative) <br/> (Bryce is away)
-<td>2021-08-17 10:00 Pacific
-<tr>
 <td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design)
 <br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording)
 <td>B3
@@ -121,6 +115,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#2021-08-23">Minutes</a>
 <br/>&nbsp;
 <td>Billy Baker (tentative) <br/> (Bryce is away)
+<td>2021-08-17 10:00 Pacific
+<tr>
+<td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-17">Minutes</a>
+<td>Fabio Fracassi (tentative) <br/> (Bryce is away)
 <td>2021-08-23 08:00 Pacific
 </table>
 
