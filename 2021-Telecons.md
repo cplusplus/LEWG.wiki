@@ -18,10 +18,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#2021-06-01">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-06-01">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">P2374 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">P1664 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#2021-06-01">LWG3534 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-06-01">P1206 Minutes</a>
 <td>Inbal Levi
 <td>2021-06-01 10:00 Pacific
 <tr>
@@ -33,9 +33,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">P2372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">P0009 Minutes</a>
+<br/>&nbsp;
 <br/>&nbsp;
 <td>Fabio Fracassi
 <td>2021-06-08 10:00 Pacific
@@ -335,8 +335,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2273R1">P2273R1</a>: <code>constexpr</code> <code>unique_ptr</code>
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">P1315 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">P2273 Minutes</a>
 <td>Nevin Liber 
 <td>2021-05-25 10:00 Pacific
 </table>
