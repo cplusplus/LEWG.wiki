@@ -18,9 +18,9 @@ Quorum is not strictly numeric. It's not just about having enough people, it's a
 | Votes in favor outnumber votes against or neutral by more than 3 to 1. | `favor / (against + neutral) > 3` | Consensus in favor. |
 | Votes in favor outnumber votes against or neutral by more than 2 to 1. | `favor / (against + neutral) > 2` | Weak consensus in favor. |
 | All votes were against. <br> No one voted in favor or neutral | `favor == 0 && neutral == 0` | Unanimous consensus against. |
-| All votes were were against or neutral. <br> Votes against outnumber neutral votes by more than 2 to 1. | `favor == 0 && against / neutral > 2` | Strong consensus in favor. |
-| Votes against outnumber votes in favor or neutral by more than 3 to 1. | `against / (favor + neutral) > 3` | Consensus in favor. |
-| Votes against outnumber votes in favor or neutral by more than 2 to 1. | `against / (favor + neutral) > 2` | Weak consensus in favor. |
+| All votes were were against or neutral. <br> Votes against outnumber neutral votes by more than 2 to 1. | `favor == 0 && against / neutral > 2` | Strong consensus against. |
+| Votes against outnumber votes in favor or neutral by more than 3 to 1. | `against / (favor + neutral) > 3` | Consensus against. |
+| Votes against outnumber votes in favor or neutral by more than 2 to 1. | `against / (favor + neutral) > 2` | Weak consensus against. |
 | Any outcome not listed above. | | No consensus. |
 
 
