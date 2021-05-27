@@ -8,6 +8,9 @@ Mailing List Reviews
 
 Chair Guide
 * [Theory](https://github.com/cplusplus/LEWG/wiki/Chair-Theory)
+* Polls
+  * [Writing](https://github.com/cplusplus/LEWG/wiki/Writing-Polls)
+  * [Interpreting](https://github.com/cplusplus/LEWG/wiki/Interpreting-Polls)
 * Checklists
   * [Meeting](https://github.com/cplusplus/LEWG/wiki/Meeting-Checklists)
   * [Mailing List Review](https://github.com/cplusplus/LEWG/wiki/Mailing-List-Review-Checklists)
