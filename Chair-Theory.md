@@ -11,7 +11,7 @@ You should constantly be evaluating whether the current discussion is achieving 
 
 Sometimes, discussion is insufficient to inform the room, because we lack the information. In this case, we still need to make a decision - we need to decide how we will obtain the information needed before the next discussion of the topic.
 
-## Consensus
+## Determining Consensus
 
 > It is the responsibility of the chair of the technical committee or subcommittee, in consultation with the secretary of his/her committee and, if necessary, the project leader, to judge whether there is sufficient support.
 > 
@@ -29,7 +29,7 @@ We operate by consensus, and chairs determine consensus. Chairs often use polls 
 
 ## Always Be Polling
 
-Polls allow you to concretely estimate the consensus decision from the room at a particular point in time with a particular set of information available. Always be thinking about what you should poll on.
+Polls allow you to concretely estimate the consensus decision from the room at a particular point in time with a particular set of information available. Polls help drive us towards decisions. Always be thinking about what you should poll on.
 
 The most common type of poll to take is a direction poll, which provides guidance but is not binding, and may be revisited later, especially if we learn new information. Take direction polls liberally. Some polls make concrete decisions which are hard to unwind, such as forwarding a proposal to another group, adopting a policy, or mandating a particular design direction. We call these decision polls; be more cautious when taking these.
 
@@ -39,19 +39,27 @@ If attendees do not feel that they personally are qualified or attentive enough 
 
 It is often best for polling to occur right after discussion relevant to the poll, even if there are other matters to discuss on the topic, unless that additional discussion is believed to inform the decision you are polling. You want to poll when the discussion is still in people's mental cache.
 
-If a chair believes the result of a poll does not representation the consensus position of the group, then the poll result are not meaningful. A chair may have reason to believe the poll is not an accurate representation of the stakeholders in the group for a variety of different reasons:
+## Polls Must Be Interpreted
 
+Polls are an imperfect tool, and their numeric results don't always accurately capture the consensus of the group. A chair may have reason to believe the poll is not an accurate representation of the stakeholders in the group for a variety of different reasons:
+
+* Ambiguity or misinterpretation of the poll.
 * Lack of participation by certain stakeholders in the group.
 * Disproportionate participation by participants who are not regular participants and stakeholders in the group, even if they are stakeholders on the particular matter at hand.
 * Disproportionate participation by the authors of the proposal under consideration.
 * Large disparities between the positions of regular stakeholders and others participating in the poll.
 * Complexities of stakeholder positions that cannot be accurately expressed in a poll.
 
+Therefore, it is important that chairs interpret poll results and explain their meaning to the grup.
+
+If a chair believes the result of a poll does not representation the consensus position of the group, then the poll result are not meaningful. 
+
 For example, suppose we had this result:
 
 __POLL:__ C++ is great.
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|-|-|-|-|-|
 |8|0|5|0|2|
 
 This poll result might appear to have weak consensus. But, suppose also that:
