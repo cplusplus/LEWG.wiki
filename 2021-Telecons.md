@@ -57,7 +57,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-06-28">Minutes</a>
-<td>Ben Craig (tentative)
+<td>Ben Craig
 <td>2021-06-28 08:00 Pacific
 <tr>
 <td>Executors (tentative)
