@@ -102,7 +102,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-08-03 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects (tentative)
+<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-08-09">Minutes</a>
 <td>Nevin Liber <br/> (Bryce is away)
