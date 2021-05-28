@@ -80,7 +80,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-07-12 08:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
+<td><a href="https://brevzin.github.io/cpp_proposals/2387_ranges_pipes/d2387r0.html">P2387R0</a>: Pipe support for user-defined range adaptors
+<br/><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
 <br/><a href="https://wg21.link/P2232R2">P2232R2</a>: <code>ranges::fold</code>
 <br/>Other Ranges material
 <td>B3
