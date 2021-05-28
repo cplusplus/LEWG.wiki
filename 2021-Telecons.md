@@ -129,7 +129,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#2021-08-23">Minutes</a>
 <br/>&nbsp;
-<td>Billy Baker (tentative) <br/> (Bryce is away)
+<td>Billy Baker <br/> (Bryce is away)
 <td>2021-08-17 10:00 Pacific
 
 <tr>
