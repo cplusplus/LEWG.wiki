@@ -3,7 +3,7 @@ This page tracks status of papers aiming to update the released standard (high p
 * [C++20 Backports from C++23 in Library Evolution](https://github.com/cplusplus/papers/issues?q=is%3Aissue+label%3ALEWG+label%3Ac%2B%2B20+label%3Ac%2B%2B23)
 * [C++20 Backports from C++23 in Library](https://github.com/cplusplus/papers/issues?q=is%3Aissue+label%3ALWG+label%3Ac%2B%2B20+label%3Ac%2B%2B23)
 
-## Backports with Breaking Changes
+## Papers
 
 | Title | Changes | Observable Effects | Status |
 |-------|------|------|--------------|
@@ -13,9 +13,4 @@ This page tracks status of papers aiming to update the released standard (high p
 |[P2325](https://wg21.link/P2325): Views should not be required to be default constructible | - A change in [range.view] concept definition <br/> - Change views in `ranges` | - Behavior of existing code <br/> | [Plenary Polling](https://wg21.link/P2325/github) |
 |[P2210](https://wg21.link/P2210): Superior String Splitting | - A change in [range.split] <br/> - Change views in `ranges::split_view` | - Behavior of existing code <br/> | [Plenary Polling](https://wg21.link/P2210/github) |
 |[P2367](https://wg21.link/P2367): Remove misuses of list-initialization from Clause 24 | - Removes harmful uses of list initialization from a number of range adaptors | - Implied ordering guarantees of some range adaptors change | [Plenary Polling](https://wg21.link/P2367) |
-
-## Backports with Non-Breaking Changes
-
-| Title | Changes | Observable Effects | Status |
-|-------|------|------|--------------|
 |[P2231](https://wg21.link/P2231): Missing `constexpr` in `optional` and `variant` | - Adds `constexpr` in missing places in `optional` and `variant` | - `constexpr`ness of certain `optional` and `variant` operations | [Plenary Polling](https://wg21.link/P2231/github) |
