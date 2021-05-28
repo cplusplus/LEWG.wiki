@@ -46,14 +46,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2021-06-14 08:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra (tentative)
+<td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1673#2021-06-22">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-06-22 10:00 Pacific
 <tr>
-<td><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code> (tentative)
-<br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">P2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code> (tentative)
+<td><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
+<br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">P2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-06-28">Minutes</a>
@@ -74,7 +74,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
 <br/><a href="https://wg21.link/P2232R2">P2232R2</a>: <code>ranges::fold</code>
-<br/>Ranges (tentative)
+<br/>Other Ranges material
 <td>B3
 <br/>B3
 <br/>TBD
