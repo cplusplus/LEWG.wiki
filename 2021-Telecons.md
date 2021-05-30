@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2374R0.html">P2374R0</a>: <code>views::cartesian_product</code>
+<td><a href="https://isocpp.org/files/papers/P2374R1.html">P2374R1</a>: <code>views::cartesian_product</code>
 <br/><a href="https://wg21.link/P1664R3">P1664R3</a>: <code>ranges::reconstructible_range</code>
 <br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
 <br/><a href="https://isocpp.org/files/papers/D1206R4.pdf">P1206R4</a>: <code>ranges::to</code>
