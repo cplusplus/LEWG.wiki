@@ -11,22 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2374R1.html">P2374R1</a>: <code>views::cartesian_product</code>
-<br/><a href="https://wg21.link/P1664R3">P1664R3</a>: <code>ranges::reconstructible_range</code>
-<br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
-<br/><a href="https://isocpp.org/files/papers/D1206R4.pdf">P1206R4</a>: <code>ranges::to</code>
-<td>B3
-<br/>B3
-<br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">P2374 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">P1664 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#2021-06-01">LWG3534 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-06-01">P1206 Minutes</a>
-<td>Inbal Levi
-<td>2021-06-01 10:00 Pacific
-
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2372R1.html">P2372R1</a>: Fixing locale handling in chrono formatters
 <br/><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code> (reviewing ship vehicle)
 <br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code> and CTAD
@@ -83,13 +67,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://brevzin.github.io/cpp_proposals/2387_ranges_pipes/d2387r0.html">P2387R0</a>: Pipe support for user-defined range adaptors
 <br/><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
 <br/><a href="https://wg21.link/P2232R2">P2232R2</a>: <code>ranges::fold</code>
-<br/>Other Ranges material
+<br/><a href="https://isocpp.org/files/papers/D1206R4.pdf">P1206R4</a>: <code>ranges::to</code>
 <td>B3
 <br/>B3
-<br/>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">Minutes</a>
-<br/>&nbsp;
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#2021-07-20">P2387 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">P2387 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">P2387 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-07-20">P1206 Minutes</a>
 <td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 
@@ -415,4 +401,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">P2273 Minutes</a>
 <td>Nevin Liber 
 <td>2021-05-25 10:00 Pacific
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2374R1.html">P2374R1</a>: <code>views::cartesian_product</code>
+<br/><a href="https://wg21.link/P1664R3">P1664R3</a>: <code>ranges::reconstructible_range</code>
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">P2374 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">P1664 Minutes</a>
+<td>Inbal Levi
+<td>2021-06-01 10:00 Pacific
 </table>
