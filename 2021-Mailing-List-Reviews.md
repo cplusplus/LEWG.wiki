@@ -7,12 +7,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2066R7](https://wg21.link/P2066R7): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
 |[P2332R0](https://wg21.link/P2332R0): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue](https://wg21.link/P2332/github)|
 |[P1339R1](https://wg21.link/P1339R1): Disallowing the friending of names in namespace std |-|Inbal Levi|2021-05-31||[Issue](https://wg21.link/P1339/github)|
+|[P2226R0](https://wg21.link/P2226R0): A proposal for an idiom to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| |[Issue](https://wg21.link/P2226/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2226R0](https://wg21.link/P2226R0): A function template to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| Small |[Issue](https://wg21.link/P2226/github)|
 |[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
