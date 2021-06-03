@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">P0009 Minutes</a>
 <br/>&nbsp;
 <br/>&nbsp;
-<td>Fabio Fracassi
+<td>Ben Craig (tentative)
 <td>2021-06-08 10:00 Pacific
 
 <tr>
@@ -46,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-06-28">Minutes</a>
-<td>Ben Craig
+<td>Billy Baker (tentative)
 <td>2021-06-28 08:00 Pacific
 
 <tr>
