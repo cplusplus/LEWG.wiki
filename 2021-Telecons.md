@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2372R1.html">P2372R1</a>: Fixing locale handling in chrono formatters
 <br/><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code> (reviewing ship vehicle)
-<br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code> and CTAD
+<br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code>s of all <code>dynamic_extent</code>s
 <br/>Prioritization of Forwarded Proposals
 <td>B3
 <br/>B3
