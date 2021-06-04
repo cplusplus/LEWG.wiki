@@ -66,7 +66,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://brevzin.github.io/cpp_proposals/2387_ranges_pipes/d2387r0.html">P2387R0</a>: Pipe support for user-defined range adaptors
 <br/><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
-<br/><a href="https://wg21.link/P2232R2">P2232R2</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
 <br/><a href="https://isocpp.org/files/papers/D1206R4.pdf">P1206R4</a>: <code>ranges::to</code>
 <td>B3
 <br/>B3
@@ -74,7 +74,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#2021-07-20">P2387 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">P2387 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2232#2021-07-20">P2387 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-07-20">P2322 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-07-20">P1206 Minutes</a>
 <td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
