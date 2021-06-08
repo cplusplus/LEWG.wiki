@@ -5,7 +5,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2066R7](https://wg21.link/P2066R7): Suggested draft TS for C++ Extensions for Minimal Transactional Memory |B3|Corentin Jabot|2021-04-26||[Issue](https://wg21.link/P2066/github)|
-|[P2332R0](https://wg21.link/P2332R0): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue](https://wg21.link/P2332/github)|
 |[P1339R1](https://wg21.link/P1339R1): Disallowing the friending of names in namespace std |-|Inbal Levi|2021-05-31||[Issue](https://wg21.link/P1339/github)|
 |[P2226R0](https://wg21.link/P2226R0): A proposal for an idiom to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| |[Issue](https://wg21.link/P2226/github)|
 
@@ -37,4 +36,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2291R0](https://wg21.link/P2291R0): Add `constexpr` Modifiers to Functions to_chars and from_chars for Integral Types |-|Corentin Jabot|2021-04-12||[Issue](https://wg21.link/P2291/github)|
 |[P2248R1](https://wg21.link/P2248R1): Enabling list-initialization for algorithms |B2|Corentin Jabot|2021-03-15|Relaunched|[Issue](https://wg21.link/P2248/github)|
 |[P2255R1](https://wg21.link/P2255R1): A type trait to detect reference binding to temporary |B3|Inbal Levi|2021-03-29||[Issue](https://wg21.link/P2255/github)|
+|[P2332R0](https://wg21.link/P2332R0): Establishing std::hive as replacement name for the proposed std::colony container |B3|Inbal Levi|2021-05-03||[Issue](https://wg21.link/P2332/github)|
 
