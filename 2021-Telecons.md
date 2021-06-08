@@ -12,8 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2372R1.html">P2372R1</a>: Fixing locale handling in chrono formatters
-<br/><a href="https://wg21.link/P0009R11">P0009R11</a>: <code>mdspan</code> (reviewing ship vehicle)
-<br/><a href="https://wg21.link/P2299R2">P2299R2</a>: <code>mdspan</code>s of All Dynamic Extents
+<br/><a href="https://wg21.link/P0009R12">P0009R12</a>: <code>mdspan</code> (reviewing ship vehicle)
+<br/><a href="https://isocpp.org/files/papers/P2299R3.html">P2299R3</a>: <code>mdspan</code>s of All Dynamic Extents
 <br/>Prioritization of Forwarded Proposals
 <td>B3
 <br/>B3
@@ -21,6 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">P2372 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">P0009 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">P2299 Minutes</a>
 <br/>&nbsp;
 <br/>&nbsp;
 <td>Ben Craig (tentative)
