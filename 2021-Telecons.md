@@ -11,23 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2372R1.html">P2372R1</a>: Fixing locale handling in chrono formatters
-<br/><a href="https://wg21.link/P0009R12">P0009R12</a>: <code>mdspan</code> (reviewing ship vehicle)
-<br/><a href="https://isocpp.org/files/papers/P2299R3.html">P2299R3</a>: <code>mdspan</code>s of All Dynamic Extents
-<br/>Prioritization of Forwarded Proposals
-<td>B3
-<br/>B3
-<br/>B3
-<br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">P2372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">P0009 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">P2299 Minutes</a>
-<br/>&nbsp;
-<br/>&nbsp;
-<td>Ben Craig (tentative)
-<td>2021-06-08 10:00 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2138R3">P2138R3</a>: Rules of Design<=>Specification engagement <b>(joint session with Language Evolution)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#2021-06-14">Minutes</a>
@@ -412,4 +395,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">P1664 Minutes</a>
 <td>Inbal Levi
 <td>2021-06-01 10:00 Pacific
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2372R1.html">P2372R1</a>: Fixing locale handling in chrono formatters
+<br/><a href="https://wg21.link/P0009R12">P0009R12</a>: <code>mdspan</code> (reviewing ship vehicle)
+<br/><a href="https://isocpp.org/files/papers/P2299R3.html">P2299R3</a>: <code>mdspan</code>s of All Dynamic Extents
+<br/>Prioritization of Forwarded Proposals
+<td>B3
+<br/>B3
+<br/>B3
+<br/>&nbsp;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">P2372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">P0009 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">P2299 Minutes</a>
+<br/>&nbsp;
+<br/>&nbsp;
+<td>Ben Craig
+<td>2021-06-08 10:00 Pacific
 </table>
