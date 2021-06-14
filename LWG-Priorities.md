@@ -13,9 +13,6 @@
 
 # To be prioritized:
 
-* [P2340](https://wg21.link/P2340) Clarifying the status of the "C headers"
-* ~~B1: [P2367](https://wg21.link/P2367/github) Remove misuses of list-initialization from Clause 24 (LWG 3524) [IS]~~
-
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
 1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
@@ -92,6 +89,8 @@
 1. ~~B2: [P2160](https://wg21.link/P2160/github) Locks lock lockables (wording for LWG 2363) [IS]~~
 1. ~~B2: [P2212](https://wg21.link/p2212/github) Relax Requirements for time_point::clock [IS]~~
 1. ~~B3: [P1048](https://wg21.link/P1048/github) A proposal for a type trait to detect scoped enumerations [IS]~~
+1. ~~B1: [P2340](https://wg21.link/P2340/github) Clarifying the status of the "C headers"~~
+1. ~~B1: [P2367](https://wg21.link/P2367/github) Remove misuses of list-initialization from Clause 24 (LWG 3524) [IS]~~
 1. ~~B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]~~
 1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. ~~B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]~~ paper dropped by author
