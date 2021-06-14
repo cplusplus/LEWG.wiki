@@ -27,4 +27,4 @@ Tracking
 * [Paper Queues](https://github.com/cplusplus/LEWG/wiki/Paper-Queues)
 * [Backports](https://github.com/cplusplus/LEWG/wiki/Backports)
 * [Executors](https://github.com/cplusplus/LEWG/wiki/Executors)
-* [Recommended LWG Priorities](https://github.com/cplusplus/LEWG/wiki/LWG-Priorities)
+* [LWG Priorities](https://github.com/cplusplus/LEWG/wiki/LWG-Priorities)
