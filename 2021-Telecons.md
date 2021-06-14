@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1673#2021-06-22">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1673#Library-Evolution-2021-06-22">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-06-22 10:00 Pacific
 
@@ -22,21 +22,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">P2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#2021-06-28">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/ConstexprCmath#Library-Evolution-2021-06-28">Minutes</a>
 <td>Billy Baker
 <td>2021-06-28 08:00 Pacific
 
 <tr>
 <td>Executors (tentative)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-06">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-07-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-06 10:00 Pacific
 
 <tr>
 <td>Executors (tentative)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-12">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-07-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-12 08:00 Pacific
 
@@ -47,9 +47,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">P2286 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#2021-07-20">LWG3534 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-07-20">P1206 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-07-20">P2286 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-07-20">LWG3534 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-07-20">P1206 Minutes</a>
 <td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 
@@ -61,8 +61,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <br/>B3
 <td>&nbsp;
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-07-26">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-07-26">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-07-26">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-07-26">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-26 08:00 Pacific
 
@@ -71,15 +71,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#2021-08-03">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-03">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-08-03">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-03">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-08-03 10:00 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#2021-08-09">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#Library-Evolution-2021-08-09">Minutes</a>
 <td>Nevin Liber <br/> (Bryce is away)
 <td>2021-08-09 08:00 Pacific
 
@@ -88,7 +88,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording)
 <td>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#2021-08-23">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-08-23">Minutes</a>
 <br/>&nbsp;
 <td>Billy Baker <br/> (Bryce is away)
 <td>2021-08-17 10:00 Pacific
@@ -96,49 +96,49 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#2021-08-17">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-17">Minutes</a>
 <td>Fabio Fracassi (tentative) <br/> (Bryce is away)
 <td>2021-08-23 08:00 Pacific
 
 <tr>
 <td>TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-08-31">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-08-31">Minutes</a>
 <td>TBD
 <td>2021-08-31 10:00 Pacific
 
 <tr>
 <td>TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-09-07">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-09-07">Minutes</a>
 <td>TBD
 <td>2021-09-07 10:00 Pacific
 
 <tr>
 <td>TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-09-14">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-09-14">Minutes</a>
 <td>TBD
 <td>2021-09-14 10:00 Pacific
 
 <tr>
 <td>TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-09-20">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-09-20">Minutes</a>
 <td>TBD
 <td>2021-09-20 8:00 Pacific
 
 <tr>
 <td>TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-09-28">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-09-28">Minutes</a>
 <td>TBD
 <td>2021-09-28 10:00 Pacific
 
 <tr>
 <td>TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#2021-10-05">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-05">Minutes</a>
 <td>TBD
 <td>2021-10-05 10:00 Pacific
 </table>
@@ -250,7 +250,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2279R0">P2279R0</a>: Language mechanism for customization points <b>(joint session with Language Evolution)</b>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#2021-03-02">P2279 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#Joint-Library-Evolution-And-Language-Evolution-2021-03-02">P2279 Minutes</a>
 <td>Bryce Adelstein Lelbach & JF Bastien
 <td>2021-03-02 10:00 Pacific
 
@@ -347,15 +347,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-05-03">P2372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-05-03">P2322 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#Library-Evolution-2021-05-03">P2372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-05-03">P2322 Minutes</a>
 <td>Ben Craig
 <td>2021-05-03 08:00 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2123R0">P2123R0</a>: Interfaces: A Facility to Manage ABI/API Evolution
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#2021-05-11">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2123#Library-Evolution-2021-05-11">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-05-11 10:00 Pacific
 
@@ -371,8 +371,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2273R1">P2273R1</a>: <code>constexpr</code> <code>unique_ptr</code>
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#2021-05-25">P1315 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#2021-05-25">P2273 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1315#Library-Evolution-2021-05-25">P1315 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2273#Library-Evolution-2021-05-25">P2273 Minutes</a>
 <td>Nevin Liber 
 <td>2021-05-25 10:00 Pacific
 
@@ -381,8 +381,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1664R3">P1664R3</a>: <code>ranges::reconstructible_range</code>
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#2021-06-01">P2374 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#2021-06-01">P1664 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#Library-Evolution-2021-06-01">P2374 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1664#Library-Evolution-2021-06-01">P1664 Minutes</a>
 <td>Inbal Levi
 <td>2021-06-01 10:00 Pacific
 
@@ -395,9 +395,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#2021-06-08">P2372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#2021-06-08">P0009 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#2021-06-08">P2299 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2372#Library-Evolution-2021-06-08">P2372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-06-08">P0009 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2299#Library-Evolution-2021-06-08">P2299 Minutes</a>
 <br/>&nbsp;
 <br/>&nbsp;
 <td>Ben Craig
