@@ -48,17 +48,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-07-12 08:00 Pacific
 
 <tr>
-<td><a href="https://brevzin.github.io/cpp_proposals/2387_ranges_pipes/d2387r0.html">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
-<br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
+<td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
+<br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
 <br/><a href="https://isocpp.org/files/papers/D1206R4.pdf">P1206R4</a>: <code>ranges::to</code>
 <td>B3
 <br/>B3
 <br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#2021-07-20">P2387 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">P2387 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#2021-07-20">P2322 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#2021-07-20">P2286 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#2021-07-20">LWG3534 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#2021-07-20">P1206 Minutes</a>
 <td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
