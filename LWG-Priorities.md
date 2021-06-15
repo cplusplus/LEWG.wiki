@@ -16,7 +16,6 @@
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
 1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
-
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
 1. B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]
 1. B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]
