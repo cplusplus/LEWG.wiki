@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1673#Library-Evolution-2021-06-22">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-06-22 10:00 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P1383R0">P1383R0</a>: More <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <br/><a href="https://isocpp.org/files/papers/P2337R0.pdf">P2337R0</a>: Less <code>constexpr</code> for <code>&lt;cmath&gt;</code>
 <td>B3
@@ -403,11 +396,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2021-06-08 10:00 Pacific
 
-
 <tr>
 <td><a href="https://wg21.link/P2138R4">P2138R4</a>: Rules of Design <=> Specification Engagement <b>(joint session with Language Evolution)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#Joint-Library-Evolution-And-Language-Evolution-2021-06-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-06-14 08:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P1673R3">P1673R3</a>: BLAS Linear Algebra
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1673#Library-Evolution-2021-06-22">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-06-22 10:00 Pacific
 </table>
