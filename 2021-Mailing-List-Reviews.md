@@ -12,6 +12,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
+|[P2291R1](https://wg21.link/P2291R1): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types in Header |-|Inbal Levi|2021-06-28| |[Issue](https://wg21.link/P2291/github)|
+|[P0493R2](https://wg21.link/P0493R2): Atomic maximum/minimum |-| Corentin Jabot |2021-07-05| |[Issue](https://wg21.link/P0493/github)|
+|[P2351R0](https://wg21.link/P2351R0): Mark all library static cast wrappers as \[ \[ nodiscard \] \] |-|Inbal Levi|2021-07-12| |[Issue](https://wg21.link/P2351/github)|
+|[P1328R1](https://wg21.link/P1328R1): Making std::type_info::operator== constexpr|-|Corentin Jabot|2021-07-19| |[Issue](https://wg21.link/P1328/github)|
+|[P2377R0](https://wg21.link/P2377R0): \[ \[ nodiscard \] \] in the Standard Library: Clause 23 Iterators library |-|Inbal Levi|2021-07-26| |[Issue](https://wg21.link/P2377/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
