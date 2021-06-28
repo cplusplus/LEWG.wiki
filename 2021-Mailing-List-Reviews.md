@@ -6,13 +6,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2226R0](https://wg21.link/P2226R0): A proposal for an idiom to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| |[Issue](https://wg21.link/P2226/github)|
 |[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
-
+|[P2291R1](https://wg21.link/P2291R1): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types in Header |-|Inbal Levi|2021-06-28| |[Issue](https://wg21.link/P2291/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2291R1](https://wg21.link/P2291R1): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types in Header |-|Inbal Levi|2021-06-28| |[Issue](https://wg21.link/P2291/github)|
 |[P0493R2](https://wg21.link/P0493R2): Atomic maximum/minimum |-| Corentin Jabot |2021-07-05| |[Issue](https://wg21.link/P0493/github)|
 |[P2351R0](https://wg21.link/P2351R0): Mark all library static cast wrappers as \[ \[ nodiscard \] \] |-|Inbal Levi|2021-07-12| |[Issue](https://wg21.link/P2351/github)|
 |[P1328R1](https://wg21.link/P1328R1): Making std::type_info::operator== constexpr|-|Corentin Jabot|2021-07-19| |[Issue](https://wg21.link/P1328/github)|
