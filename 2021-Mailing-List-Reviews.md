@@ -14,10 +14,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|---------|-------|------|
 |[P0493R2](https://wg21.link/P0493R2): Atomic maximum/minimum |-| Corentin Jabot |2021-07-05| |[Issue](https://wg21.link/P0493/github)|
 |[P2351R0](https://wg21.link/P2351R0): Mark all library static cast wrappers as \[ \[ nodiscard \] \] |-|Inbal Levi|2021-07-12| |[Issue](https://wg21.link/P2351/github)|
-|[P1328R1](https://wg21.link/P1328R1): Making std::type_info::operator== constexpr|-|Corentin Jabot|2021-07-19| |[Issue](https://wg21.link/P1328/github)|
-|[P2377R0](https://wg21.link/P2377R0): \[ \[ nodiscard \] \] in the Standard Library: Clause 23 Iterators library |-|Inbal Levi|2021-07-26| |[Issue](https://wg21.link/P2377/github)|
-|[P2370R0](https://wg21.link/P2370R0): Stacktrace from exception |-|Corentin Jabot|2021-08-02| |[Issue](https://wg21.link/P2370/github)|
-|[P2380R0](https://wg21.link/P2380R1): reference_wrapper Associations |-|Inbal Levi|2021-08-09| |[Issue](https://wg21.link/P2380/github)|
+|[P2377R0](https://wg21.link/P2377R0): \[ \[ nodiscard \] \] in the Standard Library: Clause 23 Iterators library |-|Corentin Jabot|2021-07-26| |[Issue](https://wg21.link/P2377/github)|
+|[P2370R0](https://wg21.link/P2370R0): Stacktrace from exception |-|Inbal Levi|2021-08-02| |[Issue](https://wg21.link/P2370/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
