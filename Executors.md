@@ -43,6 +43,13 @@
 <td>Executors, Schedulers, Sender, Receiver 
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443</a>
 <td>2020-09-15
+<tr>
+<td><a href="https://wg21.link/P2300">P2300</a>
+<td>std::execution
+<td>A self-contained design for a Standard C++ asynchronous execution (based on P0443R14 and its companion papers)
+<td>Execution
+<td>
+<td>2019-01-13
 </table>
 
 # Review Papers
@@ -171,17 +178,17 @@
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P2161">P2161</a>
 <td>2020-07-14
 <tr>
-<td><a href="https://wg21.link/P0958">P0958</a>
-<td>Networking TS changes to support proposed Executors TS
-<td>
-<td>Networking, Executors
-<td>
-<td>2018-08-21
-<tr>
 <td><a href="https://wg21.link/P1322">P1322</a>
 <td>Networking TS enhancement to enable custom I/O executors
 <td>
 <td>Networking, Executors
 <td>
-<td>2018-08-21
+<td>2021-02-15
+<tr>
+<td><a href="https://wg21.link/P0958">P0958</a>
+<td>Networking TS changes to support proposed Executors TS
+<td>
+<td>Networking, Executors
+<td>
+<td>2021-03-15
 </table>
