@@ -13,14 +13,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-07-06">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-06 10:00 Pacific
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-07-12">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-12 08:00 Pacific
 
@@ -45,7 +45,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <br/>B3
 <td>&nbsp;
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-07-26">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-26">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-07-26">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-26 08:00 Pacific
@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-08-03">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-03">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-08-03 10:00 Pacific
