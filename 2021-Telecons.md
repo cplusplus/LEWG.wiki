@@ -404,6 +404,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2021-06-28 08:00 Pacific
 
+<tr>
 <td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-06">Minutes</a>
