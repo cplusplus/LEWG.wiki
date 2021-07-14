@@ -11,21 +11,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<tr>
-<td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-12">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-07-12 14:00 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
 <br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
+<br/><a href="https://isocpp.org/files/papers/D1206R5.pdf">D1206R5</a>: <code>ranges::to</code>
 <td>B3
 <br/>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-07-20">P2286 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-07-20">LWG3534 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-07-20">P1206 Minutes</a>
 <td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
 
@@ -408,4 +402,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-06 10:00 Pacific
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-12">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-07-12 14:00 Pacific
+
 </table>
