@@ -15,15 +15,15 @@
 
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
-1. B3: [P0288](https://wg21.link/P0288/github) `any_invocable [IS]`
+1. B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
 1. B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]
 1. B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
-1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114 [IS]`
+1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
-1. B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]
+1. ~~B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]~~
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
@@ -31,7 +31,7 @@
 1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
-1. B3: [P0849](https://wg21.link/P0849/github) `auto(x): DECAY_COPY in the language [IS]`
+1. B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
 1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
