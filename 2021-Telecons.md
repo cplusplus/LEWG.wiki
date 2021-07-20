@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2286R1">P2286R1</a>: Formatting Ranges
+<td><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">D2286R2</a>: Formatting Ranges
 <br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
 <br/><a href="https://isocpp.org/files/papers/D1206R5.pdf">D1206R5</a>: <code>ranges::to</code>
 <td>B3
