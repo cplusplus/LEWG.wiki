@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">D2286R2</a>: Formatting Ranges
-<br/><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
-<br/><a href="https://isocpp.org/files/papers/D1206R5.pdf">D1206R5</a>: <code>ranges::to</code>
-<td>B3
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-07-20">P2286 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-07-20">LWG3534 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-07-20">P1206 Minutes</a>
-<td>Inbal Levi <br/> (Bryce is away)
-<td>2021-07-20 10:00 Pacific
-
-<tr>
 <td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
 <br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
@@ -114,6 +101,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
+
+<table>
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-07-20">LWG3534 Minutes</a>
+<td>
+<td>
+
+</table>
 
 ## Past
 
@@ -409,5 +413,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-12 14:00 Pacific
+
+<tr>
+<td><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">D2286R2</a>: Formatting Ranges
+<br/><a href="https://isocpp.org/files/papers/D1206R5.pdf">D1206R5</a>: Conversions from ranges to containers
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-07-20">P2286 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-07-20">P1206 Minutes</a>
+<td>Inbal Levi <br/> (Bryce is away)
+<td>2021-07-20 10:00 Pacific
 
 </table>
