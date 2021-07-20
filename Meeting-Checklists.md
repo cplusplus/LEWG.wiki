@@ -24,7 +24,7 @@
 0. Remind everyone about the [patent and IP policies](https://www.iso.org/iso-standards-and-patents.html).
 0. Remind everyone about the [recording policies](https://www.iso.org/sites/directives/current/consolidated/index.xhtml#_idTextAnchor489).
 0. Remind everyone about ongoing and upcoming electronic polls; mention the specific topics under consideration.
-0. Remind everyone about upcoming meetings and [telecons](https://github.com/cplusplus/LEWG/wiki/2021-Mailing-List-Reviews); mention the specific topics under consideration.
+0. Remind everyone about upcoming meetings and [telecons](https://github.com/cplusplus/LEWG/wiki/2021-Telecons); mention the specific topics under consideration.
 0. Remind everyone about ongoing and upcoming [mailing list reviews](https://github.com/cplusplus/LEWG/wiki/2021-Mailing-List-Reviews); mention the specific topics under consideration.
 
 ## Polling Checklist
