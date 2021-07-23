@@ -18,7 +18,7 @@
 1. B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
 1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
-1. **B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]**
+1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [LFTS3]
 1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
@@ -40,7 +40,7 @@
 1. B3: [P1419](https://wg21.link/P1419/github) `A SFINAE-friendly trait to determine the extent of statically sized containers [IS]`
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
-1. B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]
+1. ~~B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]~~
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. B1: [P1348](https://wg21.link/P1348/github) `An Executor Property for Occupancy of Execution Agents [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
