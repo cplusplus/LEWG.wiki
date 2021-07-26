@@ -117,6 +117,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <td>
 
+<tr>
+<td><a href="https://wg21.link/p2255">P2255</a>: A type trait to detect reference binding to temporary
+<td> B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/p2255">P2255 Minutes</a>
+<td>
+<td>
+
 </table>
 
 ## Past
