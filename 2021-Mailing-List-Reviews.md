@@ -4,7 +4,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
 |[P0493R2](https://wg21.link/P0493R2): Atomic maximum/minimum |-| Inbal Levi |2021-07-19| |[Issue](https://wg21.link/P0493/github)|
 
 ## Scheduled
@@ -41,6 +40,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1339R1](https://wg21.link/P1339R1): Disallowing the friending of names in namespace std |-|Inbal Levi|2021-05-31||[Issue](https://wg21.link/P1339/github)|
 |[P2226R0](https://wg21.link/P2226R0): A proposal for an idiom to move from an object and reset it to its default constructed state |B3|Inbal Levi|2021-06-07| |[Issue](https://wg21.link/P2226/github)|
 |[P2291R1](https://wg21.link/P2291R1): Add Constexpr Modifiers to Functions to_chars and from_chars for Integral Types in Header |-|Inbal Levi|2021-06-28| |[Issue](https://wg21.link/P2291/github)|
+|[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-|Corentin Jabot|2021-06-14||[Issue](https://wg21.link/P2249/github)|
 |[P2351R0](https://wg21.link/P2351R0): Mark all library static cast wrappers as \[ \[ nodiscard \] \] |-|Corentin Jabot|2021-07-06| |[Issue](https://wg21.link/P2351/github)|
 |[P2377R0](https://wg21.link/P2377R0): \[ \[ nodiscard \] \] in the Standard Library: Clause 23 Iterators library |-|Corentin Jabot|2021-07-06| |[Issue](https://wg21.link/P2377/github)|
 
