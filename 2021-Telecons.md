@@ -11,21 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
-<br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
-<br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
-<td>&nbsp;
-<br/>B1
-<br/>B3
-<td>&nbsp;
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-26">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-07-26">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-07-26 07:00 Pacific
-
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
-<br/><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them (time permitting)
 <td>B1
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
@@ -430,5 +416,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-07-20">P1206 Minutes</a>
 <td>Inbal Levi <br/> (Bryce is away)
 <td>2021-07-20 10:00 Pacific
+
+<tr>
+<td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<td>&nbsp;
+<br/>B1
+<br/>B3
+<td>&nbsp;
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-26">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-07-26">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-07-26 07:00 Pacific
 
 </table>
