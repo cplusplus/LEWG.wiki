@@ -11,7 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-
+|[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements to |-|Inbal Levi|2021-08-02| |[Issue](https://wg21.link/P2404/github)|
+|[P2405R0](https://wg21.link/P2405R0): nullopt_t and nullptr_t should both have operator and operator== |-|Corentin Jabot|2021-08-09| |[Issue](https://wg21.link/P2405/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
