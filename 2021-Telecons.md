@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-08-03 14:00 Pacific
+<td>2021-08-03 14:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
@@ -29,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-17">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-08-17 14:00 Pacific
+<td>2021-08-17 14:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
@@ -53,7 +53,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-07">Minutes</a>
 <br/>&nbsp;
 <td>Fabio Fracassi (Tentative) <br/> (Bryce is Away)
-<td>2021-09-07 10:00 Pacific
+<td>2021-09-07 10:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library (Tentative)
@@ -69,7 +69,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-09-20 7:00 Pacific
+<td>2021-09-20 7:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td>Networking TS Async Model <b>(Joint Session with SG1)</b>
@@ -78,7 +78,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-09-28 14:00 Pacific
+<td>2021-09-28 14:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td>Networking TS Async Model <b>(Joint Session with SG1)</b>
@@ -87,7 +87,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-10-05 14:00 Pacific
+<td>2021-10-05 14:00 Pacific <b>(Special Time)</b>
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
