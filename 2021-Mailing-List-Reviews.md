@@ -26,6 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-||||[Issue](https://wg21.link/P2249/github)|
 
 ## Past
 
