@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#Library-Evolution-2021-08-09">Minutes</a>
-<td>Nevin Liber <br/> (Bryce is away)
+<td>Nevin Liber <br/> (Bryce is Away)
 <td>2021-08-09 08:00 Pacific
 
 <tr>
@@ -35,7 +35,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-23">Minutes</a>
-<td>Fabio Fracassi (Tentative) <br/> (Bryce is away)
+<td>Fabio Fracassi (Tentative) <br/> (Bryce is Away)
 <td>2021-08-23 08:00 Pacific
 
 <tr>
@@ -46,20 +46,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-31 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library (Tentative)
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-07">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-09-07 10:00 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design) (Tentative)
 <br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording) (Tentative)
 <td>B3
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-14">Minutes</a>
 <br/>&nbsp;
-<td>Fabio Fracassi (Tentative)
+<td>Fabio Fracassi (Tentative) <br/> (Bryce is Away)
+<td>2021-09-07 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library (Tentative)
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-07">Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2021-09-14 10:00 Pacific
 
 <tr>
@@ -394,7 +394,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-07-20">P2286 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-07-20">P1206 Minutes</a>
-<td>Inbal Levi <br/> (Bryce is away)
+<td>Inbal Levi <br/> (Bryce is Away)
 <td>2021-07-20 10:00 Pacific
 
 <tr>
