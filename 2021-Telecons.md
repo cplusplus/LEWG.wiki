@@ -72,7 +72,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-09-20 7:00 Pacific <b>(Special Time)</b>
+<td>2021-09-20 14:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td>Networking TS Async Model <b>(Joint Session with SG1)</b>
@@ -81,7 +81,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-09-28 14:00 Pacific <b>(Special Time)</b>
+<td>2021-09-28 7:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td>Networking TS Async Model <b>(Joint Session with SG1)</b>
@@ -90,7 +90,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-10-05 14:00 Pacific <b>(Special Time)</b>
+<td>2021-10-04 14:00 Pacific <b>(Special Time)</b>
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
