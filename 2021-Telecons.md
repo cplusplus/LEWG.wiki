@@ -50,7 +50,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording) (Tentative)
 <td>B3
 <br/>&nbsp;
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-14">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-07">Minutes</a>
 <br/>&nbsp;
 <td>Fabio Fracassi (Tentative) <br/> (Bryce is Away)
 <td>2021-09-07 10:00 Pacific
@@ -58,7 +58,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library (Tentative)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-07">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-09-14 10:00 Pacific
 
