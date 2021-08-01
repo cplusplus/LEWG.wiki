@@ -40,9 +40,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/D2418R0.html">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">P2286R2</a>: Formatting Ranges
 <td>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2418#Library-Evolution-2021-08-31">Minutes</a>
-<td>Ben Craig (Tentative)
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-08-31">Minutes</a>
+<td>Inbal Levi (Tentative)
 <td>2021-08-31 10:00 Pacific
 
 <tr>
@@ -388,7 +391,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-07-12 14:00 Pacific
 
 <tr>
-<td><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">D2286R2</a>: Formatting Ranges
+<td><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">P2286R2</a>: Formatting Ranges
 <br/><a href="https://isocpp.org/files/papers/D1206R5.pdf">D1206R5</a>: Conversions from ranges to containers
 <td>B3
 <br/>B3
