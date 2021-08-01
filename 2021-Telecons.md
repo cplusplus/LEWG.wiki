@@ -35,7 +35,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-23">Minutes</a>
-<td>Fabio Fracassi (tentative) <br/> (Bryce is away)
+<td>Fabio Fracassi (Tentative) <br/> (Bryce is away)
 <td>2021-08-23 08:00 Pacific
 
 <tr>
@@ -46,24 +46,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-31 10:00 Pacific
 
 <tr>
-<td>TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-09-07">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library (Tentative)
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-07">Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2021-09-07 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design)
-<br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording)
+<td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design) (Tentative)
+<br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording) (Tentative)
 <td>B3
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-14">Minutes</a>
 <br/>&nbsp;
-<td>Fabio Fracassi
+<td>Fabio Fracassi (Tentative)
 <td>2021-09-14 10:00 Pacific
 
 <tr>
-<td>Networking TS async model.
+<td>Networking TS Async Model (Tentative)
 <br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
 <td>B1
 <br/>B1
@@ -72,7 +72,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-20 7:00 Pacific
 
 <tr>
-<td>Networking TS async model.
+<td>Networking TS Async Model (Tentative)
 <br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
 <td>B1
 <br/>B1
@@ -81,7 +81,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-28 14:00 Pacific
 
 <tr>
-<td>Networking TS async model.
+<td>Networking TS Async Model (Tentative)
 <br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
 <td>B1
 <br/>B1
