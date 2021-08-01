@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -25,7 +25,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-09 08:00 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-17">Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -39,10 +39,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-23 08:00 Pacific
 
 <tr>
-<td>TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-08-31">Minutes</a>
-<td>TBD
+<td><a href="https://isocpp.org/files/papers/D2418R0.html">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2418#Library-Evolution-2021-08-31">Minutes</a>
+<td>Ben Craig (Tentative)
 <td>2021-08-31 10:00 Pacific
 
 <tr>
@@ -63,8 +63,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-14 10:00 Pacific
 
 <tr>
-<td>Networking TS Async Model (Tentative)
-<br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<td>Networking TS Async Model <b>(Joint Session with SG1)</b>
+<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
@@ -72,8 +72,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-20 7:00 Pacific
 
 <tr>
-<td>Networking TS Async Model (Tentative)
-<br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<td>Networking TS Async Model <b>(Joint Session with SG1)</b>
+<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
@@ -81,8 +81,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-28 14:00 Pacific
 
 <tr>
-<td>Networking TS Async Model (Tentative)
-<br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<td>Networking TS Async Model <b>(Joint Session with SG1)</b>
+<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
@@ -91,30 +91,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
-
-<table>
-<tr>
-<th>Subject
-<th>Bucket
-<th>Minutes
-<th>Chair
-<th>Date & Time
-
-<tr>
-<td><a href="https://wg21.link/LWG3534">LWG3534</a>: <code>ranges::set_intersection</code> and <code>ranges::set_difference</code> algorithm requirements are too strict
-<td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/LWG3534#Library-Evolution-2021-07-20">LWG3534 Minutes</a>
-<td>
-<td>
-
-<tr>
-<td><a href="https://wg21.link/p2255">P2255</a>: A type trait to detect reference binding to temporary
-<td> B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/p2255">P2255 Minutes</a>
-<td>
-<td>
-
-</table>
 
 ## Past
 
@@ -219,7 +195,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-02-23 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2279R0">P2279R0</a>: Language mechanism for customization points <b>(joint session with Language Evolution)</b>
+<td><a href="https://wg21.link/P2279R0">P2279R0</a>: Language mechanism for customization points <b>(Joint Session with Language Evolution)</b>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2279#Joint-Library-Evolution-And-Language-Evolution-2021-03-02">P2279 Minutes</a>
 <td>Bryce Adelstein Lelbach & JF Bastien
@@ -375,7 +351,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-06-08 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2138R4">P2138R4</a>: Rules of Design <=> Specification Engagement <b>(joint session with Language Evolution)</b>
+<td><a href="https://wg21.link/P2138R4">P2138R4</a>: Rules of Design <=> Specification Engagement <b>(Joint Session with Language Evolution)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2138#Joint-Library-Evolution-And-Language-Evolution-2021-06-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -398,14 +374,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-06-28 08:00 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
+<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-06 10:00 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code> <b>(joint session with SG1)</b>
+<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -423,7 +399,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>2021 Spring Library Evolution Polls Final Discussion Telecon</b>
-<br/><a href="https://isocpp.org/files/papers/P2300R0.html">P2300R0</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>&nbsp;
 <br/>B1
 <td>&nbsp;
