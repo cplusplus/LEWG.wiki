@@ -35,7 +35,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-23">Minutes</a>
-<td>Fabio Fracassi (Tentative) <br/> (Bryce is Away)
+<td>Fabio Fracassi <br/> (Bryce is Away)
 <td>2021-08-23 08:00 Pacific
 
 <tr>
@@ -45,7 +45,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2418#Library-Evolution-2021-08-31">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-08-31">Minutes</a>
-<td>Inbal Levi (Tentative)
+<td>Inbal Levi
 <td>2021-08-31 10:00 Pacific
 
 <tr>
@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-07">Minutes</a>
 <br/>&nbsp;
-<td>Ben Craig (Tentative) <br/> (Bryce is Away)
+<td>Ben Craig <br/> (Bryce is Away)
 <td>2021-09-07 10:00 Pacific <b>(Special Time)</b>
 
 <tr>
