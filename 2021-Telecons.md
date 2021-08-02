@@ -39,7 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-23 08:00 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2418R0.html">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
+<td><a href="https://wg21.link/P2418R0">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
 <br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">P2286R2</a>: Formatting Ranges
 <td>B2
 <br/>B2
