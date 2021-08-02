@@ -49,8 +49,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-31 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design) (Tentative)
-<br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording) (Tentative)
+<td><a href="https://wg21.link/P1875R2">P1875R2</a>: Transactional Memory Technical Specification (Design)
+<br/><a href="https://wg21.link/P2066R0">P2066R0</a>: Transactional Memory Technical Specification (Wording)
 <td>B3
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-07">Minutes</a>
@@ -59,7 +59,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-07 10:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library (Tentative)
+<td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
