@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>&nbsp;
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/TranscationMemoryTechnicalSpecification#Library-Evolution-2021-09-07">Minutes</a>
 <br/>&nbsp;
-<td>Fabio Fracassi (Tentative) <br/> (Bryce is Away)
+<td>Ben Craig (Tentative) <br/> (Bryce is Away)
 <td>2021-09-07 10:00 Pacific <b>(Special Time)</b>
 
 <tr>
