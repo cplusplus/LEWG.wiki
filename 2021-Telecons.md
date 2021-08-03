@@ -59,7 +59,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2415#Library-Evolution-2021-09-07">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-09-07">Minutes</a>
 <td>Inbal Levi <br/> (Bryce is Away)
-<td>2021-09-07 10:00 Pacific <b>(Special Time)</b>
+<td>2021-09-07 10:00 Pacific <b>(Special Date)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library
