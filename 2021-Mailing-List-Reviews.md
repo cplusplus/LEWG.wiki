@@ -31,6 +31,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2||||[Issue](https://wg21.link/P2283/github)|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-||| |[Issue](https://wg21.link/P0205/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||| |[Issue](https://wg21.link/P1202/github)|
+|[P2198R0](https://wg21.link/P2198R0): Freestanding Feature-Test Macros and Implementation-Defined Extensions|-||| |[Issue](https://wg21.link/P2198/github)|
+
 
 ## Past
 
