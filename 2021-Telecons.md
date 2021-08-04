@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-08-03 14:00 Pacific <b>(Special Time)</b>
-
-<tr>
 <td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#Library-Evolution-2021-08-09">Minutes</a>
@@ -296,7 +289,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-04-27 10:00 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2372R0.html">D2372R0</a>: Fixing locale handling in chrono formatters
+<td><a href="https://wg21.link/P2372R0">D2372R0</a>: Fixing locale handling in chrono formatters
 <br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
 <td>B2
 <br/>B3
@@ -395,7 +388,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">P2286R2</a>: Formatting Ranges
-<br/><a href="https://isocpp.org/files/papers/D1206R5.pdf">D1206R5</a>: Conversions from ranges to containers
+<br/><a href="https://wg21.link/P1206">D1206R5</a>: Conversions from ranges to containers
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-07-20">P2286 Minutes</a>
@@ -412,5 +405,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-26">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-07-26 07:00 Pacific
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P1206R6.pdf">P1206R6</a>: Conversions from ranges to containers
+<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
+<td>B3
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1206#Library-Evolution-2021-08-03">P1206 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-08-03 14:00 Pacific <b>(Special Time)</b>
 
 </table>
