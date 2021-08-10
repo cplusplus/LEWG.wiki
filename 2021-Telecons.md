@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#Library-Evolution-2021-08-09">Minutes</a>
-<td>Nevin Liber <br/> (Bryce is Away)
-<td>2021-08-09 08:00 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-17">Minutes</a>
@@ -415,5 +408,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-03">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-08-03 14:00 Pacific <b>(Special Time)</b>
+
+<tr>
+<td><a href="https://wg21.link/P2345R0">P2345R0</a>: Relaxing Requirements of Moved-From Objects
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2345#Library-Evolution-2021-08-09">P2345 Minutes</a>
+<td>Nevin Liber <br/> (Bryce is Away)
+<td>2021-08-09 08:00 Pacific
 
 </table>
