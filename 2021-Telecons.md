@@ -366,7 +366,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-06-28 08:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
+<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2428R0">P2428R0</a>: Issues and questions with p2300
+<br/><b> (Joint Session with SG1)</b>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-07-06">Minutes</a>
 <td>Bryce Adelstein Lelbach
