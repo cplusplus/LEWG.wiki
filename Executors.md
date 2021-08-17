@@ -33,7 +33,7 @@
 <td><a href="https://wg21.link/P1897">P1897</a>
 <td>Towards C++23 executors: A proposal for an initial set of algorithms
 <td>Algorithms composing executors 
-<td>Executors, Schedulers, Sender, Receiver 
+<td>Executors, Schedulers, Sender, Receiver
 <td>
 <td>2020-05-16
 <tr>
