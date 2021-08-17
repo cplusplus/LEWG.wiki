@@ -44,12 +44,26 @@
 <td><a href="https://wiki.edg.com/bin/view/Wg21summer2020/P0443">P0443</a>
 <td>2020-09-15
 <tr>
+<td><a href="https://wg21.link/P2181">P2181</a>
+<td>Correcting the Design of Bulk Execution
+<td>Bulk execution
+<td>Bulk operations
+<td>
+<td>2020-11-13
+<tr>
+<td><a href="https://wg21.link/P2175">P2175</a>
+<td>Composable cancellation for sender-based async operations
+<td>Cancellation of in-flight sender-based async operations
+<td>Senders, Reveivers
+<td>
+<td>2020-12-14
+<tr>
 <td><a href="https://wg21.link/P2300">P2300</a>
 <td>std::execution
 <td>A self-contained design for a Standard C++ asynchronous execution (based on P0443R14 and its companion papers)
 <td>Execution
 <td>
-<td>2019-01-13
+<td>2021-07-06
 </table>
 
 # Review Papers
