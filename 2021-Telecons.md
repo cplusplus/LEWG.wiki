@@ -36,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a `view`?
+<br/><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a <code>view</code>?
 <br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">P2286R2</a>: Formatting Ranges (Time Permitting, If Needed)
 <td>B2
 <br/>B2
@@ -48,7 +48,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-07 10:00 Pacific <b>(Special Date)</b>
 
 <tr>
-<td><a href="https://wg21.link/P2412R0">P2142R0</a>: Minimal Module Support for the Standard Library
+<td><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
