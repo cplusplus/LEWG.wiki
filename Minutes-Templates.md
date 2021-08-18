@@ -23,7 +23,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 <h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
 
-*[[https://wg21.link/PNNNNRM][PNNNNRM]]*
+*[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION*
 
 *Chair:*
 
