@@ -15,7 +15,7 @@
 
 # Prioritized:
 1. B2: [P0627](https://wg21.link/P0627/github) `Function to mark unreachable code [IS]`
-1. B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]
+1. ~~B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]~~
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
 1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
@@ -31,7 +31,7 @@
 1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
-1. B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]
+1. ~~B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]~~
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
 1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
@@ -56,7 +56,7 @@
 1. B1: [P1393](https://wg21.link/P1393/github) `A General Property Customization Mechanism [IS]`
 1. B3: [P1083](https://wg21.link/P1083/github) Move resource_adaptor from Library TS to the C++ WP [IS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
-1. B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]
+1. ~~B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]~~
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
