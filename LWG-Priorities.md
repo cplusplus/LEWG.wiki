@@ -37,7 +37,6 @@
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
-1. B3: [P1419](https://wg21.link/P1419/github) `A SFINAE-friendly trait to determine the extent of statically sized containers [IS]`
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. ~~B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]~~
