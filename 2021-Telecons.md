@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-23">Minutes</a>
-<td>Fabio Fracassi <br/> (Bryce is Away)
-<td>2021-08-23 08:00 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2418R0">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
 <br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/d2286r2.html">P2286R2</a>: Formatting Ranges
 <td>B2
@@ -417,4 +410,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-08-17">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-08-17 14:00 Pacific <b>(Special Time)</b>
+
+<tr>
+<td><a href="https://wg21.link/P1885R5">P1885R5</a>: Naming Text Encodings to Demystify Them
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-23">Minutes</a>
+<td>Fabio Fracassi <br/> (Bryce is Away)
+<td>2021-08-23 08:00 Pacific
 </table>
