@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements to |-|Inbal Levi|2021-08-23| |[Issue](https://wg21.link/P2404/github)|
+|[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements to |-|Inbal Levi|2021-08-30| |[Issue](https://wg21.link/P2404/github)|
 |[P2405R0](https://wg21.link/P2405R0): nullopt_t and nullptr_t should both have operator and operator== |-|Inbal Levi|2021-08-30| |[Issue](https://wg21.link/P2405/github)|
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-06| |[Issue](https://wg21.link/P2407/github)|
 
