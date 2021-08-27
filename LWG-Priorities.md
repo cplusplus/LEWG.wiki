@@ -20,7 +20,7 @@
 1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference [IS]` (currently in LEWG)
-1. B2: [P1636](https://wg21.link/P1636/github) Formatters for library types [IS]
+1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
 1. ~~B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]~~
@@ -32,7 +32,7 @@
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. ~~B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]~~
-1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
+1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
 1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
@@ -44,7 +44,7 @@
 1. B1: [P1348](https://wg21.link/P1348/github) `An Executor Property for Occupancy of Execution Agents [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
 1. B3: [P1272](https://wg21.link/P1272/github) `Byteswapping for fun&&nuf [IS]`
-1. B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]
+1. ~~B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]~~
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B3: [P0805](https://wg21.link/P0805/github) `Comparing Containers [IS]`
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
