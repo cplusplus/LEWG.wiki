@@ -11,25 +11,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2418R0">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
-<br/><a href="https://wg21.link/P2286R2">P2286R2</a>: Formatting Ranges
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2418#Library-Evolution-2021-08-31">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-08-31">Minutes</a>
-<td>Inbal Levi
-<td>2021-08-31 10:00 Pacific
-
-<tr>
-<td><a href="https://isocpp.org/files/papers/P2432R0.pdf">P2432R0</a>: Fix <code>istream_view</code> (Tentative)
-<br/><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a <code>view</code>?
+<td><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a <code>view</code>?
+<br/><a href="https://isocpp.org/files/papers/P2432R0.pdf">P2432R0</a>: Fix <code>istream_view</code>
+<br/><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
+<br/><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
 <td>B2
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-09-07">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-09-07">Minutes</a>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-09-07">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-09-07">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2415#Library-Evolution-2021-09-07">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-09-07">Minutes</a>
 <td>Inbal Levi
 <td>2021-09-10 10:00 Pacific <b>(Special Date)</b>
 
@@ -66,6 +59,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-04 14:00 Pacific <b>(Special Time)</b>
+
+<tr>
+<td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
+<br/>Other ranges papers
+<td>B2
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-10-12">Minutes</a>
+<br/>
+<td>Inbal Levi
+<td>2021-10-12 10:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -417,4 +420,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-08-23">Minutes</a>
 <td>Fabio Fracassi <br/> (Bryce is Away)
 <td>2021-08-23 08:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2418R0">P2418R0</a>: Adding support for <code>std::generator</code> to <code>std::format</code>
+<br/><a href="https://wg21.link/P2286R2">P2286R2</a>: Formatting Ranges
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2418#Library-Evolution-2021-08-31">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-08-31">Minutes</a>
+<td>Inbal Levi
+<td>2021-08-31 10:00 Pacific
 </table>
