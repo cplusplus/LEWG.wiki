@@ -30,7 +30,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-09-07">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2415#Library-Evolution-2021-09-07">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-09-07">Minutes</a>
-<td>Inbal Levi <br/> (Bryce is Away)
+<td>Inbal Levi <br/>
 <td>2021-09-07 10:00 Pacific <b>(Special Date)</b>
 
 <tr>
