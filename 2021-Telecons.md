@@ -21,16 +21,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-08-31 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
+<td><a href="https://isocpp.org/files/papers/P2432R0.pdf">P2432R0</a>: Fix <code>istream_view</code> (Tentative)
+<br/><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
 <br/><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a <code>view</code>?
-<br/><a href="https://wg21.link/P2286R2">P2286R2</a>: Formatting Ranges (Time Permitting, If Needed)
 <td>B2
 <br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-09-07">Minutes</a>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-09-07">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-09-07">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2415#Library-Evolution-2021-09-07">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-09-07">Minutes</a>
-<td>Inbal Levi <br/>
+<td>Inbal Levi
 <td>2021-09-07 10:00 Pacific <b>(Special Date)</b>
 
 <tr>
