@@ -12,20 +12,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>2021-09 Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a <code>view</code>?
 <br/><a href="https://isocpp.org/files/papers/P2432R0.pdf">P2432R0</a>: Fix <code>istream_view</code>
 <br/><a href="https://wg21.link/P2278R0">P2278R0</a>: <code>cbegin</code> should always return a constant iterator
 <br/><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
-<br/><a href="https://wg21.link/P2415R0">P2415R0</a>: What is a <code>view</code>?
 <td>
 <br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2415#Library-Evolution-2021-09-09">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-09-09">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-09-09">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2276#Library-Evolution-2021-09-09">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2415#Library-Evolution-2021-09-09">Minutes</a>
 <td>Inbal Levi
 <td>2021-09-09 10:00 Pacific <b>(Special Date)</b>
 
