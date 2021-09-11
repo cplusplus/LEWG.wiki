@@ -12,6 +12,7 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 # To be prioritized:
+1. B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]
 
 # Prioritized:
 1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
@@ -78,7 +79,6 @@
 1. ~~B2: [P1339](https://wg21.link/P1339/github) Disallowing the friending of names in namespace std [SD-8]~~
 1. ~~B3: [P1682](https://wg21.link/P1682/github) std::to_underlying [IS]~~
 1. ~~B2: [P1659](https://wg21.link/P1659/github) starts_with and ends_with [IS]~~
-1. ~~B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2162](https://wg21.link/P2162/github) Inheriting from std::variant (resolving LWG3052) [IS]~~
 1. ~~B2: [P2017](https://wg21.link/P2017/github) Conditionally safe ranges [IS]~~
 1. ~~B3: [P1679](https://wg21.link/P1679/github) String Contains function [IS]~~
