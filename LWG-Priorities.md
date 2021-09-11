@@ -22,7 +22,7 @@
 1. B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**
 1. B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**
 1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
-1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As \[\[nodiscard\]\] [IS]
+1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As [[[nodiscard]]] [IS]
 
 
 # Prioritized:
