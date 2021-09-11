@@ -13,6 +13,8 @@
 
 # To be prioritized:
 1. B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]
+1. B2: [P2273](https://wg21.link/P2273/github)  Making std::unique_ptr constexpr [IS]
+
 
 # Prioritized:
 1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
