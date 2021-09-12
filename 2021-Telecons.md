@@ -419,9 +419,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><b>2021-09 Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2021/p2415r1.html">P2415R1</a>: What is a <code>view</code>?
 <br/><a href="https://isocpp.org/files/papers/P2432R0.pdf">P2432R0</a>: Fix <code>istream_view</code>
-<br/><a href="https://wg21.link/P2276R0">P2276R0</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
+<br/><a href="https://isocpp.org/files/papers/P2276R1.pdf">P2276R1</a>: Fix <code>std::cbegin()</code>, <code>std::ranges::cbegin</code>, and <code>cbegin()</code> for <code>span</code>
 <td>
-<br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
