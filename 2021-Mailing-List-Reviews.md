@@ -18,7 +18,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-||||[Issue](https://wg21.link/P2249/github)|
 |[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-||||[Issue](https://wg21.link/P2396/github)|
 |[P2363R0](https://wg21.link/P2363R0): Extending associative containers with the remaining heterogeneous overloads |-||||[Issue](https://wg21.link/P2363/github)|
 |[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-||| |[Issue](https://wg21.link/LWG3545/github)|
