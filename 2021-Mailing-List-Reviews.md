@@ -18,8 +18,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2413R0](https://wg21.link/P2413R0): Remove unsafe conversions of unique_ptr |-|Corentin Jabot|2021-08-16| |[Issue](https://wg21.link/P2413/github)|
-|[P2370R0](https://wg21.link/P2370R0): Stacktrace from exception |-|Corentin Jabot|2021-07-26| |[Issue](https://wg21.link/P2370/github)|
 |[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-||||[Issue](https://wg21.link/P2249/github)|
 |[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-||||[Issue](https://wg21.link/P2396/github)|
 |[P2363R0](https://wg21.link/P2363R0): Extending associative containers with the remaining heterogeneous overloads |-||||[Issue](https://wg21.link/P2363/github)|
@@ -57,4 +55,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2351R0](https://wg21.link/P2351R0): Mark all library static cast wrappers as \[ \[ nodiscard \] \] |-|Corentin Jabot|2021-07-06| |[Issue](https://wg21.link/P2351/github)|
 |[P2377R0](https://wg21.link/P2377R0): \[ \[ nodiscard \] \] in the Standard Library: Clause 23 Iterators library |-|Corentin Jabot|2021-07-06| |[Issue](https://wg21.link/P2377/github)|
 |[P0493R2](https://wg21.link/P0493R2): Atomic maximum/minimum |-| Inbal Levi |2021-07-19| |[Issue](https://wg21.link/P0493/github)|
-
+|[P2413R0](https://wg21.link/P2413R0): Remove unsafe conversions of unique_ptr |-|Corentin Jabot|2021-08-16| |[Issue](https://wg21.link/P2413/github)|
+|[P2370R0](https://wg21.link/P2370R0): Stacktrace from exception |-|Corentin Jabot|2021-07-26| |[Issue](https://wg21.link/P2370/github)|
