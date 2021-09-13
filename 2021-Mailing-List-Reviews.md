@@ -5,7 +5,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2417R0](https://wg21.link/P2417R0): A more constexpr bitset |-|Inbal Levi|2021-08-09| |[Issue](https://wg21.link/P2417/github)|
-|[P2413R0](https://wg21.link/P2413R0): Remove unsafe conversions of unique_ptr |-|Corentin Jabot|2021-08-16| |[Issue](https://wg21.link/P2413/github)|
 |[P2405R0](https://wg21.link/P2405R0): nullopt_t and nullptr_t should both have operator and operator== |-|Inbal Levi|2021-08-30| |[Issue](https://wg21.link/P2405/github)|
 
 ## Scheduled
@@ -19,6 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2413R0](https://wg21.link/P2413R0): Remove unsafe conversions of unique_ptr |-|Corentin Jabot|2021-08-16| |[Issue](https://wg21.link/P2413/github)|
 |[P2370R0](https://wg21.link/P2370R0): Stacktrace from exception |-|Corentin Jabot|2021-07-26| |[Issue](https://wg21.link/P2370/github)|
 |[P2249R0](https://wg21.link/P2249R0): Mixed comparisons for smart pointers |-||||[Issue](https://wg21.link/P2249/github)|
 |[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-||||[Issue](https://wg21.link/P2396/github)|
