@@ -4,14 +4,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2417R0](https://wg21.link/P2417R0): A more constexpr bitset |-|Inbal Levi|2021-08-09| |[Issue](https://wg21.link/P2417/github)|
 |[P2405R0](https://wg21.link/P2405R0): nullopt_t and nullptr_t should both have operator and operator== |-|Inbal Levi|2021-08-30| |[Issue](https://wg21.link/P2405/github)|
+|[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements to |-|Inbal Levi|2021-09-13| |[Issue](https://wg21.link/P2404/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements to |-|Inbal Levi|2021-09-13| |[Issue](https://wg21.link/P2404/github)|
+
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-27| |[Issue](https://wg21.link/P2407/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
@@ -56,3 +56,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P0493R2](https://wg21.link/P0493R2): Atomic maximum/minimum |-| Inbal Levi |2021-07-19| |[Issue](https://wg21.link/P0493/github)|
 |[P2413R0](https://wg21.link/P2413R0): Remove unsafe conversions of unique_ptr |-|Corentin Jabot|2021-08-16| |[Issue](https://wg21.link/P2413/github)|
 |[P2370R0](https://wg21.link/P2370R0): Stacktrace from exception |-|Corentin Jabot|2021-07-26| |[Issue](https://wg21.link/P2370/github)|
+|[P2417R0](https://wg21.link/P2417R0): A more constexpr bitset |-|Inbal Levi|2021-08-09| |[Issue](https://wg21.link/P2417/github)|
