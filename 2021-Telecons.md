@@ -46,6 +46,83 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <td>Inbal Levi
 <td>2021-10-12 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-18">Minutes</a>
+<td>TBD
+<td>2021-10-18 8:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-26">Minutes</a>
+<td>TBD
+<td>2021-10-26 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-01">Minutes</a>
+<td>TBD
+<td>2021-11-01 8:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-09">Minutes</a>
+<td>TBD
+<td>2021-11-09 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-15">Minutes</a>
+<td>TBD
+<td>2021-11-15 8:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-23">Minutes</a>
+<td>TBD <br/> (Bryce is Away)
+<td>2021-11-23 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-29">Minutes</a>
+<td>TBD <br/> (Bryce is Away)
+<td>2021-11-29 8:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-29">Minutes</a>
+<td>TBD <br/> (Bryce is Away)
+<td>2021-11-29 8:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-07">Minutes</a>
+<td>TBD
+<td>2021-12-07 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
+<td>TBD
+<td>2021-12-13 8:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
+<td>TBD
+<td>2021-12-21 8:00 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
