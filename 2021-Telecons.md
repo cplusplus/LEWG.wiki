@@ -66,6 +66,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-26 10:00 Pacific
 
 <tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-01">Minutes</a>
+<td>TBD
+<td>2021-11-01 8:00 Pacific
+
+<tr>
 <td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code> (Tentative)
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-01">Minutes</a>
@@ -80,11 +87,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-09 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-15">Minutes</a>
-<td>TBD
-<td>2021-11-15 8:00 Pacific
+<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code> (Tentative)
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-15">Minutes</a>
+<td>Fabio Fracassi (Tentative)
+<td>2021-11-15 13:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
