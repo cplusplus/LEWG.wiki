@@ -49,6 +49,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
+<br/><a href="https://wg21.link/P0581R2">P0581R2</a>: Standard Library Modules
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2021-10-18">Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -65,11 +66,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-26 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-01">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-01">Minutes</a>
 <td>TBD
-<td>2021-11-01 8:00 Pacific
+<td>2021-11-01 7:00 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
