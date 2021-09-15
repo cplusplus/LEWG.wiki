@@ -66,17 +66,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-26 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
+<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code> (Tentative)
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-01">Minutes</a>
-<td>Fabio Fracassi
-<td>2021-11-01 7:00 Pacific <b>(Special Time)</b>
+<td>Fabio Fracassi (Tentative)
+<td>2021-11-01 13:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>Ranges papers
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-09">Minutes</a>
-<td>TBD
+<td>Inbal Levi (Tentative)
 <td>2021-11-09 10:00 Pacific
 
 <tr>
@@ -101,17 +101,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-29 8:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-29">Minutes</a>
-<td>TBD <br/> (Bryce is Away)
-<td>2021-11-29 8:00 Pacific
-
-<tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>Ranges papers
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-07">Minutes</a>
-<td>TBD
+<td>Inbal Levi (Tentative)
 <td>2021-12-07 10:00 Pacific
 
 <tr>
