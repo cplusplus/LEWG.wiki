@@ -94,10 +94,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-23 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-29">Minutes</a>
-<td>TBD <br/> (Bryce is Away)
+<td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">Minutes</a>
+<td>Ben Craig <br/> (Tentative, Bryce is Away)
 <td>2021-11-29 8:00 Pacific
 
 <tr>
