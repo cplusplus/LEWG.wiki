@@ -48,17 +48,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-12 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-18">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2021-10-18">Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2021-10-18 8:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-26">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">Minutes</a>
+<td>Billy Baker (Tentative)
 <td>2021-10-26 10:00 Pacific
 
 <tr>
