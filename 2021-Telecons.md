@@ -61,7 +61,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">Minutes</a>
 <td>Billy Baker (Tentative)
 <td>2021-10-26 10:00 Pacific
 
