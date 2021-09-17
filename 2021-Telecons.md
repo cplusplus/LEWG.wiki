@@ -66,10 +66,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-26 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
+<td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/2370#Library-Evolution-2021-11-01">Minutes</a>
-<td>Nevin Liber (tentative)
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">Minutes</a>
+<td>Ben Craig (tentative)
 <td>2021-11-01 8:00 Pacific
 
 <tr>
@@ -108,10 +108,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-07 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">Minutes</a>
+<td>Nevin Liber (tentative)
 <td>2021-12-13 8:00 Pacific
 
 <tr>
