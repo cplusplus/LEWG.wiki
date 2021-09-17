@@ -31,7 +31,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Networking TS Async Model <b>(Joint Session with SG1)</b>
 <br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
+<br/>Merge the Networking TS into C++23
 <td>B1
+<br/>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
 <td>Bryce Adelstein Lelbach
