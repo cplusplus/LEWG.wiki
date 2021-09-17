@@ -66,10 +66,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-26 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-01">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2370">P2370</a>: Stacktrace from exception
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/2370#Library-Evolution-2021-11-01">Minutes</a>
+<td>Nevin Liber (tentative)
 <td>2021-11-01 8:00 Pacific
 
 <tr>
