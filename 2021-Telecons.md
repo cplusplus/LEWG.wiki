@@ -87,14 +87,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15 13:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td>HOLD FOR ISSUES AND LAST MINUTE CHANGES
+<td>Issues and last minute changes
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-23">Minutes</a>
-<td>TBD <br/> (Bryce is Away)
+<td>Billy Baker (Tentative) <br/> (Bryce is Away)
 <td>2021-11-23 10:00 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
+<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">Minutes</a>
 <td>Ben Craig <br/> (Tentative, Bryce is Away)
@@ -109,13 +110,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
+<br/>Revisions and spillover
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">Minutes</a>
 <td>Nevin Liber
 <td>2021-12-13 8:00 Pacific
 
 <tr>
-<td>HOLD FOR ISSUES AND LAST MINUTE CHANGES
+<td>Revisions and spillover
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
 <td>TBD
