@@ -111,7 +111,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">Minutes</a>
-<td>Nevin Liber (tentative)
+<td>Nevin Liber
 <td>2021-12-13 8:00 Pacific
 
 <tr>
