@@ -87,7 +87,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15 13:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>HOLD FOR ISSUES AND LAST MINUTE CHANGES
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-23">Minutes</a>
 <td>TBD <br/> (Bryce is Away)
@@ -115,7 +115,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-13 8:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>HOLD FOR ISSUES AND LAST MINUTE CHANGES
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
 <td>TBD
