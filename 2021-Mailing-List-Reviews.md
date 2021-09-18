@@ -11,8 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2363R0](https://wg21.link/P2363R0): Extending associative containers with the remaining heterogeneous overloads |-|Inbal Levi|2021-09-20|C++23|[Issue](https://wg21.link/P2363/github)|
-|[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-27| |[Issue](https://wg21.link/P2407/github)|
+|[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
+|[P2363R0](https://wg21.link/P2363R0): Extending associative containers with the remaining heterogeneous overloads |-|Inbal Levi|2021-09-27|C++23|[Issue](https://wg21.link/P2363/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
