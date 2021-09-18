@@ -41,10 +41,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/>Other ranges papers
+<br/>Ranges papers
 <td>B2
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-10-12">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2432#Library-Evolution-2021-10-12">P2387 Minutes</a>
 <br/>
 <td>Inbal Levi
 <td>2021-10-12 10:00 Pacific
@@ -62,8 +62,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2445R0">P2445R0</a>: <code>forward_like</code>
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">P2255 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">P2445 Minutes</a>
 <td>Billy Baker (Tentative)
 <td>2021-10-26 10:00 Pacific
 
@@ -75,14 +75,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-01 8:00 Pacific
 
 <tr>
-<td>Ranges papers
+<td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator 
+<br/>Ranges papers
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-11-09">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
+<br/>
 <td>Inbal Levi (Tentative)
 <td>2021-11-09 10:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code> (Tentative)
+<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-15">Minutes</a>
 <td>Fabio Fracassi (Tentative)
@@ -99,7 +101,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
 <br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement)
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#Library-Evolution-2021-11-29">P2363 Minutes</a>
 <td>Ben Craig <br/> (Tentative, Bryce is Away)
 <td>2021-11-29 8:00 Pacific
 
@@ -114,7 +117,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
 <br/>Revisions and spillover
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">P2370 Minutes</a>
 <td>Nevin Liber
 <td>2021-12-13 8:00 Pacific
 
