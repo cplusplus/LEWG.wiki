@@ -71,7 +71,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">Minutes</a>
-<td>Ben Craig (tentative)
+<td>Ben Craig
 <td>2021-11-01 8:00 Pacific
 
 <tr>
