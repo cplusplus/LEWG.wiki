@@ -24,6 +24,8 @@
 1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As [[[[nodiscard]]]] [IS]
 
+# To be prioritized (other)
+1. [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 
 # Prioritized:
 1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
