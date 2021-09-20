@@ -13,15 +13,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 |[P2363R0](https://wg21.link/P2363R0): Extending associative containers with the remaining heterogeneous overloads |-|Inbal Levi|2021-09-27|C++23|[Issue](https://wg21.link/P2363/github)|
+|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/LWG3545/github)|
+|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relunched with new revision <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
+|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Corentin Jabot | 2021-10-18 ||[Issue](https://wg21.link/P2283/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-||||[Issue](https://wg21.link/P2396/github)|
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-||| |[Issue](https://wg21.link/LWG3545/github)|
-|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-|||Relunched with new revision <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
-|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2||||[Issue](https://wg21.link/P2283/github)|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-||| |[Issue](https://wg21.link/P0205/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||| |[Issue](https://wg21.link/P1202/github)|
 |[P2198R0](https://wg21.link/P2198R0): Freestanding Feature-Test Macros and Implementation-Defined Extensions|-|||<!-- candidate for electronic polling -->|[Issue](https://wg21.link/P2198/github)|
