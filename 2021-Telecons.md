@@ -80,7 +80,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
 <br/>
-<td>Inbal Levi (Tentative)
+<td>Inbal Levi
 <td>2021-11-09 10:00 Pacific
 
 <tr>
