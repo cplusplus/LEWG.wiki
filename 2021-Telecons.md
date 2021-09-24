@@ -11,16 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Networking TS Async Model <b>(Joint Session with SG1)</b>
-<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
-<td>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-09-20 14:00 Pacific <b>(Special Time)</b>
-
-<tr>
-<td>Networking TS Async Model <b>(Joint Session with SG1)</b>
+<td><a href="https://wg21.link/P2444R0">P2444R0</a>: Asio Async Model <b>(Joint Session with SG1)</b>
 <br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <br/>B1
@@ -29,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-09-28 7:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td>Networking TS Async Model <b>(Joint Session with SG1)</b>
+<td><a href="https://wg21.link/P2444R0">P2444R0</a>: Asio Async Model <b>(Joint Session with SG1)</b>
 <br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <br/>Merge the Networking TS into C++23
 <td>B1
@@ -512,4 +503,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2142#Library-Evolution-2021-09-14">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-09-14 10:00 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2444R0">P2444R0</a>: Asio Async Model <b>(Joint Session with SG1)</b>
+<br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-09-20">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-09-20 14:00 Pacific <b>(Special Time)</b>
 </table>
