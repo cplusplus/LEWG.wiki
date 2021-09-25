@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2322R2">P2322R2</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code>
 <br/>Ranges papers
 <td>B2
 <br/>
