@@ -18,9 +18,9 @@
 1. B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]
 
 # To be prioritized from Sept 2021 polls (currently ongoing)
-1. B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**
-1. B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**
-1. B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**
+1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
+1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
+1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
 1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As [[[[nodiscard]]]] [IS]
 
@@ -40,7 +40,7 @@
 1. ~~B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]~~
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
-1. B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]
+1. **B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]**
 1. B2: [P1413](https://wg21.link/P1413/github) `Deprecate std::aligned_storage and std::aligned_union [IS]`
 1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
