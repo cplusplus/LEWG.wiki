@@ -498,8 +498,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2444#Joint-Library-Evolution-And-Concurrency-2021-09-20">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-09-20">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2444#Joint-Library-Evolution-And-Concurrency-2021-09-20">P2444 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-09-20">P2300 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-09-20 14:00 Pacific <b>(Special Time)</b>
 
@@ -508,8 +508,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2444#Joint-Library-Evolution-And-Concurrency-2021-09-28">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-09-28">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2444#Joint-Library-Evolution-And-Concurrency-2021-09-28">P2444 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-09-28">P2300 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-09-28 7:00 Pacific <b>(Special Time)</b>
 </table>
