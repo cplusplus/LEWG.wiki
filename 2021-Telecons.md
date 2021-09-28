@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum
-<br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> 
+<br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> (Time Permitting)
 <br/>Issues and last minute changes
 <td>B2
 <br/>B2
