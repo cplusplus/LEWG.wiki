@@ -82,7 +82,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-11-23">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
 <br/>
-<td>Billy Baker (Tentative) <br/> (Bryce is Away)
+<td>Billy Baker <br/> (Bryce is Away)
 <td>2021-11-23 10:00 Pacific
 
 <tr>
