@@ -80,6 +80,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
+<br/><a href="https://wg21.link/P2419R1">P2419R1</a>: Clarify handling of encodings in localized formatting of chrono types
 <br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
