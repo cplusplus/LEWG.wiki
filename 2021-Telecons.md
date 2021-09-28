@@ -95,6 +95,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
+<br/><a href="https://wg21.link/P0447R17">P0447R17</a>: <code>std::hive</code>
 <br/>Revisions and spillover
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">P2370 Minutes</a>
