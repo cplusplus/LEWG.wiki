@@ -73,9 +73,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum
+<br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> 
 <br/>Issues and last minute changes
-<td>TBD
+<td>B2
+<br/>B2
+<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-11-23">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
 <br/>
 <td>Billy Baker (Tentative) <br/> (Bryce is Away)
 <td>2021-11-23 10:00 Pacific
