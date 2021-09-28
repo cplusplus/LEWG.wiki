@@ -20,6 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
 <br/><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
 <br/>Ranges papers
 <td>B2
 <br/>
@@ -56,7 +57,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-01 8:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator 
+<td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
 <br/>Ranges papers
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
@@ -91,7 +92,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#Library-Evolution-2021-11-29">P2363 Minutes</a>
-<td>Ben Craig <br/> (Tentative, Bryce is Away)
+<td>Ben Craig <br/> (Bryce is Away)
 <td>2021-11-29 8:00 Pacific
 
 <tr>
