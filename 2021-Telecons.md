@@ -40,11 +40,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
 <br/><a href="https://wg21.link/P2445R0">P2445R0</a>: <code>forward_like</code>
+<br/><a href="https://wg21.link/P1885R7">P1885R7</a>: Naming Text Encodings to Demystify Them (If Ready)
 <td>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">P2255 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">P2445 Minutes</a>
-<td>Billy Baker (Tentative)
+<td>Fabio Fracassi
 <td>2021-10-26 10:00 Pacific
 
 <tr>
@@ -107,7 +108,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><i>Last design telecon for C++23</i>
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2021-12-21 8:00 Pacific
 </table>
 
