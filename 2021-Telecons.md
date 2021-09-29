@@ -31,12 +31,29 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-12<br/>10:00 to 11:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
+<td><b>Focused Telecon</b>
+<br/><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
 <br/><a href="https://wg21.link/P0581R2">P0581R2</a>: Standard Library Modules
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2021-10-18">Minutes</a>
+<br/>TBD
+<td>
+<br/>B1
+<br/>B1
+<br/>TBD
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2412#Library-Evolution-2021-10-18">P2412 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0581#Library-Evolution-2021-10-18">P0581 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-10-18<br/>8:00 to 9:30 Pacific
+<td>2021-10-18<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Focused Telecon</b>
+<br/>TBD
+<td>
+<br/>TBD
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-19">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-10-19<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
