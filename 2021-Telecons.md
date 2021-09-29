@@ -109,7 +109,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">P2370 Minutes</a>
 <td>Nevin Liber
-<td>2021-12-13<br/>8:00 to 9:30 Pacific
+<td>2021-12-13<br/>12:00 to 13:30 Pacific <b>(Special Time)</b>)
 
 <tr>
 <td>Revisions and spillover
