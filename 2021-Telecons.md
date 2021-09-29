@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-10-04">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-10-04 14:00 Pacific <b>(Special Time)</b>
+<td>2021-10-04<br/>14:00 to 15:30 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
 <br/>
 <td>Inbal Levi
-<td>2021-10-12 10:00 Pacific
+<td>2021-10-12<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
@@ -36,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2251#Library-Evolution-2021-10-18">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-10-18 8:00 Pacific
+<td>2021-10-18<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
@@ -47,14 +47,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">P2255 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">P2445 Minutes</a>
 <td>Fabio Fracassi
-<td>2021-10-26 10:00 Pacific
+<td>2021-10-26<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">Minutes</a>
 <td>Ben Craig
-<td>2021-11-01 8:00 Pacific
+<td>2021-11-01<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
@@ -63,14 +63,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
 <br/>
 <td>Inbal Levi
-<td>2021-11-09 10:00 Pacific
+<td>2021-11-09<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-15">Minutes</a>
 <td>Fabio Fracassi (Tentative)
-<td>2021-11-15 13:00 Pacific <b>(Special Time)</b>
+<td>2021-11-15<br/>13:00 to 14:30 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement First)
@@ -83,7 +83,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
 <br/>
 <td>Billy Baker <br/> (Bryce is Away)
-<td>2021-11-23 10:00 Pacific
+<td>2021-11-23<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
@@ -93,14 +93,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#Library-Evolution-2021-11-29">P2363 Minutes</a>
 <td>Ben Craig <br/> (Bryce is Away)
-<td>2021-11-29 8:00 Pacific
+<td>2021-11-29<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td>Ranges papers
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-07">Minutes</a>
 <td>Inbal Levi
-<td>2021-12-07 10:00 Pacific
+<td>2021-12-07<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
@@ -109,7 +109,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">P2370 Minutes</a>
 <td>Nevin Liber
-<td>2021-12-13 8:00 Pacific
+<td>2021-12-13<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td>Revisions and spillover
@@ -117,7 +117,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2021-12-21 8:00 Pacific
+<td>2021-12-21<br/>8:00 to 9:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
