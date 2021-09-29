@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15 13:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement)
+<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement First)
 <br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> (Time Permitting)
 <br/>Issues and last minute changes
 <td>B2
@@ -88,7 +88,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
 <br/><a href="https://wg21.link/P2419R1">P2419R1</a>: Clarify handling of encodings in localized formatting of chrono types
-<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement)
+<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement First)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#Library-Evolution-2021-11-29">P2363 Minutes</a>
