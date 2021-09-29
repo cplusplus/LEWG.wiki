@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15 13:00 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum
+<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement)
 <br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> (Time Permitting)
 <br/>Issues and last minute changes
 <td>B2
