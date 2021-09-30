@@ -24,9 +24,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-12">P2387 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
-<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2412#Library-Evolution-2021-10-12">P2412 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0581#Library-Evolution-2021-10-12">P0581 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-12">P2445 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-12<br/>10:00 to 11:30 Pacific
 
