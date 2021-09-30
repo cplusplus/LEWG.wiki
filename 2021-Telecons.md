@@ -18,30 +18,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-04<br/>14:00 to 15:30 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code>
-<br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
-<br/>Ranges papers
-<td>B2
-<br/>
+<td><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
+<br/><a href="https://wg21.link/P0581R2">P0581R2</a>: Standard Library Modules
+<br/><a href="https://wg21.link/P2445R0">P2445R0</a>: <code>forward_like</code>
+<td>B1
+<br/>B1
+<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-12">P2387 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
 <br/>
-<td>Inbal Levi
+<td>Bryce Adelstein Lelbach
 <td>2021-10-12<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td><b>Focused Telecon</b>
-<br/><a href="https://wg21.link/P2412R0">P2412R0</a>: Minimal Module Support for the Standard Library
-<br/><a href="https://wg21.link/P0581R2">P0581R2</a>: Standard Library Modules
 <br/>TBD
 <td>
-<br/>B1
-<br/>B1
 <br/>TBD
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2412#Library-Evolution-2021-10-18">P2412 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0581#Library-Evolution-2021-10-18">P0581 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-19">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-18<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
 
@@ -56,14 +51,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-19<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
-<br/><a href="https://wg21.link/P2445R0">P2445R0</a>: <code>forward_like</code>
-<br/><a href="https://wg21.link/P1885R7">P1885R7</a>: Naming Text Encodings to Demystify Them (If Ready)
+<td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
+<br/><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
+<br/>Ranges papers
 <td>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">P2255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">P2445 Minutes</a>
-<td>Fabio Fracassi
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-12">P2387 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
+<br/>
+<td>Inbal Levi
 <td>2021-10-26<br/>10:00 to 11:30 Pacific
 
 <tr>
@@ -75,6 +72,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
+<br/><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
 <br/>Ranges papers
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
@@ -90,13 +88,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15<br/>13:00 to 14:30 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement First)
+<td><a href="https://wg21.link/P1885R7">P1885R7</a>: Naming Text Encodings to Demystify Them (If Ready)
+<br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement First)
 <br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> (Time Permitting)
 <br/>Issues and last minute changes
 <td>B2
 <br/>B2
+<br/>B2
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-11-23">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-11-23">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-11-23">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
 <br/>
 <td>Billy Baker <br/> (Bryce is Away)
