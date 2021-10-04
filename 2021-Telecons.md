@@ -12,8 +12,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
+<br/><a href="https://isocpp.org/files/papers/P2464R0.html">P2464R0</a>: Ruminations on networking and executors <b>(Joint Session with SG1)</b>
+<br/><a href="https://isocpp.org/files/papers/P2469R0.pdf">P2469R0</a>: Response to P2464: The Networking TS is baked, P2300 Sender/Receiver is
+not <b>(Joint Session with SG1)</b>
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-10-04">Minutes</a>
+<br/>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2300 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2464#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2464 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2469#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2469 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-04<br/>14:00 to 15:30 Pacific <b>(Special Time)</b>
 
