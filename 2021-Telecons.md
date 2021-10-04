@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2300R1">P2300R1</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
+<td><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code> <b>(Joint Session with SG1)</b>
 <br/><a href="https://isocpp.org/files/papers/P2464R0.html">P2464R0</a>: Ruminations on networking and executors <b>(Joint Session with SG1)</b>
 <br/><a href="https://isocpp.org/files/papers/P2469R0.pdf">P2469R0</a>: Response to P2464: The Networking TS is baked, P2300 Sender/Receiver is
 not <b>(Joint Session with SG1)</b>
