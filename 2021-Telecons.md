@@ -20,7 +20,7 @@ not <b>(Joint Session with SG1)</b>
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2300 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2464#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2464 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2469#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2469 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2464#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2469 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-04<br/>14:00 to 15:30 Pacific <b>(Special Time)</b>
 
