@@ -8,15 +8,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements to |-|Inbal Levi|2021-09-13| |[Issue](https://wg21.link/P2404/github)|
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
 |[P2363R1](https://wg21.link/P2363R1): Extending associative containers with the remaining heterogeneous overloads |-|Inbal Levi|2021-09-27|C++23|[Issue](https://wg21.link/P2363/github)|
+|[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-11| |[Issue](https://wg21.link/P2419/github)|
-|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-18 |Relunched with new revision <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-10-25| |[Issue](https://wg21.link/LWG3545/github)|
-|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-11-01 ||[Issue](https://wg21.link/P2283/github)|
+|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relunched with new revision <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
+|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-10-18| |[Issue](https://wg21.link/LWG3545/github)|
+|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-11-25 ||[Issue](https://wg21.link/P2283/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
