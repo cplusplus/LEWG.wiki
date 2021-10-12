@@ -85,16 +85,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
-<br/><a href="https://wg21.link/P2419R1">P2419R1</a>: Clarify handling of encodings in localized formatting of chrono types (Try Mailing List Advancement First)
 <br/><a href="https://wg21.link/PWAKELY">PWAKELY</a>: Support for opening files in exclusive mode (Try Mailing List Advancement First)
 <br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement First)
 <td>B3
 <br/>B2
-<br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2419#Library-Evolution-2021-11-29">P2419 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2419#Library-Evolution-2021-11-29">PWAKELY Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PWAKELY#Library-Evolution-2021-11-29">PWAKELY Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#Library-Evolution-2021-11-29">P2363 Minutes</a>
 <td>Ben Craig <br/> (Bryce is Away)
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
