@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2465R0.pdf">P2465R0</a>: Standard Library Modules <code>std</code> and <code>std.all</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2465#Library-Evolution-2021-10-12">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-10-12<br/>10:00 to 11:30 Pacific
-
-<tr>
 <td><b>Focused Telecon</b>
 <br/>TBD
 <td>
@@ -553,4 +546,11 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2464#Joint-Library-Evolution-And-Concurrency-2021-10-04">P2469 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-04<br/>14:00 to 15:30 Pacific <b>(Special Time)</b>
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/D2465R0.pdf">P2465R0</a>: Standard Library Modules <code>std</code> and <code>std.all</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2465#Library-Evolution-2021-10-12">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-10-12<br/>10:00 to 11:30 Pacific
 </table>
