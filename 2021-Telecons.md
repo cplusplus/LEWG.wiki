@@ -65,7 +65,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19">Minutes</a>
 <td>Ben Craig
-<td>2021-10-19<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
+<td>2021-10-19<br/>9:30 to 11:00 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
