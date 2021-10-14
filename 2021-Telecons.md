@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><b>Focused Telecon</b>
+<td><b>Focused Telecon: Ranges</b>
 <br/><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
 <br/><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
 <br/><a href="https://wg21.link/P2440R0">P2440R0</a>: <code>ranges::iota</code>, <code>ranges::shift_left</code>, and <code>ranges::shift_right</code>
@@ -33,17 +33,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-18">P2443 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-18">P2322 Minutes</a>
 <td>Inbal Levi
-<td>2021-10-18<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
+<td>2021-10-18<br/>7:00 to 9:00 Pacific
 
 <tr>
-<td><b>Focused Telecon</b>
+<td><b>Focused Telecon: Directions for Senders & Receivers</b>
 <br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code> (maybe-eager/strictly-lazy API split, open questions from authors)
 <td>
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-18">P2300 Minutes</a>
 <td>Inbal Levi
-<td>2021-10-18<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
+<td>2021-10-18<br/>9:30 to 11:00 Pacific
 
 <tr>
 <td><b>Focused Telecon</b>
