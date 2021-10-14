@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><b>Focused Telecon: Ranges</b>
 <br/><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
+<br/><a href="https://isocpp.org/files/papers/P2255R2.html">P2255R2</a>: A type trait to detect reference binding to temporary
 <br/><a href="https://wg21.link/P2440R0">P2440R0</a>: <code>ranges::iota</code>, <code>ranges::shift_left</code>, and <code>ranges::shift_right</code>
 <br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and views::slide</code>
 <br/><a href="https://wg21.link/P2443R0">P2443R0</a>: <code>views::chunk_by</code>
@@ -36,23 +36,35 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-18<br/>7:00 to 9:00 Pacific
 
 <tr>
-<td><b>Focused Telecon: Directions for Senders & Receivers</b>
-<br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code> (maybe-eager/strictly-lazy API split, open questions from authors)
+<td><b>Focused Telecon: Senders & Receivers Directional Discussions</b>
+<br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
+<br/>Discussion of maybe-eager/strictly-lazy split API removed in R2
+<br/>Open questions from authors
 <td>
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-18">P2300 Minutes</a>
-<td>Inbal Levi
+<td>Fabio Fracassi
 <td>2021-10-18<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><b>Focused Telecon</b>
-<br/>TBD
+<td><b>Focused Telecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
 <td>
-<br/>TBD
+<br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-10-19">Minutes</a>
-<td>Bryce Adelstein Lelbach
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19">Minutes</a>
+<td>Nevin Liber
+<td>2021-10-19<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Focused Telecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
+<br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19">Minutes</a>
+<td>Ben Craig
 <td>2021-10-19<br/>7:00 to 9:00 Pacific<br/>9:30 to 11:00 Pacific
 
 <tr>
