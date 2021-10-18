@@ -68,7 +68,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-19<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code> (finalize naming)
+<td><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code> (finalize names)
 <br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
 <br/>Ranges papers
 <td>B2
