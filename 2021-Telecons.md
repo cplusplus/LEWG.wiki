@@ -44,7 +44,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-18">P2300 Minutes</a>
-<td>Fabio Fracassi
+<td>Ben Craig
 <td>2021-10-18<br/>9:30 to 11:00 Pacific
 
 <tr>
@@ -54,7 +54,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19">Minutes</a>
-<td>Nevin Liber
+<td>Fabio Fracassi
 <td>2021-10-19<br/>7:00 to 9:00 Pacific
 
 <tr>
