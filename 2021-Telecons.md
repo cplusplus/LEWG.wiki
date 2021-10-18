@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><b>Focused Telecon: Ranges</b>
 <br/><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code>
+<br/><a href="https://isocpp.org/files/papers/P2322R5.html">P2322R5</a>: <code>ranges::fold</code>
 <br/><a href="https://wg21.link/P2440R0">P2440R0</a>: <code>ranges::iota</code>, <code>ranges::shift_left</code>, and <code>ranges::shift_right</code>
 <br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and views::slide</code>
 <br/><a href="https://wg21.link/P2443R0">P2443R0</a>: <code>views::chunk_by</code>
