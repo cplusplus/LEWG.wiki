@@ -68,14 +68,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-10-19<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2387R0">P2387R0</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code>
+<td><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code> (finalize naming)
 <br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
 <br/>Ranges papers
 <td>B2
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-12">P2387 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-12">P2387 Minutes</a>
 <br/>
 <td>Inbal Levi
 <td>2021-10-26<br/>10:00 to 11:30 Pacific
