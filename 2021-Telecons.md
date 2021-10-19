@@ -11,31 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><b>Focused Telecon: Ranges</b>
-<br/><a href="https://isocpp.org/files/papers/P2322R1.html">P2387R1</a>: Pipe support for user-defined range adaptors
-<br/><a href="https://isocpp.org/files/papers/P2322R5.html">P2322R5</a>: <code>ranges::fold</code>
-<br/><a href="https://wg21.link/P2440R0">P2440R0</a>: <code>ranges::iota</code>, <code>ranges::shift_left</code>, and <code>ranges::shift_right</code>
-<br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and views::slide</code>
-<br/><a href="https://wg21.link/P2443R0">P2443R0</a>: <code>views::chunk_by</code>
-<br/><a href="https://isocpp.org/files/papers/P2255R2.html">P2255R2</a>: A type trait to detect reference binding to temporary
-<td>
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-18">P2387 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-18">P2322 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2440#Library-Evolution-2021-10-18">P2440 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2442#Library-Evolution-2021-10-18">P2442 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-18">P2443 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-18">P2255 Minutes</a>
-<td>Inbal Levi
-<td>2021-10-18<br/>7:00 to 9:00 Pacific
-
-<tr>
 <td><b>Focused Telecon: Senders & Receivers Directional Discussions</b>
 <br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
 <br/>Discussion of maybe-eager/strictly-lazy split API removed in R2
@@ -587,4 +562,29 @@ not <b>(Joint Session with SG1)</b>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2465#Library-Evolution-2021-10-12">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-10-12<br/>10:00 to 11:30 Pacific
+
+<tr>
+<td><b>Focused Telecon: Ranges</b>
+<br/><a href="https://isocpp.org/files/papers/P2322R1.html">P2387R1</a>: Pipe support for user-defined range adaptors
+<br/><a href="https://isocpp.org/files/papers/P2322R5.html">P2322R5</a>: <code>ranges::fold</code>
+<br/><a href="https://wg21.link/P2440R0">P2440R0</a>: <code>ranges::iota</code>, <code>ranges::shift_left</code>, and <code>ranges::shift_right</code>
+<br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and views::slide</code>
+<br/><a href="https://wg21.link/P2443R0">P2443R0</a>: <code>views::chunk_by</code>
+<br/><a href="https://isocpp.org/files/papers/P2255R2.html">P2255R2</a>: A type trait to detect reference binding to temporary
+<td>
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2387#Library-Evolution-2021-10-18">P2387 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-18">P2322 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2440#Library-Evolution-2021-10-18">P2440 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2442#Library-Evolution-2021-10-18">P2442 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-18">P2443 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-18">P2255 Minutes</a>
+<td>Inbal Levi
+<td>2021-10-18<br/>7:00 to 9:00 Pacific
 </table>
