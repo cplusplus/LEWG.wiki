@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2322R4">P2322R4</a>: <code>ranges::fold</code> (finalize names)
+<td><a href="https://isocpp.org/files/papers/P2322R5">P2322R5</a>: <code>ranges::fold</code> (finalize names)
 <br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
 <br/>Ranges papers
 <td>B2
