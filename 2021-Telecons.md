@@ -12,14 +12,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2322R5">P2322R5</a>: <code>ranges::fold</code> (finalize names)
-<br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and views::slide</code>
+<br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and <code>views::slide</code>
 <br/><a href="https://wg21.link/P2443R0">P2443R0</a>: <code>views::chunk_by</code>
 <br/><a href="https://isocpp.org/files/papers/P2255R2.html">P2255R2</a>: A type trait to detect reference binding to temporary
-<br/>Ranges papers
 <td> B2
 <br/> B2
 <br/> B2
-<br/> B2
+<br/>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2442#Library-Evolution-2021-10-12">P2442 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-12">P2443 Minutes</a>
