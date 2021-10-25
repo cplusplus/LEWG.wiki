@@ -35,13 +35,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
-<br/><a href="https://wg21.link/P2255R1">P2255R1</a>: A type trait to detect reference binding to temporary
 <br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
 <td>-
-<br/>-
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-11-09">P2255 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#Library-Evolution-2021-11-09">P2374 Minutes</a>
 <td>Inbal Levi
 <td>2021-11-09<br/>10:00 to 11:30 Pacific
