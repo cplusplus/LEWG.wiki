@@ -13,7 +13,7 @@
 
 # To be prioritized from Summer 2021 polls
 1. ~~B2: [P2372](https://wg21.link/P2372/github)  Fixing locale handling in chrono formatters [IS] **C++20**~~
-1. B3: [P0533](https://wg21.link/P0533/github)  constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]
+1. ~~B3: [P0533](https://wg21.link/P0533/github)  constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. B2: [P2273](https://wg21.link/P2273/github)  Making std::unique_ptr constexpr [IS]
 1. B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]
 
