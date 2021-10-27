@@ -19,10 +19,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/> B2
 <br/> B2
 <br/>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-12">P2322 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2442#Library-Evolution-2021-10-12">P2442 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-12">P2443 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-12">P2255 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-26">P2322 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2442#Library-Evolution-2021-10-26">P2442 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-26">P2443 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">P2255 Minutes</a>
 <td>Inbal Levi
 <td>2021-10-26<br/>10:00 to 11:30 Pacific
 
