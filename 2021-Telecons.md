@@ -15,14 +15,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2442R0">P2442R0</a>: Windowing range adaptors: <code>views::chunk</code> and <code>views::slide</code>
 <br/><a href="https://wg21.link/P2443R0">P2443R0</a>: <code>views::chunk_by</code>
 <br/><a href="https://isocpp.org/files/papers/P2255R2.html">P2255R2</a>: A type trait to detect reference binding to temporary
+<br/><a href="https://wg21.link/P2445r0">P2445R0</a>: <code>std::forward_like</code>
 <td> B2
 <br/> B2
 <br/> B2
+<br/>-
 <br/>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2322#Library-Evolution-2021-10-26">P2322 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2442#Library-Evolution-2021-10-26">P2442 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2443#Library-Evolution-2021-10-26">P2443 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2255#Library-Evolution-2021-10-26">P2255 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">P2445 Minutes</a>
 <td>Inbal Levi
 <td>2021-10-26<br/>10:00 to 11:30 Pacific
 
