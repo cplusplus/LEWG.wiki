@@ -17,7 +17,7 @@
 1. B2: [P2273](https://wg21.link/P2273/github)  Making std::unique_ptr constexpr [IS]
 1. B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]
 
-# To be prioritized from Sept 2021 polls (currently ongoing)
+# To be prioritized from Sept 2021 polls
 1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
 1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
 1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
