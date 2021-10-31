@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2454R0">P2368R0</a>: <b>2021 November Library Evolution Polls Final Discussion Telecon</b>
+<td><a href="https://wg21.link/P2454R0">P2454R0</a>: <b>2021 November Library Evolution Polls Final Discussion Telecon</b>
 <br/><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
 <td>
 <br/>B3
