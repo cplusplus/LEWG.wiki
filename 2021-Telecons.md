@@ -554,7 +554,7 @@ not <b>(Joint Session with SG1)</b>
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19-Part-1">Minutes</a>
 <td>Fabio Fracassi
 <td>2021-10-19<br/>7:00 to 9:00 Pacific
 
@@ -564,7 +564,7 @@ not <b>(Joint Session with SG1)</b>
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-10-19-Part-2">Minutes</a>
 <td>Ben Craig
 <td>2021-10-19<br/>9:30 to 11:00 Pacific
 
