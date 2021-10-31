@@ -12,8 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-10-25 ||[Issue](https://wg21.link/P2283/github)|
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-11-01| |[Issue](https://wg21.link/LWG3545/github)|
+|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-11-01 ||[Issue](https://wg21.link/P2283/github)|
+|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-11-08| |[Issue](https://wg21.link/LWG3545/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
