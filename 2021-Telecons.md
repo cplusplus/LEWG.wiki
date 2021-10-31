@@ -82,7 +82,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0447#Library-Evolution-2021-12-13">P0447 Minutes</a>
 <br/>
 <td>Nevin Liber
-<td>2021-12-13<br/>12:00 to 13:30 Pacific <b>(Special Time)</b>)
+<td>2021-12-13<br/>12:00 to 13:30 Pacific <b>(Special Time)</b>
 
 <tr>
 <td><b><i>Last Design Telecon for C++23</i></b>
