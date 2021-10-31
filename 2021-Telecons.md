@@ -35,16 +35,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15<br/>13:00 to 14:30 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P1885R7">P1885R7</a>: Naming Text Encodings to Demystify Them (If Ready)
-<br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement First)
+<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic maximum/minimum (Try Mailing List Advancement First)
 <br/><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> (Time Permitting)
 <br/>Issues and last minute changes
 <td>B2
 <br/>B2
 <br/>B2
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-11-23">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-11-23">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-11-23">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
 <br/>
 <td>Billy Baker <br/> (Bryce is Away)
