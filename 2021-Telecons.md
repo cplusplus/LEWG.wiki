@@ -34,8 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15<br/>13:00 to 14:30 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><a href="https://wg21.link/P2447R0">P2447R0</a>: Create a <code>std::span</code> from a <code>std::initializer_list</code> (Time Permitting)
-<br/>Issues and last minute changes
+<td>TBD
 <td>B2
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
@@ -45,8 +44,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
-<br/><a href="https://wg21.link/PWAKELY">PWAKELY</a>: Support for opening files in exclusive mode (Try Mailing List Advancement First)
-<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads (Try Mailing List Advancement First)
+<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads
 <td>B3
 <br/>B2
 <br/>B3
