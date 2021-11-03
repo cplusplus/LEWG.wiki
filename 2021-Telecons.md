@@ -78,14 +78,69 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-13<br/>12:00 to 13:30 Pacific <b>(Special Time)</b>
 
 <tr>
-<td><b><i>Last Design Telecon for C++23</i></b>
-<br/>Revisions and Spillover
+<td>Revisions and Spillover
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
+<td>TBD
+<td>2021-12-21<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td>TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-04">Minutes</a>
+<br/>
+<td>TBD
+<td>2022-01-04<br/>10:00 to 11:30 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
+<td>TBD
+<td>2022-01-10<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
+<td>TBD
+<td>2022-01-10<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-1">Minutes</a>
+<td>TBD
+<td>2022-01-11<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
+<br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
+<td>TBD
+<td>2022-01-11<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Last C++23 Design Telecon</b>
+<br/>Revisions
 <td>TBD
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-18">Minutes</a>
 <br/>
-<td>Bryce Adelstein Lelbach
-<td>2021-12-21<br/>8:00 to 9:30 Pacific
+<td>TBD
+<td>2022-01-18<br/>10:00 to 11:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -513,7 +568,7 @@ not <b>(Joint Session with SG1)</b>
 <td>2021-10-12<br/>10:00 to 11:30 Pacific
 
 <tr>
-<td><b>Focused Telecon: Ranges</b>
+<td><b>Supertelecon: Ranges</b>
 <br/><a href="https://isocpp.org/files/papers/P2322R1.html">P2387R1</a>: Pipe support for user-defined range adaptors
 <br/><a href="https://isocpp.org/files/papers/P2322R5.html">P2322R5</a>: <code>ranges::fold</code>
 <br/><a href="https://wg21.link/P2440R0">P2440R0</a>: <code>ranges::iota</code>, <code>ranges::shift_left</code>, and <code>ranges::shift_right</code>
@@ -530,7 +585,7 @@ not <b>(Joint Session with SG1)</b>
 
 
 <tr>
-<td><b>Focused Telecon: Senders & Receivers Directional Discussions</b>
+<td><b>Supertelecon: Senders & Receivers Directional Discussions</b>
 <br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
 <br/>Discussion of maybe-eager/strictly-lazy split API removed in R2
 <br/>Open questions from authors
@@ -542,7 +597,7 @@ not <b>(Joint Session with SG1)</b>
 <td>2021-10-18<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><b>Focused Telecon: Senders & Receivers Library Design Review</b>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
 <td>
 <br/>B1
@@ -552,7 +607,7 @@ not <b>(Joint Session with SG1)</b>
 <td>2021-10-19<br/>7:00 to 9:00 Pacific
 
 <tr>
-<td><b>Focused Telecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
+<td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
 <br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
 <td>
 <br/>B1
