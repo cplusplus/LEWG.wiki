@@ -124,7 +124,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
-<br/><a href="https://isocpp.org/files/papers/P2300R2.html">P2300R2</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
