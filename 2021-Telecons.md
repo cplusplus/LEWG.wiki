@@ -55,8 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td>TBD
-<br/>Ranges papers
+<td><i>TBD ranges papers</i>
 <td>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-07">Minutes</a>
 <td>Inbal Levi
