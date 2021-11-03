@@ -11,17 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2454R0">P2454R0</a>: <b>2021 November Library Evolution Polls Final Discussion Telecon</b>
-<br/><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
-<td>
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">P2454 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">P0009 Minutes</a>
-<td>Ben Craig
-<td>2021-11-01<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
 <br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
 <br/><a href="https://wg21.link/P2446R0">P2446R0</a>: <code>views::move</code>
@@ -590,5 +579,17 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2445#Library-Evolution-2021-10-26">P2445 Minutes</a>
 <td>Inbal Levi
 <td>2021-10-26<br/>10:00 to 11:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2454R0">P2454R0</a>: <b>2021 November Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://wg21.link/P1885R4">P1885R4</a>: Naming Text Encodings to Demystify Them 
+<br/><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
+<td>
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1885#Library-Evolution-2021-11-01">P1885 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">P0009 Minutes</a>
+<td>Ben Craig
+<td>2021-11-01<br/>8:00 to 9:30 Pacific
 
 </table>
