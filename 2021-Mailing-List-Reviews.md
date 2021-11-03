@@ -6,7 +6,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
 |[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
-|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relunched <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
+|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relaunched <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
 
 ## Scheduled
 
