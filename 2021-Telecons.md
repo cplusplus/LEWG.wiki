@@ -57,11 +57,47 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><i>TBD ranges papers</i>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <td>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-07">Minutes</a>
-<td>Inbal Levi
-<td>2021-12-07<br/>10:00 to 11:30 Pacific
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
+<td>TBD
+<td>2021-12-06<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
+<td>TBD
+<td>2021-12-06<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-1">Minutes</a>
+<td>TBD
+<td>2021-12-07<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/>Revisions and spillover
+<td>
+<br/>B1
+<br/>
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
+<br/>
+<td>TBD
+<td>2021-12-07<br/>9:30 to 11:00 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
