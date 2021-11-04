@@ -92,7 +92,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
-<br/>Revisions and spillover
+<br/>Revisions and Spillover
 <td>
 <br/>B1
 <br/>
@@ -170,12 +170,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Last C++23 Design Telecon</b>
-<br/>Revisions
+<br/>Revisions and Spillover
 <td>TBD
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-18">Minutes</a>
 <br/>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2022-01-18<br/>10:00 to 11:30 Pacific
 </table>
 
