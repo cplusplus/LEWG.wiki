@@ -39,10 +39,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
 <br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes
+<br/>Prioritization of Forwarded Proposal (Time Permitting)
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-23">Minutes</a>
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">P2198 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-23">P2407 Minutes</a>
+<br/>
 <td>Billy Baker <br/> (Bryce is Away)
 <td>2021-11-22<br/>10:00 to 11:30 Pacific <b>(Special Day)</b>
 
@@ -87,7 +90,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-07<br/>7:00 to 9:00 Pacific
 
 <tr>
-<td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <br/>Revisions and spillover
 <td>
@@ -100,31 +103,29 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2370R0">P2370R0</a>: Stacktrace from exception
-<br/><a href="https://wg21.link/P0447R17">P0447R17</a>: <code>std::hive</code>
-<br/>Revisions and Spillover
+<td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
 <td>B3
-<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-12-13">P0009 Minutes</a>
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2370#Library-Evolution-2021-12-13">P2370 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0447#Library-Evolution-2021-12-13">P0447 Minutes</a>
-<br/>
-<td>Nevin Liber
-<td>2021-12-13<br/>12:00 to 13:30 Pacific <b>(Special Time)</b>
+<td>TBD
+<td>2021-12-13<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td>Revisions and Spillover
+<br/>Prioritization of Forwarded Papers
 <td>TBD
+<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
+<br/>
 <td>TBD
 <td>2021-12-21<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td>TBD
+<td>TBD Ranges
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-04">Minutes</a>
 <br/>
-<td>TBD
+<td>Inbal Levi
 <td>2022-01-04<br/>10:00 to 11:30 Pacific
 
 <tr>
