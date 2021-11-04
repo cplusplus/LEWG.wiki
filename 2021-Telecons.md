@@ -28,28 +28,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
+<br/><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating point types (Time Permitting)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-15">Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-15">P2168 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-11-15<br/>13:00 to 14:30 Pacific <b>(Special Time)</b>
 
 <tr>
-<td>TBD
+<td><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
+<br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes
 <td>B2
-<br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2447#Library-Evolution-2021-11-23">Minutes</a>
-<br/>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-23">Minutes</a>
 <td>Billy Baker <br/> (Bryce is Away)
-<td>2021-11-23<br/>10:00 to 11:30 Pacific
+<td>2021-11-22<br/>10:00 to 11:30 Pacific <b>(Special Day)</b>
 
 <tr>
-<td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
-<br/><a href="https://wg21.link/P2363R0">P2363R0</a>: Extending associative containers with the remaining heterogeneous overloads
+<td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted output
+<br/><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended floating point types
 <td>B3
-<br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2363#Library-Evolution-2021-11-29">P2363 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-29">P2363 Minutes</a>
 <td>Ben Craig <br/> (Bryce is Away)
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
