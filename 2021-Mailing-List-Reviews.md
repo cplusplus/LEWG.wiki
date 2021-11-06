@@ -12,11 +12,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-11-01 ||[Issue](https://wg21.link/P2283/github)|
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-11-08| |[Issue](https://wg21.link/LWG3545/github)|
-|[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms |-|Inbal Levi| 2021-11-15 |Relaunched|[Issue](https://wg21.link/P2248/github)|
-|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot| 2021-11-22 ||[Issue](https://wg21.link/P2447/github)|
-|[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_ref |-|Inbal Levi| 2021-11-29 ||[Issue](https://wg21.link/P2472/github)|
+|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-11-08 ||[Issue](https://wg21.link/P2283/github)|
+|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-11-15| |[Issue](https://wg21.link/LWG3545/github)|
+|[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms |-|Inbal Levi| 2021-11-22 |Relaunched|[Issue](https://wg21.link/P2248/github)|
+|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot| 2021-11-29 ||[Issue](https://wg21.link/P2447/github)|
+|[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_ref |-|Inbal Levi| 2021-12-06 ||[Issue](https://wg21.link/P2472/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
