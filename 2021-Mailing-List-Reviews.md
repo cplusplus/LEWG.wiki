@@ -6,7 +6,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
 |[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
-|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relaunched <!-- candidate for electronic polling --> |[Issue](https://wg21.link/P2249/github)|
 
 ## Scheduled
 
@@ -61,3 +60,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2405R0](https://wg21.link/P2405R0): nullopt_t and nullptr_t should both have operator and operator== |-|Inbal Levi|2021-08-30| |[Issue](https://wg21.link/P2405/github)|
 |[P2404R0](https://wg21.link/P2404R0): Relaxing equality_comparable_with's and three_way_comparable_with's common reference requirements |-|Inbal Levi|2021-09-13| |[Issue](https://wg21.link/P2404/github)|
 |[P2363R1](https://wg21.link/P2363R1): Extending associative containers with the remaining heterogeneous overloads |-|Inbal Levi|2021-09-27||[Issue](https://wg21.link/P2363/github)|
+|[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relaunched|[Issue](https://wg21.link/P2249/github)|
