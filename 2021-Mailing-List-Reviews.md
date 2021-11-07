@@ -11,18 +11,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Inbal Levi| 2021-11-08 ||[Issue](https://wg21.link/P2283/github)|
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-11-15| |[Issue](https://wg21.link/LWG3545/github)|
-|[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms |-|Inbal Levi| 2021-11-22 |Relaunched|[Issue](https://wg21.link/P2248/github)|
-|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot| 2021-11-29 ||[Issue](https://wg21.link/P2447/github)|
-|[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_ref |-|Inbal Levi| 2021-12-06 ||[Issue](https://wg21.link/P2472/github)|
+|[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 ||[Issue](https://wg21.link/P2396/github)|
+|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Corentin Jabot | 2021-11-15 ||[Issue](https://wg21.link/P2283/github)|
+|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Inbal Levi |2021-11-22| |[Issue](https://wg21.link/LWG3545/github)|
+|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Inbal Levi |2021-11-22||[Issue](https://wg21.link/P2447/github)|
+|[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms |-|Corentin Jabot| 2021-11-29 |Relaunched|[Issue](https://wg21.link/P2248/github)|
+|[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_ref |-| Inbal Levi| 2021-12-06 ||[Issue](https://wg21.link/P2472/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-||||[Issue](https://wg21.link/P2396/github)|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-||| |[Issue](https://wg21.link/P0205/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||| |[Issue](https://wg21.link/P1202/github)|
 |[P2198R0](https://wg21.link/P2198R0): Freestanding Feature-Test Macros and Implementation-Defined Extensions|-|||<!-- candidate for electronic polling -->|[Issue](https://wg21.link/P2198/github)|
