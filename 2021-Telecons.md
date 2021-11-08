@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-29">P2363 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-29">P1467 Minutes</a>
 <td>Ben Craig <br/> (Bryce is Away)
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
