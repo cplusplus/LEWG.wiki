@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
-<br/><a href="https://wg21.link/P2374R1">P2374R1</a>: <code>views::cartesian_product</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/SG9/P2374R2.html">P2374R2</a>: <code>views::cartesian_product</code>
 <br/><a href="https://wg21.link/P2446R0">P2446R0</a>: <code>views::move</code>
 <br/><a href="https://wg21.link/P2441R0">P2441R0</a>: <code>views::join_with</code>
 <td>B2
