@@ -6,12 +6,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
 |[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
+|[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 ||[Issue](https://wg21.link/P2396/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 ||[Issue](https://wg21.link/P2396/github)|
 |[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Corentin Jabot | 2021-11-15 ||[Issue](https://wg21.link/P2283/github)|
 |[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Inbal Levi |2021-11-22| |[Issue](https://wg21.link/LWG3545/github)|
 |[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Inbal Levi |2021-11-22||[Issue](https://wg21.link/P2447/github)|
