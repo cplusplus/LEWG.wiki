@@ -11,21 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
-<br/><a href="https://wg21.link/P2374R2">P2374R2</a>: <code>views::cartesian_product</code>
-<br/><a href="https://wg21.link/P2446R0">P2446R0</a>: <code>views::move</code>
-<br/><a href="https://wg21.link/P2441R0">P2441R0</a>: <code>views::join_with</code>
-<td>B2
-<br/>B3
-<br/>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#Library-Evolution-2021-11-09">P2374 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2446#Library-Evolution-2021-11-09">P2446 Minutes</a>
-<td>Inbal Levi
-<td>2021-11-09<br/>10:00 to 11:30 Pacific <br/>
-
-<tr>
 <td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
 <br/><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
 <td>B3
@@ -676,5 +661,19 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-01">P0009 Minutes</a>
 <td>Ben Craig
 <td>2021-11-01<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
+<br/><a href="https://wg21.link/P2374R2">P2374R2</a>: <code>views::cartesian_product</code>
+<br/><a href="https://wg21.link/P2446R0">P2446R0</a>: <code>views::move</code>
+<td>B2
+<br/>B3
+<br/>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#Library-Evolution-2021-11-09">P2374 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2446#Library-Evolution-2021-11-09">P2446 Minutes</a>
+<td>Inbal Levi
+<td>2021-11-09<br/>10:00 to 11:30 Pacific <br/>
 
 </table>
