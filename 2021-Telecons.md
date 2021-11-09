@@ -22,9 +22,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2278#Library-Evolution-2021-11-09">P2278 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2374#Library-Evolution-2021-11-09">P2374 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2446#Library-Evolution-2021-11-09">P2446 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2441#Library-Evolution-2021-11-09">P2441 Minutes</a>
 <td>Inbal Levi
-<td>2021-11-09<br/>10:00 to 11:30 Pacific <br/><a href="https://www.worldtimebuddy.com/?qm=1&lid=8,5,100,12&h=8&date=2021-11-9&sln=10-11.5&hf=0">[Time Zones]</a>
+<td>2021-11-09<br/>10:00 to 11:30 Pacific <br/>
 
 <tr>
 <td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
@@ -36,23 +35,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-15<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td>
-<br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes
+<td>TBD
 <br/>Prioritization of Forwarded Proposal (Time Permitting)
-<td>B2
-<br/>B2
+<td>TBD
 <br/>
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-23">P2407 Minutes</a>
-<br/>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-23"> Minutes</a>
 <td>Billy Baker <br/> (Bryce is Away)
 <td>2021-11-22<br/>10:00 to 11:30 Pacific <b>(Special Day)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
+<br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
-<td>Ben Craig <br/> (Bryce is Away)
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-29">P2407 Minutes</a>
+<td>Fabio Fracassi <br/> (Bryce is Away)
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
 <tr>
@@ -101,7 +99,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-12-13">P0009 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-12-13">Minutes</a>
 <br/>
 <td>TBD
 <td>2021-12-13<br/>10:00 to 11:30 Pacific
