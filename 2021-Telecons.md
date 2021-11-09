@@ -28,19 +28,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
+<br/><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">P2198 Minutes</a>
 <td>Fabio Fracassi
 <td>2021-11-15<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
+<td>
 <br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes
 <br/>Prioritization of Forwarded Proposal (Time Permitting)
 <td>B2
 <br/>B2
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">P2198 Minutes</a>
+<td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-23">P2407 Minutes</a>
 <br/>
 <td>Billy Baker <br/> (Bryce is Away)
