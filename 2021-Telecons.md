@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2446#Library-Evolution-2021-11-09">P2446 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2441#Library-Evolution-2021-11-09">P2441 Minutes</a>
 <td>Inbal Levi
-<td>2021-11-09<br/>10:00 to 11:30 Pacific <br/><a href="https://www.worldtimebuddy.com/?qm=1&lid=8,5,100,12&h=8&date=2021-11-9&sln=10-11.5&hf=0">[TimeZones]</a>
+<td>2021-11-09<br/>10:00 to 11:30 Pacific <br/><a href="https://www.worldtimebuddy.com/?qm=1&lid=8,5,100,12&h=8&date=2021-11-9&sln=10-11.5&hf=0">[Time Zones]</a>
 
 <tr>
 <td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
