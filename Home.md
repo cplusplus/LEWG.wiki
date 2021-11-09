@@ -21,6 +21,7 @@ Chair Guide
   * [Chair Notes](https://github.com/cplusplus/LEWG/wiki/Chair-Notes-Templates)
   * [Polls](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
   * [Outcomes](https://github.com/cplusplus/LEWG/wiki/Outcome-Templates)
+  * [Telecon Names](https://github.com/cplusplus/LEWG/wiki/Telecon-Names)
 * [Prioritization](https://github.com/cplusplus/LEWG/wiki/Prioritization)
 
 Tracking
