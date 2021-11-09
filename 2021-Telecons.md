@@ -47,12 +47,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-22<br/>10:00 to 11:30 Pacific <b>(Special Day)</b>
 
 <tr>
-<td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted output
-<br/><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended floating point types
+<td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
 <td>B3
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-29">P1467 Minutes</a>
 <td>Ben Craig <br/> (Bryce is Away)
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
