@@ -11,8 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://brevzin.github.io/cpp_proposals/2278_cbegin/p2278r1.html">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
-<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/SG9/P2374R2.html">P2374R2</a>: <code>views::cartesian_product</code>
+<td><a href="https://wg21.link/P2278R1">P2278R1</a>: <code>cbegin</code> should always return a constant iterator
+<br/><a href="https://wg21.link/P2374R2">P2374R2</a>: <code>views::cartesian_product</code>
 <br/><a href="https://wg21.link/P2446R0">P2446R0</a>: <code>views::move</code>
 <br/><a href="https://wg21.link/P2441R0">P2441R0</a>: <code>views::join_with</code>
 <td>B2
@@ -27,14 +27,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-11-09<br/>10:00 to 11:30 Pacific <br/><a href="https://www.worldtimebuddy.com/?qm=1&lid=8,5,100,12&h=8&date=2021-11-9&sln=10-11.5&hf=0">[Time Zones]</a>
 
 <tr>
-<td><a href="https://wg21.link/P2168R4">P2168R4</a>: <code>std::generator</code>
-<br/><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating point types (Time Permitting)
-<td>B1
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2168#Library-Evolution-2021-11-15">P2168 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
+<td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
 <td>Fabio Fracassi
-<td>2021-11-15<br/>13:00 to 14:30 Pacific <b>(Special Time)</b>
+<td>2021-11-15<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
