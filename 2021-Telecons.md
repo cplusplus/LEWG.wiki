@@ -47,7 +47,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
-<td>TBD
+<td>Nevin Liber
 <td>2021-12-06<br/>7:00 to 9:00 Pacific
 
 <tr>
@@ -57,7 +57,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2021-12-06<br/>9:30 to 11:00 Pacific
 
 <tr>
@@ -67,7 +67,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-1">Minutes</a>
-<td>TBD
+<td>Billy Baker (Tentative)
 <td>2021-12-07<br/>7:00 to 9:00 Pacific
 
 <tr>
@@ -80,7 +80,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
 <br/>
-<td>TBD
+<td>Ben Craig (Tentative)
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
 
 <tr>
@@ -90,7 +90,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
 <br/>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2021-12-13<br/>10:00 to 11:30 Pacific
 
 <tr>
@@ -100,7 +100,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
 <br/>
-<td>TBD
+<td>Bryce Adelstein Lelbach
 <td>2021-12-21<br/>8:00 to 9:30 Pacific
 
 <tr>
@@ -118,7 +118,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
-<td>TBD
+<td>Fabio Fracassi (Tentative)
 <td>2022-01-10<br/>7:00 to 9:00 Pacific
 
 <tr>
@@ -128,7 +128,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
-<td>TBD
+<td>Nevin Liber
 <td>2022-01-10<br/>9:30 to 11:00 Pacific
 
 <tr>
@@ -138,7 +138,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-1">Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2022-01-11<br/>7:00 to 9:00 Pacific
 
 <tr>
@@ -148,7 +148,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
-<td>TBD
+<td>Ben Craig (Tentative)
 <td>2022-01-11<br/>9:30 to 11:00 Pacific
 
 <tr>
