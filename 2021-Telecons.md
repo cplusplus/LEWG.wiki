@@ -80,7 +80,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
 <br/>
-<td>Ben Craig (Tentative)
+<td>Ben Craig
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
 
 <tr>
@@ -158,7 +158,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
-<td>Ben Craig (Tentative)
+<td>Ben Craig
 <td>2022-01-11<br/>9:30 to 11:00 Pacific
 
 <tr>
