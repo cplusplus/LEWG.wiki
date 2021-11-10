@@ -85,10 +85,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Revisions and Spillover
+<br/>Coroutines Library Support
 <br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>TBD
-<br/>
+<br/>B1
+<br/>B3
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
 <br/>
@@ -98,10 +100,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Revisions and Spillover
+<br/>Coroutines Library Support
 <br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>TBD
-<br/>
+<br/>B1
+<br/>B3
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
 <br/>
