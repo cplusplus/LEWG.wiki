@@ -85,20 +85,26 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Revisions and Spillover
-<br/>Prioritization of Forwarded Papers
+<br/>Ranges (Time Permitting)
+<br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>TBD
 <br/>
+<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
+<br/>
 <br/>
 <td>Bryce Adelstein Lelbach
 <td>2021-12-13<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td>Revisions and Spillover
-<br/>Prioritization of Forwarded Papers
+<br/>Ranges (Time Permitting)
+<br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>TBD
 <br/>
+<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
+<br/>
 <br/>
 <td>Bryce Adelstein Lelbach
 <td>2021-12-21<br/>8:00 to 9:30 Pacific
