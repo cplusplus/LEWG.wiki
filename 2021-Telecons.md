@@ -687,7 +687,7 @@ not <b>(Joint Session with SG1)</b>
 <td>2021-11-09<br/>10:00 to 11:30 Pacific <br/>
 
 <tr>
-<td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
+<td><a href="https://wg21.link/P1467R6">P1467R6</a>: Extended Floating Point Types
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
 <td>Fabio Fracassi
