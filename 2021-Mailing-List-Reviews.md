@@ -4,7 +4,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 ||[Issue](https://wg21.link/P2396/github)|
+
 
 ## Scheduled
 
@@ -60,3 +60,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2249R1](https://wg21.link/P2249R1): Mixed comparisons for smart pointers |-| Inbal Levi | 2021-10-11 |Relaunched|[Issue](https://wg21.link/P2249/github)|
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
 |[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
+|[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 |Electronic Poll|[Issue](https://wg21.link/P2396/github)|
