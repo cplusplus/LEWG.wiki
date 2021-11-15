@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Proposal (Time Permitting)
 <td>B3
-<br/>-
+<br/>
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-23"> Minutes</a>
 <br/>
