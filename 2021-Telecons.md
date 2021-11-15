@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-23"> Minutes</a>
 <td>Billy Baker <br/> (Bryce is Away)
-<td>2021-11-22<br/>10:00 to 11:30 Pacific <b>(Special Day)</b>
+<td>2021-11-22<br/>8:00 to 9:30 Pacific <b>(Special Day)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
