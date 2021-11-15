@@ -10,7 +10,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-15|Target electronic polling, missing feature test macro|[Issue](https://wg21.link/P2447/github)|
+|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-15|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
 |[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms|-|Inbal Levi  | 2021-11-22 |Relaunched - Target electroning polling|[Issue](https://wg21.link/P2248/github)|
 |[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Corentin Jabot | 2021-11-29 |Relaunched - affects core wording, target electronic polling|[Issue](https://wg21.link/P2283/github)|
 |[P0211R3](https://wg21.link/P0211R3): Allocator-aware library wrappers for dynamic allocation |-|Inbal Levi |2021-12-06|Author will produce a new revision|[Issue](https://wg21.link/P0211/github)|
