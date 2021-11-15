@@ -11,30 +11,26 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
-<br/><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
-<a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">P2198 Minutes</a>
-<td>Fabio Fracassi
-<td>2021-11-15<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
+<br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Proposal (Time Permitting)
 <td>B3
+<br/>-
 <br/>
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-23"> Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-23"> Minutes</a>
+<br/>
+<br/>
 <td>Billy Baker <br/> (Bryce is Away)
 <td>2021-11-22<br/>8:00 to 9:30 Pacific <b>(Special Day)</b>
 
 <tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
-<br/><a href="https://wg21.link/P2338R1">P2338R1</a>: Freestanding Library: Character Primitives And The C Library
+<br/><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
+<br/><a href="https://wg21.link/P2338R1">P2338R1</a>: Freestanding Library: Character Primitives And The C Library (Time Permitting)
 <br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes (Time Permitting)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-29">P2198 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2338#Library-Evolution-2021-11-29">P2338 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-29">P2407 Minutes</a>
 <td>Fabio Fracassi <br/> (Bryce is Away)
@@ -689,5 +685,13 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2446#Library-Evolution-2021-11-09">P2446 Minutes</a>
 <td>Inbal Levi
 <td>2021-11-09<br/>10:00 to 11:30 Pacific <br/>
+
+<tr>
+<td><a href="https://wg21.link/P1467R5">P1467R5</a>: Extended Floating Point Types
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P1467#Library-Evolution-2021-11-15">P1467 Minutes</a>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-23">P2198 Minutes</a>
+<td>Fabio Fracassi
+<td>2021-11-15<br/>8:00 to 9:30 Pacific
 
 </table>
