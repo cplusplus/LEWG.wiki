@@ -12,13 +12,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
-<br/>Ranges (Time Permitting)
+<br/><a href="https://wg21.link/P2441">P2441R0</a>: <code>views::join_with</code> (Time Permitting)
 <br/>Prioritization of Forwarded Proposal (Time Permitting)
 <td>B3
-<br/>
-<br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-23"> Minutes</a>
-<br/>
+<br/>B3
+<br/>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-22"> Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2441#Library-Evolution-2021-11-22"> Minutes</a>
 <br/>
 <td>Billy Baker <br/> (Bryce is Away)
 <td>2021-11-22<br/>8:00 to 9:30 Pacific <b>(Special Day)</b>
