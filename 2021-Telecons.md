@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0009R13">P0009R13</a>: <code>mdspan</code>
+<td><a href="https://isocpp.org/files/papers/P0009R14.html">P0009R14</a>: <code>mdspan</code>
 <br/><a href="https://wg21.link/P2441">P2441R0</a>: <code>views::join_with</code> (Time Permitting)
 <br/>Prioritization of Forwarded Proposal (Time Permitting)
 <td>B3
