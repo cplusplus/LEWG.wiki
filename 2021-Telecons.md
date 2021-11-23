@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0009R14">P0009R14</a>: <code>mdspan</code>
-<br/><a href="https://wg21.link/P2441R1">P2441R1</a>: <code>views::join_with</code>
-<br/><a href="https://wg21.link/P2286R3">P2286R3</a>: Formatting Ranges
-<td>B3
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-22">P0009 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2441#Library-Evolution-2021-11-22">P2441 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-11-22">P2286 Minutes</a>
-<td>Billy Baker
-<td>2021-11-22<br/>8:00 to 9:30 Pacific <b>(Special Day)</b>
-
-<tr>
 <td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
 <br/><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
 <br/><a href="https://wg21.link/P2338R1">P2338R1</a>: Freestanding Library: Character Primitives And The C Library (Time Permitting)
@@ -693,4 +680,16 @@ not <b>(Joint Session with SG1)</b>
 <td>Fabio Fracassi
 <td>2021-11-15<br/>8:00 to 9:30 Pacific
 
+<tr>
+<td><a href="https://wg21.link/P0009R14">P0009R14</a>: <code>mdspan</code>
+<br/><a href="https://wg21.link/P2441R1">P2441R1</a>: <code>views::join_with</code>
+<br/><a href="https://wg21.link/P2286R3">P2286R3</a>: Formatting Ranges
+<td>B3
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0009#Library-Evolution-2021-11-22">P0009 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2441#Library-Evolution-2021-11-22">P2441 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-11-22">P2286 Minutes</a>
+<td>Billy Baker
+<td>2021-11-22<br/>8:00 to 9:30 Pacific <b>(Special Day)</b>
 </table>
