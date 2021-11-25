@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-29">P2198 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2338#Library-Evolution-2021-11-29">P2338 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-29">P2407 Minutes</a>
-<td>Fabio Fracassi <br/> (Bryce is Away)
+<td>Bryce Adelstein Lelbach
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
 
 <tr>
