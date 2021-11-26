@@ -11,10 +11,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2093R9">P2093R9</a>: Formatted Output
-<br/><a href="https://wg21.link/P2198R2">P2198R2</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
-<br/><a href="https://wg21.link/P2338R1">P2338R1</a>: Freestanding Library: Character Primitives And The C Library (Time Permitting)
-<br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes (Time Permitting)
+<td><a href="https://wg21.link/P2093R10">P2093R10</a>: Formatted Output
+<br/><a href="https://wg21.link/P2198R3">P2198R3</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
+<br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character Primitives And The C Library (Time Permitting)
+<br/><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding Library: Partial Classes (Time Permitting)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-29">P2198 Minutes</a>
