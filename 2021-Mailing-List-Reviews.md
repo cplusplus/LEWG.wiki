@@ -10,9 +10,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-15|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
+|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
 |[P1467R7](https://wg21.link/P1467R7): Ranges views as inputs to non-Ranges algorithms |-|Inbal Levi |2021-11-26|Seen by LEWG, requested a ML review on the feature test macros |[Issue](https://wg21.link/P1467/github)|
-|[P2283R1](https://wg21.link/P2283R1): constexpr for specialized memory algorithms |B2| Corentin Jabot | 2021-11-29 |Relaunched - affects core wording, target electronic polling|[Issue](https://wg21.link/P2283/github)|
 |[P0211R3](https://wg21.link/P0211R3): Allocator-aware library wrappers for dynamic allocation |-|Inbal Levi |2021-12-06|Author will produce a new revision|[Issue](https://wg21.link/P0211/github)|
 |[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_ref |-|Inbal Levi| 2021-12-13|No wording|[Issue](https://wg21.link/P2472/github)|
 |[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-12-13| |[Issue](https://wg21.link/LWG3545/github)|
