@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2093R10">P2093R10</a>: Formatted Output
-<br/><a href="https://wg21.link/P2198R3">P2198R3</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
-<br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character Primitives And The C Library (Time Permitting)
-<br/><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding Library: Partial Classes (Time Permitting)
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-29">P2198 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2338#Library-Evolution-2021-11-29">P2338 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2407#Library-Evolution-2021-11-29">P2407 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-11-29<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <td>
@@ -692,4 +679,13 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2286#Library-Evolution-2021-11-22">P2286 Minutes</a>
 <td>Billy Baker
 <td>2021-11-22<br/>8:00 to 9:30 Pacific <b>(Special Day)</b>
+
+<tr>
+<td><a href="https://wg21.link/P2093R10">P2093R10</a>: Formatted Output
+<br/><a href="https://wg21.link/P2198R3">P2198R3</a>: Freestanding Feature-Test Macros and Implementation-Defined Extensions
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2093#Library-Evolution-2021-11-29">P2093 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-29">P2198 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-11-29<br/>8:00 to 9:30 Pacific
 </table>
