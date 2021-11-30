@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 |[P0211R3](https://wg21.link/P0211R3): Allocator-aware library wrappers for dynamic allocation |-|Inbal Levi |2021-12-06|Author will produce a new revision|[Issue](https://wg21.link/P0211/github)|
-|[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_ref |-|Inbal Levi| 2021-12-13|No wording|[Issue](https://wg21.link/P2472/github)|
+|[P2485R0](https://wg21.link/p2485r0): Do not add value_exists and value_or to C++23 |-|Inbal Levi| 2021-12-13|No wording|[Issue](https://wg21.link/P2485/github)|
 |[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-12-13| |[Issue](https://wg21.link/LWG3545/github)|
 
 
@@ -20,6 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_refs |-||| |[Issue](https://wg21.link/P2472/github)|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-||| |[Issue](https://wg21.link/P0205/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |TS|[Issue](https://wg21.link/P1202/github)|
 
