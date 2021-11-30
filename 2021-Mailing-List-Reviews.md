@@ -11,9 +11,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P0211R3](https://wg21.link/P0211R3): Allocator-aware library wrappers for dynamic allocation |-|Inbal Levi |2021-12-06|Author will produce a new revision|[Issue](https://wg21.link/P0211/github)|
-|[P2485R0](https://wg21.link/p2485r0): Do not add value_exists and value_or to C++23 |-|Inbal Levi| 2021-12-13|No wording|[Issue](https://wg21.link/P2485/github)|
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-12-13| |[Issue](https://wg21.link/LWG3545/github)|
+|[P2467R0](https://wg21.link/p2467r0): Support exclusive mode for fstreams |-|Inbal Levi| 2021-12-03| medium |[Issue](https://wg21.link/P2467/github)|
+|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-12-06| |[Issue](https://wg21.link/LWG3545/github)|
+|[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-10| |[Issue](https://wg21.link/P0205/github)|
+|[P2485R0](https://wg21.link/p2485r0): Do not add value_exists and value_or to C++23 |-|Corentin Jabot| 2021-12-13|No wording|[Issue](https://wg21.link/P2485/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
@@ -21,8 +22,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_refs |-||| No wording - Would be a breaking change to adopt after C++23. Authors contacted to try to get a new revision before review |[Issue](https://wg21.link/P2472/github)|
-|[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-||| |[Issue](https://wg21.link/P0205/github)|
+|[P0211R3](https://wg21.link/P0211R3): Allocator-aware library wrappers for dynamic allocation |-| ||Waiting for a revision|[Issue](https://wg21.link/P0211/github)|
+|[P2477R0](https://wg21.link/p2477r0): Allow programmer to control and detect coroutine elision |-|| | Waiting for EWG review|[Issue](https://wg21.link/P2477/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |TS|[Issue](https://wg21.link/P1202/github)|
+|[P2490R0](https://wg21.link/p2490r0): Zero-overhead exception stacktraces |-|| |C++26, refer to P2370|[Issue](https://wg21.link/P2490/github)|
 
 ## Past
 
