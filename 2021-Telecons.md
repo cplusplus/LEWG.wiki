@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/D2300R3.html?twiki_redirect_cache=8bb7d4e4832da777238e14d6c7206043">D2300R3</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/D2300R3.html?twiki_redirect_cache=8bb7d4e4832da777238e14d6c7206043">D2300R3</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/D2300R3.html?twiki_redirect_cache=8bb7d4e4832da777238e14d6c7206043">D2300R3</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -42,7 +42,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/D2300R3.html?twiki_redirect_cache=8bb7d4e4832da777238e14d6c7206043">D2300R3</a>: <code>std::execution</code>
 <br/>Revisions and Spillover
 <td>
 <br/>B1
