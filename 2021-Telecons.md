@@ -43,12 +43,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://wiki.edg.com/pub/Wg21telecons2021/LibraryEvolutionWorkingGroup/D2300R3.html?twiki_redirect_cache=8bb7d4e4832da777238e14d6c7206043">D2300R3</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum
 <br/>Revisions and Spillover
 <td>
 <br/>B1
+<br/>B3
 <br/>
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-07-Part-2">Minutes</a>
 <br/>
 <td>Ben Craig
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
