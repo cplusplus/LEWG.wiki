@@ -24,6 +24,23 @@
 1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 
+# To be prioritized from November polls
+1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
+1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
+1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
+1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
+1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
+1. B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]
+1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
+1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
+1. B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]
+
+1. ~~B3: [P2442](https://wg21.link/P2442/github) Windowing range adaptors: views::chunk and views::slide [IS]~~
+1. ~~B3: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
+1. ~~B3: [P2440](https://wg21.link/P2440/github) ranges::iota, ranges::shift_left, and ranges::shift_right [IS]~~
+1. ~~B3: [P2443](https://wg21.link/P2443/github) views::chunk_by [IS]~~
+
+
 # To be prioritized (other)
 1. [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 
