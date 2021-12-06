@@ -6,7 +6,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms|-|Inbal Levi  | 2021-11-22 |Relaunched - Target electroning polling|[Issue](https://wg21.link/P2248/github)|
 |[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
-|[D0211R3](https://wg21.link/P0211): Allocator-aware library wrappers for dynamic allocation |-|Corentin Jabot 2021-12-06 ||Draft sent by author|[Issue](https://wg21.link/P0211/github)|
+|[D0211R3](https://wg21.link/P0211): Allocator-aware library wrappers for dynamic allocation |-|Corentin Jabot|2021-12-06|Draft sent by author|[Issue](https://wg21.link/P0211/github)|
 
 ## Scheduled
 
