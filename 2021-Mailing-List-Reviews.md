@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 | |-|Inbal Levi| 2021-12-06| medium ||
-|[LWG3545](https://wg21.link/LWG3545): std::pointer_traits should be SFINAE-friendly |-| Corentin Jabot |2021-12-06| |[Issue](https://wg21.link/LWG3545/github)|
+|-|-| Corentin Jabot |2021-12-06| ||
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-10| |[Issue](https://wg21.link/P0205/github)|
 |[P2485R0](https://wg21.link/p2485r0): Do not add value_exists and value_or to C++23 |-|Corentin Jabot| 2021-12-13|No wording|[Issue](https://wg21.link/P2485/github)|
 
