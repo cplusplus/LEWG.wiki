@@ -13,7 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-10| |[Issue](https://wg21.link/P0205/github)|
-|[P2485R0](https://wg21.link/p2485r0): Do not add value_exists and value_or to C++23 |-|Corentin Jabot| 2021-12-13|No wording|[Issue](https://wg21.link/P2485/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
