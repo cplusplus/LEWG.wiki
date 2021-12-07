@@ -16,26 +16,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-1">Minutes</a>
-<td>Nevin Liber
-<td>2021-12-06<br/>7:00 to 9:00 Pacific
-
-<tr>
-<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
-<td>
-<br/>B1
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
-<td>Inbal Levi
-<td>2021-12-06<br/>9:30 to 11:00 Pacific
-
-<tr>
-<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
-<td>
-<br/>B1
-<td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-1">Minutes</a>
 <td>Billy Baker
 <td>2021-12-07<br/>7:00 to 9:00 Pacific
@@ -51,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-07-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-07">Minutes</a>
 <br/>
 <td>Ben Craig
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
@@ -691,4 +671,25 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2198#Library-Evolution-2021-11-29">P2198 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2021-11-29<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-1">Minutes</a>
+<td>Nevin Liber
+<td>2021-12-06<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
+<td>Inbal Levi
+<td>2021-12-06<br/>9:30 to 11:00 Pacific
+
 </table>
