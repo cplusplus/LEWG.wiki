@@ -81,7 +81,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
-<td>Fabio Fracassi (Tentative)
+<td>Fabio Fracassi
 <td>2022-01-10<br/>7:00 to 9:00 Pacific
 
 <tr>
