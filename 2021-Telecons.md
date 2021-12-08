@@ -11,38 +11,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
-<td>
-<br/>B1
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-1">Minutes</a>
-<td>Billy Baker
-<td>2021-12-07<br/>7:00 to 9:00 Pacific
-
-<tr>
-<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
-<br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum
-<br/>Revisions and Spillover
-<td>
-<br/>B1
-<br/>B3
-<br/>
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-07">Minutes</a>
-<br/>
-<td>Ben Craig
-<td>2021-12-07<br/>9:30 to 11:00 Pacific
-
-<tr>
-<td>Revisions and Spillover
-<br/>Coroutines Library Support
+<td>Coroutines Library Support
 <br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Papers (Time Permitting)
-<td>TBD
-<br/>B1
+<td>B1
 <br/>B3
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
@@ -52,22 +24,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-13<br/>10:00 to 11:30 Pacific
 
 <tr>
-<td>Revisions and Spillover
-<br/>Coroutines Library Support
-<br/>Ranges (Time Permitting)
+<td>Coroutines Library Support
+<br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum
 <br/>Prioritization of Forwarded Papers (Time Permitting)
-<td>TBD
-<br/>B1
+<td>B1
 <br/>B3
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
-<br/>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
 <br/>
 <td>Bryce Adelstein Lelbach
 <td>2021-12-21<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td>TBD Ranges
+<td>Ranges
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-04">Minutes</a>
 <br/>
@@ -691,5 +661,26 @@ not <b>(Joint Session with SG1)</b>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-06-Part-2">Minutes</a>
 <td>Inbal Levi
 <td>2021-12-06<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-1">Minutes</a>
+<td>Billy Baker
+<td>2021-12-07<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300R3">P2300R3</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2300#Library-Evolution-2021-12-07-Part-2">Minutes</a>
+<br/>
+<td>Ben Craig
+<td>2021-12-07<br/>9:30 to 11:00 Pacific
 
 </table>
