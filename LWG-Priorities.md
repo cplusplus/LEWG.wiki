@@ -86,7 +86,6 @@
 1. ~~B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]~~
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
-1. B3: [P0237](https://wg21.link/P0237/github) Wording for fundamental bit manipulation utilities [LFTS3]
 1. ~~B3: [P2301](https://wg21.link/P2301/github) Add a pmr alias for std::stacktrace~~
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
