@@ -38,7 +38,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Ranges
-<td>TBD
+<!-- P1899R2: stride_view-->
+<!-- PXXXXR0: views::repeat-->
+<!-- PXXXXR0: fix single_view-->
+<!-- P2486R0: Structured naming for function object and CPO values-->
+<td>TBD 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-04">Minutes</a>
 <br/>
 <td>Inbal Levi
