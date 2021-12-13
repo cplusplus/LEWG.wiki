@@ -41,6 +41,7 @@
 1. [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 
 # Prioritized:
+1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
 1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
 1. ~~B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]~~
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
