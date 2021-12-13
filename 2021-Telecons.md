@@ -40,14 +40,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-21<br/>10:00 to 11:30 Pacific
 
 <tr>
-<td>Ranges
-<!-- P1899R2: stride_view-->
-<!-- P2474R0: views::repeat-->
-<!-- P2494R0: Relaxing range adaptors to allow for move only types-->
-<!-- P2486R0: Structured naming for function object and CPO values-->
+<td><a href="https://isocpp.org/files/papers/P1899R2.pdf">P1899R2</a>: stride_view
+<br/><a href="https://isocpp.org/files/papers/P2474R0.html">P2474R0</a>: views::repeat
+<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
+<br/><a href="https://isocpp.org/files/papers/P2486R1.html">P2486R1</a>: Structured naming for function object and CPO values
 <td>TBD 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-04">Minutes</a>
-<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1899#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2386#Library-Evolution-2022-01-04">Minutes</a>
 <td>Inbal Levi
 <td>2022-01-04<br/>8:00 to 9:30 Pacific
 
