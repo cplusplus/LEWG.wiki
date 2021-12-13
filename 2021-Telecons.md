@@ -40,7 +40,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2021-12-21<br/>10:00 to 11:30 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P1899R2.pdf">P1899R2</a>: stride_view
+<td><a href="https://isocpp.org/files/papers/P1899R2.pdf">P1899R2</a>: views::stride
 <br/><a href="https://isocpp.org/files/papers/P2474R0.html">P2474R0</a>: views::repeat
 <br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
 <br/><a href="https://isocpp.org/files/papers/P2486R1.html">P2486R1</a>: Structured naming for function object and CPO values
