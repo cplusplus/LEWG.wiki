@@ -21,7 +21,6 @@
 1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
 1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
 1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
-1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 
 # To be prioritized from November polls
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
@@ -78,6 +77,7 @@
 1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
+1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
