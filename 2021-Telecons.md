@@ -12,13 +12,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Coroutines Library Support
+<br/><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: std::generator
+<br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: std::lazy
 <br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>B1
 <br/>B3
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-13">Minutes</a>
-<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2506#Library-Evolution-2021-12-13">Minutes</a>
 <br/>
 <td>Bryce Adelstein Lelbach
 <td>2021-12-13<br/>10:00 to 11:30 Pacific
