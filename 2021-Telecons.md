@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2506#Library-Evolution-2021-12-13">Minutes</a>
 <br/>
 <td>Bryce Adelstein Lelbach
-<td>2021-12-13<br/>10:00 to 11:30 Pacific
+<td>2021-12-13<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td>Coroutines Library Support
@@ -36,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
 <br/>
 <td>Bryce Adelstein Lelbach
-<td>2021-12-21<br/>8:00 to 9:30 Pacific
+<td>2021-12-21<br/>10:00 to 11:30 Pacific
 
 <tr>
 <td>Ranges
