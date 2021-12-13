@@ -15,13 +15,12 @@
 1. ~~B2: [P2372](https://wg21.link/P2372/github)  Fixing locale handling in chrono formatters [IS] **C++20**~~
 1. ~~B3: [P0533](https://wg21.link/P0533/github)  constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2273](https://wg21.link/P2273/github)  Making std::unique_ptr constexpr [IS]~~
-1. B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]
+1. ~~B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]~~
 
 # To be prioritized from Sept 2021 polls
 1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
 1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
 1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
-1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 
 # To be prioritized from November polls
@@ -76,6 +75,7 @@
 1. ~~B3: [P1272](https://wg21.link/P1272/github) Byteswapping for fun&&nuf [IS]~~
 1. ~~B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]~~
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
+1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
