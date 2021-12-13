@@ -1,4 +1,4 @@
-# Legend:
+# Legend
 
 **Bold** means that the paper has been scheduled for LWG.
 
@@ -6,7 +6,8 @@
 
 ~~Strikeout~~ means that LWG is done with the paper.
 
-# LWG papers that are not waiting for a paper revision:
+# LWG papers that are not waiting for a paper revision
+
 * [B1](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B1%3A+Focus%22), 
 [B2](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B2%3A+Improvement%22+), 
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
