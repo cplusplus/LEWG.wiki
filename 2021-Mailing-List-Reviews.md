@@ -5,20 +5,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms|-|Inbal Levi  | 2021-11-22 |Relaunched - Target electroning polling|[Issue](https://wg21.link/P2248/github)|
-|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
 |[D0211R3](https://wg21.link/P0211): Allocator-aware library wrappers for dynamic allocation |-|Corentin Jabot|2021-12-06|R4 Draft sent by author [[Discussion](https://lists.isocpp.org/lib-ext/2021/12/21581.php)]|[Issue](https://wg21.link/P0211/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-13| |[Issue](https://wg21.link/P0205/github)|
 |[P2302R2](https://isocpp.org/files/papers/P2302R2.html): std::ranges::contains|-|Inbal Levi|2021-12-16| |[Issue](https://wg21.link/P2302/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-13| |[Issue](https://wg21.link/P0205/github)|
 |[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_refs |-||| No wording - Would be a breaking change to adopt after C++23. Authors contacted to try to get a new revision before review |[Issue](https://wg21.link/P2472/github)|
 |[P2477R0](https://wg21.link/p2477r0): Allow programmer to control and detect coroutine elision |-|| | Waiting for EWG review|[Issue](https://wg21.link/P2477/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |Concurrency-TS, pending results of electronic poll on P2396|[Issue](https://wg21.link/P1202/github)|
@@ -28,6 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
 |[P1160R1](https://wg21.link/P1160R1): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2021-01-05|Deferred for lack of quorum |[Issue](https://wg21.link/P1160/github)|
 |[P2192R3](https://wg21.link/P2192R3): `std::valstat` - function return type|B3|Corentin Jabot|2021-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
 |[P0849R6](https://wg21.link/P0849R6): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2021-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
