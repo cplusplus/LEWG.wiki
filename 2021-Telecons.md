@@ -13,7 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
 <br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: <code>std::lazy</code>
-<br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>B1
 <br/>B1
