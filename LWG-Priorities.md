@@ -23,7 +23,6 @@
 1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
 
 # To be prioritized from November polls
-1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
 1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
@@ -48,6 +47,7 @@
 1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
+1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
