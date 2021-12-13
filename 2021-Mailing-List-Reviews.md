@@ -27,7 +27,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
 |[P1160R1](https://wg21.link/P1160R1): Add Test Polymorphic Memory Resource To The Standard Library|B3|Inbal Levi|2021-01-05|Deferred for lack of quorum |[Issue](https://wg21.link/P1160/github)|
 |[P2192R3](https://wg21.link/P2192R3): `std::valstat` - function return type|B3|Corentin Jabot|2021-01-11||[Issue](https://wg21.link/P2192/github)|(https://wg21.link/P1160/github)|
 |[P0849R6](https://wg21.link/P0849R6): `auto(x)`: `DECAY_COPY` in the language|B3|Inbal Levi|2021-01-18|[D0849R7](https://isocpp.org/files/papers/D0849R7.html) was sent|[Issue](https://wg21.link/P0849/github)|
@@ -60,3 +59,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2407R0](https://wg21.link/P2407R0): Freestanding Library: Partial Classes |-|Corentin Jabot|2021-09-20| |[Issue](https://wg21.link/P2407/github)|
 |[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
 |[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 |Electronic Poll|[Issue](https://wg21.link/P2396/github)|
+|[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
