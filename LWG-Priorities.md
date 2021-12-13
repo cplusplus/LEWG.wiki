@@ -24,7 +24,6 @@
 
 # To be prioritized from November polls
 1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
-1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
 1. B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
@@ -59,6 +58,7 @@
 1. ~~B2: [P1413](https://wg21.link/P1413/github) Deprecate std::aligned_storage and std::aligned_union [IS]~~
 1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
+1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. ~~B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]~~
 1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
