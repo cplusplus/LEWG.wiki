@@ -11,12 +11,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Coroutines Library Support
-<br/><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: std::generator
-<br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: std::lazy
+<td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
+<br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: <code>std::lazy</code>
 <br/>Ranges (Time Permitting)
 <br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>B1
+<br/>B1
 <br/>B3
 <br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
@@ -27,12 +27,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Coroutines Library Support
+<td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
+<br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: <code>std::lazy</code>
 <br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum
 <br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>B1
+<br/>B1
 <br/>B3
 <br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/PNNNN#Library-Evolution-2021-12-21">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2506#Library-Evolution-2021-12-13">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
 <br/>
 <td>Bryce Adelstein Lelbach
