@@ -17,7 +17,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-13| |[Issue](https://wg21.link/P0205/github)|
+|[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|Inbal Levi|2021-12-13|C++26|[Issue](https://wg21.link/P0205/github)|
 |[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_refs |-||| No wording - Would be a breaking change to adopt after C++23. Authors contacted to try to get a new revision before review |[Issue](https://wg21.link/P2472/github)|
 |[P2477R0](https://wg21.link/p2477r0): Allow programmer to control and detect coroutine elision |-|| | Waiting for EWG review|[Issue](https://wg21.link/P2477/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |Concurrency-TS, pending results of electronic poll on P2396|[Issue](https://wg21.link/P1202/github)|
