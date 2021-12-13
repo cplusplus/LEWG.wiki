@@ -44,7 +44,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P2474R0.html">P2474R0</a>: views::repeat
 <br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
 <br/><a href="https://isocpp.org/files/papers/P2486R1.html">P2486R1</a>: Structured naming for function object and CPO values
-<td>TBD 
+<td>B1
+<br/>B1
+<br/>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1899#Library-Evolution-2022-01-04">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-04">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
