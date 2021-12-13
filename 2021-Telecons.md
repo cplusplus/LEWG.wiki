@@ -42,8 +42,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Ranges
 <!-- P1899R2: stride_view-->
-<!-- PXXXXR0: views::repeat-->
-<!-- PXXXXR0: fix single_view-->
+<!-- P2474R0: views::repeat-->
+<!-- P2494R0: Relaxing range adaptors to allow for move only types-->
 <!-- P2486R0: Structured naming for function object and CPO values-->
 <td>TBD 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-04">Minutes</a>
