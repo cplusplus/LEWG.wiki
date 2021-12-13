@@ -23,8 +23,6 @@
 1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
 
 # To be prioritized from November polls
-1. B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]
-
 1. ~~B3: [P2442](https://wg21.link/P2442/github) Windowing range adaptors: views::chunk and views::slide [IS]~~
 1. ~~B3: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
 1. ~~B3: [P2440](https://wg21.link/P2440/github) ranges::iota, ranges::shift_left, and ranges::shift_right [IS]~~
@@ -32,7 +30,6 @@
 
 
 # To be prioritized (other)
-1. [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 
 # Prioritized:
 1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
