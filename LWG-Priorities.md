@@ -18,17 +18,16 @@
 1. ~~B2: [P2273](https://wg21.link/P2273/github)  Making std::unique_ptr constexpr [IS]~~
 1. ~~B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]~~
 
-# To be prioritized from Sept 2021 polls
+# To be prioritized from September 2021 polls
 1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
 1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
 1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
 
-# To be prioritized from November polls
+# To be prioritized from November 2021 polls
 1. ~~B3: [P2442](https://wg21.link/P2442/github) Windowing range adaptors: views::chunk and views::slide [IS]~~
 1. ~~B3: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
 1. ~~B3: [P2440](https://wg21.link/P2440/github) ranges::iota, ranges::shift_left, and ranges::shift_right [IS]~~
 1. ~~B3: [P2443](https://wg21.link/P2443/github) views::chunk_by [IS]~~
-
 
 # To be prioritized (other)
 
