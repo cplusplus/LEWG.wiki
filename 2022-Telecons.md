@@ -1,0 +1,95 @@
+History, status, and review outcomes can be found by visiting the GitHub Issue for the paper: `wg21.link/PNNNN/github`.
+
+## Scheduled
+
+<table>
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P1899R2.pdf">P1899R2</a>: views::stride
+<br/><a href="https://isocpp.org/files/papers/P2474R0.html">P2474R0</a>: views::repeat
+<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
+<br/><a href="https://wg21.link/P2486">P2486R0</a>: Structured naming for function object and CPO values
+<br/><a href="https://wg21.link/P2165">P2165R2</a>: Compatibility between tuple and tuple-like objects (Time Permitting)
+<td>B1
+<br/>B1
+<br/>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1899#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2386#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P23165#Library-Evolution-2022-01-04">Minutes</a>
+<td>Inbal Levi
+<td>2022-01-04<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
+<td>Fabio Fracassi
+<td>2022-01-11<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
+<td>Nevin Liber
+<td>2022-01-11<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-1">Minutes</a>
+<td>Inbal Levi
+<td>2022-01-12<br/>7:00 to 9:00 Pacific
+
+<tr>
+<td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
+<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
+<td>Ben Craig
+<td>2022-01-12<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><b>Last C++23 Design Telecon</b>
+<br/>Revisions and Spillover
+<td>TBD
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-01-18">Minutes</a>
+<br/>
+<td>Bryce Adelstein Lelbach
+<td>2022-01-18<br/>8:00 to 9:30 Pacific
+</table>
+
+## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
+
+## Past
+
+<table>
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+</table>
