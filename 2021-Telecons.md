@@ -13,29 +13,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
 <br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: <code>std::lazy</code>
-<br/>Prioritization of Forwarded Papers (Time Permitting)
-<td>B1
-<br/>B1
-<br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2506#Library-Evolution-2021-12-13">Minutes</a>
-<br/>
-<td>Bryce Adelstein Lelbach
-<td>2021-12-13<br/>8:00 to 9:30 Pacific
-
-<tr>
-<td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
-<br/><a href="https://isocpp.org/files/papers/D2506R0.pdf">D2506R0</a>: <code>std::lazy</code>
 <br/><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum
-<br/>Prioritization of Forwarded Papers (Time Permitting)
 <td>B1
 <br/>B1
 <br/>B3
-<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2506#Library-Evolution-2021-12-13">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
-<br/>
 <td>Bryce Adelstein Lelbach
 <td>2021-12-21<br/>10:00 to 11:30 Pacific
 
@@ -692,5 +676,17 @@ not <b>(Joint Session with SG1)</b>
 <br/>
 <td>Ben Craig
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
+<br/>Prioritization of Forwarded Papers
+<td>B1
+<br/>B1
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2506#Library-Evolution-2021-12-13">Minutes</a>
+<br/>
+<td>Bryce Adelstein Lelbach
+<td>2021-12-13<br/>8:00 to 9:30 Pacific
 
 </table>
