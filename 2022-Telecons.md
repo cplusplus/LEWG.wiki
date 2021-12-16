@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://isocpp.org/files/papers/P1899R2.pdf">P1899R2</a>: <code>views::stride</code>
 <br/><a href="https://isocpp.org/files/papers/P2474R0.html">P2474R0</a>: <code>views::repeat</code>
 <br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
-<br/><a href="https://wg21.link/P2486">P2486R0</a>: Structured naming for function object and CPO values
+<br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
 <br/><a href="https://wg21.link/P2165">P2165R2</a>: Compatibility between tuple and tuple-like objects (Time Permitting)
 <td>B1
 <br/>B1
