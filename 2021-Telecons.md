@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum (10 Minutes Max)
-<br/><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
+<br/><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
 <td>B3
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
@@ -606,7 +606,7 @@ not <b>(Joint Session with SG1)</b>
 <td>2021-12-07<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2502R0.pdf">D2502R0</a>: <code>std::generator</code>
+<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
 <br/>Prioritization of Forwarded Papers
 <td>B1
 <br/>
