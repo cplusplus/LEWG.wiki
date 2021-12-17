@@ -7,12 +7,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2248R2](https://wg21.link/P2248R2): Enabling list-initialization for algorithms|-|Inbal Levi  | 2021-11-22 |Relaunched - Target electroning polling|[Issue](https://wg21.link/P2248/github)|
 |[D0211R3](https://wg21.link/P0211): Allocator-aware library wrappers for dynamic allocation |-|Corentin Jabot|2021-12-06|R4 Draft sent by author [[Discussion](https://lists.isocpp.org/lib-ext/2021/12/21581.php)]|[Issue](https://wg21.link/P0211/github)|
 |[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_refs |-|Corentin Jabot|2021-12-13| No wording - Would be a breaking change to adopt after C++23 |[Issue](https://wg21.link/P2472/github)|
+|[P2302R2](https://isocpp.org/files/papers/P2302R2.html): std::ranges::contains|-|Inbal Levi|2021-12-16| |[Issue](https://wg21.link/P2302/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2302R2](https://isocpp.org/files/papers/P2302R2.html): std::ranges::contains|-|Inbal Levi|2021-12-16| |[Issue](https://wg21.link/P2302/github)|
 |[P1899R2](https://isocpp.org/files/papers/P1899R2.html): stride_view|-|Inbal Levi|2021-12-20| |[Issue](https://wg21.link/P1899/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
