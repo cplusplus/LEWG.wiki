@@ -29,6 +29,8 @@
 1. ~~B3: [P2440](https://wg21.link/P2440/github) ranges::iota, ranges::shift_left, and ranges::shift_right [IS]~~
 1. ~~B3: [P2443](https://wg21.link/P2443/github) views::chunk_by [IS]~~
 
+# To be prioritized from December 2021 polls
+
 # To be prioritized (other)
 
 # Prioritized:
