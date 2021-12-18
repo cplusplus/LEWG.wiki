@@ -16,18 +16,8 @@
 1. ~~B2: [P2372](https://wg21.link/P2372/github)  Fixing locale handling in chrono formatters [IS] **C++20**~~
 1. ~~B3: [P0533](https://wg21.link/P0533/github)  constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2273](https://wg21.link/P2273/github)  Making std::unique_ptr constexpr [IS]~~
-1. ~~B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]~~
+1. *B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]*
 
-# To be prioritized from September 2021 polls
-1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
-1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
-1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
-
-# To be prioritized from November 2021 polls
-1. ~~B3: [P2442](https://wg21.link/P2442/github) Windowing range adaptors: views::chunk and views::slide [IS]~~
-1. ~~B3: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
-1. ~~B3: [P2440](https://wg21.link/P2440/github) ranges::iota, ranges::shift_left, and ranges::shift_right [IS]~~
-1. ~~B3: [P2443](https://wg21.link/P2443/github) views::chunk_by [IS]~~
 
 # To be prioritized from December 2021 polls
 
@@ -35,27 +25,19 @@
 
 # Prioritized:
 1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
-1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
-1. ~~B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]~~
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
-1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
 1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
-1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
-1. ~~B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]~~
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. **B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]**
-1. ~~B2: [P1413](https://wg21.link/P1413/github) Deprecate std::aligned_storage and std::aligned_union [IS]~~
-1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
-1. ~~B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]~~
 1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
 1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
@@ -72,27 +54,35 @@
 1. ~~B3: [P1272](https://wg21.link/P1272/github) Byteswapping for fun&&nuf [IS]~~
 1. ~~B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]~~
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
-1. B2: [P2291](https://wg21.link/P2291/github)   Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
+1. B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
-1. B3: ~~[P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]`
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
-1. ~~B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]~~
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
-1. ~~B3: [P2301](https://wg21.link/P2301/github) Add a pmr alias for std::stacktrace~~
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
 # Recently culled from the prioritized list:
-1. B3: ~~[P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
-1. B2: ~~[P1425](https://wg21.link/P1425/github) Iterators pair constructors for stack and queue [IS]~~
+1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
+1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
+1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
+1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
+1. ~~B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]~~
+1. ~~B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]~~
+1. ~~B2: [P1147](https://wg21.link/P1147/github) Printing `volatile` Pointers [IS]~~
+1. ~~B2: [P1413](https://wg21.link/P1413/github) Deprecate std::aligned_storage and std::aligned_union [IS]~~
+1. ~~B3: [P2301](https://wg21.link/P2301/github) Add a pmr alias for std::stacktrace~~
+1. ~~B3: [P0849](https://wg21.link/P0849/github) auto(x): DECAY_COPY in the language [IS]~~
+1. ~~B3: [P1121](https://wg21.link/P1121/github) Hazard Pointers: Proposed Interface and Wording for Concurrency TS 2 [ConcTS2]~~
+1. ~~B3: [P1132](https://wg21.link/P1132/github) out_ptr - a scalable output pointer abstraction [IS]~~
+1. ~~B2: [P1425](https://wg21.link/P1425/github) Iterators pair constructors for stack and queue [IS]~~
 1. ~~B2: [P2136](https://wg21.link/P2136/github) invoke_r [IS]~~
 1. ~~B1: [P2186](https://wg21.link/P2186/github) Removing Garbage Collection Support [IS]~~
 1. ~~B3: [P1122](https://wg21.link/P1122/github) Proposed Wording for Concurrent Data Structures: Read-Copy-Update (RCU) [ConcTS2]~~
@@ -126,3 +116,14 @@
 1. ~~B2: [P2231](https://wg21.link/P2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
 1. ~~B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor~~
 1. ~~B2: [P2210](https://wg21.link/P2210/github) Superior String Splitting~~
+
+# To be prioritized from September 2021 polls
+1. ~~B2: [P2418](https://wg21.link/P2418/github)   Add support for std::generator-like types to std::format [IS] **C++20**~~
+1. ~~B2: [P2415](https://wg21.link/P2415/github)   What is a view? [IS] **C++20**~~
+1. ~~B2: [P2432](https://wg21.link/P2432/github)   Fix istream_view  [IS] **C++20**~~
+
+# To be prioritized from November 2021 polls
+1. ~~B3: [P2442](https://wg21.link/P2442/github) Windowing range adaptors: views::chunk and views::slide [IS]~~
+1. ~~B3: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
+1. ~~B3: [P2440](https://wg21.link/P2440/github) ranges::iota, ranges::shift_left, and ranges::shift_right [IS]~~
+1. ~~B3: [P2443](https://wg21.link/P2443/github) views::chunk_by [IS]~~
