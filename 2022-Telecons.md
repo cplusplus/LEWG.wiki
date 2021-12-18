@@ -11,21 +11,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P1899R2.pdf">P1899R2</a>: <code>views::stride</code>
-<br/><a href="https://isocpp.org/files/papers/P2474R0.html">P2474R0</a>: <code>views::repeat</code>
-<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
+<td><a href="https://isocpp.org/files/papers/P2286R4.html">P2286R4</a>: Formatting Ranges
 <br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
+<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
 <br/><a href="https://wg21.link/P2165">P2165R2</a>: Compatibility between tuple and tuple-like objects (Time Permitting)
 <td>B1
-<br/>B1
 <br/>B2
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1899#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-04">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2486#Library-Evolution-2022-01-04">Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2386#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P23165#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-04">Minutes</a>
 <td>Inbal Levi
 <td>2022-01-04<br/>8:00 to 9:30 Pacific
 
