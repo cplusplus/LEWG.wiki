@@ -30,7 +30,7 @@
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
 1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
-1. B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]
+1. ~~B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
@@ -51,14 +51,12 @@
 1. ~~B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]~~
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
-1. ~~B3: [P1272](https://wg21.link/P1272/github) Byteswapping for fun&&nuf [IS]~~
-1. ~~B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]~~
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
-1. B2: [P2351](https://wg21.link/P2351/github)   Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
+1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
 1. B2: [P1951](https://wg21.link/P1951/github) `Default Arguments for pair's Forwarding Constructor [IS]`
@@ -73,6 +71,8 @@
 1. ~~B3: [P2321](https://wg21.link/P2321/github) zip [IS]~~
 1. ~~B3: [P0798](https://wg21.link/P0798/github) Monadic operations for std::optional [IS]~~
 1. ~~B3: [P1328](https://wg21.link/P1328/github) Making std::type_info::operator== constexpr [IS]~~
+1. ~~B3: [P1272](https://wg21.link/P1272/github) Byteswapping for fun&&nuf [IS]~~
+1. ~~B2: [P1072](https://wg21.link/P1072/github) basic_string::resize_and_overwrite [IS]~~
 1. ~~B2: [P0627](https://wg21.link/P0627/github) Function to mark unreachable code [IS]~~
 1. ~~B3: [P0288](https://wg21.link/P0288/github) any_invocable [IS]~~
 1. ~~B2: [P2077](https://wg21.link/P2077/github) Heterogeneous erasure overloads for associative containers [IS]~~
