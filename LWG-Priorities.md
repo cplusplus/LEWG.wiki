@@ -13,13 +13,13 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 # To be prioritized from Summer 2021 polls
-1. *B3: [P1206](https://wg21.link/P1206/github)  ranges::to: A function to convert any range to a container [IS]*
+1. *B3: [P1206](https://wg21.link/P1206/github) ranges::to: A function to convert any range to a container [IS]*
 
 # To be prioritized from December 2021 polls
 
 # To be prioritized (other)
 
-# Prioritized:
+# Prioritized
 1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
 1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
@@ -63,7 +63,7 @@
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
-# Recently culled from the prioritized list:
+# Recently culled from the prioritized list
 1. ~~B2: [P2372](https://wg21.link/P2372/github) Fixing locale handling in chrono formatters [IS] **C++20**~~
 1. ~~B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2273](https://wg21.link/P2273/github) Making std::unique_ptr constexpr [IS]~~
@@ -109,7 +109,7 @@
 1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. ~~B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]~~ paper dropped by author
 
-# So high priority that LWG got to them before officially forwarded from LEWG:
+# So high priority that LWG got to them before officially forwarded from LEWG
 1. ~~B1: [P2281](https://wg21.link/P2281/github) Clarifying range adaptor objects [IS]~~
 1. ~~B1: [P2216](https://wg21.link/P2216/github) std::format improvements~~
 1. ~~B2: [P2231](https://wg21.link/P2231/github) Missing `constexpr` in `std::optional` and `std::variant`~~
