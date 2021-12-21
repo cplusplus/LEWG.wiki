@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0493R2">P0493R2</a>: Atomic Maximum/Minimum (10 Minutes Max)
+<td><a href="https://wg21.link/P0493R3">P0493R3</a>: Atomic Maximum/Minimum (10 Minutes Max)
 <br/><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
 <td>B3
 <br/>B1
