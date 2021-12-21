@@ -68,7 +68,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Last C++23 Design Telecon</b>
-<br/><a href="https://wg21.link/P2286">P2286</a>: Formatting Ranges
+<br/><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
 <td>
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">Minutes</a>
