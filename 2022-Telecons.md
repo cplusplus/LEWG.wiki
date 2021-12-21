@@ -67,14 +67,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><b>Last C++23 Design Telecon</b>
-<br/><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
-<td>
-<br/>B3
+<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
+<td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">Minutes</a>
-<br/>
 <td>Bryce Adelstein Lelbach
 <td>2022-01-18<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-18">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-01-25<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-02-01">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-02-01<br/>8:00 to 9:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
