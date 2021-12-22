@@ -18,10 +18,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2490R0](https://wg21.link/p2490r0): Zero-overhead exception stacktraces |-|| |C++23, refer to P2370|[Issue](https://wg21.link/P2490/github)|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|||C++26|[Issue](https://wg21.link/P0205/github)|
 |[P2477R0](https://wg21.link/p2477r0): Allow programmer to control and detect coroutine elision |-|| | Waiting for EWG review|[Issue](https://wg21.link/P2477/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |Concurrency-TS, pending results of electronic poll on P2396|[Issue](https://wg21.link/P1202/github)|
-|[P2490R0](https://wg21.link/p2490r0): Zero-overhead exception stacktraces |-|| |C++26, refer to P2370|[Issue](https://wg21.link/P2490/github)|
 
 ## Past
 
