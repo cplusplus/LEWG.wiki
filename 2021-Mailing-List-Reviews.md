@@ -14,13 +14,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|-|-|-|2021-12-27| No ML review, Happy Holidays!|-|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
-
-|Subject|Bucket|Review Manager|Started On|Remarks|Status|
-|-------|------|--------------|----------|-------|------|
-
 
 ## Past
 
