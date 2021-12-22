@@ -10,15 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P0493R3">P0493R3</a>: Atomic Maximum/Minimum (10 Minutes Max)
-<br/><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
-<td>B3
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2021-12-21<br/>10:00 to 11:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -615,4 +606,13 @@ not <b>(Joint Session with SG1)</b>
 <td>Bryce Adelstein Lelbach
 <td>2021-12-13<br/>8:00 to 9:30 Pacific
 
+<tr>
+<td><a href="https://wg21.link/P0493R3">P0493R3</a>: Atomic Maximum/Minimum (10 Minutes Max)
+<br/><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td>B3
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P0493#Library-Evolution-2021-12-21">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2021/P2502#Library-Evolution-2021-12-13">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2021-12-21<br/>10:00 to 11:30 Pacific
 </table>
