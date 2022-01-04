@@ -14,7 +14,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges (brief feedback round)
 <br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
 <br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
-<br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
 <td>B3
 <br/>B2
 <br/>B2
@@ -68,8 +67,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
+<br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
 <td>B3
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-01-18<br/>8:00 to 9:30 Pacific
 
