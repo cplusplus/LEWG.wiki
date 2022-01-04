@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges (brief feedback round)
-<br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
-<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
-<td>B3
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2486#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
-<td>Inbal Levi
-<td>2022-01-04<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <td>
@@ -99,5 +86,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
+
+
+<tr>
+<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges (brief feedback round)
+<br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
+<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
+<td>B3
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2486#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
+<td>Inbal Levi
+<td>2022-01-04<br/>8:00 to 9:30 Pacific
 
 </table>
