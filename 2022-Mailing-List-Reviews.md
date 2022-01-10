@@ -10,8 +10,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2508R0](https://wg21.link/P2508R0): Expose `std::basic-format-string<charT, Args...>`|B3|Corentin Jabot|2022-01-03|C++23|[Issue](https://wg21.link/P2508/github)|
-|[P2505R0](https://wg21.link/p2505r0): Monadic Functions for std::expected |B2|Inbal Levi|2022-01-06|C++23|[Issue](https://wg21.link/P2505/github)|
+|[P2505R0](https://wg21.link/p2505r0): Monadic Functions for std::expected |B2|Inbal Levi|2022-01-10|C++23|[Issue](https://wg21.link/P2505/github)|
+|[P2508R0](https://wg21.link/P2508R0): Expose `std::basic-format-string<charT, Args...>`|B3|Corentin Jabot|2022-01-13|C++23|[Issue](https://wg21.link/P2508/github)|
 |[P2474R0](https://isocpp.org/files/papers/P2474R0.html): views::repeat|B1|Inbal Levi|2022-01-17|C++23, Waiting for revision|[Issue](https://wg21.link/P2474/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
