@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-02-01">Minutes</a>
-<td>Bryce Adelstein Lelbach
+<td>Gašper Ažman
 <td>2022-02-01<br/>8:00 to 9:30 Pacific
 </table>
 
