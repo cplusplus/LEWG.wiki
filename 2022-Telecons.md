@@ -10,6 +10,58 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
+
+<tr>
+<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
+<br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-01-18<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-18">Minutes</a>
+<td>Gašper Ažman
+<td>2022-01-25<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-02-01">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-02-01<br/>8:00 to 9:30 Pacific
+</table>
+
+## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
+
+## Past
+
+<table>
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges (brief feedback round)
+<br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
+<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
+<td>B3
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2486#Library-Evolution-2022-01-04">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
+<td>Inbal Levi
+<td>2022-01-04<br/>8:00 to 9:30 Pacific
+
+
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
 <br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
@@ -49,56 +101,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-12-Part-2">Minutes</a>
 <td>Ben Craig
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
-
-<tr>
-<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
-<br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
-<td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-01-18<br/>8:00 to 9:30 Pacific
-
-<tr>
-<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-18">Minutes</a>
-<td>Gašper Ažman
-<td>2022-01-25<br/>8:00 to 9:30 Pacific
-
-<tr>
-<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-02-01">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-02-01<br/>8:00 to 9:30 Pacific
-</table>
-
-## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
-
-## Past
-
-<table>
-<tr>
-<th>Subject
-<th>Bucket
-<th>Minutes
-<th>Chair
-<th>Date & Time
-
-
-<tr>
-<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges (brief feedback round)
-<br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
-<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
-<td>B3
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2486#Library-Evolution-2022-01-04">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
-<td>Inbal Levi
-<td>2022-01-04<br/>8:00 to 9:30 Pacific
 
 </table>
