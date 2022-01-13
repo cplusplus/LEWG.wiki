@@ -8,7 +8,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[D0211R3](https://wg21.link/P0211): Allocator-aware library wrappers for dynamic allocation |-|Corentin Jabot|2021-12-06|R4 Draft sent by author [[Discussion](https://lists.isocpp.org/lib-ext/2021/12/11663.php)]|[Issue](https://wg21.link/P0211/github)|
 |[P2472R0](https://wg21.link/P2472R0): make_function_ref: A More Functional function_refs |-|Corentin Jabot|2021-12-13| No wording - Would be a breaking change to adopt after C++23 |[Issue](https://wg21.link/P2472/github)|
 |[P2302R2](https://isocpp.org/files/papers/P2302R2.html): std::ranges::contains|-|Inbal Levi|2021-12-16| |[Issue](https://wg21.link/P2302/github)|
-|[P1899R2](https://isocpp.org/files/papers/P1899R2.html): stride_view|-|Inbal Levi|2021-12-20| |[Issue](https://wg21.link/P1899/github)|
 
 ## Scheduled
 
@@ -54,3 +53,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2419R1](https://wg21.link/p2419r1): Clarify handling of encodings in localized formatting of chrono types |-| Corentin Jabot |2021-10-04| |[Issue](https://wg21.link/P2419/github)|
 |[P2396R0](https://wg21.link/P2396R0): Concurrency TS 2 fixes |-| Inbal Levi|2021-11-08 |Electronic Poll|[Issue](https://wg21.link/P2396/github)|
 |[P2447R0](https://wg21.link/P2447R0): std::span and the missing constructor |-|Corentin Jabot |2021-11-29|missing feature test macro, controversial|[Issue](https://wg21.link/P2447/github)|
+|[P1899R2](https://isocpp.org/files/papers/P1899R2.html): stride_view|-|Inbal Levi|2021-12-20| Electronic Poll |[Issue](https://wg21.link/P1899/github)|
