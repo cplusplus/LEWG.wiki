@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-1">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-01-11<br/>7:00 to 9:00 Pacific
 
@@ -26,7 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-10-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
 <td>Nevin Liber
 <td>2022-01-11<br/>9:30 to 11:00 Pacific
 
@@ -36,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-1">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-12-Part-1">Minutes</a>
 <td>Inbal Levi
 <td>2022-01-12<br/>7:00 to 9:00 Pacific
 
@@ -46,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-12-Part-2">Minutes</a>
 <td>Ben Craig
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
 
