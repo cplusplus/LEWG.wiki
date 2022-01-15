@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges
+<td><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
 <br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
 <td>B3
 <br/>B2
