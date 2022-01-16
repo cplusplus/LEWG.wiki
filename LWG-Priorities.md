@@ -17,6 +17,19 @@
 
 # To be prioritized from December 2021 polls
 
+1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference
+1. B3: [P2093](https://wg21.link/P2093/github) Formatted output
+1. B3: [P1467](https://wg21.link/P1467/github) Extended Floating-Point Types
+1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator
+1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms 
+1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product
+1. B3  [P2441](https:/P2441/wg21.link/P2441/github) views::join_with
+1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move~~
+1. B3: [P2467](https://wg21.link/P2467/github) Support Exclusive Mode For fstreams
+1. B3: [P2438](https://wg21.link/P3438/github) string::substr() &&
+1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
+1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy
+
 # To be prioritized (other)
 
 # Prioritized
