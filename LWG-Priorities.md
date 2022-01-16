@@ -26,7 +26,7 @@
 1. B3  [P2441](https://wg21.link/P2441/github) views::join_with
 1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move~~
 1. B3: [P2467](https://wg21.link/P2467/github) Support Exclusive Mode For fstreams
-1. B3: [P2438](https://wg21.link/P3438/github) string::substr() &&
+1. B3: [P2438](https://wg21.link/P2438/github) string::substr() &&
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy
 
