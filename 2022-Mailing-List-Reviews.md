@@ -5,12 +5,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2505R0](https://wg21.link/p2505r0): Monadic Functions for std::expected |B2|Inbal Levi|2022-01-10|C++23|[Issue](https://wg21.link/P2505/github)|
-
+|[D2474R2](https://isocpp.org/files/papers/D2474R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|C++23|[Issue](https://wg21.link/P2404/github)|
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[D2474R2](https://isocpp.org/files/papers/D2474R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|C++23|[Issue](https://wg21.link/P2404/github)|
 |[P2508R0](https://wg21.link/P2508R0): Expose `std::basic-format-string<charT, Args...>`|B3|Corentin Jabot|2022-01-17|C++23|[Issue](https://wg21.link/P2508/github)|
 |[P2474R0](https://isocpp.org/files/papers/P2474R0.html): views::repeat|B1|Inbal Levi|2022-01-18|C++23, Waiting for SG9 feedback|[Issue](https://wg21.link/P2474/github)|
 
