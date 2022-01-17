@@ -18,10 +18,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |P2396 passed, waiting for fixed revision|[Issue](https://wg21.link/P1202/github)|
 |[P2499R0](https://wg21.link/P2499): string_view range constructor should be explicit |B2|||C++23 post February, minor|[Issue](https://wg21.link/P2499/github)|
 |[P2490R0](https://wg21.link/p2490r0): Zero-overhead exception stacktraces |-|| |C++26, refer to P2370|[Issue](https://wg21.link/P2490/github)|
 |[P0205R1](https://wg21.link/P0205R1): Efficient Seeding of Random Number Engines |-|||C++26|[Issue](https://wg21.link/P0205/github)|
-|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences |-||  |Concurrency-TS, pending results of (Dec) electronic poll on P2396|[Issue](https://wg21.link/P1202/github)|
 
 ## Past
 
