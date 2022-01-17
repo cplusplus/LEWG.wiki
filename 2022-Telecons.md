@@ -12,12 +12,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
+<td><b>2022 January Library Evolution Polls Final Discussion Telecon</b>
+<br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
 <br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
-<td>B3
+<td>
+<br/>B3
+<br/>B3
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">Minutes</a>
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">P2474 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">P2286 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">P2165 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-01-18<br/>8:00 to 9:30 Pacific
 
