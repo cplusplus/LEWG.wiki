@@ -17,7 +17,6 @@
 
 # To be prioritized from December 2021 polls
 
-1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
 1. B3: [P2093](https://wg21.link/P2093/github) Formatted output [IS]
 1. B3: [P1467](https://wg21.link/P1467/github) Extended Floating-Point Types [IS]
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
