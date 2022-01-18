@@ -4,7 +4,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[D2474R2](https://isocpp.org/files/papers/D2474R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|C++23|[Issue](https://wg21.link/P2404/github)|
+|[D2404R2](https://isocpp.org/files/papers/D2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|C++23|[Issue](https://wg21.link/P2404/github)|
 
 ## Scheduled
 
