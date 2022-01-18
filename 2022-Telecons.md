@@ -10,26 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-<tr>
-<td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2458_2022_january_library_evolution_polls/main/2022_january_library_evolution_polls.bs">D2458R0</a>: 2022 January Library Evolution Polls</b>
-<br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
-<br/><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
-<br/><a href="https://isocpp.org/files/papers/P2165R3.pdf">P2165R3</a>: Compatibility between tuple and tuple-like objects
-<br/><a href="https://isocpp.org/files/papers/P2508R1.html">P2508R1</a>: Expose std::basic-format-string<charT, Args...>
-<td>
-<br/>B3
-<br/>B3
-<br/>B2
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-18">P2474 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">P2286 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">P2165 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2508#Library-Evolution-2022-01-18">P2508 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-01-18<br/>8:00 to 9:30 Pacific
-
 <tr>
 <td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
 <td>B1
@@ -110,5 +90,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-12-Part-2">Minutes</a>
 <td>Ben Craig
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
+
+
+<tr>
+<td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2458_2022_january_library_evolution_polls/main/2022_january_library_evolution_polls.bs">D2458R0</a>: 2022 January Library Evolution Polls</b>
+<br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
+<br/><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
+<br/><a href="https://isocpp.org/files/papers/P2165R3.pdf">P2165R3</a>: Compatibility between tuple and tuple-like objects
+<br/><a href="https://isocpp.org/files/papers/P2508R1.html">P2508R1</a>: Expose std::basic-format-string<charT, Args...>
+<td>
+<br/>B3
+<br/>B3
+<br/>B2
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-18">P2474 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">P2286 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">P2165 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2508#Library-Evolution-2022-01-18">P2508 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-01-18<br/>8:00 to 9:30 Pacific
 
 </table>
