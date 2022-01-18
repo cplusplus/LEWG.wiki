@@ -16,14 +16,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
 <br/><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
 <br/><a href="https://isocpp.org/files/papers/P2165R3.pdf">P2165R3</a>: Compatibility between tuple and tuple-like objects
+<br/><a href="https://isocpp.org/files/papers/P2508R1.html">P2508R1</a>: Expose std::basic-format-string<charT, Args...>
 <td>
 <br/>B3
 <br/>B3
 <br/>B2
+<br/>B3
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2474#Library-Evolution-2022-01-18">P2474 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2286#Library-Evolution-2022-01-18">P2286 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2165#Library-Evolution-2022-01-18">P2165 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2508#Library-Evolution-2022-01-18">P2508 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-01-18<br/>8:00 to 9:30 Pacific
 
