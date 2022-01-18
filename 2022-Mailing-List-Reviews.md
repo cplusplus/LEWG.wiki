@@ -4,13 +4,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[R2363R2](https://wg21.link/P2363): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|C++23|[Issue](https://wg21.link/P2363/github)|
 |[D2404R2](https://isocpp.org/files/papers/D2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|C++23|[Issue](https://wg21.link/P2404/github)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2508R0](https://wg21.link/P2508R0): Expose `std::basic-format-string<charT, Args...>`|B3|Corentin Jabot|2022-01-17|C++23|[Issue](https://wg21.link/P2508/github)|
+|[P2508R0](https://wg21.link/P2508R0): Expose `std::basic-format-string<charT, Args...>`|B3|Corentin Jabot|2022-01-18|C++23|[Issue](https://wg21.link/P2508/github)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
