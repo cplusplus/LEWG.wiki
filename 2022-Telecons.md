@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2458_2022_january_library_evolution_polls/main/2022_january_library_evolution_polls.bs">D2458R0</a>: 2022 January Library Evolution Polls</b>
 <br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
 <br/><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
-<br/><a href="https://isocpp.org/files/papers/D2165R3.pdf">D2165R3</a>: Compatibility between tuple and tuple-like objects
+<br/><a href="https://isocpp.org/files/papers/P2165R3.pdf">P2165R3</a>: Compatibility between tuple and tuple-like objects
 <td>
 <br/>B3
 <br/>B3
