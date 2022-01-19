@@ -33,7 +33,6 @@
 
 # Prioritized
 1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
-1. B2: [P0932](https://wg21.link/P0932/github) `Tightening the constraints on std::function [IS]`
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
 1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
