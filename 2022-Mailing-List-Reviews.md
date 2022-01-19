@@ -5,7 +5,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[R2363R2](https://wg21.link/P2363): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|C++23|[Issue](https://wg21.link/P2363/github)|
-|[D2404R2](https://isocpp.org/files/papers/D2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|C++23|[Issue](https://wg21.link/P2404/github)|
 
 ## Scheduled
 
@@ -28,3 +27,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |       |      |              |          |       |      |
+|[P2404R2](https://isocpp.org/files/papers/P2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|Electronic Poll|[Issue](https://wg21.link/P2404/github)|
