@@ -8,6 +8,12 @@ These templates use syntax that is compatible with both TWiki and GitHub Markdow
 __Double underscores denote bold italics text in TWiki and bold text in GitHub Markdown.__
 ```
 
+`PRIORITY` is one of:
+
+* `focus (B1)`.
+* `improvement (B2)`.
+* `addition (B3)`.
+
 ## Poll Templates
 
 ### Five-way Poll
@@ -49,7 +55,7 @@ __Outcome:__
 ### Direction Poll
 
 ```
-__POLL: We should promise more committee time to pursuing <FEATURE>, knowing that our time is scarce and this will leave less time for other work.__
+__POLL: We should promise more committee time to pursuing DESCRIPTION, knowing that our time is scarce and this will leave less time for other work.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -67,7 +73,7 @@ __Author Position:__
 #### Via Electronic Poll With Modifications
 
 ```
-__POLL: Modify PNNNNRM (<FEATURE>) by X, and then send the revised paper to GGG for C++XY with priority PP (to be confirmed with a Library Evolution electronic poll).__
+__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as a PRIORITY (to be confirmed with a Library Evolution electronic poll).__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -84,7 +90,7 @@ __Outcome:__
 #### Via Electronic Poll Without Modifications
 
 ```
-__POLL: Send PNNNNRM (<FEATURE>) to GGG for C++XY with priority PP (to be confirmed with a Library Evolution electronic poll).__
+__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as a PRIORITY (to be confirmed with a Library Evolution electronic poll).__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -101,7 +107,7 @@ __Outcome:__
 #### Direct With Modifications
 
 ```
-__POLL: Modify PNNNNRM (<FEATURE>) by X, and then send the revised paper to GGG for C++XY with priority PP.__
+__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as a PRIORITY.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -118,7 +124,7 @@ __Outcome:__
 #### Direct Without Modifications
 
 ```
-__POLL: Send PNNNNRM (<FEATURE>) to GGG for C++XY with priority PP.__
+__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as a PRIORITY.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
