@@ -73,7 +73,7 @@ __Author Position:__
 #### Via Electronic Poll With Modifications
 
 ```
-__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as a PRIORITY (to be confirmed with a Library Evolution electronic poll).__
+__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as PRIORITY (to be confirmed with a Library Evolution electronic poll).__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -90,7 +90,7 @@ __Outcome:__
 #### Via Electronic Poll Without Modifications
 
 ```
-__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as a PRIORITY (to be confirmed with a Library Evolution electronic poll).__
+__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY (to be confirmed with a Library Evolution electronic poll).__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -107,7 +107,7 @@ __Outcome:__
 #### Direct With Modifications
 
 ```
-__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as a PRIORITY.__
+__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as PRIORITY.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -124,7 +124,7 @@ __Outcome:__
 #### Direct Without Modifications
 
 ```
-__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as a PRIORITY.__
+__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
