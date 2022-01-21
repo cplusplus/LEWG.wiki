@@ -13,7 +13,7 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 # To be prioritized from Summer 2021 polls
-1. *B3: [P1206](https://wg21.link/P1206/github) ranges::to: A function to convert any range to a container [IS]*
+1. ~~B3: [P1206](https://wg21.link/P1206/github) ranges::to: A function to convert any range to a container [IS]~~
 
 # To be prioritized from December 2021 polls
 
