@@ -38,7 +38,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>TBD
 <td>Nevin Liber
-<td>2022-02-08<br/>8:00 to 9:30 Pacific
+<td>2022-02-15<br/>8:00 to 9:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
