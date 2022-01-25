@@ -11,16 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2502R1.pdf">P2502R1</a>: <code>std::generator</code>
-<br/><a href="https://isocpp.org/files/papers/D2529R0.html">P2529R0</a>: <code>std:generator should have T&& reference_type</code>
-<td>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2529#Library-Evolution-2022-01-25">Minutes</a>
-<td>Gašper Ažman
-<td>2022-01-25<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2300R4">P2300R4</a>: <code>std::execution</code> (results of requested investigations)
 <br/><a href="https://wg21.link/P0792R6">P0792R6</a>: <code>function_ref</code> (LWG design questions)
 <br/><a href="https://wg21.link/P1494R2">P1494R2</a>: Partial program correctness (<code>observable</code> design)
@@ -137,4 +127,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2022-01-18<br/>8:00 to 9:30 Pacific
 
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2502R1.pdf">P2502R1</a>: <code>std::generator</code>
+<br/><a href="https://isocpp.org/files/papers/D2529R0.html">P2529R0</a>: <code>std:generator should have T&& reference_type</code>
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-25">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2529#Library-Evolution-2022-01-25">Minutes</a>
+<td>Gašper Ažman
+<td>2022-01-25<br/>8:00 to 9:30 Pacific
 </table>
