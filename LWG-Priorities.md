@@ -29,6 +29,8 @@
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
+# To be prioritized from January 2022 polls
+
 # To be prioritized (other)
 
 # Prioritized
