@@ -11,14 +11,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td><a href="https://isocpp.org/files/papers/P2502R1.pdf">P2502R1</a>: <code>std::generator</code>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-18">Minutes</a>
 <td>Gašper Ažman
 <td>2022-01-25<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2502R0">P2502R0</a>: <code>std::generator</code>
+<td><a href="https://isocpp.org/files/papers/P2502R1.pdf">P2502R1</a>: <code>std::generator</code>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-02-01">Minutes</a>
 <td>Gašper Ažman
