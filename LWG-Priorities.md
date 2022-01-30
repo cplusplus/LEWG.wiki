@@ -43,7 +43,7 @@
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
-1. **B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]**
+1. ~~B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
@@ -55,7 +55,7 @@
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
-1. B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]
+1. ~~B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]~~
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. ~~B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]~~
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
