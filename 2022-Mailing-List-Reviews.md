@@ -17,6 +17,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P1083R3](https://wg21.link/P1083R3): Move `resource_adaptor` from Library TS to the C++ WP|B2|||C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1083/github)|
 |[P1223R2](https://wg21.link/P1223R2): `find_backward`|B2|||C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
+|[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/P2510/github)|
 |[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
 |[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3545/github)|
 |[LWG3579](https://wg21.link/LWG3545): Complexity guarantees for `resize` and `append`|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3579/github)|
