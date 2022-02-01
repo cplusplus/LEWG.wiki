@@ -12,11 +12,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2501R0">P2501R0</a>: Undo the rename of <code>views::move</code> and <code>views::as_const</code>
-<br/>TBD
+<br/><a href="https://wg21.link/P2516R0">P2516R0</a>: <code>string_view</code> is implicitly convertible from what?
+<br/><a href="https://wg21.link/P2499R0">P2499R0</a>: <code>string_view</code> range constructor should be explicit
 <td>B2
-<br/>
+<br/>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2501#Library-Evolution-2022-02-08">P2501 Minutes</a>
-<br/>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2516#Library-Evolution-2022-02-08">P2516 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2499#Library-Evolution-2022-02-08">P2499 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-02-08<br/>8:00 to 9:30 Pacific
 
@@ -29,6 +32,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-01">P2472 Minutes</a>
 <td>Nevin Liber
 <td>2022-02-15<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>TBD
+<td>2022-02-22<br/>8:00 to 9:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
