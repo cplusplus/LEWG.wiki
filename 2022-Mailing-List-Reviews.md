@@ -18,6 +18,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|-|||P2396 was voted on Dec 2021, waiting for fixed revision (post design phase)|[Issue](https://wg21.link/P1202/github)|
 |[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|-|||C++23|[Issue](https://wg21.link/LWG3545/github)|
 |[LWG3579](https://wg21.link/LWG3545): Complexity guarantees for `resize` and `append`|-|||C++23|[Issue](https://wg21.link/LWG3579/github)|
+|[P1223R2](https://wg21.link/P1223R2): `find_backward`|-|||C++23, LWG sent it back with questions|[Issue](https://wg21.link/P1223/github)|
+|[P1083R3](https://wg21.link/P1083R3): Move `resource_adaptor` from Library TS to the C++ WP|-|||C++23, LWG sent it back with questions|[Issue](https://wg21.link/P1083/github)|
 
 ## Past
 
