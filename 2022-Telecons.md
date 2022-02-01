@@ -128,11 +128,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-01-25<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2300R4">P2300R4</a>: <code>std::execution</code> (results of requested investigations)
+<td><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/D2532R0.html">D2532R0</a>: Removing exception_ptr from the Receiver Concepts (results of requested investigations for P2300)
 <br/><a href="https://wg21.link/P1494R2">P1494R2</a>: Partial program correctness (<code>observable</code> design)
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-02-01">P2300 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2532#Library-Evolution-2022-02-01">D2532 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1494#Library-Evolution-2022-02-01">P1494 Minutes</a>
 <td>Ben Craig
 <td>2022-02-01<br/>8:00 to 9:30 Pacific
