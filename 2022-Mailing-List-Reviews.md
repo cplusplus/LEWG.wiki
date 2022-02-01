@@ -15,13 +15,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|B2|||C++23|[Issue](https://wg21.link/LWG3545/github)|
-|[LWG3579](https://wg21.link/LWG3545): Complexity guarantees for `resize` and `append`|B2|||C++23|[Issue](https://wg21.link/LWG3579/github)|
-|[LWG3656](https://wg21.link/LWG3656): Inconsistent bit operations returning a count|B2|||C++23|[Issue](https://wg21.link/LWG3656/github)|
-|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|||C++23|[Issue](https://wg21.link/LWG3646/github)|
-|[P1223R2](https://wg21.link/P1223R2): `find_backward`|B2|||C++23, LWG sent it back with questions|[Issue](https://wg21.link/P1223/github)|
-|[P1083R3](https://wg21.link/P1083R3): Move `resource_adaptor` from Library TS to the C++ WP|B2|||C++23, LWG sent it back with questions|[Issue](https://wg21.link/P1083/github)|
-|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|||Concurrency TS v2|[Issue](https://wg21.link/P1202/github)|
+|[P1223R2](https://wg21.link/P1223R2): `find_backward`|B2|||C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
+|[P1083R3](https://wg21.link/P1083R3): Move `resource_adaptor` from Library TS to the C++ WP|B2|||C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1083/github)|
+|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
+|[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3545/github)|
+|[LWG3579](https://wg21.link/LWG3545): Complexity guarantees for `resize` and `append`|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3579/github)|
+|[LWG3656](https://wg21.link/LWG3656): Inconsistent bit operations returning a count|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3656/github)|
+|[P2517R0](https://wg21.link/P2517R0): Add a conditional `noexcept` specification to `apply`|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/P2517/github)|
+|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|||Concurrency TS v2, try to send to electronic polls|[Issue](https://wg21.link/P1202/github)|
 
 ## Past
 
