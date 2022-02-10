@@ -29,7 +29,21 @@
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
-# To be prioritized from January 2022 polls
+# To be prioritized from January 2022 polls (Tentative!)
+
+1. B1: [P2300](https://wg21.link/P2300/github) std::execution [IS]
+1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
+1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
+1. B3: [P2286](https://wg21.link/P2286/github) Formatting Ranges [IS]
+1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
+1. B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]
+1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
+1. B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]
+1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
+1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
+1. B3: [P2508](https://wg21.link/P2508/github) Expose basic-format-string<charT, Args...> [IS]
+1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
+1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 
 # To be prioritized (other)
 
