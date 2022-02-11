@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2501R0">P2501R0</a>: Undo the rename of <code>views::move</code> and <code>views::as_const</code>
-<br/><a href="https://wg21.link/P2516R0">P2516R0</a>: <code>string_view</code> is implicitly convertible from what?
-<br/><a href="https://wg21.link/P2499R0">P2499R0</a>: <code>string_view</code> range constructor should be explicit
-<td>B2
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2501#Library-Evolution-2022-02-08">P2501 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2516#Library-Evolution-2022-02-08">P2516 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2499#Library-Evolution-2022-02-08">P2499 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-02-08<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P0792R6">P0792R6</a>: <code>function_ref</code>
 <br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>: A More Functional <code>function_ref</code>
 <td>B3
@@ -146,4 +133,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1494#Library-Evolution-2022-02-01">P1494 Minutes</a>
 <td>Ben Craig
 <td>2022-02-01<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2501R0">P2501R0</a>: Undo the rename of <code>views::move</code> and <code>views::as_const</code>
+<br/><a href="https://wg21.link/P2516R0">P2516R0</a>: <code>string_view</code> is implicitly convertible from what?
+<br/><a href="https://wg21.link/P2499R0">P2499R0</a>: <code>string_view</code> range constructor should be explicit
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2501#Library-Evolution-2022-02-08">P2501 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2516#Library-Evolution-2022-02-08">P2516 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2499#Library-Evolution-2022-02-08">P2499 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-02-08<br/>8:00 to 9:30 Pacific
+
 </table>
