@@ -41,7 +41,7 @@
 1. B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
-1. B3: [P2508](https://wg21.link/P2508/github) Expose basic-format-string<charT, Args...> [IS]
+1. ~~B3: [P2508](https://wg21.link/P2508/github) Expose basic-format-string<charT, Args...> [IS]~~
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 
