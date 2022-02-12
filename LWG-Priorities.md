@@ -12,9 +12,6 @@
 [B2](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B2%3A+Improvement%22+), 
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
-# To be prioritized from Summer 2021 polls
-1. ~~B3: [P1206](https://wg21.link/P1206/github) ranges::to: A function to convert any range to a container [IS]~~
-
 # To be prioritized from December 2021 polls
 
 1. B3: [P2093](https://wg21.link/P2093/github) Formatted output [IS]
@@ -22,7 +19,7 @@
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]
-1. ~~B3  [P2441](https://wg21.link/P2441/github) views::join_with  [IS]~~
+
 1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move  [IS]~~
 1. B3: [P2467](https://wg21.link/P2467/github) `Support Exclusive Mode For fstreams`  [IS]
 1. B3: [P2438](https://wg21.link/P2438/github) string::substr() &&  [IS]
@@ -53,7 +50,6 @@
 1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
 1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
-1. ~~B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
@@ -62,16 +58,13 @@
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
 1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
-1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
-1. ~~B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]~~
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
-1. ~~B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]~~
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
@@ -91,6 +84,12 @@
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
 # Recently culled from the prioritized list
+1. ~~B3: [P1206](https://wg21.link/P1206/github) ranges::to: A function to convert any range to a container [IS]~~
+1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
+1. ~~B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]~~
+1. ~~B2: [P1675](https://wg21.link/P1675/github) rethrow_exception must be allowed to copy [IS]~~
+1. ~~B2: [P2387](https://wg21.link/P2387/github) Pipe support for user-defined range adaptors [IS]~~
+1. ~~B3  [P2441](https://wg21.link/P2441/github) views::join_with  [IS]~~
 1. ~~B2: [P2372](https://wg21.link/P2372/github) Fixing locale handling in chrono formatters [IS] **C++20**~~
 1. ~~B3: [P0533](https://wg21.link/P0533/github) constexpr for &lt;cmath&gt; and &lt;cstdlib&gt; [IS]~~
 1. ~~B2: [P2273](https://wg21.link/P2273/github) Making std::unique_ptr constexpr [IS]~~
