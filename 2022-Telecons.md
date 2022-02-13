@@ -15,16 +15,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>: A More Functional <code>function_ref</code>
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-01">P0792 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-01">P2472 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-15">P0792 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-15">P2472 Minutes</a>
 <td>Nevin Liber
 <td>2022-02-15<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P1885R9">P1885R9</a>: Naming Text Encodings to Demystify Them
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1885#Library-Evolution-2022-02-22">P1885 Minutes</a>
+<td>Billy Baker
 <td>2022-02-22<br/>8:00 to 9:30 Pacific
 </table>
 
