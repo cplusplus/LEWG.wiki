@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P0792R7.html">P0792R7</a>: <code>function_ref</code>
-<br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>: A More Functional <code>function_ref</code>
+<br/><a href="https://wg21.link/P2472R1">P2472R1</a>: <code>make_function_ref</code>: A More Functional <code>function_ref</code>
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-15">P0792 Minutes</a>
