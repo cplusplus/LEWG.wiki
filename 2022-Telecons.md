@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0792R6">P0792R6</a>: <code>function_ref</code>
+<td><a href="https://isocpp.org/files/papers/P0792R7.html">P0792R7</a>: <code>function_ref</code>
 <br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>: A More Functional <code>function_ref</code>
 <td>B3
 <br/>B3
