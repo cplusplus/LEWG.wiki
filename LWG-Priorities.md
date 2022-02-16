@@ -12,6 +12,7 @@
 [B2](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B2%3A+Improvement%22+), 
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
+
 # To be prioritized from December 2021 polls
 
 1. B3: [P2093](https://wg21.link/P2093/github) Formatted output [IS]
@@ -26,9 +27,8 @@
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
-# To be prioritized from January 2022 polls (Tentative!)
+# To be prioritized from January 2022 polls
 
-1. B1: [P2300](https://wg21.link/P2300/github) std::execution [IS]
 1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
 1. B3: [P2286](https://wg21.link/P2286/github) Formatting Ranges [IS]
