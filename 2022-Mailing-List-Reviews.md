@@ -5,13 +5,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|Inbal Levi|2022-02-10|C++23, targeting electronic polls|[Issue](https://wg21.link/P2510/github)|
+|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
+
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1223R2](https://wg21.link/P1223R2): `find_backward`|B2|Corentin Jabot|2022-02-14|C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
-|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Inbal Levi|2022-02-17|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
+|[P1223R2](https://wg21.link/P1223R2): `find_backward`|B2|Corentin Jabot|2022-02-14|**WAITING FOR PAPER REVISION** C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
 |[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/P2520/github)|
 |[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|B2|Inbal Levi|2022-02-24|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3545/github)|
 
