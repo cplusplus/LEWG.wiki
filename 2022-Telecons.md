@@ -69,16 +69,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1673">P1673</a>: BLAS Linear Algebra Functions <i>(tentative)</i>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-03-29">P1673 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-05">P1673 Minutes</a>
 <td>Fabio Fracassi
-<td>2022-03-29<br/>8:00 to 9:30 Pacific
+<td>2022-04-05<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P1385">P1385</a>: Linear Algebra Matrices and Operators <i>(tentative)</i>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-03-29">P1385 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-12">P1385 Minutes</a>
 <td>Ben Craig
-<td>2022-04-05<br/>8:00 to 9:30 Pacific
+<td>2022-04-12<br/>8:00 to 9:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
