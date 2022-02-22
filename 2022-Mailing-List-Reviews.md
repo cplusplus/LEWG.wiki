@@ -12,9 +12,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1223R3](https://wg21.link/P1223R3): `find_backward`|B2|Corentin Jabot|2022-02-14| C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
-|[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/P2520/github)|
-|[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|B2|Inbal Levi|2022-02-24|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3545/github)|
+|[P1223R3](https://wg21.link/P1223R3): `find_backward`|B2|Inbal Levi|2022-02-25| C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
+|[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Corentin Jabot|2022-02-28|C++23, try to send to electronic polls|[Issue](https://wg21.link/P2520/github)|
+|[LWG3545](https://wg21.link/LWG3545): `std::pointer_traits` should be SFINAE-friendly|B2|Inbal Levi|2022-03-04|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3545/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
