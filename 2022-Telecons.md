@@ -60,9 +60,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-22<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
+<td>TBD C++23
+<br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<td>TBD
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
 <td>Billy Baker
 <td>2022-03-29<br/>8:00 to 9:30 Pacific
 
