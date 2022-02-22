@@ -21,7 +21,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2517R0](https://wg21.link/P2517R0): Add a conditional `noexcept` specification to `apply`|B2|||C++23, try to send to electronic polls|[Issue](https://wg21.link/P2517/github)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|||Concurrency TS v2, try to send to electronic polls|[Issue](https://wg21.link/P1202/github)|
-|[P1083R3](https://wg21.link/P1083R3): Move `resource_adaptor` from Library TS to the C++ WP|B2|||C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1083/github)|
 
 ## Past
 
