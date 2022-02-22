@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2553R0">P2553R0</a>: C-array interoperability of <code>mdspan</code>
 <br/><a href="https://wg21.link/P2552R0">P2552R0</a>: Make <code>mdspan</code> <code>size_type</code> controllable
 <br/><a href="https://wg21.link/P2551R0">P2551R0</a>: Clarify intent of P1841 numeric traits
-<br/><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor <i>(time permitting)</i>
+<br/><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected&lt;E&gt;</code> should have <code>error</code> as member accessor <i>(time permitting)</i>
 <br/><a href="https://wg21.link/P1083R3">P1083R3</a>: <code>resource_adaptor</code> <i>(time permitting)</i>
 <td>B2
 <br/>B2
@@ -30,7 +30,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-01<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
+<td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected&lt;E&gt;</code> should have <code>error</code> as member accessor
 <br/><a href="https://wg21.link/P2538R0">P2538R0</a>: ADL-proof <code>projected</code>
 <br/><a href="https://wg21.link/P2540R0">P2540R0</a>: Empty product for certain views
 <br/><a href="https://wg21.link/P1083R3">P1083R3</a>: <code>resource_adaptor</code>
