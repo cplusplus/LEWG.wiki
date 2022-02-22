@@ -11,11 +11,74 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1885R9">P1885R9</a>: Naming Text Encodings to Demystify Them
+<td><a href="https://wg21.link/P2553R0">P2553R0</a>: C-array interoperability of <code>mdspan</code>
+<br/><a href="https://wg21.link/P2552R0">P2552R0</a>: Make <code>mdspan</code> <code>size_type</code> controllable
+<br/><a href="https://wg21.link/P2551R0">P2551R0</a>: Clarify intent of P1841 numeric traits
+<br/><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor <i>(time permitting)</i>
+<br/><a href="https://wg21.link/P1083R3">P1083R3</a>: <code>resource_adaptor</code> <i>(time permitting)</i>
+<td>B2
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2553#Library-Evolution-2022-03-01">P2553 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2552#Library-Evolution-2022-03-01">P2552 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-03-01">P2551 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-01">P2549 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-01">P1083 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-03-01<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
+<br/><a href="https://wg21.link/P2538R0">P2538R0</a>: ADL-proof <code>projected</code>
+<br/><a href="https://wg21.link/P2540R0">P2540R0</a>: Empty product for certain views
+<br/><a href="https://wg21.link/P1083R3">P1083R3</a>: <code>resource_adaptor</code>
+<td>B2
+<br/>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-08">P2549 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2538#Library-Evolution-2022-03-08">P2538 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-08">P2540 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-08">P1083 Minutes</a>
+<td>Inbal Levi
+<td>2022-03-08<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-15">P2300 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-03-15<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1885#Library-Evolution-2022-02-22">P1885 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-03-22<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
 <td>Billy Baker
-<td>2022-02-22<br/>8:00 to 9:30 Pacific
+<td>2022-03-29<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P1673">P1673</a>: BLAS Linear Algebra Functions <i>(tentative)</i>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-03-29">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-03-29<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P1385">P1385</a>: Linear Algebra Matrices and Operators <i>(tentative)</i>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-03-29">P1385 Minutes</a>
+<td>Ben Craig
+<td>2022-04-05<br/>8:00 to 9:30 Pacific
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -146,5 +209,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-15">P2472 Minutes</a>
 <td>Nevin Liber
 <td>2022-02-15<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P1885R9">P1885R9</a>: Naming Text Encodings to Demystify Them
+<br/><a href="https://wg21.link/LWG3579">LWG3579</a>: Complexity guarantees for <code>resize</code> and <code>append</code>
+<br/><a href="https://wg21.link/LWG3656">LWG3656</a>: Inconsistent bit operations returning a count
+<br/><a href="https://wg21.link/LWG3545">LWG3545</a>: <code>std::pointer_traits</code> should be SFINAE-friendly
+<br/><a href="https://wg21.link/P2517R0">P2517R0</a>: Add a conditional <code>noexcept</code> specification to <code>std::apply</code>
+<td>B3
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1885#Library-Evolution-2022-02-22">P1885 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3579#Library-Evolution-2022-02-22">LWG3579 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3656#Library-Evolution-2022-02-22">LWG3656 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3545#Library-Evolution-2022-02-22">LWG3545 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2517#Library-Evolution-2022-02-22">P2517 Minutes</a>
+<td>Billy Baker
+<td>2022-02-22<br/>8:00 to 9:30 Pacific
 
 </table>
