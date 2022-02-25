@@ -23,7 +23,7 @@
 
 1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move  [IS]~~
 1. B3: [P2467](https://wg21.link/P2467/github) `Support Exclusive Mode For fstreams`  [IS]
-1. B3: [P2438](https://wg21.link/P2438/github) string::substr() &&  [IS]
+1. ~~B3: [P2438](https://wg21.link/P2438/github) string::substr() &&  [IS]~~
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
@@ -46,9 +46,9 @@
 # To be prioritized (other)
 
 # Prioritized
-1. B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]
+1. ~~B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
-1. B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]
+1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
 1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
