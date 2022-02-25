@@ -55,9 +55,9 @@
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
 1. ~~B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]~~
-1. B3: `[P1841](https://wg21.link/P1841/github) Wording for Individually Specializable Numeric Traits [IS]` (LEWG)
+1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG)
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
-1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]`
+1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]` (LEWG)
 1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
