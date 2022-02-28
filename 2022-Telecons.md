@@ -29,9 +29,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-15">P2300 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-08">P2300 Minutes</a>
 <td>Fabio Fracassi
-<td>2022-03-15<br/>8:00 to 9:30 Pacific
+<td>2022-03-08<br/>8:00 to 9:30 Pacific
 
 <tr>
 <td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
@@ -42,10 +42,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-08">P2549 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2538#Library-Evolution-2022-03-08">P2538 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-08">P2540 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-08">P1083 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-15">P2549 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2538#Library-Evolution-2022-03-15">P2538 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-15">P2540 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-15">P1083 Minutes</a>
 <td>Inbal Levi
 <td>2022-03-15<br/>8:00 to 9:30 Pacific
 
