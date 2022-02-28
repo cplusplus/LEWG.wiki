@@ -13,17 +13,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2554R0">P2554R0</a>: C-array interoperability of <code>mdspan</code>
 <br/><a href="https://wg21.link/P2553R0">P2553R0</a>: Make <code>mdspan</code> <code>size_type</code> controllable
-<br/><a href="https://wg21.link/P2551R0">P2551R0</a>: Clarify intent of P1841 numeric traits
 <br/><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor <i>(time permitting)</i>
 <br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code> <i>(time permitting)</i>
 <td>B2
 <br/>B2
 <br/>B2
-<br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2553#Library-Evolution-2022-03-01">P2554 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2552#Library-Evolution-2022-03-01">P2553 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-03-01">P2551 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-01">P2549 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-01">P1083 Minutes</a>
 <td>Fabio Fracassi
@@ -61,10 +58,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>TBD C++23
+<br/><a href="https://wg21.link/P2551R0">P2551R0</a>: Clarify intent of P1841 numeric traits
 <br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
 <td>TBD
 <br/>B3
+<br/>B3
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-03-29">P2551 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
 <td>Billy Baker
 <td>2022-03-29<br/>8:00 to 9:30 Pacific
