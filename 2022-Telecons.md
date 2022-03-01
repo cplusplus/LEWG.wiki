@@ -11,22 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2554R0">P2554R0</a>: C-array interoperability of <code>mdspan</code>
-<br/><a href="https://wg21.link/P2553R0">P2553R0</a>: Make <code>mdspan</code> <code>size_type</code> controllable
-<br/><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor <i>(time permitting)</i>
-<br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code> <i>(time permitting)</i>
-<td>B2
-<br/>B2
-<br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2553#Library-Evolution-2022-03-01">P2554 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2552#Library-Evolution-2022-03-01">P2553 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-01">P2549 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-01">P1083 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-03-01<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-08">P2300 Minutes</a>
@@ -150,7 +134,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
 
-
 <tr>
 <td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2458_2022_january_library_evolution_polls/main/2022_january_library_evolution_polls.bs">D2458R0</a>: 2022 January Library Evolution Polls</b>
 <br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
@@ -232,4 +215,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2022-02-22<br/>8:00 to 9:30 Pacific
 
+<tr>
+<td><a href="https://wg21.link/P2554R0">P2554R0</a>: C-array interoperability of <code>mdspan</code>
+<br/><a href="https://wg21.link/P2553R0">P2553R0</a>: Make <code>mdspan</code> <code>size_type</code> controllable
+<br/><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2553#Library-Evolution-2022-03-01">P2554 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2552#Library-Evolution-2022-03-01">P2553 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-01">P2549 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-03-01<br/>8:00 to 9:30 Pacific
 </table>
