@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-08">P2300 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-03-08<br/>8:00 to 9:30 Pacific
-
-<tr>
 <td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
 <br/><a href="https://wg21.link/P2538R0">P2538R0</a>: ADL-proof <code>projected</code>
 <br/><a href="https://wg21.link/P2540R0">P2540R0</a>: Empty product for certain views
@@ -227,4 +220,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-01">P2549 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-03-01<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-08">P2300 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-03-08<br/>8:00 to 9:30 Pacific
+
 </table>
