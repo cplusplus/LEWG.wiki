@@ -11,8 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-11|Concurrency TS v2, try to send to electronic polls|[Issue](https://wg21.link/P1202/github)|
-|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-03-14| **SG9 first** C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
+|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Issue](https://wg21.link/P1202/github)|
+|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-03-21| **SG9 first** C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
