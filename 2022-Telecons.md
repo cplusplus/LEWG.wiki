@@ -12,7 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
-<br/><a href="https://wg21.link/P2538R0">P2538R0</a>: ADL-proof <code>projected</code>
 <br/><a href="https://wg21.link/P2540R0">P2540R0</a>: Empty product for certain views
 <br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code>
 <td>B2
@@ -20,7 +19,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-15">P2549 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2538#Library-Evolution-2022-03-15">P2538 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-15">P2540 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-15">P1083 Minutes</a>
 <td>Inbal Levi
