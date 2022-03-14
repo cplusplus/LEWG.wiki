@@ -16,7 +16,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code>
 <td>B2
 <br/>B2
-<br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-15">P2549 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-15">P2540 Minutes</a>
