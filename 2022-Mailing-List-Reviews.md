@@ -11,7 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Status](https://wg21.link/P1202/status)|
 |[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-03-21| **SG9 first** C++23, discuss LWG questions then try to send to electronic polls|[Status](https://wg21.link/P1223/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
@@ -24,6 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
 |[P2404R2](https://isocpp.org/files/papers/P2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|Electronic Poll|[Issue](https://wg21.link/P2404/github)|
 |[R2363R3](https://isocpp.org/files/papers/P2363R3.html): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|Electronic Poll|[Issue](https://wg21.link/P2363/github)|
+|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
+|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Status](https://wg21.link/P1202/status)|
