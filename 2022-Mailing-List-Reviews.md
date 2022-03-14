@@ -4,22 +4,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|Inbal Levi|2022-02-10|C++23, targeting electronic polls|[Issue](https://wg21.link/P2510/github)|
-|[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Inbal Levi|2022-02-28|C++23, try to send to electronic polls|[Issue](https://wg21.link/P2520/github)|
+|[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|Inbal Levi|2022-02-10|C++23, targeting electronic polls|[Status](https://wg21.link/P2510/status)|
+|[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Inbal Levi|2022-02-28|C++23, try to send to electronic polls|[Status](https://wg21.link/P2520/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Issue](https://wg21.link/P1202/github)|
-|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-03-21| **SG9 first** C++23, discuss LWG questions then try to send to electronic polls|[Issue](https://wg21.link/P1223/github)|
+|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Status](https://wg21.link/P1202/status)|
+|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-03-21| **SG9 first** C++23, discuss LWG questions then try to send to electronic polls|[Status](https://wg21.link/P1223/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-
-
+|[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3||||[Status](https://wg21.link/P2538/status)|
 
 ## Past
 
