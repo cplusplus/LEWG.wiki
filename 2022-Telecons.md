@@ -212,8 +212,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2553#Library-Evolution-2022-03-01">P2554 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2552#Library-Evolution-2022-03-01">P2553 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2554#Library-Evolution-2022-03-01">P2554 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2553#Library-Evolution-2022-03-01">P2553 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-01">P2549 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-03-01<br/>8:00 to 9:30 Pacific
