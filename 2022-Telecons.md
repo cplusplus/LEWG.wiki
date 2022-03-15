@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-15<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>hive</code>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
 <td>Ben Craig
