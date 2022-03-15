@@ -11,15 +11,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
-<br/><a href="https://isocpp.org/files/papers/P2540R1.html">P2540R1</a>: Empty product for certain views
+<td><a href="https://isocpp.org/files/papers/P2540R1.html">P2540R1</a>: Empty product for certain views
 <br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code>
+<br/><a href="https://wg21.link/P2505R1">P2505R1</a>: Monadic Functions for <code>expected</code>
 <td>B2
-<br/>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2549#Library-Evolution-2022-03-15">P2549 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-15">P2540 Minutes</a>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-15">P2540 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-15">P1083 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-03-15">P2505 Minutes</a>
 <td>Inbal Levi
 <td>2022-03-15<br/>8:00 to 9:30 Pacific
 
