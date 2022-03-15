@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2549R0">P2549R0</a>: <code>unexpected</code> should have <code>error</code> as member accessor
-<br/><a href="https://wg21.link/P2540R0">P2540R0</a>: Empty product for certain views
+<br/><a href="https://isocpp.org/files/papers/P2540R1.html">P2540R1</a>: Empty product for certain views
 <br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code>
 <td>B2
 <br/>B2
