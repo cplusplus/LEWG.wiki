@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2540R1.html">P2540R1</a>: Empty product for certain views
-<br/><a href="https://wg21.link/P1083R4">P1083R4</a>: <code>resource_adaptor</code>
+<br/><a href="https://isocpp.org/files/papers/P1083R5.pdf">P1083R5</a>: <code>resource_adaptor</code>
 <br/><a href="https://wg21.link/P2505R1">P2505R1</a>: Monadic Functions for <code>expected</code>
 <td>B2
 <br/>B3
