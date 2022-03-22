@@ -5,6 +5,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|Inbal Levi|2022-02-10|C++23, targeting electronic polls|[Status](https://wg21.link/P2510/status)|
+|[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C <br/> [P2246R3](https://wg21.link/P2246R3): Make assert() macro user friendly for C and C++  |B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status) <br/> [Status](https://wg21.link/P2246/status)|
 
 ## Scheduled
 
