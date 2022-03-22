@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-03-21| **Scheduled for SG9 on April 11th** <br/> C++23, discuss LWG questions, targeting electronic polls|[Status](https://github.com/cplusplus/papers/issues/149)|
+|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-11| **Scheduled for SG9 on April 11th** <br/> C++23, discuss LWG questions, targeting electronic polls|[Status](https://github.com/cplusplus/papers/issues/149)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
