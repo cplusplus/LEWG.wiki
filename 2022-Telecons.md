@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
-<td>Ben Craig
-<td>2022-03-22<br/>11:00 to 12:30 Pacific <i>(special time)</i>
-
-<tr>
 <td>TBD C++23
 <br/><a href="https://wg21.link/P2551R0">P2551R0</a>: Clarify intent of P1841 numeric traits
 <br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
@@ -28,21 +21,35 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-03-29">P2551 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
 <td>Billy Baker
-<td>2022-03-29<br/>8:00 to 9:30 Pacific
+<td>2022-03-29<br/>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-04-05<br/>18:00 to 19:30 UTC <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-12">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
+ 
 <tr>
 <td><a href="https://wg21.link/P1673">P1673</a>: BLAS Linear Algebra Functions <i>(tentative)</i>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-05">P1673 Minutes</a>
 <td>Fabio Fracassi
-<td>2022-04-05<br/>8:00 to 9:30 Pacific
+<td>2022-04-19<br/>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P1385">P1385</a>: Linear Algebra Matrices and Operators <i>(tentative)</i>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-12">P1385 Minutes</a>
-<td>Ben Craig
-<td>2022-04-12<br/>8:00 to 9:30 Pacific
+<td>Fabio Fracassi
+<td>2022-04-26<br/>15:00 to 16:30 UTC
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -85,7 +92,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2494#Library-Evolution-2022-01-04">Minutes</a>
 <td>Inbal Levi
 <td>2022-01-04<br/>8:00 to 9:30 Pacific
-
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
@@ -237,5 +243,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1083#Library-Evolution-2022-03-15">P1083 Minutes</a>
 <td>Inbal Levi
 <td>2022-03-15<br/>8:00 to 9:30 Pacific
+
+<tr>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-03-22<br/>11:00 to 12:30 Pacific <i>(special time)</i>
 
 </table>
