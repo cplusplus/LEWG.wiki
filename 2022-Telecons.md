@@ -192,7 +192,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-15">P0792 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0792#Library-Evolution-2022-02-15">P2472 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-02-15">P2472 Minutes</a>
 <td>Nevin Liber
 <td>2022-02-15<br/>8:00 to 9:30 Pacific
 
