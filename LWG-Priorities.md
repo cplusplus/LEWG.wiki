@@ -15,7 +15,7 @@
 
 # To be prioritized from December 2021 polls
 
-1. B3: [P2093](https://wg21.link/P2093/github) `Formatted output` [IS]
+1. ~~B3: [P2093](https://wg21.link/P2093/github) `Formatted output` [IS]~~
 1. B3: [P1467](https://wg21.link/P1467/github) `Extended Floating-Point Types` [IS]
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
@@ -32,7 +32,7 @@
 1. B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]
 1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
-1. B3: [P2286](https://wg21.link/P2286/github) Formatting Ranges [IS]
+1. B3: [P2286](https://wg21.link/P2286/github) `Formatting Ranges`[IS]
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]
 1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
