@@ -21,7 +21,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3||||[Status](https://wg21.link/P2538/status)|
 
 ## Past
 
