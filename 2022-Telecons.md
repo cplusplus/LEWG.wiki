@@ -71,6 +71,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 
 </table>
+
 ## Past
 
 <table>
