@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>std::expected</code>
 <br/><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P2505 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-05">P2505 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
 <td>Ben Craig
 <td>2022-04-05<br/>18:00 to 19:30 UTC <i>(special time)</i>
@@ -31,17 +31,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1673">P1673</a>: BLAS Linear Algebra Functions
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-05">P1684 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-05">P1673 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-19">P1684 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-19">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-04-19<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1673">P1673</a>: BLAS Linear Algebra Functions
+<td><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<br/><a href="https://wg21.link/P1673">P1673</a>: BLAS Linear Algebra Functions
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-12">P1673 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-26">P1684 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-04-26<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
+<br/>C++23 TBD
+<td>B3
+<br/>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-03">P1673 Minutes</a>
+<br/>
+<td>Nevin Liber
+<td>2022-05-03<br/>15:00 to 16:30 UTC 
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
