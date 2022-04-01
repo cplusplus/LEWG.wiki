@@ -53,7 +53,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-03">P1673 Minutes</a>
 <br/>
-<td>Nevin Liber
+<td>Ben Craig
 <td>2022-05-03<br/>15:00 to 16:30 UTC 
 
 </table>
