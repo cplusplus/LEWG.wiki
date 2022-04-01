@@ -11,23 +11,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2551">P2551</a>: Clarify intent of P1841 numeric traits
-<br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
-<br/><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>std::expected</code>
-<td>B2
-<br/>B3
-<br/>B2
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-03-29">P2551 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P2505 Minutes</a>
-<td>Billy Baker
-<td>2022-03-29<br/>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>std::expected</code>
+<br/><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P2505 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
 <td>Ben Craig
 <td>2022-04-05<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
@@ -252,5 +240,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
 <td>Ben Craig
 <td>2022-03-22<br/>11:00 to 12:30 Pacific <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P2551">P2551</a>: Clarify intent of P1841 numeric traits
+<br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<td>B2
+<br/>B3
+<br/>B2
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-03-29">P2551 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-03-29">P1684 Minutes</a>
+<td>Billy Baker
+<td>2022-03-29<br/>15:00 to 16:30 UTC
 
 </table>
