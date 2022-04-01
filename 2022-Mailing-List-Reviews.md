@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04||[Status](https://wg21.link/P2538/status)|
+|[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-04-04| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 |[P2555R1](https://wg21.link/P2555R1): Naming improvements for std::execution|B2|Corentin Jabot|2022-04-11| C++26, targeting electronic polls|[Status](https://wg21.link/P2555/status)|
 |[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-18| **Scheduled for SG9 on April 11th** <br/> C++23, discuss LWG questions, targeting electronic polls|[Status](https://github.com/cplusplus/papers/issues/149)|
