@@ -51,7 +51,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B2
 <br/>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-05">P2505 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-05-03">P2505 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-03">P1673 Minutes</a>
 <br/>
 <td>Ben Craig
@@ -69,12 +69,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P2505R1">P2505R1</a>: Monadic Functions for <code>expected</code>
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-03-15">P2505 Minutes</a>
-<td>
-<td>
 
 </table>
 
