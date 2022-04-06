@@ -155,8 +155,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/D2529R0.html">P2529R0</a>: <code>std::generator</code> should have <code>T&&</code> <code>reference_type</code>
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-25">Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2529#Library-Evolution-2022-01-25">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-25">P2502 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2529#Library-Evolution-2022-01-25">P2529 Minutes</a>
 <td>Gašper Ažman
 <td>2022-01-25<br/>8:00 to 9:30 Pacific
 
