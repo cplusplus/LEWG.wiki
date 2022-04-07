@@ -7,7 +7,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
 |[P2539R0](https://wg21.link/P2539R0): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-03-28| Info paper |[Status](https://wg21.link/P2555/status)|
-|[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
 
 ## Scheduled
 
@@ -32,3 +31,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
 |[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Inbal Levi|2022-02-28|C++23, try to send to electronic polls|[Status](https://wg21.link/P2520/status)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Status](https://wg21.link/P1202/status)|
+|[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
