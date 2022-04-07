@@ -18,11 +18,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
  
 <tr>
-<td><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
+<td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2574_2022_spring_library_evolution_polls/main/2022_spring_library_evolution_polls.bs">P2574R0</a>: 2022 January Library Evolution Polls</b>
+<br/><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
 <br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
-<td>B3
+<td>
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-19">P1684 Minutes</a>
+<br/>B3
+<td>
+<br/>-<a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-19">P1684 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-19">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-04-19<br/>15:00 to 16:30 UTC
