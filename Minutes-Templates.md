@@ -19,49 +19,39 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 ```
 ---+ [[https://wg21.link/PNNNN][PNNNN]]: DESCRIPTION
 
-*[[https://wg21.link/PNNNN/github][PNNNN GitHub Issue]]*
+<h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon 2022-03-29</h2>
 
-<h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
-
-*[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION*
+*[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION ([[https://wg21.link/PNNNN/status][GitHub Issue]])*
 
 *Chair:*
 
 *Champion:*
 
-*Minute Taker:* 
+*Minute Taker:*
 
 ---+++ Attendees
 
-   * 
+   * TODO
 
 ---+++ Minutes
 
-INSERT MINUTES HERE
-
-__POLL: Example poll wording.__
-
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
-|-|-|-|-|-|
-| | | | | |
-
-__Attendance:__
-
-__# of Authors:__
-
-__Author Position:__
-
-__Outcome:__
+TODO
 
 ---+++ Zoom Chat Log
 
 <verbatim>
+TODO
 </verbatim>
 
 ---+++ Chair Notes
 
+TODO
+
 ---+++ Summary
+
+TODO
 
 ---+++ Outcome
 
+TODO
 ```
