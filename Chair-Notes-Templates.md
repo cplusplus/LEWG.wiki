@@ -82,7 +82,7 @@ Topics to Poll:
 
 __End:__ HH:MM
 
-__SUMMARY:__ 
+### Summary
 
-__OUTCOME:__
+### Outcome
 ```
