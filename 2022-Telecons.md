@@ -193,7 +193,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-02-15<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P1885R9">P1885R9</a>: Naming Text Encodings to Demystify Them
+<td><a href="https://wg21.link/P1885R10">P1885R10</a>: Naming Text Encodings to Demystify Them
 <br/><a href="https://wg21.link/LWG3579">LWG3579</a>: Complexity guarantees for <code>resize</code> and <code>append</code>
 <br/><a href="https://wg21.link/LWG3656">LWG3656</a>: Inconsistent bit operations returning a count
 <br/><a href="https://wg21.link/P2517R0">P2517R0</a>: Add a conditional <code>noexcept</code> specification to <code>apply</code>
