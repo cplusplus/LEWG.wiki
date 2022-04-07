@@ -18,7 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
  
 <tr>
-<td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2574_2022_spring_library_evolution_polls/main/2022_spring_library_evolution_polls.bs">P2574R0</a>: 2022 January Library Evolution Polls</b>
+<td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2574_2022_spring_library_evolution_polls/main/2022_spring_library_evolution_polls.bs">P2574R0</a>: 2022 Spring Library Evolution Polls (final discussion)</b>
 <br/><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
 <br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
 <td>
@@ -135,7 +135,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><b><a href="https://wg21.link/P2458R0">P2458R0</a>: 2022 January Library Evolution Polls</b>
+<td><b><a href="https://wg21.link/P2458R0">P2458R0</a>: 2022 January Library Evolution Polls (final discussion)</b>
 <br/><a href="https://wg21.link/P2474R1">P2474R1</a>: <code>views::repeat</code>
 <br/><a href="https://wg21.link/P2286R5">P2286R5</a>: Formatting Ranges
 <br/><a href="https://wg21.link/P2165R3">P2165R3</a>: Compatibility between tuple and tuple-like objects
