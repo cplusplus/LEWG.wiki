@@ -93,7 +93,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2300R4">P2300R4</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -103,7 +103,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2300R4">P2300R4</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -113,7 +113,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2300R4">P2300R4</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -123,7 +123,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><b>Supertelecon: Senders & Receivers Library Design Review / Ship Vehicle Discussion</b>
-<br/><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2300R4">P2300R4</a>: <code>std::execution</code>
 <td>
 <br/>B1
 <td>
@@ -160,7 +160,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-01-25<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/D2532R0.html">D2532R0</a>: Removing exception_ptr from the Receiver Concepts (results of requested investigations for P2300)
+<td><a href="https://wg21.link/P2532R0">P2532R0</a>: Removing exception_ptr from the Receiver Concepts (results of requested investigations for P2300)
 <br/><a href="https://wg21.link/P1494R2">P1494R2</a>: Partial program correctness (<code>observable</code> design)
 <td>B1
 <br/>B3
