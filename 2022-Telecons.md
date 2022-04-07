@@ -251,8 +251,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-22<br/>11:00 to 12:30 Pacific <i>(special time)</i>
 
 <tr>
-<td><a href="https://wg21.link/P2551">P2551</a>: Clarify intent of P1841 numeric traits
-<br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<td><a href="https://wg21.link/P2551R0">P2551R0</a>: Clarify intent of P1841 numeric traits
+<br/><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
 <td>B2
 <br/>B3
 <br/>B2
