@@ -196,8 +196,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P1885R9">P1885R9</a>: Naming Text Encodings to Demystify Them
 <br/><a href="https://wg21.link/LWG3579">LWG3579</a>: Complexity guarantees for <code>resize</code> and <code>append</code>
 <br/><a href="https://wg21.link/LWG3656">LWG3656</a>: Inconsistent bit operations returning a count
-<br/><a href="https://wg21.link/LWG3545">LWG3545</a>: <code>std::pointer_traits</code> should be SFINAE-friendly
 <br/><a href="https://wg21.link/P2517R0">P2517R0</a>: Add a conditional <code>noexcept</code> specification to <code>apply</code>
+<br/><a href="https://wg21.link/LWG3545">LWG3545</a>: <code>std::pointer_traits</code> should be SFINAE-friendly
 <td>B3
 <br/>B2
 <br/>B2
@@ -206,8 +206,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1885#Library-Evolution-2022-02-22">P1885 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3579#Library-Evolution-2022-02-22">LWG3579 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3656#Library-Evolution-2022-02-22">LWG3656 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3545#Library-Evolution-2022-02-22">LWG3545 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2517#Library-Evolution-2022-02-22">P2517 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3545#Library-Evolution-2022-02-22">LWG3545 Minutes</a>
 <td>Billy Baker
 <td>2022-02-22<br/>8:00 to 9:30 Pacific
 
