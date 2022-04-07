@@ -21,6 +21,7 @@ Chair Guide
 * Templates
   * [Minutes](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates)
   * [Chair Notes](https://github.com/cplusplus/LEWG/wiki/Chair-Notes-Templates)
+  * [GitHub Issue Update](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Templates)
   * [Polls](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
   * [Outcomes](https://github.com/cplusplus/LEWG/wiki/Outcome-Templates)
   * [Telecon Names](https://github.com/cplusplus/LEWG/wiki/Telecon-Names)
