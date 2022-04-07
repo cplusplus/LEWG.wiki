@@ -18,7 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
  
 <tr>
-<td><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<td><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
 <br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
 <td>B3
 <br/>B3
@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-19<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<td><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
 <br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
 <td>B3
 <br/>B3
