@@ -225,8 +225,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-01<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
-<br/><a href="https://wg21.link/P2547">P2547</a>: Language support for customisable functions
+<td><a href="https://wg21.link/P2300R4">P2300R4</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2547R0">P2547R0</a>: Language support for customisable functions
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-03-08">P2300 Minutes</a>
