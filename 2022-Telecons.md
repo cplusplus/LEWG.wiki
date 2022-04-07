@@ -97,7 +97,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-1">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-01-11-Part-1">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-01-11<br/>7:00 to 9:00 Pacific
 
@@ -107,7 +107,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-11-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-01-11-Part-2">Minutes</a>
 <td>Nevin Liber
 <td>2022-01-11<br/>9:30 to 11:00 Pacific
 
@@ -117,7 +117,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-12-Part-1">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-01-12-Part-1">Minutes</a>
 <td>Inbal Levi
 <td>2022-01-12<br/>7:00 to 9:00 Pacific
 
@@ -127,16 +127,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/>B1
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-01-12-Part-2">Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-01-12-Part-2">Minutes</a>
 <td>Ben Craig
 <td>2022-01-12<br/>9:30 to 11:00 Pacific
 
 <tr>
-<td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2458_2022_january_library_evolution_polls/main/2022_january_library_evolution_polls.bs">D2458R0</a>: 2022 January Library Evolution Polls</b>
-<br/><a href="https://isocpp.org/files/papers/D2474R1.html">D2474R1</a>: <code>views::repeat</code>
-<br/><a href="https://wiki.edg.com/pub/Wg21telecons2022/LibraryEvolutionWorkingGroup/d2286r5.html">D2286R5</a>: Formatting Ranges
-<br/><a href="https://isocpp.org/files/papers/P2165R3.pdf">P2165R3</a>: Compatibility between tuple and tuple-like objects
-<br/><a href="https://isocpp.org/files/papers/P2508R1.html">P2508R1</a>: Expose std::basic-format-string<charT, Args...>
+<td><b><a href="https://wg21.link/P2458R0">P2458R0</a>: 2022 January Library Evolution Polls</b>
+<br/><a href="https://wg21.link/P2474R1">P2474R1</a>: <code>views::repeat</code>
+<br/><a href="https://wg21.link/P2286R5">P2286R5</a>: Formatting Ranges
+<br/><a href="https://wg21.link/P2165R3">P2165R3</a>: Compatibility between tuple and tuple-like objects
+<br/><a href="https://wg21.link/P2508R1">P2508R1</a>: Expose std::basic-format-string<charT, Args...>
 <td>
 <br/>B3
 <br/>B3
@@ -164,7 +164,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1494R2">P1494R2</a>: Partial program correctness (<code>observable</code> design)
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2532#Library-Evolution-2022-02-01">D2532 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-02-01">D2532 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1494#Library-Evolution-2022-02-01">P1494 Minutes</a>
 <td>Ben Craig
 <td>2022-02-01<br/>8:00 to 9:30 Pacific
@@ -226,8 +226,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2300">P2300</a>: <code>std::execution</code>
+<br/><a href="https://wg21.link/P2547">P2574</a>: Language support for customisable functions
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2300#Library-Evolution-2022-03-08">P2300 Minutes</a>
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-03-08">P2300 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-03-08<br/>8:00 to 9:30 Pacific
 
