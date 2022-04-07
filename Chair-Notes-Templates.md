@@ -11,16 +11,16 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 ## Chair Notes Template
 
 Usage with GitHub issues and the TWiki minutes template:
-   * Copy everything below the line `## PNNNNRM: DESCRIPTION` into GitHub issues.
+   * Copy everything below the line `## PNNNNRM: DESCRIPTION` into GitHub issues, prepending `## YYYY-MM-DD Library Evolution Telecon`.
    * Copy everything below the line `__Chair:__` into the "Chair Notes" section of the TWiki minutes template.
 
 For simultaneous discussion of multiple papers or subjects without a specific paper:
    * Include links for all relevant papers and their GitHub issues.
    * Either name the wiki page after one key paper or give it a descriptive name for the topic.
 
-`__SUMMARY:__` should be a few sentences summarizing the discussion.
+`### Summary` should be a few sentences summarizing the discussion.
 
-`__OUTCOME:__` should be a summary of the consensus of the room: decisions, guidance, feedback, etc. See templates below.
+`### Outcome` should be a summary of the consensus of the room: decisions, guidance, feedback, etc. See templates below.
 
 ```
 # ISO C++ Library Evolution Telecon
