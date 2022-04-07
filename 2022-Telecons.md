@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-12">P0447 Minutes</a>
 <td>Ben Craig
@@ -244,7 +244,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-15<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
 <td>Ben Craig
@@ -263,7 +263,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-03-29<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
 <td>Ben Craig
