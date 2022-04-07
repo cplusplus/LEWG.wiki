@@ -38,7 +38,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-26<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>std::expected</code>
+<td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>expected</code>
 <br/><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
 <br/>C++23 TBD
 <td>B2
