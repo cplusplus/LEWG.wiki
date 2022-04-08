@@ -31,4 +31,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Inbal Levi|2022-02-28|C++23, try to send to electronic polls|[Status](https://wg21.link/P2520/status)|
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Status](https://wg21.link/P1202/status)|
 |[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
-|[P2539R0](https://wg21.link/P2539R0): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-03-28| Info paper |[Status](https://wg21.link/P2555/status)|
+|[P2539R0](https://wg21.link/P2539R0): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-03-28| Info paper |[Status](https://wg21.link/P2539/status)|
