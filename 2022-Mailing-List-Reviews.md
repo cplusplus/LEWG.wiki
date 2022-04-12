@@ -6,12 +6,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
+|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-11| C++23, discuss LWG questions, targeting electronic polls|[Status](https://github.com/cplusplus/papers/issues/149)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-11| **Scheduled for SG9 on April 11th** <br/> C++23, discuss LWG questions, targeting electronic polls|[Status](https://github.com/cplusplus/papers/issues/149)|
 |[P2555R1](https://wg21.link/P2555R1): Naming improvements for std::execution|B2|Corentin Jabot|2022-04-18| C++26, targeting electronic polls|[Status](https://wg21.link/P2555/status)|
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-04-25| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 
