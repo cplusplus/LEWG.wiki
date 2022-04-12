@@ -29,7 +29,7 @@
 
 # To be prioritized from January 2022 polls
 
-1. B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]
+
 1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
 1. B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
@@ -59,6 +59,7 @@
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
+1. B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
