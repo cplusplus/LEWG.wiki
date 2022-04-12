@@ -15,15 +15,10 @@
 
 # To be prioritized from December 2021 polls
 
-1. ~~B3: [P2093](https://wg21.link/P2093/github) `Formatted output` [IS]~~
 1. B3: [P1467](https://wg21.link/P1467/github) `Extended Floating-Point Types` [IS]
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]
-
-1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move  [IS]~~
-1. ~~B3: [P2467](https://wg21.link/P2467/github) Support Exclusive Mode For fstreams  [IS]~~
-1. ~~B3: [P2438](https://wg21.link/P2438/github) string::substr() &&  [IS]~~
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
@@ -34,7 +29,6 @@
 1. B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
-1. ~~B3: [P2508](https://wg21.link/P2508/github) Expose basic-format-string<charT, Args...> [IS]~~
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 
@@ -42,7 +36,6 @@
 
 # Prioritized
 1. B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]
-1. ~~B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
 1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
@@ -50,12 +43,10 @@
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]`
-1. ~~B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]~~
 1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG)
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) `find_backward [IS]` (LEWG)
 1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
-1. B3: [P2286](https://wg21.link/P2286/github) `Formatting Ranges`[IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]`
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
@@ -77,7 +68,6 @@
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
-1. ~B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor [IS]~
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]`
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
@@ -86,6 +76,14 @@
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
 # Recently culled from the prioritized list
+1. ~~B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]~~
+1. ~~B3: [P2093](https://wg21.link/P2093/github) `Formatted output` [IS]~~
+1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move  [IS]~~
+1. ~~B3: [P2467](https://wg21.link/P2467/github) Support Exclusive Mode For fstreams  [IS]~~
+1. ~~B3: [P2438](https://wg21.link/P2438/github) string::substr() &&  [IS]~~
+1. ~~B3: [P2508](https://wg21.link/P2508/github) Expose basic-format-string<charT, Args...> [IS]~~
+1. ~~B3: [P0323](https://wg21.link/P0323/github) std::expected [IS]~~
+1. ~~B2: [P1951](https://wg21.link/P1951/github) Default Arguments for pair's Forwarding Constructor [IS]~~
 1. ~~B3: [P1206](https://wg21.link/P1206/github) ranges::to: A function to convert any range to a container [IS]~~
 1. ~~B2: [P2251](https://wg21.link/P2251/github) Require span & basic_string_view to be Trivially Copyable [IS]~~
 1. ~~B3: [P2255](https://wg21.link/P2255/github) A type trait to detect reference binding to temporary [IS]~~
