@@ -9,7 +9,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
- 
+
 <tr>
 <td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2574_2022_spring_library_evolution_polls/main/2022_spring_library_evolution_polls.bs">P2574R0</a>: 2022 Spring Library Evolution Polls (final discussion)</b>
 <br/><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
@@ -49,14 +49,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <br/>
 <td>Ben Craig
-<td>2022-05-03<br/>15:00 to 16:30 UTC 
+<td>2022-05-03<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-10">P0447 Minutes</a>
+<td>TBD
+<td>2022-05-10<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-12">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
 <td>Ben Craig
-<td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
+<td>2022-05-17<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 </table>
 
@@ -276,5 +283,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
 <td>Ben Craig
 <td>2022-04-05<br/>18:00 to 19:30 UTC <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-12">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 </table>
