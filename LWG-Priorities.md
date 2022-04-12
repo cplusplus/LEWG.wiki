@@ -29,7 +29,6 @@
 
 # To be prioritized from January 2022 polls
 
-1. B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]
 1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
 1. B3: [P2286](https://wg21.link/P2286/github) `Formatting Ranges`[IS]
@@ -46,6 +45,7 @@
 # To be prioritized (other)
 
 # Prioritized
+1. B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]
 1. ~~B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) `A Standard flatmap [IS]`
 1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
