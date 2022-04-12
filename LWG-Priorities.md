@@ -29,7 +29,6 @@
 
 # To be prioritized from January 2022 polls
 
-1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
 1. B3: [P2286](https://wg21.link/P2286/github) `Formatting Ranges`[IS]
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
@@ -71,6 +70,7 @@
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
+1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
