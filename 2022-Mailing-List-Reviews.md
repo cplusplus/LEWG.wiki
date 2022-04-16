@@ -23,12 +23,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[R2363R3](https://isocpp.org/files/papers/P2363R3.html): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|Electronic Poll|[Issue](https://wg21.link/P2363/github)|
-|[P2404R2](https://isocpp.org/files/papers/P2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|Electronic Poll|[Issue](https://wg21.link/P2404/github)|
+|[R2363R3](https://isocpp.org/files/papers/P2363R3.html): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|Targeting electronic polls|[Issue](https://wg21.link/P2363/github)|
+|[P2404R2](https://isocpp.org/files/papers/P2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|Targeting electronic polls|[Issue](https://wg21.link/P2404/github)|
 |[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|Inbal Levi|2022-02-10|C++23, targeting electronic polls|[Status](https://wg21.link/P2510/status)|
-|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, try to send to electronic polls|[Issue](https://wg21.link/LWG3646/github)|
-|[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Inbal Levi|2022-02-28|C++23, try to send to electronic polls|[Status](https://wg21.link/P2520/status)|
-|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, try to send to electronic polls|[Status](https://wg21.link/P1202/status)|
+|[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, targeting electronic polls|[Issue](https://wg21.link/LWG3646/github)|
+|[P2520R0](https://wg21.link/P2520R0): <code>move_iterator</code> should be a random access iterator|B2|Inbal Levi|2022-02-28|C++23, targeting electronic polls|[Status](https://wg21.link/P2520/status)|
+|[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, targeting electronic polls|[Status](https://wg21.link/P1202/status)|
 |[P2539R0](https://wg21.link/P2539R0): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-03-28| Info paper - author will create a new revision|[Status](https://wg21.link/P2539/status)|
 |[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
 |[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-11| C++23, targeting electronic polls, LWG will move forward with R3|[Status](https://github.com/cplusplus/papers/issues/149)|
