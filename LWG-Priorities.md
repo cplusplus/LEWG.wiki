@@ -19,7 +19,6 @@
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]
-1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
 # To be prioritized from January 2022 polls
@@ -51,7 +50,6 @@
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
-1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
@@ -63,16 +61,20 @@
 1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
-1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]`
+
+# Technical reports
+1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
+1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
+1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 
 # Recently culled from the prioritized list
 1. ~~B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]~~
