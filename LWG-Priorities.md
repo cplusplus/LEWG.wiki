@@ -26,7 +26,6 @@
 
 
 1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
-1. B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
@@ -76,6 +75,7 @@
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 
 # Recently culled from the prioritized list
+1. ~~B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]~~
 1. ~~B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]~~
 1. ~~B3: [P2093](https://wg21.link/P2093/github) `Formatted output` [IS]~~
 1. ~~B3: [P2446](https://wg21.link/P2446/github) views::all_move  [IS]~~
