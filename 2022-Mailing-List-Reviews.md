@@ -18,6 +18,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P0429](https://wg21.link/P0429): A Standard flatmap|B2|Corentin Jabot|| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
+|[P1222](https://wg21.link/P1222): A Standard flatset|B2|Corentin Jabot|| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
 
 ## Past
 
