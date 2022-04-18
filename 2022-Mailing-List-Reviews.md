@@ -11,15 +11,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2555R1](https://wg21.link/P2555R1): Naming improvements for std::execution|B2|Corentin Jabot|2022-04-18| C++26, targeting electronic polls|[Status](https://wg21.link/P2555/status)|
-|[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-04-25| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
+|[P0429](https://wg21.link/P0429): A Standard flatmap|B2|Corentin Jabot|2022-04-19| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
+|[P1222](https://wg21.link/P1222): A Standard flatset|B2|Corentin Jabot|2022-04-25| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
+|[P2555R1](https://wg21.link/P2555R1): Naming improvements for std::execution|B2|Inbal Levi|2022-05-02| C++26, targeting electronic polls|[Status](https://wg21.link/P2555/status)|
+|[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P0429](https://wg21.link/P0429): A Standard flatmap|B2|Corentin Jabot|| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
-|[P1222](https://wg21.link/P1222): A Standard flatset|B2|Corentin Jabot|| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
+
 
 ## Past
 
