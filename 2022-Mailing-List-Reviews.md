@@ -11,8 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P0429](https://wg21.link/P0429): A Standard flatmap|B2|Corentin Jabot|2022-04-19| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
-|[P1222](https://wg21.link/P1222): A Standard flatset|B2|Corentin Jabot|2022-04-25| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
+|[P0429R8](https://isocpp.org/files/papers/P0429R8.pdf): A Standard flat_map|B2|Corentin Jabot|2022-04-19| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
+|[P1222R3](https://wg21.link/P1222): A Standard flat_set|B2|Corentin Jabot|2022-04-25| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
 |[P2555R1](https://wg21.link/P2555R1): Naming improvements for std::execution|B2|Inbal Levi|2022-05-02| C++26, targeting electronic polls|[Status](https://wg21.link/P2555/status)|
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 
