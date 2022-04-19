@@ -13,10 +13,6 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 
-# To be prioritized from January 2022 polls
-
-
-1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 
 # To be prioritized (other)
 
@@ -54,6 +50,7 @@
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
+1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
