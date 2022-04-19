@@ -15,7 +15,6 @@
 
 # To be prioritized from December 2021 polls
 
-1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
@@ -49,6 +48,7 @@
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
+1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
