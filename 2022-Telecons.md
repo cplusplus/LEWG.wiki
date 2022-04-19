@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-19<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1673R6">P1673R6</a>: Linear Algebra
+<td><a href="https://wg21.link/P1673R7">P1673R7</a>: Linear Algebra
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
 <td>Fabio Fracassi
