@@ -13,25 +13,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><b><a href="https://api.csswg.org/bikeshed/?force=1&url=https://raw.githubusercontent.com/brycelelbach/wg21_p2574_2022_spring_library_evolution_polls/main/2022_spring_library_evolution_polls.bs">P2574R0</a>: 2022 Spring Library Evolution Polls (final discussion)</b>
 <br/><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
-<br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<br/>LWG queue prioritization
 <td>
 <br/>B3
-<br/>B3
+<br/>
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-19">P1684 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-19">P1673 Minutes</a>
+<br/>
 <td>Fabio Fracassi
 <td>2022-04-19<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1684R1">P1684R1</a>: <code>mdarray</code>
-<br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
-<br/>LWG queue prioritization
+<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
 <td>B3
-<br/>B3
-<br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-26">P1684 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-04-26<br/>15:00 to 16:30 UTC
 
@@ -64,6 +59,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
 <td>Ben Craig
 <td>2022-05-17<br/>18:00 to 19:30 UTC <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-05-24<br/>15:00 to 16:30 UTC
 
 </table>
 
