@@ -7,11 +7,11 @@
 
 __Chair:__ 
 
-__Champion:__ 
-
 __Minute Taker:__
+
+__Champion:__ 
 
 ### Summary
 
-### Outcome
+### Next Steps
 ```
