@@ -25,9 +25,9 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 *Chair:*
 
-*Champion:*
-
 *Minute Taker:*
+
+*Champion:*
 
 ---+++ Attendees
 
