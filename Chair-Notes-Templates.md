@@ -52,9 +52,9 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 __Chair:__ 
 
-__Champion:__ 
-
 __Minute Taker:__
+
+__Champion:__ 
 
 __Start:__ YYYY-MM-DD HH:MM TIMEZONE
 
