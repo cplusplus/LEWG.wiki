@@ -16,7 +16,6 @@
 # To be prioritized from January 2022 polls
 
 
-1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 
 # To be prioritized (other)
@@ -47,6 +46,7 @@
 1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
+1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. B3: [P1467](https://wg21.link/P1467/github) `Extended Floating-Point Types` [IS]
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
