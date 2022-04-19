@@ -15,7 +15,7 @@
 
 # To be prioritized from January 2022 polls
 
-1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
+
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 
@@ -44,6 +44,7 @@
 1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
+1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
