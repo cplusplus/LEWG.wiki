@@ -15,7 +15,6 @@
 
 # To be prioritized from December 2021 polls
 
-1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 
 # To be prioritized from January 2022 polls
 
@@ -60,6 +59,7 @@
 1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
 1. B3: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
+1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
