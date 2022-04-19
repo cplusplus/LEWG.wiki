@@ -55,7 +55,7 @@
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P2198](https://wg21.link/P2198/github) freestanding feature test macro policy [IS]
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
-1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As `[[nodiscard]]` [IS]
+1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As [[nodiscard]] [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]`
