@@ -13,13 +13,10 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 
-# To be prioritized from December 2021 polls
-
-
 # To be prioritized from January 2022 polls
 
 
-1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
+
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
@@ -47,6 +44,7 @@
 1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
+1. B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] 
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
