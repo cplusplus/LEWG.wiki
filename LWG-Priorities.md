@@ -69,7 +69,7 @@
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 
 # Recently culled from the prioritized list
-1. ~~B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS] ~~
+1. ~~B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS]~~
 1. ~~B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]~~
 1. ~~B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]~~
 1. ~~B1: [P2465](https://wg21.link/P2465/github) Standard Library Modules std and std.all [IS]~~
