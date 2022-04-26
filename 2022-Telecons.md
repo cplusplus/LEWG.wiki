@@ -36,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-10">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-05-10">PNNNN Minutes</a>
 <td>TBD
 <td>2022-05-10<br/>15:00 to 16:30 UTC
 
