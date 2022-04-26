@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1673R7">P1673R7</a>: Linear Algebra
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-04-26<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>expected</code>
 <br/><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
 <br/>C++23 TBD
@@ -298,5 +291,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <td>Fabio Fracassi
 <td>2022-04-19<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P1673R7">P1673R7</a>: Linear Algebra
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-04-26<br/>15:00 to 16:30 UTC
 
 </table>
