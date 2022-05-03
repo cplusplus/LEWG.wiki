@@ -27,13 +27,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-05-03<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>
+<td><a href="https://wg21.link/P0009R16">P0009R16</a>: <code>mdspan</code> (separating <code>submdspan</code>)
+<br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>
 <br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character primitives and the C library
 <br/><a href="https://wg21.link/P2338R2">P2407R0</a>: Freestanding Library: Partial Classes
 <td>B3
+<br/>B3
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-10">P2472 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0009#Library-Evolution-2022-05-10">P0009 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-10">P2472 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2338#Library-Evolution-2022-05-10">P2338 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-10">P2407 Minutes</a>
 <td>Fabio Fracassi
