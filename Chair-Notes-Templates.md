@@ -20,7 +20,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 `### Summary` should be a few sentences summarizing the discussion.
 
-`### Outcome` should be a summary of the consensus of the room: decisions, guidance, feedback, etc. See templates below.
+`### Next Steps` should be a summary of the consensus of the room: decisions, guidance, feedback, etc. See templates below.
 
 ```
 # ISO C++ Library Evolution Telecon
