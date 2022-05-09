@@ -30,7 +30,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P0009R16">P0009R16</a>: <code>mdspan</code> (separating <code>submdspan</code>)
 <br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>
 <br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character primitives and the C library
-<br/><a href="https://wg21.link/P2407R0">P2407R0</a>: Freestanding Library: Partial Classes
+<br/><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding Library: Partial Classes
 <td>B3
 <br/>B3
 <br/>B2
