@@ -20,7 +20,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-
+|[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Corentin Jabot|| C++26 |[Status](https://wg21.link/P0957/status)|
+|[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## Past
 
