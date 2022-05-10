@@ -11,22 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>expected</code>
-<br/><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
-<br/>C++23 TBD
-<br/>LWG queue prioritization
-<td>B2
-<br/>B2
-<br/>TBD
-<br/>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-05-03">P2505 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-03">P1673 Minutes</a>
-<br/>
-<br/>
-<td>Ben Craig
-<td>2022-05-03<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P0009R16">P0009R16</a>: <code>mdspan</code> (separating <code>submdspan</code>)
 <br/><a href="https://wg21.link/P2472R2">P2472R2</a>: <code>make_function_ref</code>
 <br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character primitives and the C library
@@ -301,5 +285,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-04-26<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>expected</code>
+<br/><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
+<br/>C++23 TBD
+<br/>LWG queue prioritization
+<td>B2
+<br/>B2
+<br/>TBD
+<br/>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-05-03">P2505 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-03">P1673 Minutes</a>
+<br/>
+<br/>
+<td>Ben Craig
+<td>2022-05-03<br/>15:00 to 16:30 UTC
 
 </table>
