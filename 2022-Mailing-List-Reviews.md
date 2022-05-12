@@ -7,6 +7,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
 |[P2539R1](https://wg21.link/P2539R1): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-05-26| C++23, Reopened with new revision |[Status](https://wg21.link/P2539/status)|
+|[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 
 ## Scheduled
 
@@ -14,7 +15,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|---------|-------|------|
 |[P0429R8](https://isocpp.org/files/papers/P0429R8.pdf): A Standard flat_map|B2|Corentin Jabot|2022-04-25| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
 |[P1222R3](https://isocpp.org/files/papers/P1222R3.pdf): A Standard flat_set|B2|Corentin Jabot|2022-04-25| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
-|[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
