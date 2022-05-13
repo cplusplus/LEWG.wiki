@@ -25,10 +25,10 @@
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
-1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG)
+1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG) - earliest 26
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1223](https://wg21.link/P1223/github) find_last [IS] (LEWG)
-1. B3: [P1222](https://wg21.link/P1222/github) `A Standard flatset [IS]`
+1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
@@ -43,7 +43,7 @@
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. ~~B3: [P1467](https://wg21.link/P1467/github) `Extended Floating-Point Types` [IS]~~
-1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS]
+1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] - earliest 26
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. ~~B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]~~
@@ -56,7 +56,7 @@
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
-1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]`
+1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
 
 # Technical reports
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
