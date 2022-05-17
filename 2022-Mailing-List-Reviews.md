@@ -6,7 +6,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
-|[P2539R1](https://wg21.link/P2539R1): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-05-26| C++23, Reopened with new revision |[Status](https://wg21.link/P2539/status)|
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 |[P0429R8](https://isocpp.org/files/papers/P0429R8.pdf): A Standard flat_map|B2|Inbal Levi|2022-05-17| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
 |[P1222R3](https://isocpp.org/files/papers/P1222R3.pdf): A Standard flat_set|B2|Inbal Levi|2022-05-17| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
@@ -36,3 +35,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, targeting electronic polls|[Status](https://wg21.link/P1202/status)|
 |[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
 |[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-11| C++23, targeting electronic polls, LWG will move forward with R3|[Status](https://github.com/cplusplus/papers/issues/149)|
+|[P2539R1](https://wg21.link/P2539R1): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-05-26| C++23, 9(+1s) and 2(-1s). Some reservations in the mailing |[Status](https://wg21.link/P2539/status)|
