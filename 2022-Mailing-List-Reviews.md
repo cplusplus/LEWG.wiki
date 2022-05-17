@@ -14,14 +14,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-
+|[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Inbal Levi|2022-05-23| C++26 |[Status](https://wg21.link/P0957/status)|
+|[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-05-30| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Corentin Jabot|| C++26 |[Status](https://wg21.link/P0957/status)|
-|[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## Past
 
