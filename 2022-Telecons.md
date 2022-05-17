@@ -11,22 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0009R16">P0009R16</a>: <code>mdspan</code> (separating <code>submdspan</code>)
-<br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
-<br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character primitives and the C library
-<br/><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding Library: Partial Classes
-<td>B3
-<br/>B3
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0009#Library-Evolution-2022-05-10">P0009 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-10">P2472 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2338#Library-Evolution-2022-05-10">P2338 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-10">P2407 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-05-10<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
@@ -301,5 +285,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>
 <td>Ben Craig
 <td>2022-05-03<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0009R16">P0009R16</a>: <code>mdspan</code> (separating <code>submdspan</code>)
+<br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
+<br/><a href="https://wg21.link/P2338R2">P2338R2</a>: Freestanding Library: Character primitives and the C library
+<br/><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding Library: Partial Classes
+<td>B3
+<br/>B3
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0009#Library-Evolution-2022-05-10">P0009 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-10">P2472 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2338#Library-Evolution-2022-05-10">P2338 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-10">P2407 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-05-10<br/>15:00 to 16:30 UTC
 
 </table>
