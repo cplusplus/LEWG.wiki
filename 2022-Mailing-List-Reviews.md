@@ -35,4 +35,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P1202R3](https://wg21.link/P1202R3): Asymmetric Fences|B3|Corentin Jabot|2022-03-14|Concurrency TS v2, targeting electronic polls|[Status](https://wg21.link/P1202/status)|
 |[P2538R0](https://wg21.link/P2538R0): ADL-proof `projected`|B3|Corentin Jabot|2022-04-04| C++23, targeting electronic polls|[Status](https://wg21.link/P2538/status)|
 |[P1223R3](https://wg21.link/P1223R3): `find_last`|B2|Inbal Levi|2022-04-11| C++23, targeting electronic polls, LWG will move forward with R3|[Status](https://github.com/cplusplus/papers/issues/149)|
-|[P2539R1](https://wg21.link/P2539R1): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-05-26| C++23, forwarded to electronic polling |[Status](https://wg21.link/P2539/status)|
+|[P2539R1](https://wg21.link/P2539R1): Should the output of std::print to a terminal be synchronized with the underlying stream?|B2|Inbal Levi|2022-03-26| C++23, forwarded to electronic polling |[Status](https://wg21.link/P2539/status)|
