@@ -9,12 +9,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 |[P0429R8](https://isocpp.org/files/papers/P0429R8.pdf): A Standard flat_map|B2|Inbal Levi|2022-05-17| C++23, targeting electronic polls|[Status](https://wg21.link/P0429/status)|
 |[P1222R3](https://isocpp.org/files/papers/P1222R3.pdf): A Standard flat_set|B2|Inbal Levi|2022-05-17| C++23, targeting electronic polls, revision pending|[Status](https://wg21.link/P1222/status)|
+|[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Inbal Levi|2022-05-23| C++26 |[Status](https://wg21.link/P0957/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Inbal Levi|2022-05-23| C++26 |[Status](https://wg21.link/P0957/status)|
 |[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-05-30| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
