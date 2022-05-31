@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-31">P2407 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2022-05-31<br/>15:00 to 16:30 UTC
+<td>2022-05-31<br/>15:00 to 16:30<br/>UTC
 
 
 </table>
