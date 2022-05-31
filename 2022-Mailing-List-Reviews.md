@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2278R3](https://wg21.link/P2278R3): views::as_const <br/> [P2446R2](https://wg21.link/P2446R2): views::as_value |B2|Inbal Levi|2022-06-06| C++23 |[Status](https://wg21.link/P2278/status)<br/>[Status](https://wg21.link/P2446/status)|
+|[P2278R3](https://wg21.link/P2278R3): views::as_const <br/> [P2446R2](https://wg21.link/P2446R2): views::as_value |B2|Inbal Levi|2022-06-06| C++23, naming approval |[Status](https://wg21.link/P2278/status)<br/>[Status](https://wg21.link/P2446/status)|
 |[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-06-13| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
