@@ -11,18 +11,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/P2407">P2407</a>: Freestanding: Partial Classes
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
-<td>Ben Craig
-<td>2022-05-17<br/>18:00 to 19:30 UTC <i>(special time)</i>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-31">P2407 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-05-31<br/>15:00 to 16:30 UTC
 
-<tr>
-<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">P1673 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-05-24<br/>15:00 to 16:30 UTC
 
 </table>
 
@@ -301,5 +295,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-10">P2407 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-05-10<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-05-17<br/>18:00 to 19:30 UTC <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-05-24<br/>15:00 to 16:30 UTC
 
 </table>
