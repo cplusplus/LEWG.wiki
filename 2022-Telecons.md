@@ -25,6 +25,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 ## Major Topics for C++26
 
 * Senders and receivers.
+  * `async_scope`.
+  * Parallel algorithms integration.
 * Customization points.
 * Linear algebra.
   * `mdarray`.
