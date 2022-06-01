@@ -25,7 +25,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B2
 <br/>B3
-<br/>B2;
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-05-31">P2551 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-05-31">P2505 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-31">P2472 Minutes</a>
