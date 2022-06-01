@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P2506">P2506</a>: <code>std::lazy</code>
+<br/><a href="https://wg21.link/P2506">P2506</a>: <code>lazy</code>
 <td>
 <br/>B3
 <td>
