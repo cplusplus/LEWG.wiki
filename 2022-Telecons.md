@@ -49,9 +49,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-06-21<br/>15:00 to 16:30 UTC
 
 <tr>
-<td>TBD
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P2506">P2506</a>: <code>lazy</code>: coroutine for deferred execution
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-06-28">P2506 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-28<br/>15:00 to 16:30 UTC
 
@@ -61,6 +61,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-05<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-12">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-07-12<br/>15:00 to 16:30 UTC
 
 </table>
 
