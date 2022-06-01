@@ -42,7 +42,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exceptions
+<br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exception
 <br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
 <td>
 <br/>B3
