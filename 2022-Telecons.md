@@ -41,17 +41,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-06-14<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 <tr>
-<td><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exceptions
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exceptions
 <br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2370#Library-Evolution-2022-06-21">P2370 Minutes</a>
+<td>
+<br/>B3
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2370#Library-Evolution-2022-06-21">P2370 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2490#Library-Evolution-2022-06-21">P2490 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-21<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2506">P2506</a>: <code>lazy</code>: coroutine for deferred execution
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-06-28">P2506 Minutes</a>
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P2506">P2506</a>: <code>lazy</code>: coroutine for deferred execution
+<td>
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-06-28">P2506 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-28<br/>15:00 to 16:30 UTC
 
