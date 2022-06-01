@@ -15,8 +15,52 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-31">P2407 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2022-05-31<br/>15:00 to 16:30<br/>UTC
+<td>2022-05-31<br/>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P2551R1">P2551R1</a>: Clarify intent of P1841 numeric traits
+<br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic operations for <code>expected</code>
+<br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
+<br/>Rename <code>mdspan</code>'s <code>size_type</code> to <code>index_type</code>
+<td>B2
+<br/>B2
+<br/>B3
+<br/>B2;
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-05-31">P2551 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-05-31">P2505 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-31">P2472 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-05-31">PNNNN Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-06-07<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0447R20">P0447R20</a>: <code>std::hive</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-06-14">P0447 Minutes</a>
+<td>Ben Craig
+<td>2022-06-14<br/>18:00 to 19:30 UTC <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exceptions
+<br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2370#Library-Evolution-2022-06-21">P2370 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-06-21<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>TBD
+<td>TBD
+<td>TBD
+<td>Bryce Adelstein Lelbach
+<td>2022-06-28<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-07-05<br/>15:00 to 16:30 UTC
 
 </table>
 
