@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2407">P2407</a>: Freestanding: Partial Classes
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-31">P2407 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-05-31<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2551R1">P2551R1</a>: Clarify intent of P1841 numeric traits
 <br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic operations for <code>expected</code>
 <br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
@@ -371,5 +364,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-05-24<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding: Partial Classes
+<br/><a href="https://wg21.link/P2585R0">P2585R0</a>: Improving Default Container Formatting
+<br/><a href="https://wg21.link/P0429R8">P0429R8</a>: <code>flat_map</code>
+<br/><a href="https://wg21.link/P1222R3">P1222R3</a>: <code>flat_set</code>
+<td>B2
+<br/>B2
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-31">P2407 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2585#Library-Evolution-2022-05-31">P2407 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0429#Library-Evolution-2022-05-31">P2407 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1222#Library-Evolution-2022-05-31">P2407 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-05-31<br/>15:00 to 16:30 UTC
 
 </table>
