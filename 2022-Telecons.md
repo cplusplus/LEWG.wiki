@@ -358,6 +358,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding: Partial Classes
+<br/><a href="https://wg21.link/P2278R3">P2278R3</a>: <code>cbegin</code> should always return a constant iterator
+<br/><a href="https://wg21.link/P2446R2">P2446R2</a>: <code>views::as_rvalue</code>
 <br/><a href="https://wg21.link/P2585R0">P2585R0</a>: Improving Default Container Formatting
 <br/><a href="https://wg21.link/P0429R8">P0429R8</a>: <code>flat_map</code>
 <br/><a href="https://wg21.link/P1222R3">P1222R3</a>: <code>flat_set</code>
@@ -366,9 +368,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-05-31">P2407 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2585#Library-Evolution-2022-05-31">P2407 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0429#Library-Evolution-2022-05-31">P2407 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1222#Library-Evolution-2022-05-31">P2407 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2278#Library-Evolution-2022-05-31">P2278 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2446#Library-Evolution-2022-05-31">P2446 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2585#Library-Evolution-2022-05-31">P2585 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0429#Library-Evolution-2022-05-31">P0429 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1222#Library-Evolution-2022-05-31">P1222 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-05-31<br/>15:00 to 16:30 UTC
 
