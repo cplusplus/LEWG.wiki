@@ -357,7 +357,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-05-24<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding: Partial Classes
+<td><a href="https://wg21.link/P2407R1">P2407R1</a>: Freestanding Library: Partial Classes
 <br/><a href="https://wg21.link/P2278R3">P2278R3</a>: <code>cbegin</code> should always return a constant iterator
 <br/><a href="https://wg21.link/P2446R2">P2446R2</a>: <code>views::as_rvalue</code>
 <br/><a href="https://wg21.link/P2585R0">P2585R0</a>: Improving Default Container Formatting
