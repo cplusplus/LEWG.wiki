@@ -322,16 +322,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>expected</code>
 <br/><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
-<br/>C++23 TBD
-<br/>LWG queue prioritization
 <td>B2
 <br/>B2
-<br/>TBD
-<br/>
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-05-03">P2505 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-03">P1673 Minutes</a>
-<br/>
-<br/>
 <td>Ben Craig
 <td>2022-05-03<br/>15:00 to 16:30 UTC
 
