@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2551R1">P2551R1</a>: Clarify intent of P1841 numeric traits
-<br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic operations for <code>expected</code>
+<br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic functions for <code>expected</code>
 <br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
 <br/>Rename <code>mdspan</code>'s <code>size_type</code> to <code>index_type</code>
 <td>B2
