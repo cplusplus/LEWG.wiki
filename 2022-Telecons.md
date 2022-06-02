@@ -320,8 +320,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-26<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2505">P2505</a>: Monadic Functions for <code>expected</code>
-<br/><a href="https://wg21.link/P2510">P2510</a>: Formatting Pointers
+<td><a href="https://wg21.link/P2505R2">P2505R2</a>: Monadic Functions for <code>expected</code>
+<br/><a href="https://wg21.link/P2510R2">P2510R2</a>: Formatting Pointers
 <td>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-05-03">P2505 Minutes</a>
@@ -346,14 +346,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-05-10<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P0447">P0447</a>: <code>std::hive</code>
+<td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
 <td>Ben Craig
 <td>2022-05-17<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 <tr>
-<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td><a href="https://wg21.link/P1673R8">P1673R8</a>: Linear Algebra
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">P1673 Minutes</a>
 <td>Fabio Fracassi
