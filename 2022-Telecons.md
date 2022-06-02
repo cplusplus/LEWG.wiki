@@ -320,12 +320,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-04-26<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2505R2">P2505R2</a>: Monadic Functions for <code>expected</code>
-<br/><a href="https://wg21.link/P2510R2">P2510R2</a>: Formatting Pointers
+<td><a href="https://wg21.link/P2510R2">P2510R2</a>: Formatting Pointers
+<br/><a href="https://wg21.link/P2505R2">P2505R2</a>: Monadic Functions for <code>expected</code>
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-05-03">P2505 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2510#Library-Evolution-2022-05-03">P2510 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2510#Library-Evolution-2022-05-03">P2510 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-05-03">P2505 Minutes</a>
 <td>Ben Craig
 <td>2022-05-03<br/>15:00 to 16:30 UTC
 
