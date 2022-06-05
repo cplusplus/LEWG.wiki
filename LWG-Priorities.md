@@ -17,17 +17,17 @@
 # To be prioritized (other)
 
 # Prioritized
-1. B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]
+1. ~~B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]~~
 1. B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]
 1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
-1. B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]
+1. ~~B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
 1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG) - earliest 26
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
-1. B3: [P1223](https://wg21.link/P1223/github) find_last [IS] (LEWG)
+1. B3: [P1223](https://wg21.link/P1223/github) find_last [IS]
 1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS] - earliest 26
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
@@ -38,7 +38,7 @@
 1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
-1. B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]
+1. ~~B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]~~
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]` - earliest 26
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
