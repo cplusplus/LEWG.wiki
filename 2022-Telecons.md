@@ -31,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-06-14">P0447 Minutes</a>
 <td>Ben Craig
-<td>2022-06-14<br/>18:00 to 19:30 UTC <i>(special time)</i>
+<td>2022-06-14<br/>20:00 to 21:30 UTC <i>(special time)</i>
 
 <tr>
 <td>Any remaining C++23 papers
