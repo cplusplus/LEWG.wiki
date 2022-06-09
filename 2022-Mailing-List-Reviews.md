@@ -8,7 +8,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
 |[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Inbal Levi|2022-05-23| C++26 |[Status](https://wg21.link/P0957/status)|
-|[P2278R3](https://wg21.link/P2278R3): views::as_const <br/> [P2446R2](https://wg21.link/P2446R2): views::as_value |B2|Inbal Levi|2022-06-06| C++23, naming approval |[Status](https://wg21.link/P2278/status)<br/>[Status](https://wg21.link/P2446/status)|
+|[P2278R3](https://wg21.link/P2278R3): views::as_const <br/> [P2446R2](https://wg21.link/P2446R2): views::as_rvalue |B2|Inbal Levi|2022-06-06| C++23, naming approval |[Status](https://wg21.link/P2278/status)<br/>[Status](https://wg21.link/P2446/status)|
 
 ## Scheduled
 
