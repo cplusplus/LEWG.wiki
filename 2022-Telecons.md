@@ -11,22 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2551R1">P2551R1</a>: Clarify intent of P1841 numeric traits
-<br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic Functions for <code>expected</code>
-<br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
-<br/>Rename <code>mdspan</code>'s <code>size_type</code> to <code>index_type</code>
-<td>B2
-<br/>B2
-<br/>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-05-31">P2551 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-05-31">P2505 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-31">P2472 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-05-31">PNNNN Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-06-07<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2562R0">P2562R0</a>: constexpr Stable Sorting
 <br/><a href="https://wg21.link/P2283R2">P2283R2</a>: constexpr for specialized memory algorithms
 <br/><a href="https://wg21.link/P2568R0">P2568R0</a>: Proposal of std::map::at_ptr
@@ -387,5 +371,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1222#Library-Evolution-2022-05-31">P1222 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-05-31<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2551R1">P2551R1</a>: Clarify intent of P1841 numeric traits
+<br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic Functions for <code>expected</code>
+<br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
+<br/>Rename <code>mdspan</code>'s <code>size_type</code> to <code>index_type</code>
+<td>B2
+<br/>B2
+<br/>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2551#Library-Evolution-2022-05-31">P2551 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2505#Library-Evolution-2022-05-31">P2505 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2472#Library-Evolution-2022-05-31">P2472 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-05-31">PNNNN Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-06-07<br/>15:00 to 16:30 UTC
 
 </table>
