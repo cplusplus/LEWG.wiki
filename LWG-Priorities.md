@@ -18,7 +18,7 @@
 
 # Prioritized
 1. ~~B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]~~
-1. B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]
+1. ~~B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]~~
 1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
 1. ~~B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
@@ -27,8 +27,8 @@
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
 1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG) - earliest 26
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
-1. B3: [P1223](https://wg21.link/P1223/github) find_last [IS]
-1. B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]
+1. ~~B3: [P1223](https://wg21.link/P1223/github) find_last [IS]~~
+1. ~~B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS] - earliest 26
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
@@ -47,7 +47,7 @@
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. ~~B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]~~
-1. B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]
+1. ~~B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]~~
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
@@ -55,7 +55,7 @@
 1. B3: [P0493](https://wg21.link/P20493/github) Atomic Maximum/Minimum [IS]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
-1. B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]
+1. B3: `[P2417](https://wg21.link/P2417/github) A more constexpr bitset` [IS]
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
 
 # Technical reports
