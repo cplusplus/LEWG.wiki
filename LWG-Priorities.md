@@ -33,9 +33,9 @@
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. ~~B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]~~
-1. B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]
+1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS] - earliest 26
-1. B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]
+1. ~~B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]~~
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. ~~B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]~~
