@@ -29,10 +29,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Any remaining C++23 papers
 <br/><a href="https://wg21.link/P2506R0">P2506R0</a>: <code>lazy</code>
+<br/><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
+<br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
+<br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
 <td>
-<br/>B3
+<br/>B1
+<br/>B2
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2506#Library-Evolution-2022-06-28">P2506 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-06-28">P2447 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-06-28">P2249 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-06-28">P1068 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-28<br/>15:00 to 16:30 UTC
 
