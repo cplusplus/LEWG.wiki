@@ -59,7 +59,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P0447R20">P0447R20</a>: <code>std::hive</code>
-<br/><a href="https://wg21.link/P2596R0">P2596R0</a>: Improve <code>hive::reshape</code>
+<br/><a href="https://wg21.link/P2596R0">P2596R0</a>: Improve <code>std::hive::reshape</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-07-26">P0447 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2596#Library-Evolution-2022-07-26">P2596 Minutes</a>
