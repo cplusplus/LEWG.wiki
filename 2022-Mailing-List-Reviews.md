@@ -6,7 +6,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
-
 |[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-06-13| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## Scheduled
