@@ -50,6 +50,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2022-07-12<br/>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-07-19">PNNNN Minutes</a>
+<td>TBD
+<td>2022-07-19<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0447R20">P0447R20</a>: <code>std::hive</code>
+<br/><a href="https://wg21.link/P2596R0">P2596R0</a>: Improve <code>hive::reshape</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-07-26">P0447 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2596#Library-Evolution-2022-07-26">P2596 Minutes</a>
+<td>Ben Craig
+<td>2022-07-26<br/>20:00 to 21:30 UTC <i>(special time)</i>
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
