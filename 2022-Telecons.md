@@ -60,10 +60,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-07-12<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-07-19">PNNNN Minutes</a>
-<td>TBD
+<td>Senders & Receivers
+<br/><a href="https://wg21.link/P2555R1">P2555R1</a>: Naming improvements for <code>std::execution</code>
+<td>
+<br/>B1
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2555#Library-Evolution-2022-07-19">P2555 Minutes</a>
+<td>Ben Craig
 <td>2022-07-19<br/>15:00 to 16:30 UTC
 
 <tr>
