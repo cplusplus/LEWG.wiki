@@ -6,14 +6,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
 |[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
-|[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, targeting electronic polls|[Status](https://wg21.link/P2562/status)|
+
 |[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-06-13| C++26 |[Status](https://wg21.link/P2542/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
@@ -24,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[R2363R3](https://isocpp.org/files/papers/P2363R3.html): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|Forwarded to electronic poll |[Issue](https://wg21.link/P2363/github)|
+|[R2363R3](https://isocpp.org/files/papers/P2363R3.html): Extending associative containers with the remaining heterogeneous overloads|B1|Corentin Jabot|2022-01-13|Forwarded to electronic poll |[Status](https://wg21.link/P2363/status)|
 |[P2404R2](https://isocpp.org/files/papers/P2404R2.pdf): Move-only types for equality_comparable_with, totally_ordered_with, and three_way_comparable_with|B1|Inbal Levi|2022-01-16|Forwarded to electronic poll |[Issue](https://wg21.link/P2404/github)|
 |[P2510R0](https://wg21.link/P2510R0): Formatting pointers|B2|Inbal Levi|2022-02-10|C++23, Forwarded to electronic poll |[Status](https://wg21.link/P2510/status)|
 |[LWG3646](https://wg21.link/LWG3646): <code>ranges::view_interface::size</code> returns a signed type|B2|Corentin Jabot|2022-02-21|C++23, Forwarded to electronic poll |[Issue](https://wg21.link/LWG3646/github)|
@@ -38,3 +37,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P0957R7](https://wg21.link/P0957R7): Proxy: A Polymorphic Programming Library |B2|Inbal Levi|2022-05-23| C++26, Needs revision |[Status](https://wg21.link/P0957/status)|
 |[P2278R3](https://wg21.link/P2278R3): views::as_const |B2|Inbal Levi|2022-06-06| C++23, naming approval, Forwarded to electronic poll |[Status](https://wg21.link/P2278/status)|
 |[P2446R2](https://wg21.link/P2446R2): views::as_rvalue |B2|Inbal Levi|2022-06-06| C++23, naming approval, Forwarded to electronic poll |[Status](https://wg21.link/P2446/status)|
+|[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2562/status)|
