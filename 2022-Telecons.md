@@ -80,10 +80,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Library Evolution and Numerics Joint Session
+<br/>Numerics TS Planning
 <br/><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
 <td>
+<br/>
 <br/>TBD
 <td>
+<br/>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-02">PNNNN Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-08-02<br/>15:00 to 16:30 UTC
