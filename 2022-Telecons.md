@@ -28,11 +28,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P2506">P2506</a>: <code>lazy</code>
+<br/><a href="https://wg21.link/P2506R0">P2506R0</a>: <code>lazy</code>
+<br/><a href="https://wg21.link/P1255R7">P1255R7</a>: <code>views::maybe</code>
 <td>
 <br/>B3
+<br/>B3
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-06-28">P2506 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2506#Library-Evolution-2022-06-28">P2506 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-06-28">P1255 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-28<br/>15:00 to 16:30 UTC
 
@@ -394,7 +397,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2283R2">P2283R2</a>: <code>constexpr</code> Specialized Memory Algorithms
 <br/><a href="https://wg21.link/P2568R0">P2568R0</a>: <code>map::at_ptr</code>
 <br/><a href="https://wg21.link/P2592R0">P2592R0</a>: Hashing support for <code>chrono</code> value classes
-<br/><a href="https://wg21.link/P1255R7">P1255R7</a>: <code>views::maybe</code>
 <td>B3
 <br/>B3
 <br/>B3
@@ -404,7 +406,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2283#Library-Evolution-2022-06-14">P2283 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2568#Library-Evolution-2022-06-14">P2568 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-06-14">P2592 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-06-14">P1255 Minutes</a>
 <td>Ben Craig
 <td>2022-06-14<br/>15:00 to 16:30 UTC
 
