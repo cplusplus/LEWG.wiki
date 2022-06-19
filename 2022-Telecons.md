@@ -78,6 +78,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2022-07-26<br/>20:00 to 21:30 UTC <i>(special time)</i>
 
+<tr>
+<td>Library Evolution and Numerics Joint Session
+<br/><a href="https://wg21.link/PNNNN">PNNNN</a>: TBD
+<td>
+<br/>TBD
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-02">PNNNN Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-08-02<br/>15:00 to 16:30 UTC
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
