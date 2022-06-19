@@ -11,32 +11,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2562R0">P2562R0</a>: constexpr Stable Sorting
-<br/><a href="https://wg21.link/P2283R2">P2283R2</a>: constexpr for specialized memory algorithms
-<br/><a href="https://wg21.link/P2568R0">P2568R0</a>: Proposal of std::map::at_ptr
-<br/><a href="https://wg21.link/P2592R0">P2592R0</a>: Hashing support for std::chrono value classes
-<br/><a href="https://wg21.link/P1255R7">P1255R7</a>: A view of 0 or 1 elements: views::maybe
-<td>B3
-<br/>B3
-<br/>B3
-<br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2562#Library-Evolution-2022-06-14">P2562 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2283#Library-Evolution-2022-06-14">P2283 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2568#Library-Evolution-2022-06-14">P2568 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-06-14">P2592 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-06-14">P1255 Minutes</a>
-<td>Ben Craig
-<td>2022-06-14<br/>15:00 to 16:30 UTC
-
-<tr>
 <td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P2599R0">P2599R0</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
 <br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exception
 <br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
 <td>
+<br/>B2
 <br/>B3
 <br/>B3
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2599#Library-Evolution-2022-06-21">P2599 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2370#Library-Evolution-2022-06-21">P2370 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2490#Library-Evolution-2022-06-21">P2490 Minutes</a>
 <td>Bryce Adelstein Lelbach
@@ -376,7 +360,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2551R1">P2551R1</a>: Clarify intent of P1841 numeric traits
 <br/><a href="https://wg21.link/P2505R3">P2505R3</a>: Monadic Functions for <code>expected</code>
 <br/><a href="https://wg21.link/P2472R3">P2472R3</a>: <code>make_function_ref</code>
-<br/><a href="https://wg21.link/P2599R0">P2599R0</a>: <code>mdspan::size_type</code> should be <code>index_type</code>.
+<br/><a href="https://wg21.link/P2599R0">P2599R0</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
 <td>B2
 <br/>B2
 <br/>B3
@@ -387,5 +371,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2599#Library-Evolution-2022-05-31">P2599 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-07<br/>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P2562R0">P2562R0</a>: <code>constexpr</code> Stable Sorting
+<br/><a href="https://wg21.link/P2283R2">P2283R2</a>: <code>constexpr</code> Specialized Memory Algorithms
+<br/><a href="https://wg21.link/P2568R0">P2568R0</a>: <code>map::at_ptr</code>
+<br/><a href="https://wg21.link/P2592R0">P2592R0</a>: Hashing support for <code>chrono</code> value classes
+<br/><a href="https://wg21.link/P1255R7">P1255R7</a>: <code>views::maybe</code>
+<td>B3
+<br/>B3
+<br/>B3
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2562#Library-Evolution-2022-06-14">P2562 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2283#Library-Evolution-2022-06-14">P2283 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2568#Library-Evolution-2022-06-14">P2568 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-06-14">P2592 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-06-14">P1255 Minutes</a>
+<td>Ben Craig
+<td>2022-06-14<br/>15:00 to 16:30 UTC
 
 </table>
