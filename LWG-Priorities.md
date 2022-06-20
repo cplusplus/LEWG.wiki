@@ -14,7 +14,18 @@
 
 
 
-# To be prioritized (other)
+# To be prioritized (May 2022 Polls)
+
+1. B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]
+1. B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]
+1. B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]
+1. B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]
+1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
+1. B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]
+1. B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]
+1. B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]
+1. B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]
+
 
 # Prioritized
 1. ~~B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]~~
