@@ -28,37 +28,27 @@
 
 
 # Prioritized
-1. ~~B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]~~
-1. ~~B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]~~
+
 1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
-1. ~~B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
 1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG) - earliest 26
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
-1. ~~B3: [P1223](https://wg21.link/P1223/github) find_last [IS]~~
-1. ~~B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]~~
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS] - earliest 26
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
-1. ~~B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]~~
 1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS] - earliest 26
-1. ~~B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]~~
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
-1. ~~B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]~~
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]` - earliest 26
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
-1. ~~B3: [P1467](https://wg21.link/P1467/github) `Extended Floating-Point Types` [IS]~~
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] - earliest 26
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
-1. ~~B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]~~
-1. ~~B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]~~
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
@@ -67,7 +57,6 @@
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P2417](https://wg21.link/P2417/github) `A more constexpr bitset [IS]`
-1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
 
 # Technical reports
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
@@ -79,7 +68,23 @@
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 
+# C++26 
+
+1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
+
+
 # Recently culled from the prioritized list
+1. ~~B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]~~
+1. ~~B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]~~
+1. ~~B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]~~
+1. ~~B3: [P1223](https://wg21.link/P1223/github) find_last [IS]~~
+1. ~~B3: [P1222](https://wg21.link/P1222/github) A Standard flatset [IS]~~
+1. ~~B2: [P2494](https://wg21.link/P2494/github) Relaxing Range Adaptors To Allow For Move Only Types [IS]~~
+1. ~~B2: [P2278](https://wg21.link/P2278/github) cbegin Should Always Return A Constant Iterator [IS]~~
+1. ~~B3: [P2474](https://wg21.link/P2474/github) views::repeat [IS]~~
+1. ~~B3: [P1467](https://wg21.link/P1467/github) `Extended Floating-Point Types` [IS]~~
+1. ~~B2: [P2291](https://wg21.link/P2291/github) Add Constexpr Modifiers To Functions to_chars And from_chars For Integral Types In <charconv> Header  [IS]~~
+1. ~~B2: [P1642](https://wg21.link/P1642/github) Freestanding \[utilities\], \[ranges\], and \[iterators\] [IS]~~
 1. ~~B2: [P2408](https://wg21.link/P2408/github) Ranges Iterators As Inputs To Non-Ranges Algorithms [IS]~~
 1. ~~B3: [P2322](https://wg21.link/P2322/github) ranges::fold [IS]~~
 1. ~~B3: [P2302](https://wg21.link/P2302/github) ranges::contains [IS]~~
