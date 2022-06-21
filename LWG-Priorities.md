@@ -16,7 +16,6 @@
 
 # To be prioritized (May 2022 Polls)
 
-1. B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]
 1. B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]
 1. B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]
 1. B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]
@@ -37,6 +36,7 @@
 1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG) - earliest 26
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS] - earliest 26
+1. B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
