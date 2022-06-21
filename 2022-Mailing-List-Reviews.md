@@ -17,7 +17,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2584R0](https://wg21.link/P2584): A More Composable from_chars |B2| |2022-07-11| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2584/status)|
 |[P2527R0](https://wg21.link/P2527): std::variant_alternative_index and std::variant_alternative_index_v  |B2| |2022-07-18| C++26, Initial review (no wording) |[Status](https://wg21.link/P2527/status)|
 |[P2495R0](https://wg21.link/P2495): Interfacing stringstreams with string_view |B2| |2022-07-25| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2495/status)|
-|[P0543R1](https://wg21.link/P0543): Saturation arithmetic |B3| |2022-08-01| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P0543/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
