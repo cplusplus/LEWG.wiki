@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P2599R0">P2599R0</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
+<br/><a href="https://wg21.link/P2599R1">P2599R1</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
 <br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exception
 <br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
 <td>
