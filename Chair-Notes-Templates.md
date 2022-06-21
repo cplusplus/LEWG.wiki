@@ -58,7 +58,7 @@ __Champion:__
 
 __Start:__ YYYY-MM-DD HH:MM TIMEZONE
 
-Does this proposal have:
+Does this paper have:
    * Examples?
    * Field experience?
       * Implementation experience?
