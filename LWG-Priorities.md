@@ -18,7 +18,6 @@
 
 1. B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]
 1. B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]
-1. B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]
 1. B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]
 1. B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]
 
@@ -44,6 +43,7 @@
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] - earliest 26
+1. B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
