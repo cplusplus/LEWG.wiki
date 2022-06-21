@@ -13,14 +13,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Any remaining C++23 papers
 <br/><a href="https://wg21.link/P2599R1">P2599R1</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
+<br/><a href="https://wg21.link/P2604R0">P2604R0</a>: <code>mdspan</code>: rename <code>pointer</code>, <code>data</code>, and <code>contiguous</code>
 <br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exception
 <br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
 <td>
 <br/>B2
 <br/>B3
 <br/>B3
+<br/>B3
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2599#Library-Evolution-2022-06-21">P2599 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2604#Library-Evolution-2022-06-21">P2604 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2370#Library-Evolution-2022-06-21">P2370 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2490#Library-Evolution-2022-06-21">P2490 Minutes</a>
 <td>Bryce Adelstein Lelbach
