@@ -44,7 +44,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<br/><a href="https://wg21.link/P1673R8">P1673R8</a>: Linear Algebra
 <td>
 <br/>B3
 <td>
@@ -54,25 +54,28 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
-<br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
+<br/><a href="https://wg21.link/P1684R2">P1684R2</a>: <code>mdarray</code>
+<br/><a href="https://wg21.link/P0843R4">P0843R4</a>: <code>static_vector</code>
 <td>
 <br/>B3
 <br/>B3
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-12">P1673 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-07-12">P1684 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0843#Library-Evolution-2022-07-12">P0843 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-12<br/>15:00 to 16:30 UTC
 
 <tr>
-<td>Senders & Receivers
-<br/><a href="https://wg21.link/P2555R1">P2555R1</a>: Naming improvements for <code>std::execution</code>
-<td>
-<br/>B1
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2555#Library-Evolution-2022-07-19">P2555 Minutes</a>
-<td>Ben Craig
+<td><a href="https://wg21.link/LWG3714">LWG3714</a>: Non-single-argument constructors for range adaptors should not be explicit
+<br/><a href="https://wg21.link/P2511R1">P2511R1</a>: Beyond operator(): NTTP callables in type-erased call wrappers
+<br/><a href="https://wg21.link/P2047R2">P2047R2</a>: An allocator-aware optional type
+<td>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3714#Library-Evolution-2022-07-19">LWG3714 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2511#Library-Evolution-2022-07-19">P2511 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-07-19">P2047 Minutes</a>
+<td>Billy Baker
 <td>2022-07-19<br/>15:00 to 16:30 UTC
 
 <tr>
