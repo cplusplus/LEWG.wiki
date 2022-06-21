@@ -28,14 +28,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: Add <code>empty</code> to <code>mdspan</code>
 <br/><a href="https://wg21.link/P2587R0">P2587R0</a>: <code>to_string</code> or not <code>to_string</code>
 <br/><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
 <br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
 <br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
 <td>
-<br/>B1
 <br/>B2
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>B3
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-06-28">PNNNN Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-06-28">P2587 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-06-28">P2447 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-06-28">P2249 Minutes</a>
