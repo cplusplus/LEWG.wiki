@@ -44,17 +44,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-06-28<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td>
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-05<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P1673">P1673</a>: Linear Algebra
 <br/><a href="https://wg21.link/P1684">P1684</a>: <code>mdarray</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-12">P1673 Minutes</a>
+<td>
+<br/>B3
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-12">P1673 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-07-12">P1684 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-12<br/>15:00 to 16:30 UTC
