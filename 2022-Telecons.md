@@ -84,7 +84,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-07-26">P0447 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2596#Library-Evolution-2022-07-26">P2596 Minutes</a>
-<td>Ben Craig
+<td>Nevin Liber
 <td>2022-07-26<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 <tr>
