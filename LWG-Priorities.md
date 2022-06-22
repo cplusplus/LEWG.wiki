@@ -19,6 +19,13 @@
 1. B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]
 1. B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]
 
+# Papers that are breaking changes either against in flight papers, or earlier c++ versions
+1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
+1. B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]
+1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
+1. B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]
+1. B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]
+
 
 # Prioritized
 
@@ -26,23 +33,18 @@
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]`
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
-1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
-1. B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]
-1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 1. B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
-1. B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]
 1. B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]
-1. B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P2198](https://wg21.link/P2198/github) Freestanding Feature Test Macro Policy [IS]
 1. B3: [P0493](https://wg21.link/P0493/github) Atomic Maximum/Minimum [IS]
