@@ -14,21 +14,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Any remaining C++23 papers
 <br/><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: Add <code>empty</code> to <code>mdspan</code>
 <br/><a href="https://wg21.link/P2587R0">P2587R0</a>: <code>to_string</code> or not <code>to_string</code>
-<br/><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
-<br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
-<br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
 <td>
 <br/>B2
 <br/>B2
-<br/>B2
-<br/>B2
-<br/>B3
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-06-28">PNNNN Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-06-28">P2587 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-06-28">P2447 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-06-28">P2249 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-06-28">P1068 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-28<br/>15:00 to 16:30 UTC
 
@@ -72,13 +63,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-07-19<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P0447R20">P0447R20</a>: <code>std::hive</code>
-<br/><a href="https://wg21.link/P2596R0">P2596R0</a>: Improve <code>std::hive::reshape</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-07-26">P0447 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2596#Library-Evolution-2022-07-26">P2596 Minutes</a>
-<td>Nevin Liber
-<td>2022-07-26<br/>18:00 to 19:30 UTC <i>(special time)</i>
+<td><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
+<br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
+<br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
+<td>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-06-28">P2447 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-06-28">P2249 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-06-28">P1068 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-07-26<br/>15:00 to 16:30 UTC
 
 <tr>
 <td>Library Evolution and Numerics Joint Session
