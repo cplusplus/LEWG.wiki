@@ -38,7 +38,7 @@
 1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
-1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]`
+1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]` -- stalled
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
