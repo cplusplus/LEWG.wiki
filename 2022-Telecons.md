@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: Add <code>empty</code> to <code>mdspan</code>
+<br/><a href="https://wg21.link/P2613R0">P2613R0</a>: Add the missing <code>empty</code> to <code>mdspan</code>
 <br/><a href="https://wg21.link/P2587R0">P2587R0</a>: <code>to_string</code> or not <code>to_string</code>
 <br/><a href="https://wg21.link/P2248R4">P2248R4</a>: Enabling list-initialization for algorithms
 <br/><a href="https://wg21.link/P2538R1">P2538R1</a>: ADL-proof <code>projected</code>
@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-06-28">PNNNN Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2613#Library-Evolution-2022-06-28">P2613 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-06-28">P2587 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2248#Library-Evolution-2022-06-28">P2248 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2538#Library-Evolution-2022-06-28">P2538 Minutes</a>
