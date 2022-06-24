@@ -34,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P1673R8">P1673R8</a>: Linear Algebra
+<br/><a href="https://wg21.link/P1673R9">P1673R9</a>: Linear Algebra
 <td>
 <br/>B3
 <td>
