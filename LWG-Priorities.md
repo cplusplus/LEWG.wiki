@@ -30,7 +30,7 @@
 
 # Prioritized
 
-1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]
+~~1. B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]~~
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
