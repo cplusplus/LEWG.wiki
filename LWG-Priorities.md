@@ -16,8 +16,8 @@
 
 # To be prioritized (May 2022 Polls)
 
-1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~
-1. B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]
+1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~ (merged in P009)
+1. ~~B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]~~ (merged in P009)
 1. B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS] 
 
 # Papers that are breaking changes either against in flight papers, or earlier c++ versions
