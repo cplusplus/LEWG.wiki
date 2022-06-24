@@ -18,6 +18,7 @@
 
 1. B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]
 1. B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]
+1. B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS] 
 
 # Papers that are breaking changes either against in flight papers, or earlier c++ versions
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
