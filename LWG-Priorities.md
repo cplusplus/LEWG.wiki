@@ -34,7 +34,7 @@
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
-1. B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]
+1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
 1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
