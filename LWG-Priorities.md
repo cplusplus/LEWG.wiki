@@ -25,7 +25,7 @@
 1. B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]
 1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
 1. B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]
-1. B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]
+1. ~~B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]~~
 
 
 # Prioritized
@@ -50,7 +50,7 @@
 1. B3: [P2198](https://wg21.link/P2198/github) Freestanding Feature Test Macro Policy [IS]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
-1. B3: [P2417](https://wg21.link/P2417/github) `A more constexpr bitset [IS]`
+1. ~~B3: [P2417](https://wg21.link/P2417/github) `A more constexpr bitset [IS]`~~
 
 # Technical reports
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
