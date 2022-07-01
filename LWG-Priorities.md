@@ -45,7 +45,7 @@
 1. B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]
 1. B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
-1. B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]
+1. B2: ~~[P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]~~
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B3: [P2198](https://wg21.link/P2198/github) Freestanding Feature Test Macro Policy [IS]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
