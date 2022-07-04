@@ -35,7 +35,6 @@
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
-1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 1. B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
@@ -47,7 +46,6 @@
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. ~~B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]~~
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
-1. B3: [P2198](https://wg21.link/P2198/github) Freestanding Feature Test Macro Policy [IS]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. ~~B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]~~
@@ -67,13 +65,15 @@
 1. B3: [P0493](https://wg21.link/P0493/github) Atomic Maximum/Minimum [IS]
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
-1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]` - earliest 26
-1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] - earliest 26
+1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
+1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] 
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
-1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS] - earliest 26
-1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS] - earliest 26
+1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
+1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
-1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG) - earliest 26
+1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG)
+1. B3: [P2198](https://wg21.link/P2198/github) Freestanding Feature Test Macro Policy [IS]
+1. B2: [P2013](https://wg21.link/P2013/github) Freestanding Language: Optional ::operator new [IS]  (from EWG/CWG)
 
 
 
