@@ -39,7 +39,6 @@
 1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]` -- stalled
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
-1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P2404](https://wg21.link/P2404/github) `Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with` [IS]
 1. B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
@@ -65,6 +64,7 @@
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
+1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] 
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
