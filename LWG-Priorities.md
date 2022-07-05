@@ -55,7 +55,6 @@
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
-1. B3: [P0843](https://wg21.link/P0843/github) static_vector [LFTS3]
 
 # C++26 
 
