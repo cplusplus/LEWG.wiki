@@ -36,7 +36,7 @@
 1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
 1. ~~B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`~~
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
-1. B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]
+1. ~~B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]~~
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. ~~B2: [P2404](https://wg21.link/P2404/github) `Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with` [IS]~~
 1. ~~B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]~~
