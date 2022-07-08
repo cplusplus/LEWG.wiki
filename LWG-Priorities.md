@@ -31,7 +31,7 @@
 # Prioritized
 
 1. ~~B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]~~
-1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
+1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114` [IS]
 1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
 1. ~~B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]`~~
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
