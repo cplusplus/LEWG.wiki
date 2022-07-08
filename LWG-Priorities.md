@@ -30,15 +30,14 @@
 
 # Prioritized
 
-1. ~~B3: [P0009](https://wg21.link/P0009/github) `mdspan: A Non-Owning Multidimensional Array Reference` [IS]~~
+1. ~~B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 [IS]
-1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
-1. ~~B3: [P2374](https://wg21.link/P2374/github) `views::cartesian_product  [IS]`~~
+1. ~~B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]`~~
 1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
 1. ~~B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]~~
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
-1. ~~B2: [P2404](https://wg21.link/P2404/github) `Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with` [IS]~~
+1. ~~B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]~~
 1. ~~B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]~~
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. ~~B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]~~
@@ -59,6 +58,7 @@
 # C++26 
 
 1. B3: [P0493](https://wg21.link/P0493/github) Atomic Maximum/Minimum [IS]
+1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled
 1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
