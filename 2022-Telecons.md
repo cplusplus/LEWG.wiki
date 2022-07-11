@@ -12,16 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P1673R9">P1673R9</a>: Linear Algebra
-<td>
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-07-05<br/>15:00 to 16:30 UTC
-
-<tr>
-<td>Any remaining C++23 papers
 <br/><a href="https://wg21.link/P1684R2">P1684R2</a>: <code>mdarray</code>
 <br/><a href="https://wg21.link/P0843R4">P0843R4</a>: <code>static_vector</code>
 <td>
@@ -467,5 +457,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2538#Library-Evolution-2022-06-28">P2538 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-06-28<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P1673R9">P1673R9</a>: Linear Algebra
+<td>
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-07-05<br/>15:00 to 16:30 UTC
 
 </table>
