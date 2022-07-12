@@ -4,15 +4,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2537/status)|
-|[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26|[Status](https://wg21.link/P2264/status)|
 |[P2527R0](https://wg21.link/P2527): std::variant_alternative_index and std::variant_alternative_index_v |B2| Corentin Jabot|2022-06-27 | C++26, Initial review (no wording) |[Status](https://wg21.link/P2527/status)|
+|[P2584R0](https://wg21.link/P2584): A More Composable from_chars |B2| Inbal Levi |2022-07-11| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2584/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2584R0](https://wg21.link/P2584): A More Composable from_chars |B2| Inbal Levi |2022-07-11| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2584/status)|
 |[P2580R0](https://wg21.link/P2580): Tuple protocol for C-style arrays T[N] |B2| Corentin Jabot |2022-07-18| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2580/status)|
 |[P2495R0](https://wg21.link/P2495): Interfacing stringstreams with string_view |B2| Inbal Levi |2022-07-25| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2495/status)|
 
@@ -41,3 +39,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2446R2](https://wg21.link/P2446R2): views::as_rvalue |B2|Inbal Levi|2022-06-06| C++23, naming approval, Forwarded to electronic poll |[Status](https://wg21.link/P2446/status)|
 |[P2562R0](https://wg21.link/P2562R0): constexpr Stable Sorting|B2|Inbal Levi|2022-05-09| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2562/status)|
 |[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-06-13| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2542/status)|
+|[P2537R0](https://wg21.link/P2537R0): Relax va_start Requirements to Match C|B2|Corentin Jabot|2022-03-21|C++26 (waiting for revision)|[Status](https://wg21.link/P2537/status)|
+|[P2264R3](https://wg21.link/P2264): Make assert() macro user friendly for C and C++|B2|Corentin Jabot|2022-03-21|C++26 (waiting for revision)|[Status](https://wg21.link/P2264/status)|
