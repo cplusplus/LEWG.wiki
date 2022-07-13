@@ -13,11 +13,19 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 
+# To be prioritized (July 2022 Polls)
+
+1. B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected [IS]
+1. B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)
+1. B3: [P2539](https://wg21.link/P2539/github) Should the output of std::print to a terminal be synchronized with the underlying stream? [IS]
+1. B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]
+1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841)
+
 
 # To be prioritized (May 2022 Polls)
 
-1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~ (merged in P009)
-1. ~~B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]~~ (merged in P009)
+1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~ (merged in P0009)
+1. ~~B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]~~ (merged in P0009)
 1. B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS] 
 
 # Papers that are breaking changes either against in flight papers, or earlier c++ versions
@@ -155,6 +163,10 @@
 1. ~~B2: [P2166](https://wg21.link/p2166/github) A Proposal to Prohibit std::basic_string and std::basic_string_view construction from nullptr [IS]~~
 1. ~~B2: [P0943](https://wg21.link/P0943/github) Support C atomics in C++ [IS]~~
 1. ~~B3: [P1293](https://wg21.link/P1293/github) ostream_joiner [IS]~~ paper dropped by author
+1. ~~B2: [P2599](https://wg21.link/P2599/github) index_type & size_type in mdspan [IS]~~
+1. ~~B2: [P2604](https://wg21.link/P2604/github) mdspan: Rename pointer and contiguous [IS]~~
+1. ~~B2: [P2613](https://wg21.link/P2613/github) Add the missing empty to mdspan [IS]~~
+
 
 # So high priority that LWG got to them before officially forwarded from LEWG
 1. ~~B1: [P2281](https://wg21.link/P2281/github) Clarifying range adaptor objects [IS]~~
