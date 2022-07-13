@@ -15,12 +15,20 @@
 
 # To be prioritized (July 2022 Polls)
 
+## C++23
 1. B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected [IS]
 1. B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)
 1. B3: [P2539](https://wg21.link/P2539/github) Should the output of std::print to a terminal be synchronized with the underlying stream? [IS]
 1. B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]
 1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841)
 
+## C++26
+1. B2: [P2338](https://wg21.link/P2338/github) Freestanding Library: Character primitives and the C library [IS]
+1. B2: [P2407](https://wg21.link/P2407/github) Freestanding Library: Partial Classes [IS]
+1. B2: [P2562](https://wg21.link/P2562/github) constexpr Stable Sorting [IS]
+1. B2: [P2283](https://wg21.link/P2283/github) constexpr for specialized memory algorithms [IS]
+1. B3: [P2542](https://wg21.link/P2542/github) views::concat [IS]
+1. B2: [P2609](https://wg21.link/P2609/github) Relaxing Ranges Just A Smidge [IS]
 
 # To be prioritized (May 2022 Polls)
 
