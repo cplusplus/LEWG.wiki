@@ -12,19 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P1684R2">P1684R2</a>: <code>mdarray</code>
-<br/><a href="https://wg21.link/P0843R4">P0843R4</a>: <code>static_vector</code>
-<td>
-<br/>B3
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-07-12">P1684 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0843#Library-Evolution-2022-07-12">P0843 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-07-12<br/>15:00 to 16:30 UTC
-
-<tr>
-<td>Any remaining C++23 papers
 <br/><a href="https://wg21.link/LWG3714">LWG3714</a>: Non-single-argument constructors for range adaptors should not be explicit
 <br/><a href="https://wg21.link/P2511R1">P2511R1</a>: Beyond operator(): NTTP callables in type-erased call wrappers
 <br/><a href="https://wg21.link/P2047R2">P2047R2</a>: An allocator-aware optional type
@@ -467,5 +454,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-05<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/P1684R2">P1684R2</a>: <code>mdarray</code>
+<br/><a href="https://wg21.link/P0843R4">P0843R4</a>: <code>static_vector</code>
+<td>
+<br/>B3
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-07-12">P1684 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0843#Library-Evolution-2022-07-12">P0843 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-07-12<br/>15:00 to 16:30 UTC
 
 </table>
