@@ -11,8 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2580R0](https://wg21.link/P2580): Tuple protocol for C-style arrays T[N] |B2| Corentin Jabot |2022-07-18| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2580/status)|
-|[P2495R0](https://wg21.link/P2495): Interfacing stringstreams with string_view |B2| Inbal Levi |2022-07-25| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2495/status)|
+|[P2580R0](https://wg21.link/P2580): Tuple protocol for C-style arrays T[N] |B2| Corentin Jabot |2022-09-05| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2580/status)|
+|[P2495R0](https://wg21.link/P2495): Interfacing stringstreams with string_view |B2| Inbal Levi |2022-09-12| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2495/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
