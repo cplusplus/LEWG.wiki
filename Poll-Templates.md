@@ -66,6 +66,8 @@ __Attendance:__
 __# of Authors:__
 
 __Author Position:__
+
+__Outcome:__
 ```
 
 ### Forwarding Polls
