@@ -13,7 +13,7 @@
 [B3](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALWG+-label%3Aneeds-revision+label%3A%22B3%3A+Addition%22)
 
 
-# To be prioritized (July 2022 Polls - Not Final)
+# To be prioritized (July 2022 Polls)
 
 ## C++23
 1. B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected [IS]
