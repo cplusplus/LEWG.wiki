@@ -11,22 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/LWG3714">LWG3714</a>: Non-single-argument constructors for range adaptors should not be explicit
-<br/><a href="https://wg21.link/P2511R1">P2511R1</a>: Beyond operator(): NTTP callables in type-erased call wrappers
-<br/><a href="https://wg21.link/P2047R2">P2047R2</a>: An allocator-aware optional type
-<td>
-<br/>B2
-<br/>B2
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3714#Library-Evolution-2022-07-19">LWG3714 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2511#Library-Evolution-2022-07-19">P2511 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-07-19">P2047 Minutes</a>
-<td>Billy Baker
-<td>2022-07-19<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
 <br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
 <br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
@@ -467,5 +451,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0843#Library-Evolution-2022-07-12">P0843 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-12<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>Any remaining C++23 papers
+<br/><a href="https://wg21.link/LWG3714">LWG3714</a>: Non-single-argument constructors for range adaptors should not be explicit
+<br/><a href="https://wg21.link/P2511R1">P2511R1</a>: Beyond operator(): NTTP callables in type-erased call wrappers
+<br/><a href="https://wg21.link/P2047R2">P2047R2</a>: An allocator-aware optional type
+<td>
+<br/>B2
+<br/>B2
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3714#Library-Evolution-2022-07-19">LWG3714 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2511#Library-Evolution-2022-07-19">P2511 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-07-19">P2047 Minutes</a>
+<td>Billy Baker
+<td>2022-07-19<br/>15:00 to 16:30 UTC
 
 </table>
