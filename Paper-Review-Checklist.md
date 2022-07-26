@@ -7,3 +7,4 @@
    * Changes Library Evolution previously requested?
    * Wording?
    * Feature test macro?
+   * Freestanding?
