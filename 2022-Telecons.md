@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
-<br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
-<br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
-<td>B2
-<br/>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-07-26">P2447 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-07-26">P2249 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-07-26">P1068 Minutes</a>
-<td>Nevin Liber
-<td>2022-07-26<br/>15:00 to 16:30 UTC
-
-<tr>
 <td>Library Evolution and Numerics Joint Session
 <br/>Numerics TS Planning
 <br/><a href="https://wg21.link/P0543R1">P0543R1</a>: Saturation arithmetic
@@ -467,5 +454,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-07-19">P2047 Minutes</a>
 <td>Billy Baker
 <td>2022-07-19<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
+<br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
+<br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
+<td>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-07-26">P2447 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-07-26">P2249 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-07-26">P1068 Minutes</a>
+<td>Nevin Liber
+<td>2022-07-26<br/>15:00 to 16:30 UTC
 
 </table>
