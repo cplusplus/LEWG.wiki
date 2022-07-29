@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Library Evolution and Numerics Joint Session
-<br/>Numerics TS Planning
+<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
 <br/><a href="https://wg21.link/P0543R1">P0543R1</a>: Saturation arithmetic
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
 <td>
@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <td>
-<br/>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-08-02">P1889 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0543#Library-Evolution-2022-08-02">P0543 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-08-02">P0870 Minutes</a>
 <td>Bryce Adelstein Lelbach
