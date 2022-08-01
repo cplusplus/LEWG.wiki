@@ -460,7 +460,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
 <td>B2
 <br/>B2
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2447#Library-Evolution-2022-07-26">P2447 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-07-26">P2249 Minutes</a>
 <td>Nevin Liber
