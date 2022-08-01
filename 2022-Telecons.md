@@ -458,7 +458,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2447R2">P2447R2</a>: <code>span</code> and the missing constructor
 <br/><a href="https://wg21.link/P2249R4">P2249R4</a>: Mixed comparisons for smart pointers
-<br/><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
 <td>B2
 <br/>B2
 <br/>B3
