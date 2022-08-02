@@ -445,7 +445,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3714#Library-Evolution-2022-07-19">LWG3714 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2511#Library-Evolution-2022-07-19">P2511 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2407#Library-Evolution-2022-07-19">P2047 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2047#Library-Evolution-2022-07-19">P2047 Minutes</a>
 <td>Billy Baker
 <td>2022-07-19<br/>15:00 to 16:30 UTC
 
