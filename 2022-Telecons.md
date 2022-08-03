@@ -17,6 +17,47 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2022-08-09<br/>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-16">PNNNN Minutes</a>
+<td>TBD
+<td>2022-08-16<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-23">PNNNN Minutes</a>
+<td>TBD
+<td>2022-08-23<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-30">PNNNN Minutes</a>
+<td>TBD
+<td>2022-08-30<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-09-06">PNNNN Minutes</a>
+<td>TBD
+<td>2022-09-06<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>Library Evolution and Numerics Joint Session
+<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
+<br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
+<td>
+<br/>B3
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-09-13">P1889 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-09-13">P0870 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-09-13<br/>15:00 to 16:30 UTC
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
