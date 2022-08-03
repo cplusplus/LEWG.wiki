@@ -70,7 +70,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Library Evolution and Numerics Joint Session
 <br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
-<br/><a href="https://wg21.link/P2614R0">P2614R0</a>: Deprecate numeric_limits::has_denorm
+<br/><a href="https://wg21.link/P2614R0">P2614R0</a>: Deprecate <code>numeric_limits::has_denorm</code>
 <td>
 <br/>B3
 <br/>B3
@@ -85,7 +85,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU Should be in C++26
 <br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
-<br/><a href="https://wg21.link/P1801R0">P1801R0</a>: Clarifying atomic[thread::id]::compare_exchange_*
+<br/><a href="https://wg21.link/P1801R0">P1801R0</a>: Clarifying <code>atomic[thread::id]::compare_exchange_*</code>
 <td>B3
 <br/>B3
 <br/>B2
