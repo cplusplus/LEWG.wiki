@@ -12,10 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>
-<br/>TBD
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-09">PNNNN Minutes</a>
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-09">PNNNN Minutes</a>
 <td>Fabio Fracassi
 <td>2022-08-09<br/>15:00 to 16:30 UTC
 
