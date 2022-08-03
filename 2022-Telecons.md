@@ -31,8 +31,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2591#Library-Evolution-2022-08-16">P2591 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2495#Library-Evolution-2022-08-16">P2495 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-16">P2584 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2495#Library-Evolution-2022-08-16">P2495 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-16">P2584 Minutes</a>
 <td>TBD
 <td>2022-08-16<br/>15:00 to 16:30 UTC
 
@@ -42,7 +42,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">P1068 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
 <td>TBD
 <td>2022-08-23<br/>15:00 to 16:30 UTC
 
@@ -62,7 +62,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0814#Library-Evolution-2022-09-06">P0814 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-09-06<br/>15:00 to 16:30 UTC
 
@@ -90,8 +90,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2545#Library-Evolution-2022-09-20">P2545 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2530#Library-Evolution-2022-09-20">P2530 Minutes</a>
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1801#Library-Evolution-2022-09-20">P1801 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2530#Library-Evolution-2022-09-20">P2530 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1801#Library-Evolution-2022-09-20">P1801 Minutes</a>
 <td>TBD
 <td>2022-09-20<br/>15:00 to 16:30 UTC
 
