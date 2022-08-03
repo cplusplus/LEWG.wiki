@@ -37,43 +37,61 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-08-16<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-23">PNNNN Minutes</a>
+<td><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
+<br/><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">P1068 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
 <td>TBD
 <td>2022-08-23<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-30">PNNNN Minutes</a>
+<td><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
+<br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2047#Library-Evolution-2022-08-30">P2047 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2580#Library-Evolution-2022-08-30">P2580 Minutes</a>
 <td>TBD
 <td>2022-08-30<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-09-06">PNNNN Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P0814R2">P0814R2</a>: <code>hash_combine</code> Again
+<br/><a href="https://wg21.link/P2592R1">P2592R1</a>: Hashing support for <code>std::chrono</code> value classes
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0814#Library-Evolution-2022-09-06">P0814 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
+<td>Fabio Fracassi
 <td>2022-09-06<br/>15:00 to 16:30 UTC
 
 <tr>
 <td>Library Evolution and Numerics Joint Session
 <br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
+<br/><a href="https://wg21.link/P2614R0">P2614R0</a>: Deprecate numeric_limits::has_denorm
 <td>
 <br/>B3
 <br/>B3
+<br/>B2
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-09-13">P1889 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-09-13">P0870 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2614#Library-Evolution-2022-09-13">P2614 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-09-13<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-09-20">PNNNN Minutes</a>
+<td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU Should be in C++26
+<br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
+<br/><a href="https://wg21.link/P1801R0">P1801R0</a>: Clarifying atomic[thread::id]::compare_exchange_*
+<td>B3
+<br/>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2545#Library-Evolution-2022-09-20">P2545 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2530#Library-Evolution-2022-09-20">P2530 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1801#Library-Evolution-2022-09-20">P1801 Minutes</a>
 <td>TBD
 <td>2022-09-20<br/>15:00 to 16:30 UTC
 
