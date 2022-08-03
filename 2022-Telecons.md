@@ -11,28 +11,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Library Evolution and Numerics Joint Session
-<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
-<br/><a href="https://wg21.link/P0543R1">P0543R1</a>: Saturation arithmetic
-<br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>
-<br/>
-<br/>B3
-<br/>B3
+<br/>TBD
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-08-02">P1889 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0543#Library-Evolution-2022-08-02">P0543 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-08-02">P0870 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-08-02<br/>15:00 to 16:30 UTC
-
-<tr>
-<td>Senders & Receivers
-<br/><a href="https://wg21.link/P2555R1">P2555R1</a>: Naming improvements for <code>std::execution</code>
-<td>
-<br/>B1
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2555#Library-Evolution-2022-08-09">P2555 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-08-09">PNNNN Minutes</a>
 <td>Fabio Fracassi
 <td>2022-08-09<br/>15:00 to 16:30 UTC
 
@@ -455,5 +438,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2249#Library-Evolution-2022-07-26">P2249 Minutes</a>
 <td>Nevin Liber
 <td>2022-07-26<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>Library Evolution and Numerics Joint Session
+<br/><a href="https://wg21.link/P2248R5">P2248R5</a>: Enabling list-initialization for algorithms
+<br/><a href="https://wg21.link/P0543R1">P0543R1</a>: Saturation arithmetic
+<td>
+<br/>
+<br/>B3
+<br/>B3
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2284#Library-Evolution-2022-08-02">P2248 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0543#Library-Evolution-2022-08-02">P0543 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-08-02<br/>15:00 to 16:30 UTC
 
 </table>
