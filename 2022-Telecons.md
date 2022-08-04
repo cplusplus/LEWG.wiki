@@ -33,7 +33,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2591#Library-Evolution-2022-08-16">P2591 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2495#Library-Evolution-2022-08-16">P2495 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2572#Library-Evolution-2022-08-16">P2572 Minutes</a>
-<td>Nevin Liber
+<td>Ben Craig
 <td>2022-08-16<br/>15:00 to 16:30 UTC
 
 <tr>
@@ -43,7 +43,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">P1068 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
-<td>Ben Craig
+<td>Nevin Liber
 <td>2022-08-23<br/>15:00 to 16:30 UTC
 
 <tr>
