@@ -12,27 +12,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1255R8">P1255R8</a>: <code>view::maybe</code>
-<br/><a href="https://wg21.link/P2572R0">P2572R0</a>: <code>std::format</code> fill character allowances
 <br/><a href="https://wg21.link/P2587R1">P2587R1</a>: <code>to_string</code> or not <code>to_string</code>
+<br/><a href="https://wg21.link/P2584R0">P2584R0</a>: A More Composable <code>from_chars</code>
 <td>B3
 <br/>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-09">P1255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2572#Library-Evolution-2022-08-09">P2572 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-08-09">P2587 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-09">P2584 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-08-09<br/>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2591R1">P2591R1</a>: Concatenation of <code>string</code>s and <code>string view</code>s
 <br/><a href="https://wg21.link/P2495R0">P2495R0</a>: Interfacing <code>stringstream</code>s with <code>string_view</code>s
-<br/><a href="https://wg21.link/P2584R0">P2584R0</a>: A More Composable <code>from_chars</code>
+<br/><a href="https://wg21.link/P2572R0">P2572R0</a>: <code>std::format</code> fill character allowances
 <td>B3
 <br/>B3
-<br/>B3
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2591#Library-Evolution-2022-08-16">P2591 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2495#Library-Evolution-2022-08-16">P2495 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-16">P2584 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2572#Library-Evolution-2022-08-16">P2572 Minutes</a>
 <td>Nevin Liber
 <td>2022-08-16<br/>15:00 to 16:30 UTC
 
