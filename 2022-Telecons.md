@@ -11,14 +11,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1255R8">P1255R8</a>: <code>view::maybe</code>
-<br/><a href="https://isocpp.org/files/papers/P2587R2.html">P2587R2</a>: <code>to_string</code> or not <code>to_string</code>
+<td><a href="https://isocpp.org/files/papers/P2587R2.html">P2587R2</a>: <code>to_string</code> or not <code>to_string</code>
 <br/><a href="https://isocpp.org/files/papers/D2584R1.pdf">D2584R1</a>: A More Composable <code>from_chars</code>
-<td>B3
+<td>B2
 <br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-09">P1255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-08-09">P2587 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-08-09">P2587 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-09">P2584 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-08-09<br/>15:00 to 16:30 UTC
@@ -47,11 +44,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-08-23<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
+<td><a href="https://wg21.link/P1255R8">P1255R8</a>: <code>view::maybe</code>
+<br/><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
 <br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
 <td>B3
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2047#Library-Evolution-2022-08-30">P2047 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-30">P1255 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2047#Library-Evolution-2022-08-30">P2047 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2580#Library-Evolution-2022-08-30">P2580 Minutes</a>
 <td>Billy Baker
 <td>2022-08-30<br/>15:00 to 16:30 UTC
