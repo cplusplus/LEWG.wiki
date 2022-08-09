@@ -12,8 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1255R8">P1255R8</a>: <code>view::maybe</code>
-<br/><a href="https://wg21.link/P2587R1">P2587R1</a>: <code>to_string</code> or not <code>to_string</code>
-<br/><a href="https://wg21.link/P2584R0">P2584R0</a>: A More Composable <code>from_chars</code>
+<br/><a href="https://isocpp.org/files/papers/P2587R2.html">P2587R2</a>: <code>to_string</code> or not <code>to_string</code>
+<br/><a href="https://isocpp.org/files/papers/D2584R1.pdf">D2584R1</a>: A More Composable <code>from_chars</code>
 <td>B3
 <br/>B2
 <br/>B2
