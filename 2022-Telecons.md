@@ -11,16 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2587R2.html">P2587R2</a>: <code>to_string</code> or not <code>to_string</code>
-<br/><a href="https://isocpp.org/files/papers/D2584R1.pdf">D2584R1</a>: A More Composable <code>from_chars</code>
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-08-09">P2587 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-09">P2584 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-08-09<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2591R1">P2591R1</a>: Concatenation of <code>string</code>s and <code>string view</code>s
 <br/><a href="https://wg21.link/P2495R0">P2495R0</a>: Interfacing <code>stringstream</code>s with <code>string_view</code>s
 <br/><a href="https://wg21.link/P2572R0">P2572R0</a>: <code>std::format</code> fill character allowances
@@ -524,5 +514,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0543#Library-Evolution-2022-08-02">P0543 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-08-02<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2587R2.html">P2587R2</a>: <code>to_string</code> or not <code>to_string</code>
+<br/><a href="https://isocpp.org/files/papers/D2584R1.pdf">D2584R1</a>: A More Composable <code>from_chars</code>
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2587#Library-Evolution-2022-08-09">P2587 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2584#Library-Evolution-2022-08-09">P2584 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-08-09<br/>15:00 to 16:30 UTC
 
 </table>
