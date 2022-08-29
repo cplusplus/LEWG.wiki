@@ -17,8 +17,8 @@
 
 ## C++23
 1. B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected [IS]
-1. B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)
-1. B3: [P2539](https://wg21.link/P2539/github) Should the output of std::print to a terminal be synchronized with the underlying stream? [IS]
+1. ~~B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)~~
+1. B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]
 1. B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]
 1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841)
 
