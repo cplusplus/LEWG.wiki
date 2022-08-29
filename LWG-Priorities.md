@@ -34,12 +34,12 @@
 
 1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~ (merged in P0009)
 1. ~~B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]~~ (merged in P0009)
-1. B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS] 
+1. ~~B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS] ~~
 
 # Papers that are breaking changes either against in flight papers, or earlier c++ versions
 1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
 1. ~~B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]~~
-1. B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]
+1. ~~B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]~~
 1. ~~B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]~~
 1. ~~B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]~~
 
@@ -49,8 +49,8 @@
 1. ~~B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]~~
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114` [IS]
 1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
-1. ~~B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]`~~
-1. B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]
+1. ~~B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]~~
+1. ~~B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]~~
 1. ~~B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]~~
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. ~~B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]~~
