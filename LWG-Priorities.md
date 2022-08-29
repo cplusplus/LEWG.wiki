@@ -37,7 +37,7 @@
 1. ~~B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS]~~
 
 # Papers that are breaking changes either against in flight papers, or earlier c++ versions
-1. B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]
+1. ~~B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]~~
 1. ~~B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]~~
 1. ~~B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]~~
 1. ~~B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]~~
