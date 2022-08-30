@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1255R8">P1255R8</a>: <code>view::maybe</code>
+<td><a href="https://wg21.link/P1255R9">P1255R9</a>: <code>view::maybe</code>
 <br/><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
 <br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
 <td>B3
