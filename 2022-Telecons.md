@@ -11,16 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
-<br/><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
-<td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">P1068 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-08-23<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P1255R8">P1255R8</a>: <code>view::maybe</code>
 <br/><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
 <br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
@@ -524,5 +514,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2495#Library-Evolution-2022-08-16">P2495 Minutes</a>
 <td>Ben Craig
 <td>2022-08-16<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
+<br/><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">P1068 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-08-23<br/>15:00 to 16:30 UTC
 
 </table>
