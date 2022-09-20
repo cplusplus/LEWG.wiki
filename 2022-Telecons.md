@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU Should be in C++26
+<td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU should be in C++26
 <br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
 <br/><a href="https://wg21.link/P1801R0">P1801R0</a>: Clarifying <code>atomic[thread::id]::compare_exchange_*</code>
 <td>B3
