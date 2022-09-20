@@ -11,47 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1255R9">P1255R9</a>: <code>view::maybe</code>
-<br/><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
-<br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
-<td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-30">P1255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2047#Library-Evolution-2022-08-30">P2047 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2580#Library-Evolution-2022-08-30">P2580 Minutes</a>
-<td>Billy Baker
-<td>2022-08-30<br/>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/P0814R2">P0814R2</a>: <code>hash_combine</code> Again
-<br/><a href="https://wg21.link/P2592R1">P2592R1</a>: Hashing support for <code>std::chrono</code> value classes
-<br/><a href="https://wg21.link/P2572R0">P2572R0</a>: <code>std::format</code> fill character allowances
-<td>B3
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0814#Library-Evolution-2022-09-06">P0814 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2572#Library-Evolution-2022-08-16">P2572 Minutes</a>
-<td>Fabio Fracassi
-<td>2022-09-06<br/>15:00 to 16:30 UTC
-
-<tr>
-<td>Library Evolution and Numerics Joint Session
-<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
-<br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
-<br/><a href="https://wg21.link/P2614R0">P2614R0</a>: Deprecate <code>numeric_limits::has_denorm</code>
-<td>
-<br/>B3
-<br/>B3
-<br/>B2
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-09-13">P1889 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-09-13">P0870 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2614#Library-Evolution-2022-09-13">P2614 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-09-13<br/>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU Should be in C++26
 <br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
 <br/><a href="https://wg21.link/P1801R0">P1801R0</a>: Clarifying <code>atomic[thread::id]::compare_exchange_*</code>
@@ -524,5 +483,47 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-08-23<br/>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P1255R9">P1255R9</a>: <code>view::maybe</code>
+<br/><a href="https://wg21.link/P2047R3">P2047R3</a>: An allocator-aware optional type
+<br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-30">P1255 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2047#Library-Evolution-2022-08-30">P2047 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2580#Library-Evolution-2022-08-30">P2580 Minutes</a>
+<td>Billy Baker
+<td>2022-08-30<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0814R2">P0814R2</a>: <code>hash_combine</code> Again
+<br/><a href="https://wg21.link/P2592R1">P2592R1</a>: Hashing support for <code>std::chrono</code> value classes
+<br/><a href="https://wg21.link/P2572R0">P2572R0</a>: <code>std::format</code> fill character allowances
+<td>B3
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0814#Library-Evolution-2022-09-06">P0814 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2572#Library-Evolution-2022-08-16">P2572 Minutes</a>
+<td>Fabio Fracassi
+<td>2022-09-06<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>Library Evolution and Numerics Joint Session
+<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
+<br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
+<br/><a href="https://wg21.link/P2614R0">P2614R0</a>: Deprecate <code>numeric_limits::has_denorm</code>
+<td>
+<br/>B3
+<br/>B3
+<br/>B2
+<td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-09-13">P1889 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-09-13">P0870 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2614#Library-Evolution-2022-09-13">P2614 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-09-13<br/>15:00 to 16:30 UTC
 
 </table>
