@@ -16,11 +16,11 @@
 # To be prioritized (July 2022 Polls)
 
 ## C++23
-1. B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected [IS]
+1. B3: [P2505](https://wg21.link/P2505/github) `Monadic Functions for std::expected` [IS]
 1. ~~B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)~~
 1. B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]
-1. B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]
-1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841)
+1. ~~B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]~~
+1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841) (blocked)
 
 ## C++26
 1. B2: [P2338](https://wg21.link/P2338/github) Freestanding Library: Character primitives and the C library [IS]
@@ -82,7 +82,7 @@
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]` -- stalled
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] 
-1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26
+1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26/stalled
 1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
