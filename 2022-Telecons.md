@@ -484,17 +484,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Library Evolution and Numerics Joint Session
-<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
 <br/><a href="https://wg21.link/P0870R4">P0870R4</a>: Type trait to detect narrowing conversions
 <br/><a href="https://wg21.link/P2614R0">P2614R0</a>: Deprecate <code>numeric_limits::has_denorm</code>
+<br/><a href="https://wg21.link/P1889R1">P1889R1</a>: Numerics TS Planning
 <td>
 <br/>B3
 <br/>B3
 <br/>B2
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-09-13">P1889 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0870#Library-Evolution-2022-09-13">P0870 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2614#Library-Evolution-2022-09-13">P2614 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1889#Library-Evolution-2022-09-13">P1889 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-09-13<br/>15:00 to 16:30 UTC
 
