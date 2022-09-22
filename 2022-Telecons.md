@@ -10,6 +10,62 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-09-27">Minutes</a>
+<td>TBD
+<td>2022-09-27<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-10-04">Minutes</a>
+<td>TBD (not Bryce)
+<td>2022-10-04<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-10-11">Minutes</a>
+<td>TBD
+<td>2022-10-11<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-10-18">Minutes</a>
+<td>TBD (not Bryce)
+<td>2022-10-18<br/>15:00 to 16:30 UTC
+
+<tr>
+<td>2022-11 Kona Meeting Planning
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-10-25">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-10-25<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-11-29">Minutes</a>
+<td>TBD
+<td>2022-11-29<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-06">Minutes</a>
+<td>TBD
+<td>2022-12-06<br/>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-13">Minutes</a>
+<td>TBD
+<td>2022-12-13<br/>15:00 to 16:30 UTC
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
