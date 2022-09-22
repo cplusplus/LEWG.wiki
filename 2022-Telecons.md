@@ -473,14 +473,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-08-30<br/>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P0814R2">P0814R2</a>: <code>hash_combine</code> Again
-<br/><a href="https://wg21.link/P2592R1">P2592R1</a>: Hashing support for <code>std::chrono</code> value classes
+<td><a href="https://wg21.link/P2592R1">P2592R1</a>: Hashing support for <code>std::chrono</code> value classes
 <br/><a href="https://wg21.link/P2572R0">P2572R0</a>: <code>std::format</code> fill character allowances
-<td>B3
+<td>B2
 <br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0814#Library-Evolution-2022-09-06">P0814 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2592#Library-Evolution-2022-09-06">P2592 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2572#Library-Evolution-2022-08-16">P2572 Minutes</a>
 <td>Fabio Fracassi
 <td>2022-09-06<br/>15:00 to 16:30 UTC
