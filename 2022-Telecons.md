@@ -10,19 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU should be in C++26
-<br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
-<br/><a href="https://wg21.link/P1801R0">P1801R0</a>: Clarifying <code>atomic[thread::id]::compare_exchange_*</code>
-<td>B3
-<br/>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2545#Library-Evolution-2022-09-20">P2545 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2530#Library-Evolution-2022-09-20">P2530 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1801#Library-Evolution-2022-09-20">P1801 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-09-20<br/>15:00 to 16:30 UTC
-
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -525,5 +512,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2614#Library-Evolution-2022-09-13">P2614 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-09-13<br/>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU should be in C++26
+<br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
+<td>B3
+<br/>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2545#Library-Evolution-2022-09-20">P2545 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2530#Library-Evolution-2022-09-20">P2530 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-09-20<br/>15:00 to 16:30 UTC
 
 </table>
