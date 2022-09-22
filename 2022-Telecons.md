@@ -460,14 +460,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1068R5">P1068R5</a>: Vector API for random number generation
-<br/><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
 <td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">P1068 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-08-23">P0205 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1068#Library-Evolution-2022-08-23">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-08-23<br/>15:00 to 16:30 UTC
-
 
 <tr>
 <td><a href="https://wg21.link/P1255R9">P1255R9</a>: <code>view::maybe</code>
