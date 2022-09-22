@@ -69,16 +69,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-11-29">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-06">Minutes</a>
 <td>TBD
-<td>2022-11-29<br>15:00 to 16:30 UTC
+<td>2022-12-06<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-06">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-13">Minutes</a>
 <td>TBD
-<td>2022-12-06<br>15:00 to 16:30 UTC
+<td>2022-12-13<br>15:00 to 16:30 UTC
 
 </table>
 
