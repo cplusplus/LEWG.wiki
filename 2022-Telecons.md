@@ -42,8 +42,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2286R4">P2286R4</a>: Formatting Ranges (brief feedback round)
-<br/><a href="https://isocpp.org/files/papers/P2494R0.html">P2494R0</a>: Relaxing range adaptors to allow for move only types
-<br/><a href="https://isocpp.org/files/papers/P2486R1.pdf">P2486R1</a>: Structured naming for function object and CPO values
+<br/><a href="https://wg21.link/P2494R0">P2494R0</a>: Relaxing range adaptors to allow for move only types
+<br/><a href="https://wg21.link/P2486R1">P2486R1</a>: Structured naming for function object and CPO values
 <td>B3
 <br/>B2
 <br/>B2
@@ -98,7 +98,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2474R1">P2474R1</a>: <code>views::repeat</code>
 <br/><a href="https://wg21.link/P2286R5">P2286R5</a>: Formatting Ranges
 <br/><a href="https://wg21.link/P2165R3">P2165R3</a>: Compatibility between tuple and tuple-like objects
-<br/><a href="https://wg21.link/P2508R1">P2508R1</a>: Expose std::basic-format-string<charT, Args...>
+<br/><a href="https://wg21.link/P2508R1">P2508R1</a>: Expose <code>std::basic-format-string&lt;charT, Args...&gt;</code>
 <td>
 <br/>B3
 <br/>B3
@@ -113,8 +113,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-01-18<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2502R1.pdf">P2502R1</a>: <code>std::generator</code>
-<br/><a href="https://isocpp.org/files/papers/D2529R0.html">P2529R0</a>: <code>std::generator</code> should have <code>T&&</code> <code>reference_type</code>
+<td><a href="https://wg21.link/P2502R1">P2502R1</a>: <code>std::generator</code>
+<br/><a href="https://wg21.link/P2529R0">P2529R0</a>: <code>std::generator</code> should have <code>T&&</code> <code>reference_type</code>
 <td>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2502#Library-Evolution-2022-01-25">Minutes</a>
@@ -126,7 +126,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1494R2">P1494R2</a>: Partial program correctness (<code>observable</code> design)
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-02-01">D2532 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-02-01">P2532 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1494#Library-Evolution-2022-02-01">P1494 Minutes</a>
 <td>Ben Craig
 <td>2022-02-01<br/>8:00 to 9:30 Pacific
@@ -145,7 +145,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-02-08<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P0792R7.html">P0792R7</a>: <code>function_ref</code>
+<td><a href="https://wg21.link/P0792R7">P0792R7</a>: <code>function_ref</code>
 <br/><a href="https://wg21.link/P2472R1">P2472R1</a>: <code>make_function_ref</code>: A More Functional <code>function_ref</code>
 <td>B3
 <br/>B3
@@ -191,13 +191,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2547R0">P2547R0</a>: Language support for customisable functions
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-03-08">P2300 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/Senders-and-Receivers-2022-03-08">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-03-08<br/>8:00 to 9:30 Pacific
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2540R1.html">P2540R1</a>: Empty product for certain views
-<br/><a href="https://isocpp.org/files/papers/P1083R5.pdf">P1083R5</a>: <code>resource_adaptor</code>
+<td><a href="https://wg21.link/P2540R1">P2540R1</a>: Empty product for certain views
+<br/><a href="https://wg21.link/P1083R5">P1083R5</a>: <code>resource_adaptor</code>
 <td>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2540#Library-Evolution-2022-03-15">P2540 Minutes</a>
@@ -208,7 +208,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-03-22">Minutes</a>
 <td>Ben Craig
 <td>2022-03-22<br/>11:00 to 12:30 Pacific <i>(special time)</i>
 
@@ -227,14 +227,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-05">Minutes</a>
 <td>Ben Craig
 <td>2022-04-05<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 <tr>
 <td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-12">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-04-12">Minutes</a>
 <td>Ben Craig
 <td>2022-04-12<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
@@ -246,7 +246,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-19">P1684 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1684#Library-Evolution-2022-04-19">Minutes</a>
 <br/>
 <td>Fabio Fracassi
 <td>2022-04-19<br/>15:00 to 16:30 UTC
@@ -254,7 +254,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1673R7">P1673R7</a>: Linear Algebra
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">P1673 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-04-26">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-04-26<br/>15:00 to 16:30 UTC
 
@@ -284,14 +284,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P0447R19">P0447R19</a>: <code>std::hive</code>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">P0447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0447#Library-Evolution-2022-05-17">Minutes</a>
 <td>Ben Craig
 <td>2022-05-17<br/>18:00 to 19:30 UTC <i>(special time)</i>
 
 <tr>
 <td><a href="https://wg21.link/P1673R8">P1673R8</a>: Linear Algebra
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">P1673 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-05-24">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-05-24<br/>15:00 to 16:30 UTC
 
@@ -350,18 +350,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-06-14<br/>15:00 to 16:30 UTC
 
 <tr>
-<td>Any remaining C++23 papers
-<br/><a href="https://wg21.link/P2599R1">P2599R1</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
+<td><a href="https://wg21.link/P2599R1">P2599R1</a>: <code>mdspan::size_type</code> should be <code>index_type</code>
 <br/><a href="https://wg21.link/P2604R0">P2604R0</a>: <code>mdspan</code>: rename <code>pointer</code>, <code>data</code>, and <code>contiguous</code>
 <br/><a href="https://wg21.link/P2370R2">P2370R2</a>: Stacktrace from exception
 <br/><a href="https://wg21.link/P2490R0">P2490R0</a>: Zero-overhead exception stacktraces
-<td>
-<br/>B2
+<td>B2
 <br/>B3
 <br/>B3
 <br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2599#Library-Evolution-2022-06-21">P2599 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2599#Library-Evolution-2022-06-21">P2599 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2604#Library-Evolution-2022-06-21">P2604 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2370#Library-Evolution-2022-06-21">P2370 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2490#Library-Evolution-2022-06-21">P2490 Minutes</a>
@@ -390,7 +387,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1673R9">P1673R9</a>: Linear Algebra
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">P1673 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1673#Library-Evolution-2022-07-05">Minutes</a>
 <td>Fabio Fracassi
 <td>2022-07-05<br/>15:00 to 16:30 UTC
 
