@@ -467,11 +467,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1255R9">P1255R9</a>: <code>view::maybe</code>
-<br/><a href="https://wg21.link/P2580R0">P2580R0</a>: Tuple protocol for C-style arrays <code>T[N]</code>
 <td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-30">P1255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2580#Library-Evolution-2022-08-30">P2580 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P1255#Library-Evolution-2022-08-30">Minutes</a>
 <td>Billy Baker
 <td>2022-08-30<br/>15:00 to 16:30 UTC
 
