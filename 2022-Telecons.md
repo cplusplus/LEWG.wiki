@@ -513,7 +513,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Bryce Adelstein Lelbach
 <td>2022-09-13<br/>15:00 to 16:30 UTC
 
-
 <tr>
 <td><a href="https://wg21.link/P2545R0">P2545R0</a>: Why RCU should be in C++26
 <br/><a href="https://wg21.link/P2530R0">P2530R0</a>: Why Hazard Pointers should be in C++26
