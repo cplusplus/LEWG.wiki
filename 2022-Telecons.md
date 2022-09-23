@@ -37,12 +37,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2022-10-04<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded <code>mdspan</code> layouts
-<br><a href="https://wg21.link/P2630R0">P2630R0</a>: <code>submdspan</code>
+<td><a href="https://wg21.link/P2630R0">P2630R0</a>: <code>submdspan</code>
+<br><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded <code>mdspan</code> layouts
 <td>B3
 <br>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2642#Library-Evolution-2022-10-11">P2642 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2630#Library-Evolution-2022-10-11">P2630 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2630#Library-Evolution-2022-10-11">P2630 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2642#Library-Evolution-2022-10-11">P2642 Minutes</a>
 <td>Ben Craig
 <td>2022-10-11<br>15:00 to 16:30 UTC
 
