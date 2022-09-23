@@ -68,7 +68,9 @@ Does this paper have:
    * Discussion of prior art?
    * Changes Library Evolution previously requested?
    * Wording?
+   * Breaking changes?
    * Feature test macro?
+   * Freestanding?
 
 Pros:
 
