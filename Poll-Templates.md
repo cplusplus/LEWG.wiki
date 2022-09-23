@@ -10,9 +10,9 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 
 `PRIORITY` is one of:
 
-* `focus (B1)`.
-* `improvement (B2)`.
-* `addition (B3)`.
+* `B1 - focus`.
+* `B2 - improvement`.
+* `B2 - addition`.
 
 ## Poll Templates
 
@@ -75,7 +75,7 @@ __Outcome:__
 #### Via Electronic Poll With Modifications
 
 ```
-__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as PRIORITY (to be confirmed with a Library Evolution electronic poll).__
+__POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as PRIORITY, to be confirmed with a Library Evolution electronic poll.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
@@ -92,7 +92,7 @@ __Outcome:__
 #### Via Electronic Poll Without Modifications
 
 ```
-__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY (to be confirmed with a Library Evolution electronic poll).__
+__POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY, to be confirmed with a Library Evolution electronic poll.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
