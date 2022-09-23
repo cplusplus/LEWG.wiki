@@ -14,13 +14,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2631R0">P2631R0</a>: Publish TS Library Fundamentals v3 Now!
 <br><a href="https://wg21.link/LWG3515">LWG3515</a>: [stacktrace.basic.nonmem]: <code>operator<<</code> should be less templatized
 <br><a href="https://wg21.link/P2539R1">P2539R1</a>: Should the output of <code>std::print</code> to a terminal be synchronized with the underlying stream?
+<br><a href="https://wg21.link/P2548R0">P2548R0</a>: <code>copyable_function</code>
 <td>B3
 <br>B2
 <br>B2
-<br>B2
+<br>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2631#Library-Evolution-2022-09-27">P2631 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3513#Library-Evolution-2022-09-27">LWG3513 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2539#Library-Evolution-2022-09-27">P2539 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2548#Library-Evolution-2022-09-27">P2548 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-09-27<br>15:00 to 16:30 UTC
 
@@ -48,15 +50,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
 <br><a href="https://wg21.link/P2264R4">P2264R4</a>: Make <code>assert</code> macro user friendly for C and C++
 <br><a href="https://wg21.link/P2537R1">P2537R1</a>: Relax <code>va_start</code> Requirements to Match C
-<br><a href="https://wg21.link/P2548R0">P2548R0</a>: <code>copyable_function</code>
 <td>B2
 <br>B2
 <br>B2
-<br>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-10-18">P0205 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2264#Library-Evolution-2022-10-18">P2264 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2537#Library-Evolution-2022-10-18">P2537 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2548#Library-Evolution-2022-10-18">P2548 Minutes</a>
 <td>Billy Baker
 <td>2022-10-18<br>15:00 to 16:30 UTC
 
