@@ -15,13 +15,6 @@
 
 # To be prioritized (July 2022 Polls)
 
-## C++23
-1. B3: [P2505](https://wg21.link/P2505/github) `Monadic Functions for std::expected` [IS]
-1. ~~B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)~~
-1. B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]
-1. ~~B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]~~
-1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841) (blocked)
-
 ## C++26
 1. B2: [P2338](https://wg21.link/P2338/github) Freestanding Library: Character primitives and the C library [IS]
 1. B2: [P2407](https://wg21.link/P2407/github) Freestanding Library: Partial Classes [IS]
@@ -30,37 +23,6 @@
 1. B3: [P2542](https://wg21.link/P2542/github) views::concat [IS]
 1. B2: [P2609](https://wg21.link/P2609/github) Relaxing Ranges Just A Smidge [IS]
 
-# To be prioritized (May 2022 Polls)
-
-1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~ (merged in P0009)
-1. ~~B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]~~ (merged in P0009)
-1. ~~B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS]~~
-
-# Papers that are breaking changes either against in flight papers, or earlier c++ versions
-1. ~~B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]~~
-1. ~~B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]~~
-1. ~~B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]~~
-1. ~~B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]~~
-1. ~~B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]~~
-
-
-# Prioritized
-
-1. ~~B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]~~
-1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114` [IS]
-1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
-1. ~~B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]~~
-1. ~~B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]~~
-1. ~~B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]~~
-1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
-1. ~~B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]~~
-1. ~~B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]~~
-1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
-1. ~~B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]~~
-1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
-1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
-1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
-1. ~~B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]~~
 
 # Technical reports
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
@@ -71,8 +33,17 @@
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 
-# C++26 
+# Papers that did not make it into 23 by lack of time in LWG
 
+1. B3: [P2505](https://wg21.link/P2505/github) `Monadic Functions for std::expected` [IS]
+1. B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]
+1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841) (blocked)
+1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114` [IS]
+1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
+1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
+1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
+1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
+1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
 1. B3: [P0493](https://wg21.link/P0493/github) Atomic Maximum/Minimum [IS]
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
 1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled
@@ -99,6 +70,25 @@
 
 
 # Recently culled from the prioritized list
+1. ~~B2: [P2553](https://wg21.link/P2553/github) Make mdspan size_type Controllable [IS]~~ (merged in P0009)
+1. ~~B2: [P2554](https://wg21.link/P2554/github) C-Array Interoperability Of mdspan [IS]~~ (merged in P0009)
+1. ~~B3: [P2590](https://wg21.link/P2590/github) Explicit lifetime management [IS]~~
+1. ~~B2: [P2419](https://wg21.link/P2419/github) Clarify handling of encodings in localized formatting of chrono types [IS]~~
+1. ~~B2: [P2499](https://wg21.link/P2499/github) string_view Range Constructor Should Be Explicit [IS]~~
+1. ~~B2: [P2165](https://wg21.link/P2165/github) Compatibility Between tuple, pair, And tuple-Like Objects [IS]~~
+1. ~~B2: [P2549](https://wg21.link/P2549/github) unexpected Should Have error As Member Accessor [IS]~~
+1. ~~B2: [P2540](https://wg21.link/P2540/github) Empty Product For Certain Views [IS]~~
+1. ~~B3: [P0009](https://wg21.link/P0009/github) mdspan: A Non-Owning Multidimensional Array Reference [IS]~~
+1. ~~B3: [P1169](https://wg21.link/P1169/github) static operator() [IS]~~
+1. ~~B3: [P2374](https://wg21.link/P2374/github) views::cartesian_product  [IS]~~
+1. ~~B2: [P2460](https://wg21.link/P2460/github) Relax requirements on wchar_t to match existing practices [IS]~~
+1. ~~B3: [P1899](https://wg21.link/P1899/github) views::stride [IS]~~
+1. ~~B2: [P2404](https://wg21.link/P2404/github) Move-Only Types For equality_comparable_with, totally_ordered_with, And three_way_comparable_with [IS]~~
+1. ~~B2: [P2517](https://wg21.link/P2517/github) Add A Conditional noexcept Specification To apply [IS]~~
+1. ~~B2: [P2520](https://wg21.link/P2520/github) move_iterator Should Be A Random Access Iterator [IS]~~
+1. ~~B3: [P2417](https://wg21.link/P2417/github) A more constexpr bitset [IS]~~
+1. ~~B2: [P2585](https://wg21.link/P2585/github) Improve default container formatting [IS] (Improvement to P2286)~~
+1. ~~B3: [P2510](https://wg21.link/P2510/github) Formatting pointers [IS]~~
 1. ~~B1: [P2502](https://wg21.link/P2502/github) std::generator [IS]~~
 1. ~~B3: [P0429](https://wg21.link/P0429/github) A Standard flatmap [IS]~~
 1. ~~B3: [P2445](https://wg21.link/P2445/github) forward_like [IS]~~
