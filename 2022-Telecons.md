@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><b><a href="https://wg21.link/P2631R0">P2648R0</a>: 2022-10 Library Evolution Polls (final discussion)</b>
+<td><b><a href="https://wg21.link/P2648R0">P2648R0</a>: 2022-10 Library Evolution Polls (final discussion)</b>
 <br><a href="https://wg21.link/P2631R0">P2631R0</a>: Publish TS Library Fundamentals v3 Now!
 <br><a href="https://wg21.link/LWG3515">LWG3515</a>: [stacktrace.basic.nonmem]: <code>operator<<</code> should be less templatized
 <br><a href="https://wg21.link/P2539R1">P2539R1</a>: Should the output of <code>std::print</code> to a terminal be synchronized with the underlying stream?
