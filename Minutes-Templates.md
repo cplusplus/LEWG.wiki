@@ -21,13 +21,13 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 <h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
 
-__[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION ([[https://wg21.link/PNNNN/status][GitHub Issue]])__
+*[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION ([[https://wg21.link/PNNNN/status][GitHub Issue]])*
 
-__Champion:__
+*Champion:*
 
-__Chair:__
+*Chair:*
 
-__Minute Taker:__
+*Minute Taker:*
 
 ---+++ Attendees
 
