@@ -11,25 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><b><a href="https://wg21.link/P2648R0">P2648R0</a>: 2022-10 Library Evolution Polls (final discussion)</b>
-<br><a href="https://wg21.link/P2631R0">P2631R0</a>: Publish TS Library Fundamentals v3 Now!
-<br><a href="https://wg21.link/LWG3515">LWG3515</a>: [stacktrace.basic.nonmem]: <code>operator<<</code> should be less templatized
-<br><a href="https://wg21.link/P2539R1">P2539R1</a>: Should the output of <code>print</code> to a terminal be synchronized with the underlying stream?
-<br><a href="https://wg21.link/P2548R0">P2548R0</a>: <code>copyable_function</code>
-<td>
-<br>B3
-<br>B2
-<br>B2
-<br>B3
-<td>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2631#Library-Evolution-2022-09-27">P2631 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3513#Library-Evolution-2022-09-27">LWG3513 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2539#Library-Evolution-2022-09-27">P2539 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2548#Library-Evolution-2022-09-27">P2548 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-09-27<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2637R0">P2637R0</a>: Member visit and apply
 <br><a href="https://wg21.link/P2164R6">P2164R6</a>: <code>views::enumerate</code>
 <td>B2
@@ -581,5 +562,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2530#Library-Evolution-2022-09-20">P2530 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-09-20<br>15:00 to 16:30 UTC
+
+<tr>
+<td><b><a href="https://wg21.link/P2648R0">P2648R0</a>: 2022-10 Library Evolution Polls (final discussion)</b>
+<br><a href="https://wg21.link/P2631R0">P2631R0</a>: Publish TS Library Fundamentals v3 Now!
+<br><a href="https://wg21.link/LWG3515">LWG3515</a>: [stacktrace.basic.nonmem]: <code>operator<<</code> should be less templatized
+<br><a href="https://wg21.link/P2539R2">P2539R2</a>: Should the output of <code>print</code> to a terminal be synchronized with the underlying stream?
+<td>
+<br>B3
+<br>B2
+<br>B2
+<td>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2631#Library-Evolution-2022-09-27">P2631 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/LWG3513#Library-Evolution-2022-09-27">LWG3513 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2539#Library-Evolution-2022-09-27">P2539 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-09-27<br>15:00 to 16:30 UTC
 
 </table>
