@@ -8,9 +8,9 @@ See [P0592](https://wg21.link/P0592).
 
 ## Ship Vehicles
 
-* C++Next (C++23)
+* C++Next (C++26)
 * TS
-* C++Future
+* C++Future (C++23)
 
 ## Paper Size
 
