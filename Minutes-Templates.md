@@ -23,11 +23,11 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 __[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION ([[https://wg21.link/PNNNN/status][GitHub Issue]])__
 
+__Champion:__
+
 __Chair:__
 
 __Minute Taker:__
-
-__Champion:__
 
 ---+++ Attendees
 
