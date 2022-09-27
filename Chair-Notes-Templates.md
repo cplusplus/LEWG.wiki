@@ -50,11 +50,11 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 [YYYY-MM-DD Library Evolution Telecon Minutes](http://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-YYYY-MM-DD)
 
-__Chair:__ 
-
 __Minute Taker:__
 
 __Champion:__ 
+
+__Chair:__ 
 
 __Start:__ YYYY-MM-DD HH:MM TIMEZONE
 
