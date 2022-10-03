@@ -35,7 +35,7 @@
 
 # Papers that did not make it into 23 by lack of time in LWG
 
-1. B3: [P2505](https://wg21.link/P2505/github) `Monadic Functions for std::expected` [IS]
+1. ~~B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected~~ [IS]
 1. B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]
 1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841) (blocked)
 1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114` [IS]
