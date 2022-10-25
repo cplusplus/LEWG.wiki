@@ -579,7 +579,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2630#Library-Evolution-2022-10-11">P2630 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2642#Library-Evolution-2022-10-11">P2642 Minutes</a>
-<td>Ben Craig
+<td>Billy Baker
 <td>2022-10-11<br>15:00 to 16:30 UTC
 
 </table>
