@@ -65,7 +65,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
   * `std::lazy`.
 * Reflection.
 * `std::simd`.
-* RCU and hazard pointer.
+* RCU and hazard pointers.
 
 ## Past
 
