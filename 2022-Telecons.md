@@ -54,7 +54,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
   * `async_scope`.
   * Parallel algorithms integration.
 * Customization points.
-* Linear algebra.
+* Ranges.
+* Linear algebra and `mdspan`.
   * `mdarray`.
 * Networking.
 * `std::hive`.
