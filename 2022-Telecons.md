@@ -64,6 +64,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 * Coroutines.
   * `std::lazy`.
 * Reflection.
+* `std::simd`.
+* RCU and hazard pointer.
 
 ## Past
 
