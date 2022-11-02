@@ -11,26 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
-<br><a href="https://wg21.link/P2264R4">P2264R4</a>: Make <code>assert</code> macro user friendly for C and C++
-<br><a href="https://wg21.link/P2537R1">P2537R1</a>: Relax <code>va_start</code> Requirements to Match C
-<td>B2
-<br>B2
-<br>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-10-18">P0205 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2264#Library-Evolution-2022-10-18">P2264 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2537#Library-Evolution-2022-10-18">P2537 Minutes</a>
-<td>Billy Baker
-<td>2022-10-18<br>15:00 to 16:30 UTC
-
-<tr>
-<td>2022-11 Kona Meeting Planning
-<td>N/A
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/2022-11-Kona-Library-Evolution-Meeting-Planning">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2022-10-25<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-06">Minutes</a>
@@ -581,5 +561,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2642#Library-Evolution-2022-10-11">P2642 Minutes</a>
 <td>Billy Baker
 <td>2022-10-11<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P0205R1">P0205R1</a>: Allow Seeding Random Number Engines With <code>std::random_device</code>
+<br><a href="https://wg21.link/P2264R4">P2264R4</a>: Make <code>assert</code> macro user friendly for C and C++
+<br><a href="https://wg21.link/P2537R1">P2537R1</a>: Relax <code>va_start</code> Requirements to Match C
+<td>B2
+<br>B2
+<br>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P0205#Library-Evolution-2022-10-18">P0205 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2264#Library-Evolution-2022-10-18">P2264 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2537#Library-Evolution-2022-10-18">P2537 Minutes</a>
+<td>Billy Baker
+<td>2022-10-18<br>15:00 to 16:30 UTC
+
+<tr>
+<td>2022-11 Kona Meeting Planning
+<td>N/A
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/2022-11-Kona-Library-Evolution-Meeting-Planning">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2022-10-25<br>15:00 to 16:30 UTC
 
 </table>
