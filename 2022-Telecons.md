@@ -544,11 +544,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2637R0">P2637R0</a>: Member visit and apply
-<br><a href="https://wg21.link/P2164R6">P2164R6</a>: <code>views::enumerate</code>
 <td>B2
-<br>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2637#Library-Evolution-2022-10-04">P2637 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/P2164#Library-Evolution-2022-10-04">P2164 Minutes</a>
 <td>Nevin Liber
 <td>2022-10-04<br>15:00 to 16:30 UTC
 
