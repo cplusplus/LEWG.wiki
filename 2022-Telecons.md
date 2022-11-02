@@ -568,7 +568,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>2022-11 Kona Meeting Planning
-<td>N/A
+<td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/2022-11-Kona-Library-Evolution-Meeting-Planning">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2022-10-25<br>15:00 to 16:30 UTC
