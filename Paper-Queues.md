@@ -21,3 +21,9 @@
 |-------------|-------------|
 | [Active](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+-label%3Alibrary-evolution-deferred) | ![# of Papers](https://img.shields.io/github/issues-search/cplusplus/papers?color=black&label=%20&query=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+-label%3Alibrary-evolution-deferred) |
 | [Ready for Triage](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+-label%3Alibrary-evolution-deferred+-label%3Aready-for-library-evolution-meeting-review+-label%3Aready-for-library-evolution-mailing-list-review+-label%3Aready-for-library-evolution-electronic-poll+-label%3Alibrary-evolution-deferred) | ![# of Papers](https://img.shields.io/github/issues-search/cplusplus/papers?color=black&label=%20&query=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+-label%3Alibrary-evolution-deferred+-label%3Aready-for-library-evolution-meeting-review+-label%3Aready-for-library-evolution-mailing-list-review+-label%3Aready-for-library-evolution-electronic-poll+-label%3Alibrary-evolution-deferred) |
+
+## Library Evolution C++23 NB Comment Queues
+
+| NB Comment Queue | # of NB Comments |
+|------------------|------------------|
+| [Ready for Triage](https://github.com/cplusplus/nbballot/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Ahas-paper+-label%3Aready-for-library-evolution-meeting-review+-label%3Aduplicate+-label%3Aneeds-paper) | ![# of Papers](https://img.shields.io/github/issues-search/cplusplus/nbballot?color=black&label=%20&query=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Ahas-paper+-label%3Aready-for-library-evolution-meeting-review+-label%3Aduplicate+-label%3Aneeds-paper) |
