@@ -21,40 +21,41 @@
 1. B2: [P2562](https://wg21.link/P2562/github) constexpr Stable Sorting [IS]
 1. B2: [P2283](https://wg21.link/P2283/github) constexpr for specialized memory algorithms [IS]
 1. B3: [P2542](https://wg21.link/P2542/github) views::concat [IS]
-1. B2: [P2609](https://wg21.link/P2609/github) Relaxing Ranges Just A Smidge [IS]
+1. B2: [P2609](https://wg21.link/P2609/github) Relaxing Ranges Just A Smidge [IS] -- Kona with SG9
 
 
 # Technical reports
 1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
 1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
-1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
 1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
+
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
+1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
 # Papers that did not make it into 23 by lack of time in LWG
 
 1. ~~B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected~~ [IS]
-1. B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]
+1. ~~B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]~~
 1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841) (blocked)
-1. B2: [P2167](https://wg21.link/P2167/github) `Improved Proposed Wording for LWG 2114` [IS]
+1. ``B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 ~~[IS]
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
 1. B2: [P2351](https://wg21.link/P2351/github) Mark All Library Static Cast Wrappers As nodiscard [IS]
 1. B3: [P1450](https://wg21.link/P1450/github) Enriching type modification traits [IS]
-1. B3: [P0493](https://wg21.link/P0493/github) Atomic Maximum/Minimum [IS]
+1. B3: [P0493](https://wg21.link/P0493/github) `Atomic Maximum/Minimum` [IS] 
 1. B3: [P0792](https://wg21.link/P0792/github) `function_ref: a non-owning reference to a Callable [IS]`
-1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled
-1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - earliest 26
+1. B2: [P1636](https://wg21.link/P1636/github) `Formatters for library types [IS]` -- stalled -- being replaced
+1. B3: [P1083](https://wg21.link/P1083/github) `Move resource_adaptor from Library TS to the C++ WP [IS]` - now for 26
 1. B2: [P2248](https://wg21.link/P2248/github) Enabling List-Initialization For Algorithms [IS]
 1. B3: [P1901](https://wg21.link/P1901/github) Enabling the Use of weak_ptr as Keys in Unordered Associative Containers [IS]
 1. B2: [P1317](https://wg21.link/P1317/github) `Remove return type deduction in std::apply [IS]` -- stalled
 1. B2: [P0571](https://wg21.link/P0571/github) `Type Requirements for Algorithms [IS]`
 1. B2: [P2150](https://wg21.link/P2150/github) Down with typename in the library! [IS] 
 1. B3: [P0201](https://wg21.link/P0201/github) `A polymorphic value-type for C++ [IS]` - earliest 26/stalled
-1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS]
+1. B2: [P1264](https://wg21.link/P1264/github) Revising the wording of stream input operations [IS] - Kona (NB comment)
 1. B2: [P1715](https://wg21.link/P1715/github) Loosen restrictions on "_t" typedefs and "_v" values. [IS]
 1. B3: [P0549](https://wg21.link/P0549/github) `Adjuncts to std::hash [IS]` - earliest 26
 1. B3: [P1841](https://wg21.link/P1841/github) `Wording for Individually Specializable Numeric Traits [IS]` (LEWG)
