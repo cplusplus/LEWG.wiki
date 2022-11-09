@@ -25,11 +25,11 @@
 
 
 # Technical reports
-1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS]
-1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]
-1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2]
-1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2]
-1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2]
+1. B3: [P2396](https://wg21.link/P2396/github) Concurrency TS v2 Fixes [Conc2TS] -- Kona
+1. B3: [P1478](https://wg21.link/P1478/github) Byte-wise atomic memcpy [ConcTS2]  -- Kona
+1. B3: [P0290](https://wg21.link/P0290/github) apply() for synchronized_value [ConcTS2] -- Kona
+1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2] - on hold for SG9
+1. B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences [ConcTS2] -- Kona
 
 1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
@@ -39,7 +39,7 @@
 1. ~~B3: [P2505](https://wg21.link/P2505/github) Monadic Functions for std::expected~~ [IS]
 1. ~~B3: [P2539](https://wg21.link/P2539/github) `Should the output of std::print to a terminal be synchronized with the underlying stream?` [IS]~~
 1. B3: [P2551](https://wg21.link/P2551/github) Clarify intent of P1841 numeric traits [IS] (Improvement to P1841) (blocked)
-1. ``B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 ~~[IS]
+1. ~~B2: [P2167](https://wg21.link/P2167/github) Improved Proposed Wording for LWG 2114 ~~[IS]
 1. B2: [P2538](https://wg21.link/P2538/github) ADL-Proof projected [IS]
 1. B2: [P2363](https://wg21.link/P2363/github) Extending Associative Containers With The Remaining Heterogeneous Overloads [IS]
 1. B3: [P1885](https://wg21.link/P1885/github) Naming Text Encodings to Demystify Them [IS]
