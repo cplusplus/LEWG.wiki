@@ -20,7 +20,7 @@
 1. B2: [P2407](https://wg21.link/P2407/github) Freestanding Library: Partial Classes [IS]
 1. B2: [P2562](https://wg21.link/P2562/github) constexpr Stable Sorting [IS]
 1. B2: [P2283](https://wg21.link/P2283/github) constexpr for specialized memory algorithms [IS]
-1. B3: [P2542](https://wg21.link/P2542/github) `views::concat` [IS]
+1. B3: [P2542](https://wg21.link/P2542/github) `views::concat` [IS] - saw in Kona, needs update
 1. ~~B2: [P2609](https://wg21.link/P2609/github) Relaxing Ranges Just A Smidge~~ [IS] -- Kona with SG9
 
 
@@ -31,7 +31,6 @@
 1. B3: [P0561](https://wg21.link/P0561/github) An RAII Interface for Deferred Reclamation [ConcTS2] - on hold for SG9
 1. ~~B3: [P1202](https://wg21.link/P1202/github) Asymmetric Fences~~ [ConcTS2] -- Kona
 
-1. B3: [P0814](https://wg21.link/P0814/github) hash_combine() Again [LFTS3]
 1. B1: [P2161](https://wg21.link/p2161/github) Remove Default Candidate Executor [NetTS / Paper]
 
 # Other Backlog Papers from Earlier
