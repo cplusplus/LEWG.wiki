@@ -20,7 +20,7 @@
 1. B2: [P2407](https://wg21.link/P2407/github) Freestanding Library: Partial Classes [IS]
 1. B2: [P2562](https://wg21.link/P2562/github) constexpr Stable Sorting [IS]
 1. B2: [P2283](https://wg21.link/P2283/github) constexpr for specialized memory algorithms [IS]
-1. B3: [P2542](https://wg21.link/P2542/github) `views::concat` [IS] - saw in Kona, needs update
+1. B3: [P2542](https://wg21.link/P2542/github) `views::concat [IS]` - saw in Kona, needs update
 1. ~~B2: [P2609](https://wg21.link/P2609/github) Relaxing Ranges Just A Smidge~~ [IS] -- Kona with SG9
 
 
