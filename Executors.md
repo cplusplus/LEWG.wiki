@@ -213,3 +213,4 @@
 * <a href="https://github.com/STEllAR-GROUP/hpx">hpx</a>
 * <a href="https://github.com/facebookexperimental/libunifex">libunifex</a>
 * <a href="https://github.com/ReactiveX/RxCpp">RxCpp</a>
+* <a href="https://github.com/NVIDIA/stdexec">stdexec</a>
