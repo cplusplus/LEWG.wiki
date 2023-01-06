@@ -13,16 +13,30 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-06">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-01-10">Minutes</a>
 <td>TBD
-<td>2022-12-06<br>15:00 to 16:30 UTC
+<td>2023-01-10<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2022/PNNNN#Library-Evolution-2022-12-13">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-01-17">Minutes</a>
 <td>TBD
-<td>2022-12-13<br>15:00 to 16:30 UTC
+<td>2023-01-17<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-01-24">Minutes</a>
+<td>TBD
+<td>2023-01-24<br>15:00 to 16:30 UTC
+
+<tr>
+<td>2023-02 Issaquah Meeting Planning
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/2023-02-Issaquah-Library-Evolution-Meeting-Planning">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2023-01-31<br>15:00 to 16:30 UTC
 
 </table>
 
