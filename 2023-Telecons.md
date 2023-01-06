@@ -11,18 +11,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/LWG3810">LWG3810</a>: CTAD for <code>basic_format_args</code>
-<br><a href="https://wg21.link/LWG3840">LWG3840</a>: <code>filesystem::u8path</code> should be undeprecated
+<td><a href="https://wg21.link/P2406R2">P2406R2</a>: Fix <code>counted_iterator</code> interaction with input iterators
 <br><a href="https://wg21.link/LWG3679">LWG3679</a>: Is <code>&lt;ranges&gt;</code> sufficient for <code>istream_view</code>?
-<br><a href="https://wg21.link/P2406R2">P2406R2</a>: Fix <code>counted_iterator</code> interaction with input iterators
+<br><a href="https://wg21.link/LWG3810">LWG3810</a>: CTAD for <code>basic_format_args</code>
+<br><a href="https://wg21.link/LWG3840">LWG3840</a>: <code>filesystem::u8path</code> should be undeprecated
 <td>B2
 <br>B2
 <br>B2
 <br>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3810#Library-Evolution-2023-01-10">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2406R2#Library-Evolution-2023-01-10">Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3679#Library-Evolution-2023-01-10">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2406R2#Library-Evolution-2023-01-10">Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3810#Library-Evolution-2023-01-10">Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-01-10<br>15:00 to 16:30 UTC
 
