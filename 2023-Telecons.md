@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2406R2">P2406R2</a>: Fix <code>counted_iterator</code> interaction with input iterators
+<td><a href="https://isocpp.org/files/papers/D2406R2.html">P2406R2</a>: Fix <code>counted_iterator</code> interaction with input iterators
 <br><a href="https://wg21.link/LWG3679">LWG3679</a>: Is <code>&lt;ranges&gt;</code> sufficient for <code>istream_view</code>?
 <br><a href="https://wg21.link/LWG3810">LWG3810</a>: CTAD for <code>basic_format_args</code>
 <br><a href="https://wg21.link/LWG3840">LWG3840</a>: <code>filesystem::u8path</code> should be undeprecated
