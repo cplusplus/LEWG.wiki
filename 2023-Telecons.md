@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3810#Library-Evolution-2023-01-10">Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2023-01-31<br>16:00 to 17:30 UTC
+<td>2023-01-10<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2725R0">P2725R0</a>: <code>integral_constant</code> Literals
@@ -37,14 +37,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2726#Library-Evolution-2023-01-17">Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-01-17">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2023-01-31<br>16:00 to 17:30 UTC
+<td>2023-01-17<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-01-24">Minutes</a>
 <td>TBD
-<td>2023-01-31<br>16:00 to 16:30 UTC
+<td>2023-01-24<br>16:00 to 16:30 UTC
 
 <tr>
 <td>2023-02 Issaquah Meeting Planning
