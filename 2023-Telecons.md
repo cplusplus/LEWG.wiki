@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2725R0">P2725R0</a>: <code>integral_constant</code> Literals
-<br><a href="https://wg21.link/P2726R0">P2726R0</a>: Better <code>tuple</code> Indexing
-<br><a href="https://wg21.link/P2727R0">P2727R0</a>: <code>iterator_interface</code>
-<td>B3
-<br>B2
-<br>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2725#Library-Evolution-2023-01-17">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2726#Library-Evolution-2023-01-17">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-01-17">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2023-01-17<br>16:00 to 17:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-01-24">Minutes</a>
@@ -74,15 +61,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wg21.link/LWG3679">LWG3679</a>: Is <code>&lt;ranges&gt;</code> sufficient for <code>istream_view</code>?
 <br><a href="https://wg21.link/LWG3810">LWG3810</a>: CTAD for <code>basic_format_args</code>
 <br><a href="https://wg21.link/LWG3840">LWG3840</a>: <code>filesystem::u8path</code> should be undeprecated
+<br><a href="https://wg21.link/P2675R1">P2675R1</a>: <code>format</code>'s width estimation is too approximate and not forward compatible
 <td>B2
 <br>B2
 <br>B2
 <br>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2406R2#Library-Evolution-2023-01-10">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3679#Library-Evolution-2023-01-10">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3810#Library-Evolution-2023-01-10">Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">Minutes</a>
+<br>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2406R2#Library-Evolution-2023-01-10">P2406R2 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3679#Library-Evolution-2023-01-10">LWG3679 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3810#Library-Evolution-2023-01-10">LWG3810 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">LWG3840 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">P2675R1 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-01-10<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2727R0">P2727R0</a>: <code>iterator_interface</code>
+<br><a href="https://wg21.link/P2725R0">P2725R0</a>: <code>integral_constant</code> Literals
+<br><a href="https://wg21.link/P2772R0">P2772R0</a>: <code>constexpr_t</code>
+<td>B3
+<br>B2
+<br>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-01-17">P2727 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2725#Library-Evolution-2023-01-17">P2725 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2772#Library-Evolution-2023-01-17">P2772 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2023-01-17<br>16:00 to 17:30 UTC
 
 </table>
