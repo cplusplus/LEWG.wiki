@@ -80,7 +80,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wg21.link/P2725R0">P2725R0</a>: <code>integral_constant</code> Literals
 <br><a href="https://wg21.link/P2772R0">P2772R0</a>: <code>constexpr_t</code>
 <td>B3
-<br>B2
+<br>B3
 <br>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-01-17">P2727 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2725#Library-Evolution-2023-01-17">P2725 Minutes</a>
