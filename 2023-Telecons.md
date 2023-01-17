@@ -67,11 +67,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br>B2
 <br>B2
 <br>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2406R2#Library-Evolution-2023-01-10">P2406R2 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2406#Library-Evolution-2023-01-10">P2406R2 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3679#Library-Evolution-2023-01-10">LWG3679 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3810#Library-Evolution-2023-01-10">LWG3810 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">LWG3840 Minutes</a>
-<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3840#Library-Evolution-2023-01-10">P2675R1 Minutes</a>
+<br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2675#Library-Evolution-2023-01-10">P2675R1 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-01-10<br>16:00 to 17:30 UTC
 
