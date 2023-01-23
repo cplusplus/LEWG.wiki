@@ -12,8 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2019R2">P2019R2</a>: Usability improvements for std::thread
-<td><a href="https://wg21.link/P1383R1">P1383R1</a>: More constexpr for cmath and complex
-<td><a href="https://wg21.link/P2546R3">P2546R3</a>: Debugging Support
+<br><a href="https://wg21.link/P1383R1">P1383R1</a>: More constexpr for cmath and complex
+<br><a href="https://wg21.link/P2546R3">P2546R3</a>: Debugging Support
 <td>B2
 <br>B2
 <br>B3
