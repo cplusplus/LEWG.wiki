@@ -11,10 +11,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-01-24">Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2019R2">P2019R2</a>: Usability improvements for std::thread
+<td><a href="https://wg21.link/P1383R1">P1383R1</a>: More constexpr for cmath and complex
+<td><a href="https://wg21.link/P2546R3">P2546R3</a>: Debugging Support
+<td>B2
+<br>B2
+<br>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-01-24">P2019 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1383#Library-Evolution-2023-01-24">P1383 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2546#Library-Evolution-2023-01-24">P2546 Minutes</a>
+<td>Bryce Adelstein Lelbach
 <td>2023-01-24<br>16:00 to 16:30 UTC
 
 <tr>
