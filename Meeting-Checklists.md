@@ -20,7 +20,8 @@
 0. Record attendance.
 0. Record the agenda, date, time, and minute taker identity.
 0. Ensure you have sufficient quorum (# of attendees + relevant stakeholders).
-0. Remind everyone about the [ISO Code of Conduct](https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100397.pdf) and [WG21 Code of Conduct](https://isocpp.org/std/standing-documents/sd-4-wg21-practices-and-procedures#code-of-conduct).
+0. Show the [meeting intro slide](https://wiki.edg.com/pub/Wg21PersistentInformation/MeetingIntroInformation/jtc1-coc.png).  [Hosting wiki page](https://wiki.edg.com/bin/view/Wg21PersistentInformation/MeetingIntroInformation).
+0. Remind everyone about the [ISO Code of Conduct](https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100397.pdf).
 0. Remind everyone about the [patent and IP policies](https://www.iso.org/iso-standards-and-patents.html).
 0. Remind everyone about the [recording policies](https://www.iso.org/sites/directives/current/consolidated/index.xhtml#_idTextAnchor592).
 0. Remind everyone about ongoing and upcoming electronic polls; mention the specific topics under consideration.
