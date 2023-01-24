@@ -82,7 +82,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-01-17<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2019R2">P2019R2</a>: Usability improvements for std::thread
+<td><a href="https://wg21.link/P2019R2">P2019R2</a>: Thread Attributes
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-01-24">P2019 Minutes</a>
 <td>Bryce Adelstein Lelbach
