@@ -21,14 +21,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1383#Library-Evolution-2023-01-24">P1383 Minutes</a>
 <br><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2546#Library-Evolution-2023-01-24">P2546 Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2023-01-24<br>16:00 to 16:30 UTC
+<td>2023-01-24<br>16:00 to 17:30 UTC
 
 <tr>
 <td>2023-02 Issaquah Meeting Planning
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/2023-02-Issaquah-Library-Evolution-Meeting-Planning">Minutes</a>
 <td>Bryce Adelstein Lelbach
-<td>2023-01-31<br>16:00 to 16:30 UTC
+<td>2023-01-31<br>16:00 to 17:30 UTC
 
 </table>
 
