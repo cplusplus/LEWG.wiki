@@ -1,6 +1,12 @@
 These templates use syntax that is compatible with both TWiki and GitHub Markdown, so you can paste them to both the meeting wiki and the Github for paper tracking:
 
 ```
+BAL: Paragraphs must be separated by a newline.
+
+BC: Just like this!
+```
+
+```
    * Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub.
 ```
 
@@ -31,6 +37,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 ---+++ Attendees
 
+---++++ Remote
    * TODO
 
 ---+++ Minutes
