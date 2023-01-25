@@ -1,7 +1,7 @@
 These templates use syntax that is compatible with both TWiki and GitHub Markdown, so you can paste them to both the meeting wiki and the Github for paper tracking:
 
 ```
-BAL: Paragraphs must be separated by a newline.
+BAL: Each line of minutes must be separated by a blank line.
 
 BC: Just like this!
 ```
