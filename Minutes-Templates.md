@@ -7,6 +7,14 @@ BC: Just like this!
 ```
 
 ```
+Text within a single paragraph should all be on one line, because GitHub Markdown in issues preserves newlines.
+
+We don't want paragraphs
+to be too skinny, like
+this one!
+```
+
+```
    * Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub.
 ```
 
