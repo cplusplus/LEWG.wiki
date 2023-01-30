@@ -71,6 +71,7 @@ Does this paper have:
    * Breaking changes?
    * Feature test macro?
    * Freestanding?
+   * Format and/or iostream support?
 
 Pros:
 
