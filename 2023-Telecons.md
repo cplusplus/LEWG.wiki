@@ -10,13 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td>2023-02 Issaquah Meeting Planning
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/2023-02-Issaquah-Library-Evolution-Meeting-Planning">Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2023-01-31<br>16:00 to 17:30 UTC
-
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -87,5 +80,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-01-24">P2019 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-01-24<br>16:00 to 17:30 UTC
+
+<tr>
+<td>2023-02 Issaquah Meeting Planning
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/2023-02-Issaquah-Library-Evolution-Meeting-Planning">Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2023-01-31<br>16:00 to 17:30 UTC
 
 </table>
