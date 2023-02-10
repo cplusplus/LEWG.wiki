@@ -72,6 +72,8 @@ Does this paper have:
    * Feature test macro?
    * Freestanding?
    * Format and/or iostream support?
+   * Hash support?
+   * Allocator support?
 
 Pros:
 
@@ -81,7 +83,7 @@ Open Questions:
 
 Key Insights:
 
-Topics to Poll:
+Poll Ideas:
 
 Action Items:
 
