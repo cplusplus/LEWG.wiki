@@ -57,7 +57,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 TODO
 
----+++ Zoom Chat Log
+---+++ Zoom Chat / Mattermost
 
 <verbatim>
 TODO
