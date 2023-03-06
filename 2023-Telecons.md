@@ -21,21 +21,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-14">PNNNN Minutes</a>
-<td>Bryce Adelstein Lelbach
+<td>Ben Craig
 <td>2023-03-14<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-21">PNNNN Minutes</a>
-<td>Bryce Adelstein Lelbach
+<td>Fabio Fracassi
 <td>2023-03-21<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-28">PNNNN Minutes</a>
-<td>Bryce Adelstein Lelbach
+<td>Billy Baker
 <td>2023-03-28<br>16:00 to 17:30 UTC
 
 </table>
