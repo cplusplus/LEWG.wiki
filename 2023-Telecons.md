@@ -35,6 +35,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-03-21<br>16:00 to 17:30 UTC
 
 <tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-28">PNNNN Minutes</a>
+<td>TBD
+<td>2023-03-28<br>16:00 to 17:30 UTC
+
+<tr>
 <td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-03-28">P2591 Minutes</a>
@@ -58,10 +65,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-04-11<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-18">PNNNN Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-04-18">P2591 Minutes</a>
+<td>Billy Baker
 <td>2023-04-18<br>16:00 to 17:30 UTC
 
 <tr>
