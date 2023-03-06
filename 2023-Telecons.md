@@ -11,9 +11,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-07">PNNNN Minutes</a>
+<td><a href="https://wg21.link/P2548R4">P2548R4</a>: <code>copyable_function</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2548#Library-Evolution-2023-03-07">P2548 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-03-07<br>16:00 to 17:30 UTC
 
