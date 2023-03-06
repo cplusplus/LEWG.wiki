@@ -13,10 +13,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2548R4">P2548R4</a>: <code>copyable_function</code>
 <br/><a href="https://wg21.link/P2714R0">P2714R0</a>: Bind front and back to NTTP callables
+<br/><a href="https://wg21.link/P2757R0">P2757R0</a>: Type checking <code>format</code> args
 <td>B3
+<br/>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2548#Library-Evolution-2023-03-07">P2548 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2714#Library-Evolution-2023-03-07">P2714 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2757#Library-Evolution-2023-03-07">P2757 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-03-07<br>16:00 to 17:30 UTC
 
