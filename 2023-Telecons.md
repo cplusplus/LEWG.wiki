@@ -42,9 +42,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-03-28<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
+<td><a href="https://wg21.link/P2798R0">P2798R0</a>: Fix layout mappings all static extent default constructor
+<br/><a href="https://wg21.link/P2642R2">P2642R2</a>: Padded <code>mdspan</code> layouts
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-03-28">P2591 Minutes</a>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2798#Library-Evolution-2023-03-28">P2798 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-03-28">P2642 Minutes</a>
 <td>Billy Baker
 <td>2023-03-28<br>16:00 to 17:30 UTC
 
