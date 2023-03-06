@@ -41,6 +41,36 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <td>2023-03-28<br>16:00 to 17:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P2616R4">P2616R4</a>: <code>atomic</code> notification tokens
+<br/><a href="https://wg21.link/P2689R1">P2689R1</a>: <code>atomic_accessor</code>
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-04-04<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-11">PNNNN Minutes</a>
+<td>TBD
+<td>2023-04-11<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-18">PNNNN Minutes</a>
+<td>TBD
+<td>2023-04-18<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-25">PNNNN Minutes</a>
+<td>TBD
+<td>2023-04-25<br>16:00 to 17:30 UTC
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
