@@ -31,21 +31,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-03-14">P1068 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-03-14">P2075 Minutes</a>
 <td>Ben Craig
-<td>2023-03-14<br>16:00 to 17:30 UTC
+<td>2023-03-14<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2727R1">P2727R1</a>: <code>iterator_interface</code>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-03-21">P2727 Minutes</a>
 <td>Fabio Fracassi
-<td>2023-03-21<br>16:00 to 17:30 UTC
+<td>2023-03-21<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-28">PNNNN Minutes</a>
 <td>TBD
-<td>2023-03-28<br>16:00 to 17:30 UTC
+<td>2023-03-28<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2798R0">P2798R0</a>: Fix layout mappings all static extent default constructor
@@ -55,7 +55,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2798#Library-Evolution-2023-03-28">P2798 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-03-28">P2642 Minutes</a>
 <td>Billy Baker
-<td>2023-03-28<br>16:00 to 17:30 UTC
+<td>2023-03-28<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2616R4">P2616R4</a>: <code>atomic</code> notification tokens
@@ -64,14 +64,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
 <td>Fabio Fracassi
-<td>2023-04-04<br>16:00 to 17:30 UTC
+<td>2023-04-04<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-11">PNNNN Minutes</a>
 <td>TBD
-<td>2023-04-11<br>16:00 to 17:30 UTC
+<td>2023-04-11<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
@@ -81,14 +81,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-04-18">P2591 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2779#Library-Evolution-2023-04-18">P2779 Minutes</a>
 <td>Billy Baker
-<td>2023-04-18<br>16:00 to 17:30 UTC
+<td>2023-04-18<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-25">PNNNN Minutes</a>
 <td>TBD
-<td>2023-04-25<br>16:00 to 17:30 UTC
+<td>2023-04-25<br>15:00 to 16:30 UTC
 
 </table>
 
