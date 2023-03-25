@@ -41,10 +41,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-03-21<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-03-28">PNNNN Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2663R1">P2663R1</a>: Interleaved complex values in <code>simd</code>
+<br/><a href="https://wg21.link/P2664R1">P2664R1</a>: <code>simd</code> permutation API
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2663#Library-Evolution-2023-03-28">P2663 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2664#Library-Evolution-2023-03-28">P2664 Minutes</a>
+<td>Ben Craig
 <td>2023-03-28<br>15:00 to 16:30 UTC
 
 <tr>
@@ -67,10 +70,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-04-04<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-11">PNNNN Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2757R1">P2757R1</a>: Type checking <code>format</code> args
+<br/><a href="https://wg21.link/P2637R1">P2637R1</a>: Member <code>visit</code>
+<br/><a href="https://wg21.link/P2641R2">P2641R2</a>: Checking if a union alternative is active
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2757#Library-Evolution-2023-04-11">P2757 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2637#Library-Evolution-2023-04-11">P2637 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2641#Library-Evolution-2023-04-11">P2641 Minutes</a>
+<td>Nevin Liber
 <td>2023-04-11<br>16:00 to 17:30 UTC <i>(special time)</i>
 
 <tr>
