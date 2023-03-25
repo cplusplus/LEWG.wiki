@@ -31,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-03-14">P1068 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-03-14">P2075 Minutes</a>
 <td>Ben Craig
-<td>2023-03-14<br>15:00 to 16:30 UTC
+<td>2023-03-14<br>15:00 to 16:30 UTC <i>(time shifted for DST)</i>
 
 <tr>
 <td><a href="https://wg21.link/P2727R1">P2727R1</a>: <code>iterator_interface</code>
@@ -71,7 +71,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-11">PNNNN Minutes</a>
 <td>TBD
-<td>2023-04-11<br>15:00 to 16:30 UTC
+<td>2023-04-11<br>16:00 to 17:30 UTC <i>(special time)</i>
 
 <tr>
 <td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
