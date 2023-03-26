@@ -10,7 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2580R0](https://wg21.link/P2580): Tuple protocol for C-style arrays T[N] |B2| Corentin Jabot |2022-11-14| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2580/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
@@ -41,3 +40,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2542R2](https://wg21.link/P2542R2): views::concat |B2|Inbal Levi|2022-06-13| C++26, Forwarded to electronic poll |[Status](https://wg21.link/P2542/status)|
 |[P2527R0](https://wg21.link/P2527): std::variant_alternative_index and std::variant_alternative_index_v |B2| Corentin Jabot|2022-06-27 | C++26, Initial review (no wording) |[Status](https://wg21.link/P2527/status)|
 |[P2584R0](https://wg21.link/P2584): A More Composable from_chars |B2| Inbal Levi |2022-07-11| C++26, D2584R1 was discussed in LEWG |[Status](https://wg21.link/P2584/status)|
+|[P2580R0](https://wg21.link/P2580): Tuple protocol for C-style arrays T[N] |B2| Corentin Jabot |2022-11-14| C++26, Initial review (next step to be discussed with Bryce) |[Status](https://wg21.link/P2580/status)|
