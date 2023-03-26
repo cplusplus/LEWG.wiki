@@ -68,7 +68,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2689#Library-Evolution-2023-04-04">P2689 Minutes</a>
 <td>Fabio Fracassi
-<td>2023-04-04<br>15:00 to 16:30 UTC
+<td>2023-04-04<br>14:00 to 15:30 UTC <i>(special time)</i>
 
 <tr>
 <td><a href="https://wg21.link/P2757R1">P2757R1</a>: Type checking <code>format</code> args
