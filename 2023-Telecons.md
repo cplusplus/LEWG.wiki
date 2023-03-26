@@ -80,7 +80,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2637#Library-Evolution-2023-04-11">P2637 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2641#Library-Evolution-2023-04-11">P2641 Minutes</a>
 <td>Nevin Liber
-<td>2023-04-11<br>16:00 to 17:30 UTC <i>(special time)</i>
+<td>2023-04-11<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
