@@ -64,6 +64,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2616R4">P2616R4</a>: <code>atomic</code> notification tokens
 <br/><a href="https://wg21.link/P2689R1">P2689R1</a>: <code>atomic_accessor</code>
 <td>B2
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
 <td>Fabio Fracassi
