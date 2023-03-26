@@ -66,7 +66,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2689#Library-Evolution-2023-04-04">P2689 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-04-04<br>15:00 to 16:30 UTC
 
