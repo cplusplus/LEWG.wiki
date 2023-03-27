@@ -11,36 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2548R4">P2548R4</a>: <code>copyable_function</code>
-<br/><a href="https://wg21.link/P2714R0">P2714R0</a>: Bind front and back to NTTP callables
-<br/><a href="https://wg21.link/P2757R0">P2757R0</a>: Type checking <code>format</code> args
-<td>B3
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2548#Library-Evolution-2023-03-07">P2548 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2714#Library-Evolution-2023-03-07">P2714 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2757#Library-Evolution-2023-03-07">P2757 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2023-03-07<br>16:00 to 17:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/P1068R6">P1068R6</a>: Vector API for random number generation
-<br/><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-03-14">P1068 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-03-14">P2075 Minutes</a>
-<td>Ben Craig
-<td>2023-03-14<br>15:00 to 16:30 UTC <i>(time shifted for DST)</i>
-
-<tr>
-<td><a href="https://wg21.link/P2727R1">P2727R1</a>: <code>iterator_interface</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-03-21">P2727 Minutes</a>
-<td>Fabio Fracassi
-<td>2023-03-21<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2798R0">P2798R0</a>: Fix layout mappings all static extent default constructor
 <br/><a href="https://wg21.link/P2642R2">P2642R2</a>: Padded <code>mdspan</code> layouts
 <td>B2
@@ -170,5 +140,35 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/2023-02-Issaquah-Library-Evolution-Meeting-Planning">Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-01-31<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2548R4">P2548R4</a>: <code>copyable_function</code>
+<br/><a href="https://wg21.link/P2714R0">P2714R0</a>: Bind front and back to NTTP callables
+<br/><a href="https://wg21.link/P2757R0">P2757R0</a>: Type checking <code>format</code> args
+<td>B3
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2548#Library-Evolution-2023-03-07">P2548 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2714#Library-Evolution-2023-03-07">P2714 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2757#Library-Evolution-2023-03-07">P2757 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2023-03-07<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P1068R6">P1068R6</a>: Vector API for random number generation
+<br/><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-03-14">P1068 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-03-14">P2075 Minutes</a>
+<td>Ben Craig
+<td>2023-03-14<br>15:00 to 16:30 UTC <i>(time shifted for DST)</i>
+
+<tr>
+<td><a href="https://wg21.link/P2727R1">P2727R1</a>: <code>iterator_interface</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-03-21">P2727 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-03-21<br>15:00 to 16:30 UTC
 
 </table>
