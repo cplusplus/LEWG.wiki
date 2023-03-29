@@ -54,14 +54,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-04-18<br>15:00 to 16:30 UTC
 
 <tr>
+<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-25">PNNNN Minutes</a>
+<td>TBD
+<td>2023-04-25<br>15:00 to 16:30 UTC
+
+<tr>
 <td><a href="https://wg21.link/P2663R1">P2663R1</a>: Interleaved complex values in <code>simd</code>
 <br/><a href="https://wg21.link/P2664R1">P2664R1</a>: <code>simd</code> permutation API
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2663#Library-Evolution-2023-04-25">P2663 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2664#Library-Evolution-2023-04-25">P2664 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2663#Library-Evolution-2023-05-02">P2663 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2664#Library-Evolution-2023-05-02">P2664 Minutes</a>
 <td>Ben Craig
-<td>2023-04-25<br>15:00 to 16:30 UTC
+<td>2023-05-02<br>15:00 to 16:30 UTC
 
 </table>
 
