@@ -79,6 +79,7 @@ __POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GG
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__
 
@@ -96,6 +97,7 @@ __POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY, to b
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__
 
@@ -113,6 +115,7 @@ __POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GG
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__
 
@@ -130,6 +133,7 @@ __POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY.__
 
 |Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__
 
