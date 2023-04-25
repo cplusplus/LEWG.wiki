@@ -10,54 +10,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P2798R0">P2798R0</a>: Fix layout mappings all static extent default constructor
-<br/><a href="https://wg21.link/P2642R2">P2642R2</a>: Padded <code>mdspan</code> layouts
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2798#Library-Evolution-2023-03-28">P2798 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-03-28">P2642 Minutes</a>
-<td>Billy Baker
-<td>2023-03-28<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2616R4">P2616R4</a>: <code>atomic</code> notification tokens
-<br/><a href="https://wg21.link/P2689R1">P2689R1</a>: <code>atomic_accessor</code>
-<td>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2689#Library-Evolution-2023-04-04">P2689 Minutes</a>
-<td>Fabio Fracassi
-<td>2023-04-04<br>14:00 to 15:30 UTC <i>(special time)</i>
-
-<tr>
-<td><a href="https://wg21.link/P2757R1">P2757R1</a>: Type checking <code>format</code> args
-<br/><a href="https://wg21.link/P2637R1">P2637R1</a>: Member <code>visit</code>
-<br/><a href="https://wg21.link/P2641R2">P2641R2</a>: Checking if a union alternative is active
-<td>B2
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2757#Library-Evolution-2023-04-11">P2757 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2637#Library-Evolution-2023-04-11">P2637 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2641#Library-Evolution-2023-04-11">P2641 Minutes</a>
-<td>Nevin Liber
-<td>2023-04-11<br>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
-<br/><a href="https://wg21.link/P2779R0">P2779R0</a>: Make <code>basic_string_view</code>'s range construction conditionally explicit
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-04-18">P2591 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2779#Library-Evolution-2023-04-18">P2779 Minutes</a>
-<td>Billy Baker
-<td>2023-04-18<br>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PNNNNRM">PNNNNRM</a>: TBD
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PNNNN#Library-Evolution-2023-04-25">PNNNN Minutes</a>
-<td>TBD
+<td>No Meeting
+<td>
+<td>
+<td>
 <td>2023-04-25<br>15:00 to 16:30 UTC
 
 <tr>
@@ -177,5 +135,49 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2727#Library-Evolution-2023-03-21">P2727 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-03-21<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P2798R0">P2798R0</a>: Fix layout mappings all static extent default constructor
+<br/><a href="https://wg21.link/P2642R2">P2642R2</a>: Padded <code>mdspan</code> layouts
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2798#Library-Evolution-2023-03-28">P2798 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-03-28">P2642 Minutes</a>
+<td>Billy Baker
+<td>2023-03-28<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2616R4">P2616R4</a>: <code>atomic</code> notification tokens
+<br/><a href="https://wg21.link/P2689R1">P2689R1</a>: <code>atomic_accessor</code>
+<td>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2616#Library-Evolution-2023-04-04">P2616 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2689#Library-Evolution-2023-04-04">P2689 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-04-04<br>14:00 to 15:30 UTC <i>(special time)</i>
+
+<tr>
+<td><a href="https://wg21.link/P2757R1">P2757R1</a>: Type checking <code>format</code> args
+<br/><a href="https://wg21.link/P2637R1">P2637R1</a>: Member <code>visit</code>
+<br/><a href="https://wg21.link/P2641R2">P2641R2</a>: Checking if a union alternative is active
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2757#Library-Evolution-2023-04-11">P2757 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2637#Library-Evolution-2023-04-11">P2637 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2641#Library-Evolution-2023-04-11">P2641 Minutes</a>
+<td>Nevin Liber
+<td>2023-04-11<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
+<br/><a href="https://wg21.link/P2779R0">P2779R0</a>: Make <code>basic_string_view</code>'s range construction conditionally explicit
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-04-18">P2591 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2779#Library-Evolution-2023-04-18">P2779 Minutes</a>
+<td>Billy Baker
+<td>2023-04-18<br>15:00 to 16:30 UTC
 
 </table>
