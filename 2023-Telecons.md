@@ -10,13 +10,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P2781R1">P2781R1</a>: <code>constexpr_v</code>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2781#Library-Evolution-2023-05-16">P2781 Minutes</a>
-<td>Bryce Adelstein Lelbach
-<td>2023-05-16<br>15:00 to 16:30 UTC
-
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -178,5 +171,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2664#Library-Evolution-2023-05-02">P2664 Minutes</a>
 <td>Ben Craig
 <td>2023-05-02<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2781R1">P2781R1</a>: <code>constexpr_v</code>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2781#Library-Evolution-2023-05-16">P2781 Minutes</a>
+<td>Bryce Adelstein Lelbach
+<td>2023-05-16<br>15:00 to 16:30 UTC
 
 </table>
