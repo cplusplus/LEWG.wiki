@@ -148,11 +148,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2591R3">P2591R3</a>: Concatenation of strings and string views
-<br/><a href="https://wg21.link/P2779R0">P2779R0</a>: Make <code>basic_string_view</code>'s range construction conditionally explicit
 <td>B2
-<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-04-18">P2591 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2779#Library-Evolution-2023-04-18">P2779 Minutes</a>
 <td>Billy Baker
 <td>2023-04-18<br>15:00 to 16:30 UTC
 
