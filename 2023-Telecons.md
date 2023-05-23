@@ -103,11 +103,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1068R6">P1068R6</a>: Vector API for random number generation
-<br/><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
 <td>B3
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-03-14">P1068 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-03-14">P2075 Minutes</a>
 <td>Ben Craig
 <td>2023-03-14<br>15:00 to 16:30 UTC <i>(time shifted for DST)</i>
 
