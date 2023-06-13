@@ -11,7 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 |[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Corentain Jabot|2023-06-20| |[Status](https://wg21.link/P2875/status)|
-| Varna Meeting | | | | | |
 |[P2870R0](https://wg21.link/P2870R0): Remove basic_string::reserve() From C++26|B3|Inbal Levi|2023-06-27| |[Status](https://wg21.link/P2870/status)|
 |[P2868R0](https://wg21.link/P2868R0): Remove Deprecated std::allocator Typedef From C++26 |B3|Corentain Jabot|2023-07-04| |[Status](https://wg21.link/P2868/status)|
 |[P2867R0](https://wg21.link/P2867R0): Remove Deprecated strstreams From C++26 |B3|Inbal Levi|2023-07-11| |[Status](https://wg21.link/P2867/status)|
