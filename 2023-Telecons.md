@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2836r0">P2836R0</a>: <code>std::const_iterator</code> often produces an unexpected type
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2836#Library-Evolution-2023-07-11">P2836 Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2023-07-11<br>15:00 to 16:30 UTC
 
 </table>
