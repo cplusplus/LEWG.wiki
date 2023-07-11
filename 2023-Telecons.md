@@ -12,12 +12,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2836R1.html">D2836R1</a>: <code>std::basic_const_iterator</code> should follow its underlying type’s convertibility
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2836#Library-Evolution-2023-07-25">P2836 Minutes</a>
+<td><a href="">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-07-25">PXXXX Minutes</a>
 <td>Fabio Fracassi
-<td>2023-07-11<br>15:00 to 16:30 UTC
+<td>2023-07-25<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-07-25">PXXXX Minutes</a>
+<td>Billy Baker
+<td>2023-08-08<br>15:00 to 16:30 UTC
 
 </table>
 
