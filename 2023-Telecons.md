@@ -10,12 +10,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
+
 <tr>
 <td><a href="https://isocpp.org/files/papers/D2836R1.html">D2836R1</a>: <code>std::basic_const_iterator</code> should follow its underlying type’s convertibility
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2836#Library-Evolution-2023-07-11">P2836 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2836#Library-Evolution-2023-07-25">P2836 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-07-11<br>15:00 to 16:30 UTC
+
 
 </table>
 
@@ -173,5 +175,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2781#Library-Evolution-2023-05-16">P2781 Minutes</a>
 <td>Bryce Adelstein Lelbach
 <td>2023-05-16<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/D2836R1.html">D2836R1</a>: <code>std::basic_const_iterator</code> should follow its underlying type’s convertibility
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2836#Library-Evolution-2023-07-11">P2836 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-07-11<br>15:00 to 16:30 UTC
 
 </table>
