@@ -11,11 +11,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 |[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Inbal Levi|2023-07-18| |[Status](https://wg21.link/P2870/status)|
-|[P2868R0](https://wg21.link/P2868R0): Remove Deprecated std::allocator Typedef From C++26 |B3|Corentain Jabot|2023-07-25| |[Status](https://wg21.link/P2868/status)|
-|[P2867R0](https://wg21.link/P2867R0): Remove Deprecated strstreams From C++26 |B3|Inbal Levi|2023-08-01| |[Status](https://wg21.link/P2867/status)|
-|[P2863R0](https://wg21.link/P2863R0): Review Annex D for C++26 |B3|Corentain Jabot|2023-08-08| |[Status](https://wg21.link/P2863/status)|
-|[P2848R0](https://wg21.link/P2848R0): std::is_uniqued |B3|Inbal Levi|2023-08-15| |[Status](https://wg21.link/P2848/status)|
-|[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Inbal Levi|2023-08-22| |[Status](https://wg21.link/P2895/status)|
+|[P2868R0](https://wg21.link/P2868R0): Remove Deprecated std::allocator Typedef From C++26 <br/> [P2867R0](https://wg21.link/P2867R0): Remove Deprecated strstreams From C++26 |B3|Corentain Jabot|2023-07-25| |[Status](https://wg21.link/P2868/status) <br/> [Status](https://wg21.link/P2867/status)|
+|[P2863R0](https://wg21.link/P2863R0): Review Annex D for C++26 |B3|Inbal Levi|2023-08-01| |[Status](https://wg21.link/P2863/status)|
+|[P2848R0](https://wg21.link/P2848R0): std::is_uniqued |B3|Corentain Jabot|2023-08-08| |[Status](https://wg21.link/P2848/status)|
+|[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Inbal Levi|2023-08-15| |[Status](https://wg21.link/P2895/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
