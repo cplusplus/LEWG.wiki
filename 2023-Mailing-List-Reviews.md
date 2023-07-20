@@ -4,7 +4,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2870R0](https://wg21.link/P2870R0): Remove basic_string::reserve() From C++26|B3|Corentain Jabot|2023-06-27| |[Status](https://wg21.link/P2875/status)|
 |[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Inbal Levi|2023-07-18| |[Status](https://wg21.link/P2870/status)|
 
 ## Scheduled
@@ -26,3 +25,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2836R0](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2836r0.html): std::const_iterator often produces an unexpected type|B1|Inbal Levi|2023-04-10|DR targeting C++23, forwarded to a meeting review|[Status](https://wg21.link/P2836/status)|
+|[P2870R0](https://wg21.link/P2870R0): Remove basic_string::reserve() From C++26|B3|Corentain Jabot|2023-06-27| |[Status](https://wg21.link/P2875/status)|
