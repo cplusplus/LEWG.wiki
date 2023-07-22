@@ -12,9 +12,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="">PXXXXRX</a>: TBD
+<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2821r3.html">P2821R3</a>: <code>span.at()</code>
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-07-25">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2821#Library-Evolution-2023-07-25">P2821 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-07-25<br>15:00 to 16:30 UTC
 
