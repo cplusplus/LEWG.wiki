@@ -10,24 +10,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
 <tr>
-<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2821r3.html">P2821R3</a>: <code>span.at()</code>
-<br/><a href="https://wg21.link/p2591r4">P2591R4</a>: Concatenation of strings and string views
-<br/><a href="https://github.com/cplusplus/papers/issues/1580">Github Issue1580</a>: LWG2095 & LWG3003
+<td><a href="">PXXXXRX</a>: TBD
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2821#Library-Evolution-2023-07-25">P2821 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-07-25">P2591 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3003#Library-Evolution-2023-07-25">LWG3003 Minutes</a>
-<td>Fabio Fracassi
-<td>2023-07-25<br>15:00 to 16:30 UTC
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-08-08">PXXXX Minutes</a>
+<td>Billy Baker
+<td>2023-08-08<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="">PXXXXRX</a>: TBD
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-07-25">PXXXX Minutes</a>
-<td>Billy Baker
-<td>2023-08-08<br>15:00 to 16:30 UTC
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-08-22">PXXXX Minutes</a>
+<td>TBD
+<td>2023-08-22<br>15:00 to 16:30 UTC
+
 
 </table>
 
@@ -192,5 +188,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2836#Library-Evolution-2023-07-11">P2836 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-07-11<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2821r3.html">P2821R3</a>: <code>span.at()</code>
+<br/><a href="https://wg21.link/p2591r4">P2591R4</a>: Concatenation of strings and string views
+<br/><a href="https://github.com/cplusplus/papers/issues/1580">Github Issue1580</a>: LWG2095 & LWG3003
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2821#Library-Evolution-2023-07-25">P2821 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2591#Library-Evolution-2023-07-25">P2591 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/LWG3003#Library-Evolution-2023-07-25">LWG3003 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-07-25<br>15:00 to 16:30 UTC
+
 
 </table>
