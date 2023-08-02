@@ -11,9 +11,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="">PXXXXRX</a>: TBD
-<td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-08-08">PXXXX Minutes</a>
+<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
+<br/><a href="https://wg21.link/P2880r0">P2880R0</a>: Vector API for random number generation
+<br/><a href="https://wg21.link/p1068r7">D1068R8</a>: Algorithm-like vs std::simd based RNG API
+<td>B3
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-08-08">P2019 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2880#Library-Evolution-2023-08-08">P2880 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-08-08">P1068 Minutes</a>
 <td>Billy Baker
 <td>2023-08-08<br>15:00 to 16:30 UTC
 
