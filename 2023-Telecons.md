@@ -12,8 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
-<br/><a href="https://wg21.link/P2880r0">P2880R0</a>: Vector API for random number generation
-<br/><a href="https://wg21.link/p1068r7">D1068R8</a>: Algorithm-like vs std::simd based RNG API
+<br/><a href="https://wg21.link/P2880r0">P2880R0</a>: Algorithm-like vs std::simd based RNG API
+<br/><a href="https://wg21.link/p1068r7">D1068R8</a>: Vector API for random number generation
 <td>B3
 <br/>B3
 <br/>B3
