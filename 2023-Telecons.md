@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="">PXXXXRX</a>: TBD
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-08-22">PXXXX Minutes</a>
-<td>TBD
+<td>Ben Craig
 <td>2023-08-22<br>15:00 to 16:30 UTC
 
 
