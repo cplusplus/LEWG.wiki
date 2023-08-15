@@ -10,25 +10,26 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
-<br/><a href="https://wg21.link/P2880r0">P2880R0</a>: Algorithm-like vs std::simd based RNG API
-<br/><a href="https://wg21.link/D1068r8">D1068R8</a>: Vector API for random number generation
-<td>B3
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-08-08">P2019 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2880#Library-Evolution-2023-08-08">P2880 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-08-08">P1068 Minutes</a>
-<td>Billy Baker
-<td>2023-08-08<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/p2945r0">P2944R0</a>: Comparisons for reference_wrapper
+<br/><a href="https://wg21.link/p2945r0">P2945R0</a>: Additional format specifiers for time_point
+<br/><a href="https://wg21.link/p2930r0">P2930R0</a>: Formatter specializations for the standard library
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-08-22">PXXXX Minutes</a>
+<br/>-
+<br/>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2944#Library-Evolution-2023-08-22">P2944 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-08-22">P2945 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2930#Library-Evolution-2023-08-22">P2930 Minutes</a>
 <td>Ben Craig
 <td>2023-08-22<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-05">PXXXX Minutes</a>
+<td>TBD
+<td>2023-09-05<br>15:00 to 16:30 UTC
 
 
 </table>
@@ -206,5 +207,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2023-07-25<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
+<br/><a href="https://wg21.link/P2880r0">P2880R0</a>: Algorithm-like vs std::simd based RNG API
+<br/><a href="https://wg21.link/D1068r8">D1068R8</a>: Vector API for random number generation
+<td>B3
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-08-08">P2019 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2880#Library-Evolution-2023-08-08">P2880 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-08-08">P1068 Minutes</a>
+<td>Billy Baker
+<td>2023-08-08<br>15:00 to 16:30 UTC
 
 </table>
