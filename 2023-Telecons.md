@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-05">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2023-09-05<br>15:00 to 16:30 UTC
 
 
