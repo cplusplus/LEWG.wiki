@@ -31,6 +31,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2023-09-05<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-08-08">P2019 Minutes</a>
+<td>TBD
+<td>2023-09-12<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-05">PXXXX Minutes</a>
+<td>TBD
+<td>2023-09-19<br>15:00 to 16:30 UTC
 
 </table>
 
