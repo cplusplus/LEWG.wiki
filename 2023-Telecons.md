@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/p2945r0">P2944R0</a>: Comparisons for reference_wrapper
+<td><a href="https://wg21.link/p2944r0">P2944R0</a>: Comparisons for reference_wrapper
 <br/><a href="https://wg21.link/p2945r0">P2945R0</a>: Additional format specifiers for time_point
 <br/><a href="https://wg21.link/p2930r0">P2930R0</a>: Formatter specializations for the standard library
 <td>-
