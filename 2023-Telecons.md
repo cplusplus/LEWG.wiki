@@ -19,8 +19,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
+<br/><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2542r3.html">P2542</a>: views::concat
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-08-08">P2019 Minutes</a>
+<br/>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-09-12">P2019 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2542#Library-Evolution-2023-09-12">P2542 Minutes</a>
 <td>Ben Craig
 <td>2023-09-12<br>15:00 to 16:30 UTC
 
