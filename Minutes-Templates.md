@@ -1,6 +1,6 @@
 Please use these templates (Notice - templates are in Markdown format, so it's important to keep the specific formatting, including spaces):
-* Template For [TWiki](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#github-issue-updates-page-template)
-* Tepmlate For [GitHub](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#twiki-minutes-page-template)
+* Template For [GitHub](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#github-issue-updates-page-template)
+* Tepmlate For [TWiki](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#twiki-minutes-page-template)
 
 
 ## Github Issue Updates Page Template
