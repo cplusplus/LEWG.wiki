@@ -1,25 +1,31 @@
-These templates use syntax that is compatible with both TWiki and GitHub Markdown, so you can paste them to both the meeting wiki and the Github for paper tracking:
+Please use these templates (Notice - templates are in Markdown format, so it's important to keep the specific formatting, including spaces):
+* Template For [TWiki](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#github-issue-updates-page-template)
+* Tepmlate For [GitHub](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#twiki-minutes-page-template)
+
+
+## Github Issue Updates Page Template
+
+* The GitHub summary should be shorter than the one in the minutes.
+* Please make sure the GitHub summary doesn't include full minutes, as the GitHub is public.
+* Keeping the summary short will allow attendees to get a brief history of the discussion prior to the meeting. 
 
 ```
-BAL: Each line of minutes must be separated by a blank line.
+<h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
 
-BC: Just like this!
-```
+LEWG discussed "[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION" on <telecon> / <meeting name> ([Full Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD))
 
-```
-Text within a single paragraph should all be on one line, because GitHub Markdown in issues preserves newlines.
+---+++ Chair Notes
 
-We don't want paragraphs
-to be too skinny, like
-this one!
-```
+TODO
 
-```
-   * Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub.
-```
+---++++ Summary
 
-```
-__Double underscores denote bold italics text in TWiki and bold text in GitHub Markdown.__
+(including polls taken)
+TODO
+
+---++++ Next Steps
+
+TODO
 ```
 
 ## TWiki Minutes Page Template
@@ -33,9 +39,12 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 ```
 ---+ [[https://wg21.link/PNNNN][PNNNN]]: DESCRIPTION
 
+
 <h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
 
-*[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION ([[https://wg21.link/PNNNN/status][GitHub Issue]])*
+*[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION (notice: this should be the *specific* revision discussed)
+
+*[[https://wg21.link/PNNNN/status][GitHub Issue]]*
 
 *Champion:*
 
@@ -67,11 +76,36 @@ TODO
 
 TODO
 
----+++ Summary
+---++++ Summary
 
+(including polls taken)
 TODO
 
----+++ Next Steps
+---++++ Next Steps
 
 TODO
+```
+
+## Important Highlights
+
+```
+BAL: Each line of minutes must be separated by a blank line.
+
+BC: Just like this!
+```
+
+```
+Text within a single paragraph should all be on one line, because GitHub Markdown in issues preserves newlines.
+
+We don't want paragraphs
+to be too skinny, like
+this one!
+```
+
+```
+   * Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub.
+```
+
+```
+__Double underscores denote bold italics text in TWiki and bold text in GitHub Markdown.__
 ```
