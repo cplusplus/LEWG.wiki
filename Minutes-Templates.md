@@ -2,6 +2,7 @@ Please use these templates (Notice - templates are in Markdown format, so it's i
 * Template For [GitHub](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#github-issue-updates-page-template)
 * Tepmlate For [TWiki](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#twiki-minutes-page-template)
 
+Go over the [Formatting Highlights](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#formatting-highlights) section to get more info on the recommended format. 
 
 ## Github Issue Updates Page Template
 
@@ -86,7 +87,7 @@ TODO
 TODO
 ```
 
-## Important Highlights
+## Formatting Highlights
 
 ```
 BAL: Each line of minutes must be separated by a blank line.
