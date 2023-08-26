@@ -21,7 +21,7 @@ TODO
 
 ---++++ Summary
 
-(including polls taken)
+(Please include important polls here)
 TODO
 
 ---++++ Next Steps
@@ -79,7 +79,7 @@ TODO
 
 ---++++ Summary
 
-(including polls taken)
+(Please include important polls here)
 TODO
 
 ---++++ Next Steps
