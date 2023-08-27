@@ -11,9 +11,9 @@ Go over the [Formatting Highlights](https://github.com/cplusplus/LEWG/wiki/Minut
 * Keeping the summary short will allow attendees to get a brief history of the discussion prior to the meeting. 
 
 ```
-<h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
+## YYYY-MM-DD Library Evolution <Telecon/On-site meeting name>
 
-LEWG discussed "[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION" on <telecon> / <meeting name> ([Full Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD))
+LEWG discussed "[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION" on <telecon/meeting name> ([Full Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD))
 
 __Chair:__ 
 
@@ -24,16 +24,29 @@ __Minute Taker:__
 
 ---+++ Chair Notes
 
-TODO
-
----++++ Summary
-
-(Please include important polls here)
-TODO
-
----++++ Next Steps
+### Summary
 
 TODO
+(Please include important polls here in the following format)
+
+__POLL:__
+
+|SF|F|N|A|SA|
+|-|-|-|-|-|
+|0|0|0|0|0|
+
+__Attendance:__ 
+
+__# of Authors:__ 
+
+__Author's Position:__ 
+
+__Outcome:__ 
+
+### Next Steps
+
+TODO
+
 ```
 
 ## TWiki Minutes Page Template
@@ -74,6 +87,21 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 TODO
 
+(polls format)
+
+__POLL:__
+
+|SF|F|N|A|SA|
+|0|0|0|0|0|
+
+__Attendance:__ 
+
+__# of Authors:__ 
+
+__Author's Position:__ 
+
+__Outcome:__ 
+
 ---+++ Zoom Chat / Mattermost
 
 <verbatim>
@@ -81,8 +109,6 @@ TODO
 </verbatim>
 
 ---+++ Chair Notes
-
-TODO
 
 ---++++ Summary
 
@@ -92,6 +118,7 @@ TODO
 ---++++ Next Steps
 
 TODO
+
 ```
 
 ## Formatting Highlights
