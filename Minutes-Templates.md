@@ -22,11 +22,9 @@ __Champion:__
 __Minute Taker:__
 
 
----+++ Chair Notes
-
 ### Summary
 
-TODO
+@TODO by chair
 (Please include important polls here in the following format)
 
 __POLL:__
@@ -45,7 +43,7 @@ __Outcome:__
 
 ### Next Steps
 
-TODO
+@TODO by chair
 
 ```
 
@@ -113,11 +111,11 @@ TODO
 ---++++ Summary
 
 (Please include important polls here)
-TODO
+@TODO by chair
 
 ---++++ Next Steps
 
-TODO
+@TODO by chair
 
 ```
 
