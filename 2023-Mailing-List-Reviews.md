@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Corentain Jabot|2023-09-05| |[Status](https://wg21.link/P2895/status)|
 |[P2810R1](https://wg21.link/P2810R1): is_debugger_present is_replaceable |B3|Corentain Jabot|2023-09-12| |[Status](https://wg21.link/P2810/status)|
 |[P2863R0](https://wg21.link/P2863R0): Review Annex D for C++26 |B3|Corentain Jabot|2023-09-19| |[Status](https://wg21.link/P2863/status)|
-|[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Corentain Jabot|2023-09-26| Reschedule when R1 is published |[Status](https://wg21.link/P2875/status)|
+|[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Corentain Jabot|2023-09-26| Rescheduled R1 (extended reasoning) |[Status](https://wg21.link/P2875/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
