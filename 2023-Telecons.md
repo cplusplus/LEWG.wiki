@@ -36,16 +36,39 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-05">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-19">PXXXX Minutes</a>
 <td>Ben Craig
 <td>2023-09-19<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-05">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-26">PXXXX Minutes</a>
 <td>Ben Craig
 <td>2023-09-26<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-10">PXXXX Minutes</a>
+<td>TBD
+<td>2023-10-10<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-17">PXXXX Minutes</a>
+<td>TBD
+<td>2023-10-17<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-24">PXXXX Minutes</a>
+<td>TBD
+<td>2023-10-24<br>15:00 to 16:30 UTC
 
 </table>
 
