@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Corentin Jabot|2023-09-19| |[Status](https://wg21.link/P2895/status)|
 |[P2810R1](https://wg21.link/P2810R1): is_debugger_present is_replaceable |B3|Corentin Jabot|2023-09-26| |[Status](https://wg21.link/P2810/status)|
 |[P2863R0](https://wg21.link/P2863R0): Review Annex D for C++26 |B3|Corentin Jabot|2023-10-03| |[Status](https://wg21.link/P2863/status)|
-|[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Corentin Jabot|2023-10-10| Rescheduled R1 (extended reasoning) |[Status](https://wg21.link/P2875/status)|
+
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
@@ -30,3 +30,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2870R0](https://wg21.link/P2870R0): Remove basic_string::reserve() From C++26|B3|Corentin Jabot|2023-06-27| |[Status](https://wg21.link/P2875/status)|
 |[P2868R0](https://wg21.link/P2868R0): Remove std::allocator::is_always_equal |B3|Corentin Jabot|2023-07-25| Moved to EP (waiting for R1) |[Status](https://wg21.link/P2868/status)|
 |[P2937R0](https://wg21.link/P2937R0): Freestanding: Remove strtok |B3|Corentin Jabot|2023-08-07| Moved to EP |[Status](https://wg21.link/P2937/status)|
+|[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Corentin Jabot|2023-09-05| Deferred to meeting review |[Status](https://wg21.link/P2875/status)|
