@@ -12,23 +12,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2019r3.pdf">P2019R3</a>: Thread attributes
-<br/><a href="https://wg21.link/P2909R1">P2909R1</a>: Fix formatting of code units as integers
-<br/><a href="https://wg21.link/P2833R1">P2833R1</a>: Freestanding Library: inout expected span
 <td>B3
 <br/>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-09-05">P2019 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2909#Library-Evolution-2023-09-05">P2909 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2833#Library-Evolution-2023-09-05">P2833 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-09-05<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2447R7">P2447R7</a>: std::span over an initializer list
+<td><a href="https://wg21.link/P2909R1">P2909R1</a>: Fix formatting of code units as integers
+<br/><a href="https://wg21.link/P2833R1">P2833R1</a>: Freestanding Library: inout expected span
+<br/><a href="https://wg21.link/P2447R7">P2447R7</a>: std::span over an initializer list
 <br/><a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2023/p2542r3.html">P2542R3</a>: views::concat
 <td>B3
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2447#Library-Evolution-2023-09-12">P2447 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2909#Library-Evolution-2023-09-05">P2909 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2833#Library-Evolution-2023-09-05">P2833 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2447#Library-Evolution-2023-09-12">P2447 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2542#Library-Evolution-2023-09-12">P2542 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-09-12<br>15:00 to 16:30 UTC
@@ -51,7 +51,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-10">PXXXX Minutes</a>
-<td>TBD
+<td>Ben Craig
 <td>2023-10-10<br>15:00 to 16:30 UTC
 
 
@@ -59,7 +59,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-17">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2023-10-17<br>15:00 to 16:30 UTC
 
 
@@ -67,7 +67,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-24">PXXXX Minutes</a>
-<td>TBD
+<td>Billy Baker
 <td>2023-10-24<br>15:00 to 16:30 UTC
 
 </table>
