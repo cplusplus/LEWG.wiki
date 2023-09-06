@@ -1,6 +1,4 @@
-Please use these templates (Notice - templates are in Markdown format, so it's important to keep the specific formatting, including spaces):
-* Template For [GitHub](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#github-issue-updates-page-template)
-* Tepmlate For [TWiki](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#twiki-minutes-page-template)
+Please use these templates (Notice - templates are in Markdown format, so it's important to keep the specific formatting, including spaces)
 
 Go over the [Formatting Highlights](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#formatting-highlights) section to get more info on the recommended format. 
 
@@ -78,22 +76,30 @@ TODO
 
 ## Formatting Highlights
 
+Please use <verbatim> </verbatim> tags to surround code and chat notes (Wiki doesn't support ```)
+```
+<verbatim>
+std::cout << "hi!" << "\n";
+</verbatim>
+```
+Please keep Each line of minutes separated by a blank line.
 ```
 BAL: Each line of minutes must be separated by a blank line.
 
 BC: Just like this!
 ```
 
-```
 Text within a single paragraph should all be on one line, because GitHub Markdown in issues preserves newlines.
-
+```
 We don't want paragraphs
 to be too skinny, like
 this one!
 ```
 
+Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub
 ```
-   * Lists that start with 3 spaces and use `*` to start items are recognized by both TWiki and GitHub.
+   * One
+   * Two
 ```
 
 ```
