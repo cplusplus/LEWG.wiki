@@ -4,49 +4,6 @@ Please use these templates (Notice - templates are in Markdown format, so it's i
 
 Go over the [Formatting Highlights](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates#formatting-highlights) section to get more info on the recommended format. 
 
-## Github Issue Updates Page Template
-
-* The GitHub summary should be shorter than the one in the minutes.
-* Please make sure the GitHub summary doesn't include full minutes, as the GitHub is public.
-* Keeping the summary short will allow attendees to get a brief history of the discussion prior to the meeting. 
-
-```
-## YYYY-MM-DD Library Evolution <Telecon/On-site meeting name>
-
-LEWG discussed "[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION" on <telecon/meeting name> ([Full Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD))
-
-__Chair:__ 
-
-__Champion:__ 
-
-__Minute Taker:__
-
-
-### Summary
-
-@TODO by chair
-(Please include important polls here in the following format)
-
-__POLL:__
-
-|SF|F|N|A|SA|
-|-|-|-|-|-|
-|0|0|0|0|0|
-
-__Attendance:__ 
-
-__# of Authors:__ 
-
-__Author's Position:__ 
-
-__Outcome:__ 
-
-### Next Steps
-
-@TODO by chair
-
-```
-
 ## TWiki Minutes Page Template
 
 The name of the page should be `PNNNN`.
