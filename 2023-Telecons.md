@@ -27,10 +27,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-09-12<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
-<td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-19">PXXXX Minutes</a>
-<td>Ben Craig
+<td><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
+<br/><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td>B3
+<br/>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2810#Library-Evolution-2023-09-19">P2810 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-09-19">PXXXX Minutes</a>
+<td>(TBD)
+<br/>Ben Craig
 <td>2023-09-19<br>15:00 to 16:30 UTC
 
 <tr>
