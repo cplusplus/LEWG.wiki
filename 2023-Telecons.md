@@ -41,8 +41,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
 <br/><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
 <td>Ben Craig
 <td>2023-09-26<br>15:00 to 16:30 UTC
 
@@ -56,7 +56,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2901R0">P2901R0</a>: Extending linear algebra support to batched operations (tentative)
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2901#Library-Evolution-2023-10-17">P2901Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2901#Library-Evolution-2023-10-17">P2901 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-10-17<br>15:00 to 16:30 UTC
 
