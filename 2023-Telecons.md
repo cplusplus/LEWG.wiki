@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
-<br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples (tentative)
+<br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2810#Library-Evolution-2023-09-19">P2810 Minutes</a>
