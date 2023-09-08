@@ -62,9 +62,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26 (tentative)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-24">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-24">P2875 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-10-24">PXXXX Minutes</a>
 <td>Billy Baker
 <td>2023-10-24<br>15:00 to 16:30 UTC
 
