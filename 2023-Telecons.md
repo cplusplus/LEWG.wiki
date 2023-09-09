@@ -54,21 +54,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-10-10<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2901R0">P2901R0</a>: Extending linear algebra support to batched operations (tentative)
+<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
+<br/><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus (tentative)
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2901#Library-Evolution-2023-10-17">P2901 Minutes</a>
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2767#Library-Evolution-2023-10-17">P2767 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-10-17<br>15:00 to 16:30 UTC
 
 
 <tr>
-<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
-<br/><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus (tentative)
+<td><a href="https://wg21.link/P2901R0">P2901R0</a>: Extending linear algebra support to batched operations (tentative)
+<br/>2023-11 Kona Meeting Planning
 <td>B3
 <br/>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-24">P2875 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2767#Library-Evolution-2023-10-24">P2767 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2901#Library-Evolution-2023-10-24">P2901 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/2023-11-Kona-Library-Evolution-Meeting-Planning">Kona 2023-11 Planning</a>
 <td>Billy Baker
+<br/>Inbal Levi
 <td>2023-10-24<br>15:00 to 16:30 UTC
 
 </table>
