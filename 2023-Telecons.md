@@ -47,7 +47,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-09-26<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded mdspan layouts (tentative)
+<td><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded mdspan layouts
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-10-10">P2642 Minutes</a>
 <td>Ben Craig
