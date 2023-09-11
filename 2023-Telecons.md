@@ -27,11 +27,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-09-12<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
+<td><a href="https://isocpp.org/files/papers/P0843R9.html">P0843R9</a>: inplace_vector (review R9, in electronic poll)
+<br/><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
 <br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2810#Library-Evolution-2023-09-19">P2810 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P0843#Library-Evolution-2023-09-19">P0843 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2810#Library-Evolution-2023-09-19">P2810 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-09-19">P2141 Minutes</a>
 <td>Inbal Levi
 <br/>Ben Craig
