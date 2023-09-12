@@ -11,20 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2909R1">P2909R1</a>: Fix formatting of code units as integers
-<br/><a href="https://wg21.link/P2833R1">P2833R1</a>: Freestanding Library: inout expected span
-<br/><a href="https://wg21.link/P2447R4">P2447R4</a>: std::span over an initializer list
-<td>B3
-<br/>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2909#Library-Evolution-2023-09-12">P2909 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2833#Library-Evolution-2023-09-12">P2833 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2447#Library-Evolution-2023-09-12">P2447 Minutes</a>
-<br/>
-<td>Fabio Fracassi
-<td>2023-09-12<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://isocpp.org/files/papers/P2542R4.html">P2542R4</a>: views::concat
 <br/><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
 <br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
@@ -284,5 +270,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2019#Library-Evolution-2023-09-05">P2019 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-09-05<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2909R1">P2909R1</a>: Fix formatting of code units as integers
+<br/><a href="https://wg21.link/P2833R1">P2833R1</a>: Freestanding Library: inout expected span
+<br/><a href="https://wg21.link/P2447R4">P2447R4</a>: std::span over an initializer list
+<td>B3
+<br/>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2909#Library-Evolution-2023-09-12">P2909 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2833#Library-Evolution-2023-09-12">P2833 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2447#Library-Evolution-2023-09-12">P2447 Minutes</a>
+<br/>
+<td>Fabio Fracassi
+<td>2023-09-12<br>15:00 to 16:30 UTC
 
 </table>
