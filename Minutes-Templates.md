@@ -13,12 +13,12 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 ```
 ---+ [[https://wg21.link/PNNNN][PNNNN]]: DESCRIPTION
 
+*[[https://wg21.link/PNNNN/status][GitHub Issue]]*
+
 
 <h2 id="Library-Evolution-YYYY-MM-DD">Library Evolution Telecon YYYY-MM-DD</h2>
 
 *[[https://wg21.link/PNNNNRM][PNNNNRM]]: DESCRIPTION (notice: this should be the *specific* revision discussed)
-
-*[[https://wg21.link/PNNNN/status][GitHub Issue]]*
 
 *Champion:*
 
@@ -38,7 +38,6 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 ---+++ Minutes
 
-TODO
 
 (polls format)
 
