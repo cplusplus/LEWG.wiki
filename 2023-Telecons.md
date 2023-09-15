@@ -11,7 +11,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2542R4.html">P2542R4</a>: views::concat
+<td><a href="https://isocpp.org/files/papers/P2542R5.html">P2542R5</a>: <code>views::concat</code>
 <br/><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
 <br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
 <td>B3
