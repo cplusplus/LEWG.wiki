@@ -10,9 +10,9 @@
 
 LEWG discussed "[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION" on <telecon/meeting name> ([Full Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD))
 
-__Chair:__ 
-
 __Champion:__ 
+
+__Chair:__ 
 
 __Minute Taker:__
 
