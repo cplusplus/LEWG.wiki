@@ -20,8 +20,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2542#Library-Evolution-2023-09-19">P2542 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2810#Library-Evolution-2023-09-19">P2810 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-09-19">P2141 Minutes</a>
-<td>Inbal Levi
-<br/>Ben Craig
+<td>Ben Craig
+<br/>Corentin Jabot
 <td>2023-09-19<br>15:00 to 16:30 UTC
 
 <tr>
