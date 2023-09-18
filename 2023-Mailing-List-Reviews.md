@@ -6,12 +6,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2867R0](https://wg21.link/P2867R0): Remove Deprecated strstreams From C++26 |B3|Corentin Jabot|2023-07-25| |[Status](https://wg21.link/P2867/status)|
 |[P2871R1](https://wg21.link/P2871R1): Remove Deprecated Unicode Conversion Facets |B3|Corentin Jabot|2023-09-05| |[Status](https://wg21.link/P2871/status)|
-|[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Corentin Jabot|2023-09-12| |[Status](https://wg21.link/P2895/status)|
+|[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Corentin Jabot|2023-09-18| |[Status](https://wg21.link/P2895/status)|
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2810R1](https://wg21.link/P2810R1): is_debugger_present is_replaceable |B3|Corentin Jabot|2023-09-19| |[Status](https://wg21.link/P2810/status)|
 |[P2863R0](https://wg21.link/P2863R0): Review Annex D for C++26 |B3|Corentin Jabot|2023-09-26| |[Status](https://wg21.link/P2863/status)|
 
 
