@@ -13,30 +13,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://isocpp.org/files/papers/P2542R5.html">P2542R5</a>: <code>views::concat</code>
 <br/><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
-<br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
 <td>B3
-<br/>B3
-<br/>B3
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2542#Library-Evolution-2023-09-19">P2542 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2810#Library-Evolution-2023-09-19">P2810 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-09-19">P2141 Minutes</a>
 <td>Ben Craig
 <br/>Corentin Jabot
 <td>2023-09-19<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
-<br/><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
+<td><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
+<br/><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-09-19">P2141 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
 <td>Ben Craig
 <td>2023-09-26<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded mdspan layouts
+<td><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
+<br/><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded mdspan layouts
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-10-10">P2642 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-10-10">P2642 Minutes</a>
 <td>Ben Craig
 <td>2023-10-10<br>15:00 to 16:30 UTC
 
