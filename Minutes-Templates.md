@@ -28,13 +28,11 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 ---+++ Attendees
 
+   * TODO: Minute takers, please record this. Attendees, please help by adding yourselves.
+
 ---++++ Remote
 
-   * TODO: Minute takers, please record this. Attendees, please help by adding yourselves.
-
 ---++++ In-Person
-
-   * TODO: Minute takers, please record this. Attendees, please help by adding yourselves.
 
 ---+++ Minutes
 
