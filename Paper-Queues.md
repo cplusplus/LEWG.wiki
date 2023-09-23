@@ -18,6 +18,8 @@
 | [Ready for Electronic Poll](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+label%3Aready-for-library-evolution-electronic-poll+-label%3Ascheduled-for-library-evolution) | ![# of Papers](https://img.shields.io/github/issues-search/cplusplus/papers?color=black&label=%20&query=is%3Aissue+is%3Aopen+label%3ALEWG+label%3Aready-for-library-evolution-electronic-poll+-label%3Ascheduled-for-library-evolution) |
 | [Scheduled for Electronic Poll](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+label%3Aready-for-library-evolution-electronic-poll+label%3Ascheduled-for-library-evolution) | ![# of Papers](https://img.shields.io/github/issues-search/cplusplus/papers?color=black&label=%20&query=is%3Aissue+is%3Aopen+label%3ALEWG+label%3Aready-for-library-evolution-electronic-poll+label%3Ascheduled-for-library-evolution) |
 
+is:issue is:open label:LEWG label:ready-for-library-evolution-electronic-poll label:scheduled-for-library-evolution 
+
 ## Library Incubator Paper Queues
 
 | Paper Queue | # of Papers |
