@@ -11,16 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
-<br/><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-09-19">P2141 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
-<td>Ben Craig
-<td>2023-09-26<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
 <br/><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded mdspan layouts
 <td>B3
@@ -285,5 +275,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <br/>Corentin Jabot
 <td>2023-09-19<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
+<br/><a href="https://wg21.link/P2075R2">P2075R2</a>: Philox as an extension of the C++ RNG engines
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-09-19">P2141 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
+<td>Ben Craig
+<td>2023-09-26<br>15:00 to 16:30 UTC
 
 </table>
