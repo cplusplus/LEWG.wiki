@@ -266,7 +266,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-09-12<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2542R5.html">P2542R5</a>: <code>views::concat</code>
+<td><a href="https://isocpp.org/files/papers/D2542R6.html">D2542R6</a>: <code>views::concat</code>
 <br/><a href="https://wg21.link/P2810R1">P2810R1</a>: is_debugger_present is_replaceable
 <td>B3
 <br/>B2
