@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
-<br/><a href="https://wg21.link/P2642R0">P2642R0</a>: Padded mdspan layouts
+<br/><a href="https://wg21.link/P2642R3">P2642R3</a>: Padded mdspan layouts
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
