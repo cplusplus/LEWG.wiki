@@ -1,4 +1,4 @@
-   * Why does this utility go into the standard library?
+   * Why does this utility should go into the standard library?
    * Examples?
    * Implementation experience?
    * Usage experience?
