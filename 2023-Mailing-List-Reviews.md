@@ -4,12 +4,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2867R1](https://wg21.link/P2867R1): Remove Deprecated strstreams From C++26 |B3|Corentin Jabot|2023-10-02| |[Status](https://wg21.link/P2867/status)|
+
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P2863R0](https://wg21.link/P2863R0): Review Annex D for C++26 |B3|Corentin Jabot|2023-10-09| |[Status](https://wg21.link/P2863/status)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
@@ -28,3 +27,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2875R0](https://wg21.link/P2875R0): Undeprecate polymorphic_allocator::destroy For C++26|B3|Corentin Jabot|2023-09-05| Deferred to meeting review |[Status](https://wg21.link/P2875/status)|
 |[P2871R1](https://wg21.link/P2871R1): Remove Deprecated Unicode Conversion Facets |B3|Corentin Jabot|2023-09-04| Sep EP |[Status](https://wg21.link/P2871/status)|
 |[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Corentin Jabot|2023-09-18| The paper was not supported, requires more motivation to adding this approach to the standard library |[Status](https://wg21.link/P2895/status)|
+|[P2867R1](https://wg21.link/P2867R1): Remove Deprecated strstreams From C++26 |B3|Corentin Jabot|2023-10-02| Forwarded to electronic poll |[Status](https://wg21.link/P2867/status)|
