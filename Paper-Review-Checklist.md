@@ -1,3 +1,4 @@
+   * Why does this utility go into the standard library?
    * Examples?
    * Implementation experience?
    * Usage experience?
