@@ -11,16 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
-<br/><a href="https://wg21.link/P2642R3">P2642R3</a>: Padded mdspan layouts
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-10-10">P2642 Minutes</a>
-<td>Ben Craig
-<td>2023-10-10<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
 <br/><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus (tentative)
 <td>B3
@@ -285,5 +275,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-09-26">P2075 Minutes</a>
 <td>Ben Craig
 <td>2023-09-26<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2897R0">P2897R0</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
+<br/><a href="https://wg21.link/P2642R3">P2642R3</a>: Padded mdspan layouts
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-09-26">P2897 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-10-10">P2642 Minutes</a>
+<td>Ben Craig
+<td>2023-10-10<br>15:00 to 16:30 UTC
 
 </table>
