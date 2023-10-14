@@ -20,7 +20,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2023-10-17<br>15:00 to 16:30 UTC
 
-
 <tr>
 <td><a href="https://wg21.link/P2901R0">P2901R0</a>: Extending linear algebra support to batched operations (tentative)
 <br/>2023-11 Kona Meeting Planning
@@ -31,6 +30,44 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Billy Baker
 <br/>Inbal Levi
 <td>2023-10-24<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2944R2">P2944R2</a>: Comparisons for reference_wrapper (tentative)
+<br/><a href="https://wg21.link/p2767r1">P2767R1</a>: flat_map/flat_set omnibus (tentative)
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2944#Library-Evolution-2023-11-21">P2944 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2767#Library-Evolution-2023-11-21">P2767 Minutes</a>
+<td>TBD
+<td>2023-11-21<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-11-28">PXXXX Minutes</a>
+<td>TBD
+<td>2023-11-28<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-05">PXXXX Minutes</a>
+<td>TBD
+<td>2023-12-05<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-12">PXXXX Minutes</a>
+<td>TBD
+<td>2023-12-12<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-19">PXXXX Minutes</a>
+<td>TBD
+<td>2023-12-19<br>15:00 to 16:30 UTC
 
 </table>
 
