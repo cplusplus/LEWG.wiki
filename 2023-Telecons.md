@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-10-24<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2944R2">P2944R2</a>: Comparisons for reference_wrapper (tentative)
+<td><a href="https://wg21.link/P2944R2">P2944R2</a>: Comparisons for reference_wrapper
 <br/><a href="">PXXXXRX</a>: 
 <td>B3
 <br/>B3
