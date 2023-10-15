@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
-<br/><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus (tentative)
+<br/><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus
 <td>B3
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-10-17<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2901R0">P2901R0</a>: Extending linear algebra support to batched operations (tentative)
+<td><a href="https://wg21.link/P2901R1">P2901R1</a>: Extending linear algebra support to batched operations
 <br/>2023-11 Kona Meeting Planning
 <td>B3
 <br/>-
@@ -33,11 +33,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2944R2">P2944R2</a>: Comparisons for reference_wrapper (tentative)
-<br/><a href="https://wg21.link/p2767r1">P2767R1</a>: flat_map/flat_set omnibus (tentative)
+<br/><a href="">PXXXXRX</a>: 
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2944#Library-Evolution-2023-11-21">P2944 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2767#Library-Evolution-2023-11-21">P2767 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-11-21">PXXXX Minutes</a>
 <td>TBD
 <td>2023-11-21<br>15:00 to 16:30 UTC
 
