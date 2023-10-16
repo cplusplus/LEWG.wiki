@@ -5,6 +5,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2976R0](https://wg21.link/P2976R0): Freestanding Library: algorithm, numeric, and random |B3|Corentin Jabot|2023-10-10| |[Status](https://wg21.link/P2976/status)|
+|[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| |[Status](https://wg21.link/P2827/status)|
+
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
