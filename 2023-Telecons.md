@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2901R1">P2901R1</a>: Extending linear algebra support to batched operations
-<br/>2023-11 Kona Meeting Planning
+<br/>2023-11 Kona Meeting Schedule
 <td>B3
 <br/>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2901#Library-Evolution-2023-10-24">P2901 Minutes</a>
