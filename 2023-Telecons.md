@@ -11,14 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus
-<td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2767#Library-Evolution-2023-10-17">P2767 Minutes</a>
-<td>Fabio Fracassi
-<td>2023-10-17<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2901R1">P2901R1</a>: Extending linear algebra support to batched operations
 <br/>2023-11 Kona Meeting Schedule
 <td>B3
@@ -320,5 +312,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2642#Library-Evolution-2023-10-10">P2642 Minutes</a>
 <td>Ben Craig
 <td>2023-10-10<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2767R1">P2767R1</a>: flat_map/flat_set omnibus
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2767#Library-Evolution-2023-10-17">P2767 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-10-17<br>15:00 to 16:30 UTC
 
 </table>
