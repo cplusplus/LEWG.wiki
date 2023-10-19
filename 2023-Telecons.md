@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-11-21<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe (tentative)
+<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1255#Library-Evolution-2023-11-28">P1255 Minutes</a>
 <td>TBD
