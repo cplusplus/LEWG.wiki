@@ -40,7 +40,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-11-28<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point
+<td><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
 <br/><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines (tentative)
 <td>B2 (Address P2945)
 <br/>B3
