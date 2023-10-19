@@ -3,6 +3,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 ## Scheduled
 
 <table>
+
 <tr>
 <th>Subject
 <th>Bucket
@@ -39,9 +40,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-11-28<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-05">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point
+<br/><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines (tentative)
+<td>B2 (Address P2945)
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-12-05">P2075 Minutes</a>
 <td>TBD
 <td>2023-12-05<br>15:00 to 16:30 UTC
 
@@ -62,6 +66,58 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
+
+<table>
+
+<tr>
+<td><a href="https://wg21.link/P2921R0">P2921R0</a>: Exploring std::expected based API alternatives for buffer_queue
+<br/><a href="https://wg21.link/P0260R6">P0260R6</a>: C++ Concurrent Queues
+<br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
+<br/><a href="https://wg21.link/P2897R1">P2897R1</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
+<br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
+<br/><a href="https://wg21.link/P2933R0">P2933R0</a>: std::simd overloads for standard C++ <bit> header
+<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
+<br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
+<br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
+<br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
+
+<td>B3
+<br/>B3
+<br/>Waiting for EWG
+<br/>Requires wording review
+<br/>B3
+<br/>B2
+<br/>B2
+<br/>B3
+<br/>B3
+<br/>B3
+
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2921#Library-Evolution-2023-12-19">P2921 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P0260#Library-Evolution-2023-12-19">P0260 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-12-19">P2141 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-12-19">P2897 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2929#Library-Evolution-2023-12-19">P2929 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2933#Library-Evolution-2023-12-19">P2933 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2956#Library-Evolution-2023-12-19">P2956 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2959#Library-Evolution-2023-12-19">P2959 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2967#Library-Evolution-2023-12-19">P2967 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2985#Library-Evolution-2023-12-19">P2985 Minutes</a>
+<br/>
+
+<td>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+
+<td>2023-XX-XX<br>15:00 to 16:30 UTC
+
+</table>
 
 ## Major Topics for C++26
 
