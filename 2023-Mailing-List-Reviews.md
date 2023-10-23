@@ -13,12 +13,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
+|[P0870R5](https://wg21.link/P0870R5): A proposal for a type trait to detect narrowing conversions |B3|Corentin Jabot|2023-11-21| |[Status](https://wg21.link/P0870/status)|
+|[P2872R2](https://wg21.link/P2872R2): Remove wstring_convert From C++26 |B3|Corentin Jabot|2023-11-28| |[Status](https://wg21.link/P2872/status)|
+|[LWG3918](https://cplusplus.github.io/LWG/issue3918): std::uninitialized_move/_n and guaranteed copy elision |B3|Corentin Jabot|2023-12-05| |[Status](https://wg21.link/lwg3918/status)|
+
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2968R0](https://wg21.link/P2968R0): Make std::ignore a first-class object |B3|Corentin Jabot|2023-10-23| |[Status](https://wg21.link/P2968/status)|
+
 
 
 ## Past
