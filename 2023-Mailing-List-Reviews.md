@@ -6,17 +6,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2976R0](https://wg21.link/P2976R0): Freestanding Library: algorithm, numeric, and random |B3|Corentin Jabot|2023-10-10| |[Status](https://wg21.link/P2976/status)|
 |[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| |[Status](https://wg21.link/P2827/status)|
+|[P2968R0](https://wg21.link/P2968R0): Make std::ignore a first-class object |B3|Corentin Jabot|2023-10-23| |[Status](https://wg21.link/P2968/status)|
+
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 
-
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2968R0](https://wg21.link/P2968R0): Make std::ignore a first-class object |B3|Corentin Jabot|2023-10-23| |[Status](https://wg21.link/P2968/status)|
+
 
 ## Past
 
