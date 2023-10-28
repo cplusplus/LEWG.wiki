@@ -24,11 +24,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2944R2">P2944R2</a>: Comparisons for reference_wrapper
-<br/><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26 (tentative)
 <td>B3
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2944#Library-Evolution-2023-11-21">P2944 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
 <td>Ben Craig
 <td>2023-11-21<br>15:00 to 16:30 UTC
 
@@ -50,9 +47,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-12-05<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
+<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26 (tentative)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-12">PXXXX Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-12">PXXXX Minutes</a>
 <td>TBD
 <td>2023-12-12<br>15:00 to 16:30 UTC
 
