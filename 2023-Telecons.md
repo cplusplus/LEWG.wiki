@@ -19,19 +19,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-11-21<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
+<td><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines (tentative)
+<br/><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1255#Library-Evolution-2023-11-28">P1255 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-11-28">P2075 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1255#Library-Evolution-2023-11-28">P1255 Minutes</a>
 <td>TBD
 <td>2023-11-28<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
-<br/><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines (tentative)
+<br/>
 <td>B2 (Address P2945)
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-12-05">P2075 Minutes</a>
 <td>TBD
 <td>2023-12-05<br>15:00 to 16:30 UTC
 
