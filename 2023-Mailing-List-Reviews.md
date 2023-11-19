@@ -4,7 +4,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2976R0](https://wg21.link/P2976R0): Freestanding Library: algorithm, numeric, and random |B3|Corentin Jabot|2023-10-10| |[Status](https://wg21.link/P2976/status)|
 |[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| |[Status](https://wg21.link/P2827/status)|
 |[P2968R0](https://wg21.link/P2968R0): Make std::ignore a first-class object |B3|Corentin Jabot|2023-10-23| |[Status](https://wg21.link/P2968/status)|
 
@@ -37,3 +36,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2871R1](https://wg21.link/P2871R1): Remove Deprecated Unicode Conversion Facets |B3|Corentin Jabot|2023-09-04| Sep EP |[Status](https://wg21.link/P2871/status)|
 |[P2895R0](https://wg21.link/P2895R0): noncopyable and nonmoveable utility classes|B3|Corentin Jabot|2023-09-18| The paper was not supported, requires more motivation to adding this approach to the standard library |[Status](https://wg21.link/P2895/status)|
 |[P2867R1](https://wg21.link/P2867R1): Remove Deprecated strstreams From C++26 |B3|Corentin Jabot|2023-10-02| Forwarded to electronic poll |[Status](https://wg21.link/P2867/status)|
+|[P2976R0](https://wg21.link/P2976R0): Freestanding Library: algorithm, numeric, and random |B3|Corentin Jabot|2023-10-10| Forwarded to electronic poll |[Status](https://wg21.link/P2976/status)|
