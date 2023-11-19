@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3019#Library-Evolution-2023-11-21">P3019 Minutes</a>
 <td>Inbal Levi
-<td>2023-11-21<br>15:00 to 16:30 UTC
+<td>2023-11-21<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines
@@ -26,7 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-11-28">P2075 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1255#Library-Evolution-2023-11-28">P1255 Minutes</a>
 <td>Ben Craig
-<td>2023-11-28<br>15:00 to 16:30 UTC
+<td>2023-11-28<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
@@ -34,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2 (Address P2945)
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
 <td>TBD
-<td>2023-12-05<br>15:00 to 16:30 UTC
+<td>2023-12-05<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26 (tentative)
@@ -44,14 +44,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-12">PXXXX Minutes</a>
 <td>TBD
-<td>2023-12-12<br>15:00 to 16:30 UTC
+<td>2023-12-12<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD (tentative)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-2023-12-19">PXXXX Minutes</a>
 <td>TBD
-<td>2023-12-19<br>15:00 to 16:30 UTC
+<td>2023-12-19<br>16:00 to 17:30 UTC
 
 </table>
 
@@ -105,7 +105,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>TBD
 <br/>TBD
 
-<td>2023-XX-XX<br>15:00 to 16:30 UTC
+<td>2023-XX-XX<br>16:00 to 17:30 UTC
 
 </table>
 
