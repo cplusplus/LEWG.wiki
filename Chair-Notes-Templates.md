@@ -59,6 +59,7 @@ __Minute Taker:__
 __Start:__ YYYY-MM-DD HH:MM TIMEZONE
 
 Does this paper have:
+   * Why this facility should go into the standard library?
    * Examples?
    * Field experience?
       * Implementation experience?
@@ -67,13 +68,10 @@ Does this paper have:
    * Performance considerations?
    * Discussion of prior art?
    * Changes Library Evolution previously requested?
+   * Support for "std::format", "hash", and allocators (if required)?
    * Wording?
-   * Breaking changes?
    * Feature test macro?
    * Freestanding?
-   * Format and/or iostream support?
-   * Hash support?
-   * Allocator support?
 
 Pros:
 
