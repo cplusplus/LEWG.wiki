@@ -39,18 +39,19 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 (polls format)
 
-__POLL:__
+__POLL: poll text here__
 
-|SF|F|N|A|SA|
-|0|0|0|0|0|
+|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|-|-|-|-|-|
+| | | | | |
 
 __Attendance:__ 
 
-__# of Authors:__ 
+__# of Authors:__
 
-__Author's Position:__ 
+__Author Position:__
 
-__Outcome:__ 
+__Outcome:__
 
 ---+++ Zoom Chat / Mattermost
 
