@@ -39,7 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2 (Address P2945)
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
-<td>TBD
+<td>Fabio
 <td>2023-12-05<br>16:00 to 17:30 UTC
 
 <tr>
