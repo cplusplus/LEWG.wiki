@@ -12,7 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
+<td>**Administrative Information**
+<br/><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3019#Library-Evolution-2023-11-21">P3019 Minutes</a>
 <td>Inbal Levi
