@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td>**Administrative Information**
-<br/><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3019#Library-Evolution-2023-11-21">P3019 Minutes</a>
-<td>Inbal Levi
-<td>2023-11-21<br>16:00 to 17:30 UTC<br/> <i>(time shifted)<i>
 
 <tr>
 <td><a href="https://wg21.link/P1068R9">P1068R9</a>: Vector API for random number generation
@@ -33,12 +26,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-11-28<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point (tentative)
-<br/><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
+<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization (tentative)
 <td>B2
-<br/>B2 (Address P2945)
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-12-19">P2999 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-12-05<br>16:00 to 17:30 UTC
 
@@ -53,9 +43,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-12-12<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization (tentative)
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-12-19">P2999 Minutes</a>
+<td><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point (tentative)
+<br/><a href="https://wg21.link/P2985R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
+<td>B2
+<br/>B2 (Address P2945)
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
 <td>TBD
 <td>2023-12-19<br>16:00 to 17:30 UTC
 
@@ -416,5 +409,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>Inbal Levi
 <td>2023-10-24<br>15:00 to 16:30 UTC
 
+<tr>
+<td>**Administrative Information**
+<br/><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3019#Library-Evolution-2023-11-21">P3019 Minutes</a>
+<td>Inbal Levi
+<td>2023-11-21<br>16:00 to 17:30 UTC<br/> <i>(time shifted)<i>
 
 </table>
