@@ -43,7 +43,7 @@ CJ: example
 
 __POLL: poll text here__
 
-| SF | WF | N | WA | SA |
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
