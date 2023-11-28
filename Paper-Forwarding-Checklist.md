@@ -1,6 +1,4 @@
-Before taking a forwarding poll, please go over the following
-
-Does this paper have:
+**The following should be reviewed before taking a forwarding poll:**
    * Why this facility should go into the standard library?
    * Examples?
    * Field experience?
