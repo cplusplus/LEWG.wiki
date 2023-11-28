@@ -4,7 +4,7 @@ Go over the [Formatting Highlights](https://github.com/cplusplus/LEWG/wiki/Minut
 
 ## TWiki Minutes Page Template
 
-The name of the page should be `PNNNN`.
+The name of the page should be `https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-YYYY-MM-DD`.
 
 For simultaneous discussion of multiple papers or subjects without a specific paper:
    * Include links for all relevant papers and their GitHub issues.
@@ -30,18 +30,20 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
    * TODO: Minute takers, please record this. Attendees, please help by adding yourselves.
 
----++++ Remote
-
----++++ In-Person
 
 ---+++ Minutes
 
+(please keep one line of space between each comment)
+
+IL: example
+
+CJ: example
 
 (polls format)
 
 __POLL: poll text here__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+| SF | WF | N | WA | SA |
 |-|-|-|-|-|
 | | | | | |
 
@@ -53,7 +55,7 @@ __Author Position:__
 
 __Outcome:__
 
----+++ Zoom Chat / Mattermost
+---+++ Zoom Chat
 
 <verbatim>
 TODO
@@ -87,7 +89,7 @@ BAL: Each line of minutes must be separated by a blank line.
 BC: Just like this!
 ```
 
-Text within a single paragraph should all be on one line, because GitHub Markdown in issues preserves newlines.
+Text within a single paragraph should all be on one line because GitHub Markdown in issues preserves newlines.
 ```
 We don't want paragraphs
 to be too skinny, like
