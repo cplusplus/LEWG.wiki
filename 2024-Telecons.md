@@ -1,0 +1,150 @@
+History, status, and review outcomes can be found by visiting the GitHub Issue for the paper: `wg21.link/PNNNN/github`.
+
+## Scheduled
+
+<table>
+
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-02">P1255 Minutes</a>
+<td>TBD
+<td>2024-01-02<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXXRX#Library-Evolution-2024-01-09">PXXXX Minutes</a>
+<td>TBD
+<td>2023-01-09<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXXRX#Library-Evolution-2024-01-16">PXXXX Minutes</a>
+<td>TBD
+<td>2023-01-16<br>16:00 to 17:30 UTC
+
+</table>
+
+## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
+
+<table>
+
+<tr>
+<td><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
+<br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
+<br/><a href="https://wg21.link/P2997R0">P2997R0</a>: Removing the common reference requirement from the indirectly invocable concepts
+<br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
+<br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
+<br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
+<br/><a href="https://wg21.link/P2988R0">P2988R0</a>: std::optional<T&>
+<br/><a href="https://wg21.link/P2988R0">P2689R2</a>: atomic_accessor
+<br/><a href="https://wg21.link/P2988R0">P1030R6</a>: std::filesystem::path_view
+<br/><a href="https://wg21.link/P2921R0">P2921R0</a>: Exploring std::expected based API alternatives for buffer_queue
+<br/><a href="https://wg21.link/P0260R6">P0260R6</a>: C++ Concurrent Queues
+<br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
+<br/><a href="https://wg21.link/P2897R1">P2897R1</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
+<br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
+<br/><a href="https://wg21.link/P2933R0">P2933R0</a>: std::simd overloads for standard C++ <bit> header
+<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
+<br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
+<br/><a href="https://wg21.link/P2985R0">P1708R0</a>: Simple Statstics functions
+
+<td>
+<br/>B2
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2876#Library-Evolution-2023-12-19">P2876 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2846#Library-Evolution-2023-12-19">P2846 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2997#Library-Evolution-2023-12-19">P2997 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2786#Library-Evolution-2023-12-19">P2786 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2959#Library-Evolution-2023-12-19">P2959 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2967#Library-Evolution-2023-12-19">P2967 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2988#Library-Evolution-2023-12-19">P2988 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2689#Library-Evolution-2023-12-19">P2689 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1030#Library-Evolution-2023-12-19">P1030 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2921#Library-Evolution-2023-12-19">P2921 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P0260#Library-Evolution-2023-12-19">P0260 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2141#Library-Evolution-2023-12-19">P2141 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2897#Library-Evolution-2023-12-19">P2897 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2929#Library-Evolution-2023-12-19">P2929 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2933#Library-Evolution-2023-12-19">P2933 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2956#Library-Evolution-2023-12-19">P2956 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2985#Library-Evolution-2023-12-19">P2985 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1708#Library-Evolution-2023-12-19">P1708 Minutes</a>
+
+<td>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+
+<td>2023-XX-XX<br>16:00 to 17:30 UTC
+
+</table>
+
+## Major Topics Left for C++26
+
+* Customization points.
+* Senders and receivers.
+  * `async_scope`.
+  * Parallel algorithms integration.
+* Networking.
+* Ranges.
+* Linear algebra and `mdspan`.
+  * `mdarray`.
+* Units.
+* Freestanding.
+* Coroutines.
+  * `std::lazy`.
+* Reflection.
+* `std::simd`.
+
+## Past
+<table>
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+</table>
