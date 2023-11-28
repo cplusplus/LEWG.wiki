@@ -18,11 +18,10 @@ Chair Guide
   * [Writing](https://github.com/cplusplus/LEWG/wiki/Writing-Polls)
   * [Interpreting](https://github.com/cplusplus/LEWG/wiki/Interpreting-Polls)
 * Checklists
-  * [Meeting](https://github.com/cplusplus/LEWG/wiki/Meeting-Checklists)
-  * [Paper Review](https://github.com/cplusplus/LEWG/wiki/Paper-Review-Checklist)
+  * [Meeting Checklist](https://github.com/cplusplus/LEWG/wiki/Meeting-Checklists)
   * [Paper Forwarding Checklist](https://github.com/cplusplus/LEWG/wiki/Paper-Forwarding-Checklist) (Mandatory!)
-  * [Mailing List Review](https://github.com/cplusplus/LEWG/wiki/Mailing-List-Review-Checklists)
-  * [GitHub Issue Update](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Checklist)
+  * [Mailing List Review Checklist](https://github.com/cplusplus/LEWG/wiki/Mailing-List-Review-Checklists)
+  * [GitHub Issue Update Checklist](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Checklist)
 * Templates
   * [Wiki Minutes Template](https://github.com/cplusplus/LEWG/wiki/Wiki-Minutes-Templates)
   * [GitHub Issue Template](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Templates)
