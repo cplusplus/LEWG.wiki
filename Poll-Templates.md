@@ -32,6 +32,9 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
+
 ```
 
 ### Approval Poll
@@ -50,6 +53,9 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
+
 ```
 
 ### Direction Poll
@@ -68,6 +74,8 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
 ```
 
 ### Forwarding Polls
@@ -88,6 +96,8 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
 ```
 
 #### Via Electronic Poll Without Modifications
@@ -106,6 +116,8 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
 ```
 
 #### Direct With Modifications
@@ -124,6 +136,8 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
 ```
 
 #### Direct Without Modifications
@@ -142,4 +156,6 @@ __# of Authors:__
 __Author Position:__
 
 __Outcome:__
+
+__Comments:__
 ```
