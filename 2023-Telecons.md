@@ -11,17 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-<tr>
-<td><a href="https://wg21.link/P1068R9">P1068R9</a>: Vector API for random number generation
-<br/><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines
-<td>B2 (issue from LWG)
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-11-28">P1068 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-11-28">P2075 Minutes</a>
-<td>Ben Craig
-<td>2023-11-28<br>16:00 to 17:30 UTC
-
 <tr>
 <td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization (tentative)
 <td>B2
@@ -413,5 +402,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3019#Library-Evolution-2023-11-21">P3019 Minutes</a>
 <td>Inbal Levi
 <td>2023-11-21<br>16:00 to 17:30 UTC<br/> <i>(time shifted)<i>
+
+<tr>
+<td><a href="https://wg21.link/P1068R9">P1068R9</a>: Vector API for random number generation
+<br/><a href="https://wg21.link/P2075R3">P2075R3</a>: Philox as an extension of the C++ RNG engines
+<td>B2 (issue from LWG)
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1068#Library-Evolution-2023-11-28">P1068 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-11-28">P2075 Minutes</a>
+<td>Ben Craig
+<td>2023-11-28<br>16:00 to 17:30 UTC
 
 </table>
