@@ -8,7 +8,9 @@
 ```
 ## YYYY-MM-DD Library Evolution <Telecon/On-site meeting name>
 
-LEWG discussed "[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION" on <telecon/meeting name> ([Full Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD))
+[PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION
+
+[YYYY-MM-DD Library Evolution Telecon Minutes](https://wiki.edg.com/bin/view/Wg21teleconsYYYY/PXXXX#Library-Evolution-YYYY-MM-DD)
 
 __Champion:__ 
 
