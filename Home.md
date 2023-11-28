@@ -1,10 +1,12 @@
 Telecons
+* [2024](https://github.com/cplusplus/LEWG/wiki/2024-Telecons)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Telecons)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Telecons)
 * [2021](https://github.com/cplusplus/LEWG/wiki/2021-Telecons)
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Telecons)
 
 Mailing List Reviews
+* [2024](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Mailing-List-Reviews)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Mailing-List-Reviews)
 * [2021](https://github.com/cplusplus/LEWG/wiki/2021-Mailing-List-Reviews)
@@ -22,7 +24,7 @@ Chair Guide
   * [Mailing List Review](https://github.com/cplusplus/LEWG/wiki/Mailing-List-Review-Checklists)
   * [GitHub Issue Update](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Checklist)
 * Templates
-  * [Wiki Minutes Template](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates)
+  * [Wiki Minutes Template](https://github.com/cplusplus/LEWG/wiki/Wiki-Minutes-Templates)
   * [GitHub Issue Template](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Templates)
   * [Polls](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
   * [Outcomes](https://github.com/cplusplus/LEWG/wiki/Outcome-Templates)
