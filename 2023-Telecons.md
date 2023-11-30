@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization (tentative)
+<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-12-19">P2999 Minutes</a>
 <td>Fabio Fracassi
