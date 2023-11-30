@@ -33,8 +33,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3015R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
 <td>B2
 <br/>B2 (Address P2945)
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
 <td>TBD
 <td>2023-12-19<br>16:00 to 17:30 UTC
 
