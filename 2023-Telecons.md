@@ -29,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-12-12<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point (tentative)
+<td><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point
 <br/><a href="https://wg21.link/P3015R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point (tentative)
 <td>B2
 <br/>B2 (Address P2945)
