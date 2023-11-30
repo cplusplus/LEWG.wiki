@@ -12,26 +12,53 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe (tentative)
+<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-02">P1255 Minutes</a>
 <td>TBD
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXXRX#Library-Evolution-2024-01-09">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-09">P2846 Minutes</a>
 <td>TBD
 <td>2023-01-09<br>16:00 to 17:30 UTC
 
-
 <tr>
-<td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design (tentative)
+<td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-16">P3019 Minutes</a>
 <td>TBD
 <td>2023-01-16<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-23">PXXXX Minutes</a>
+<td>TBD
+<td>2023-01-23<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-30">PXXXX Minutes</a>
+<td>TBD
+<td>2023-01-30<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-06">PXXXX Minutes</a>
+<td>TBD
+<td>2023-02-06<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-13">PXXXX Minutes</a>
+<td>TBD
+<td>2023-02-13<br>16:00 to 17:30 UTC
 
 </table>
 
@@ -41,7 +68,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
-<br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <br/><a href="https://wg21.link/P2997R0">P2997R0</a>: Removing the common reference requirement from the indirectly invocable concepts
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
