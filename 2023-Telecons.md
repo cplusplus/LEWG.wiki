@@ -19,7 +19,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-12-05<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26 (tentative)
+<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
 <br/><a href="https://wg21.link/P2968R0">P2968R0</a>: Make std::ignore a first-class object
 <td>B3
 <br/>B3
