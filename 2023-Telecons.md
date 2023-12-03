@@ -25,7 +25,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2968#Library-Evolution-2023-12-12">P2968 Minutes</a>
-<td>TBD
+<td>Corentin Jabot
 <td>2023-12-12<br>16:00 to 17:30 UTC
 
 <tr>
