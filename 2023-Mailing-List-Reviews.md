@@ -5,15 +5,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| |[Status](https://wg21.link/P2827/status)|
-
+|[P0870R5](https://wg21.link/P0870R5): A proposal for a type trait to detect narrowing conversions |B3|Corentin Jabot|2023-12-04| |[Status](https://wg21.link/P0870/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P0870R5](https://wg21.link/P0870R5): A proposal for a type trait to detect narrowing conversions |B3|Corentin Jabot|2023-12-05| |[Status](https://wg21.link/P0870/status)|
-|[P2872R2](https://wg21.link/P2872R2): Remove wstring_convert From C++26 |B3|Corentin Jabot|2023-12-12| |[Status](https://wg21.link/P2872/status)|
-|[LWG3918](https://cplusplus.github.io/LWG/issue3918): std::uninitialized_move/_n and guaranteed copy elision |B3|Corentin Jabot|2023-12-19| |[Status](https://wg21.link/lwg3918/status)|
+|[P2872R2](https://wg21.link/P2872R2): Remove wstring_convert From C++26 |B3|Corentin Jabot|2023-12-11| |[Status](https://wg21.link/P2872/status)|
+|[LWG3918](https://cplusplus.github.io/LWG/issue3918): std::uninitialized_move/_n and guaranteed copy elision |B3|Corentin Jabot|2023-12-18| |[Status](https://wg21.link/lwg3918/status)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
