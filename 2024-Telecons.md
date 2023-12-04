@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-09">P2846 Minutes</a>
-<td>Ben Craig (tentative)
+<td>Ben Craig
 <td>2023-01-09<br>16:00 to 17:30 UTC
 
 <tr>
