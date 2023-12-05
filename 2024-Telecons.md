@@ -107,7 +107,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B3
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2876#Library-Evolution-2023-12-19">P2876</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2997#Library-Evolution-2023-12-19">P2997</a>
@@ -128,7 +127,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P1708#Library-Evolution-2023-12-19">P1708</a>
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
