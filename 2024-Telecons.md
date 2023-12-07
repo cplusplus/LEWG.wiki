@@ -37,7 +37,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-01-16<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object (tentative)
+<td><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
 <td>TBD
