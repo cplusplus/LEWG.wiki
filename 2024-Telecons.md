@@ -71,7 +71,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <table>
 
 <tr>
-<td><a href="https://wg21.link/P2664R4">P2664R4</a>: Proposal to extend std::simd with permutation API
+<td><a href="https://wg21.link/P2855R1">P2855R1</a>: Member customization points for Senders and Receivers
+<br/><a href="https://wg21.link/P2664R4">P2664R4</a>: Proposal to extend std::simd with permutation API
 <br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
 <br/><a href="https://wg21.link/P2997R0">P2997R0</a>: Removing the common reference requirement from the indirectly invocable concepts
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
@@ -90,7 +91,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
 <br/><a href="https://wg21.link/P2985R0">P1708R0</a>: Simple Statstics functions
 
-<td>
+<td>B2
 <br/>B2
 <br/>B2
 <br/>B3
@@ -110,7 +111,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2855#Library-Evolution-2024-01-01">P2855</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2876#Library-Evolution-2024-01-01">P2876</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2997#Library-Evolution-2024-01-01">P2997</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library-Evolution-2024-01-01">P2786</a>
@@ -130,6 +132,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1708#Library-Evolution-2024-01-01">P1708</a>
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
