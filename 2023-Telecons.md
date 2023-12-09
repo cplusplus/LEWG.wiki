@@ -13,13 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-12-19">P2999 Minutes</a>
-<td>Fabio Fracassi
-<td>2023-12-05<br>16:00 to 17:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
 <br/><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
 <br/><a href="https://wg21.link/P2968R0">P2968R0</a>: Make std::ignore a first-class object
 <td>B2
@@ -337,5 +330,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2075#Library-Evolution-2023-11-28">P2075 Minutes</a>
 <td>Ben Craig
 <td>2023-11-28<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-12-19">P2999 Minutes</a>
+<td>Fabio Fracassi
+<td>2023-12-05<br>16:00 to 17:30 UTC
 
 </table>
