@@ -30,16 +30,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-01-09<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-16">P3019 Minutes</a>
+<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
+<br/><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
+<td>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-10-17">P2999 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-16">P3019 Minutes</a>
 <td>Fabio Fracassi (tentative)
 <td>2023-01-16<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
+<td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
+<br/><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
+<td>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
 <td>TBD
 <td>2023-01-23<br>16:00 to 17:30 UTC
 
