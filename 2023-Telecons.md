@@ -26,13 +26,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-12-12<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point
+<td><a href="https://wg21.link/P0870R5">P0870R5</a>: A proposal for a type trait to detect narrowing conversions
+<br/><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point
 <br/><a href="https://wg21.link/P3015R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point
-<td>B2
+<td>B2 (design question from LWG)
+<br/>B2
 <br/>B2 (Address P2945)
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P0870#Library-Evolution-2023-12-19">P0870 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
-<td>Inbal Levi
+<td>Corentin Jabot
+<br/>Inbal Levi
 <td>2023-12-19<br>16:00 to 17:30 UTC
 
 </table>
