@@ -13,13 +13,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
-<br/><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
 <br/><a href="https://isocpp.org/files/papers/P2968R1.html">P2968R1</a>: Make std::ignore a first-class object
-<td>B2
-<br/>B3
+<td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-10-17">P2999 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2968#Library-Evolution-2023-12-12">P2968 Minutes</a>
 <td>Fabio Fracassi
 <br/>Corentin Jabot
