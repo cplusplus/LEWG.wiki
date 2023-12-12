@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
 <br/><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
-<br/><a href="https://isocpp.org/files/papers/D2968R1.html">D2968R1</a>: Make std::ignore a first-class object
+<br/><a href="https://isocpp.org/files/papers/P2968R1.html">P2968R1</a>: Make std::ignore a first-class object
 <td>B2
 <br/>B3
 <br/>B3
