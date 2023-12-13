@@ -54,14 +54,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-01-30<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-06">PXXXX Minutes</a>
 <td>TBD
 <td>2023-02-06<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td> **Last meeting before Feb 2024 electronic poll**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-13">PXXXX Minutes</a>
 <td>TBD
@@ -82,7 +83,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-02-27<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td> **Last meeting before Japan 2024**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-03-05">PXXXX Minutes</a>
 <td>TBD
