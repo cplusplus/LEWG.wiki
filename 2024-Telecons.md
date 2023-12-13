@@ -43,7 +43,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
-<td>Ben Craig (tentative)
+<td>Ben Craig
 <td>2023-01-23<br>16:00 to 17:30 UTC
 
 <tr>
