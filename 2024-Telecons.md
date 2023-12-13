@@ -31,8 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
-<td>B2
-<br/>B3
+<td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-16">P3019 Minutes</a>
 <td>Fabio Fracassi (tentative)
 <td>2023-01-16<br>16:00 to 17:30 UTC
