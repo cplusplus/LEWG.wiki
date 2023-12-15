@@ -12,17 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
-<br/><a href="https://isocpp.org/files/papers/P2968R1.html">P2968R1</a>: Make std::ignore a first-class object
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-10-17">P2999 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2968#Library-Evolution-2023-12-12">P2968 Minutes</a>
-<td>Fabio Fracassi
-<br/>Corentin Jabot
-<td>2023-12-12<br>16:00 to 17:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2999R3">P2999R3</a>: Sender Algorithm Customization
 <br/><a href="https://wg21.link/P0870R5">P0870R5</a>: A proposal for a type trait to detect narrowing conversions
 <br/><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point
@@ -340,5 +329,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-12-19">P2999 Minutes</a>
 <td>Fabio Fracassi
 <td>2023-12-05<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2999R2">P2999R2</a>: Sender Algorithm Customization
+<br/><a href="https://isocpp.org/files/papers/P2968R1.html">P2968R1</a>: Make std::ignore a first-class object
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-10-17">P2999 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2968#Library-Evolution-2023-12-12">P2968 Minutes</a>
+<td>Fabio Fracassi
+<br/>Corentin Jabot
+<td>2023-12-12<br>16:00 to 17:30 UTC
 
 </table>
