@@ -19,14 +19,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P1928R8">P1928R8</a>: std::simd - Merge data-parallel types from the Parallelism TS 2
-<br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
 <td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1928#Library-Evolution-2024-01-09">P1928 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-09">P2846 Minutes</a>
-<td>Billy Baker
-<br/>Ben Craig
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-30">PXXXX Minutes</a>
+<td>Fabio Fracassi
 <td>2023-01-09<br>16:00 to 17:30 UTC
 
 <tr>
@@ -47,10 +43,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2023-01-23<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
+<td><a href="https://wg21.link/P1928R8">P1928R8</a>: std::simd - Merge data-parallel types from the Parallelism TS 2
+<br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-30">PXXXX Minutes</a>
-<td>TBD
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1928#Library-Evolution-2024-01-09">P1928 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-09">P2846 Minutes</a>
+<td>Billy Baker
+<br/>Ben Craig
 <td>2023-01-30<br>16:00 to 17:30 UTC
 
 <tr>
