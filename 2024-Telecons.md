@@ -23,24 +23,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-16">P3019 Minutes</a>
 <td>Fabio Fracassi
-<td>2023-01-09<br>16:00 to 17:30 UTC
+<td>2024-01-09<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-30">PXXXX Minutes</a>
 <td>Fabio Fracassi
-<td>2023-01-16<br>16:00 to 17:30 UTC
+<td>2024-01-16<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
 <br/><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2875#Library-Evolution-2023-10-17">P2875 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2875#Library-Evolution-2024-10-17">P2875 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
 <td>Ben Craig
-<td>2023-01-23<br>16:00 to 17:30 UTC
+<td>2024-01-23<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P1928R8">P1928R8</a>: std::simd - Merge data-parallel types from the Parallelism TS 2
@@ -51,14 +51,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-09">P2846 Minutes</a>
 <td>Billy Baker
 <br/>Ben Craig
-<td>2023-01-30<br>16:00 to 17:30 UTC
+<td>2024-01-30<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P0842R10">P0843R10</a>: inplace_vector
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0842#Library-Evolution-2024-01-30">P0842 Minutes</a>
 <td>Inbal Levi
-<td>2023-02-06<br>16:00 to 17:30 UTC
+<td>2024-02-06<br>16:00 to 17:30 UTC
 
 
 <tr>
@@ -67,21 +67,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-13">PXXXX Minutes</a>
 <td>TBD
-<td>2023-02-13<br>16:00 to 17:30 UTC
+<td>2024-02-13<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-20">PXXXX Minutes</a>
 <td>TBD
-<td>2023-02-20<br>16:00 to 17:30 UTC
+<td>2024-02-20<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-27">PXXXX Minutes</a>
 <td>TBD
-<td>2023-02-27<br>16:00 to 17:30 UTC
+<td>2024-02-27<br>16:00 to 17:30 UTC
 
 <tr>
 <td> **Last meeting before Japan 2024**
@@ -89,7 +89,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-03-05">PXXXX Minutes</a>
 <td>TBD
-<td>2023-03-05<br>16:00 to 17:30 UTC
+<td>2024-03-05<br>16:00 to 17:30 UTC
 
 </table>
 
@@ -178,7 +178,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>TBD
 <br/>TBD
 
-<td>2023-XX-XX<br>16:00 to 17:30 UTC
+<td>2024-XX-XX<br>16:00 to 17:30 UTC
 
 </table>
 
