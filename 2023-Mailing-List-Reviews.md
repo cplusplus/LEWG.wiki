@@ -5,7 +5,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| |[Status](https://wg21.link/P2827/status)|
-|[P0870R5](https://wg21.link/P0870R5): A proposal for a type trait to detect narrowing conversions |B3|Corentin Jabot|2023-12-04| |[Status](https://wg21.link/P0870/status)|
 
 ## Scheduled
 
@@ -36,3 +35,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P2867R1](https://wg21.link/P2867R1): Remove Deprecated strstreams From C++26 |B3|Corentin Jabot|2023-10-02| Forwarded to electronic poll |[Status](https://wg21.link/P2867/status)|
 |[P2976R0](https://wg21.link/P2976R0): Freestanding Library: algorithm, numeric, and random |B3|Corentin Jabot|2023-10-10| Forwarded to electronic poll |[Status](https://wg21.link/P2976/status)|
 |[P2968R0](https://wg21.link/P2968R0): Make std::ignore a first-class object |B3|Corentin Jabot|2023-10-23| Deferred to meeting review |[Status](https://wg21.link/P2968/status)|
+|[P0870R5](https://wg21.link/P0870R5): A proposal for a type trait to detect narrowing conversions |B3|Corentin Jabot|2023-12-04|As [P2280](https://wg21.link/P2280) was approved for C++26, the author would make design adjustments, [P0870R6](https://wg21.link/P0870R6) will be seen by LEWG|[Status](https://wg21.link/P0870/status)|
