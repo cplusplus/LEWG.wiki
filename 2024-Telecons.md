@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-20">PXXXX Minutes</a>
-<td>TBD
+<td>Nevin Liber
 <td>2024-02-20<br>16:00 to 17:30 UTC
 
 <tr>
