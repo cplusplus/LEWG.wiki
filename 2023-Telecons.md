@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P2999R3">P2999R3</a>: Sender Algorithm Customization
-<br/><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point
-<br/><a href="https://wg21.link/P3015R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point
-<td>B2
-<br/>B2
-<br/>B2 (Address P2945)
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-10-17">P2999 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
-<td>Inbal Levi
-<td>2023-12-19<br>16:00 to 17:30 UTC
-
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -337,5 +324,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <br/>Corentin Jabot
 <td>2023-12-12<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2999R3">P2999R3</a>: Sender Algorithm Customization
+<br/><a href="https://wg21.link/P2945R0">P2945R0</a>: Additional format specifiers for time_point
+<br/><a href="https://wg21.link/P3015R0">P3015R0</a>: Rebuttal to Additional format specifiers for time_point
+<td>B2
+<br/>B2
+<br/>B2 (Address P2945)
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2999#Library-Evolution-2023-10-17">P2999 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P2945#Library-Evolution-2023-12-19">P2945 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2023/P3015#Library-Evolution-2023-12-19">P3015 Minutes</a>
+<td>Inbal Levi
+<td>2023-12-19<br>16:00 to 17:30 UTC
 
 </table>
