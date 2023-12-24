@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2988R0">P2988R0</a>: `std::optional<T&>`
+<td><a href="https://wg21.link/P2988R0">P2988R0</a>: std::optional < T& >
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
 <td>Billy Baker
