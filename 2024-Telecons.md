@@ -12,9 +12,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
+<td><a href="https://wg21.link/P2988R0">P2988R0</a>: `std::optional<T&>`
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-02">P1255 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
 <td>Billy Baker
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
@@ -63,9 +63,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td> **Last meeting before Feb 2024 electronic poll**
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-13">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-02-13">P1255 Minutes</a>
 <td>TBD
 <td>2024-02-13<br>16:00 to 17:30 UTC
 
@@ -87,7 +87,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td> **Last meeting before Japan 2024**
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-03-05">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-02">P1255 Minutes</a>
 <td>TBD
 <td>2024-03-05<br>16:00 to 17:30 UTC
 
@@ -106,9 +106,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
 <br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
-<br/><a href="https://wg21.link/P2988R0">P2988R0</a>: std::optional<T&>
-<br/><a href="https://wg21.link/P2988R0">P2689R2</a>: atomic_accessor
-<br/><a href="https://wg21.link/P2988R0">P1030R6</a>: std::filesystem::path_view
+<br/><a href="https://wg21.link/P2689R0">P2689R2</a>: atomic_accessor
+<br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P2921R0">P2921R0</a>: Exploring std::expected based API alternatives for buffer_queue
 <br/><a href="https://wg21.link/P0260R6">P0260R6</a>: C++ Concurrent Queues
 <br/><a href="https://wg21.link/P2141R1">P2141R1</a>: Aggregates are named tuples
@@ -138,7 +137,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B3
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2855#Library-Evolution-2024-01-01">P2855</a>
@@ -148,7 +146,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library-Evolution-2024-01-01">P2786</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2959#Library-Evolution-2024-01-01">P2959</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2967#Library-Evolution-2024-01-01">P2967</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-01">P2988</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library-Evolution-2024-01-01">P2689</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2921#Library-Evolution-2024-01-01">P2921</a>
@@ -162,7 +159,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1708#Library-Evolution-2024-01-01">P1708</a>
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
