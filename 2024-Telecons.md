@@ -13,8 +13,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2988R0">P2988R0</a>: std::optional < T& >
+<br/><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe (if time permits)
 <td>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-02">P1255 Minutes</a>
 <td>Billy Baker
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
