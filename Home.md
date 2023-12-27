@@ -1,18 +1,18 @@
-Telecons
+#### Telecons ([latest](https://github.com/cplusplus/LEWG/wiki/2024-Telecons))
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-Telecons)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Telecons)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Telecons)
 * [2021](https://github.com/cplusplus/LEWG/wiki/2021-Telecons)
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Telecons)
 
-Mailing List Reviews
+#### Mailing List Reviews ([latest](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews))
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Mailing-List-Reviews)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Mailing-List-Reviews)
 * [2021](https://github.com/cplusplus/LEWG/wiki/2021-Mailing-List-Reviews)
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews)
 
-Chair Guide
+#### Chair Guide
 * [Theory](https://github.com/cplusplus/LEWG/wiki/Chair-Theory)
 * Polls
   * [Writing](https://github.com/cplusplus/LEWG/wiki/Writing-Polls)
@@ -30,7 +30,7 @@ Chair Guide
   * [Telecon Names](https://github.com/cplusplus/LEWG/wiki/Telecon-Names)
 * [Prioritization](https://github.com/cplusplus/LEWG/wiki/Prioritization)
 
-Tracking
+#### Tracking
 * [Paper Queues](https://github.com/cplusplus/LEWG/wiki/Paper-Queues)
 * [Backports](https://github.com/cplusplus/LEWG/wiki/Backports)
 * [Executors](https://github.com/cplusplus/LEWG/wiki/Executors)
