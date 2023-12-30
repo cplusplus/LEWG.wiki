@@ -22,10 +22,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
+<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
-<td>Fabio Fracassi
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-02-13">P1255 Minutes</a>
+<td>Inbal Levi
 <td>2024-01-09<br>16:00 to 17:30 UTC
 
 <tr>
@@ -65,10 +65,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td> **Last meeting before Feb 2024 electronic poll**
-<br/><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
+<br/><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-02-13">P1255 Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
+<td>Fabio Fracassi
 <td>2024-02-13<br>16:00 to 17:30 UTC
 
 <tr>
