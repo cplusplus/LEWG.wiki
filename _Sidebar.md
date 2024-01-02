@@ -23,7 +23,7 @@ Chair Guide
   * [Paper Review](https://github.com/cplusplus/LEWG/wiki/Paper-Review-Checklist)
   * [GitHub Issue Update](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Checklist)
 * Templates
-  * [Minutes](https://github.com/cplusplus/LEWG/wiki/Minutes-Templates)
+  * [Wiki Minutes Templates](https://github.com/cplusplus/LEWG/wiki/Wiki-Minutes-Templates)
   * [Chair Notes](https://github.com/cplusplus/LEWG/wiki/Chair-Notes-Templates)
   * [GitHub Issue Update](https://github.com/cplusplus/LEWG/wiki/GitHub-Issue-Update-Templates)
   * [Polls](https://github.com/cplusplus/LEWG/wiki/Poll-Templates)
