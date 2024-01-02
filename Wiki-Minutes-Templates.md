@@ -4,7 +4,7 @@ Go over the [Formatting Highlights](https://github.com/cplusplus/LEWG/wiki/Minut
 
 ## TWiki Minutes Page Template
 
-The name of the page should be `https://wiki.edg.com/bin/view/Wg21telecons2023/PXXXX#Library-Evolution-YYYY-MM-DD`.
+The name of the page should be `https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-YYYY-MM-DD`.
 
 For simultaneous discussion of multiple papers or subjects without a specific paper:
    * Include links for all relevant papers and their GitHub issues.
