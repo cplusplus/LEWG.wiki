@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2988R0">P2988R0</a>: std::optional < T& >
+<td><a href="https://wg21.link/P2988R1">P2988R1</a>: std::optional < T& >
 <br/><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe (if time permits)
 <td>B3
 <br/>B3
