@@ -44,10 +44,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2875#Library-Evolution-2024-10-23">P2875 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2875#Library-Evolution-2024-01-23">P2875 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
 <td>Ben Craig
 <td>2024-01-23<br>16:00 to 17:30 UTC
+
+<tr>
+<td>Info & Q&A session on "<a href="https://wg21.link/p2300r7">P2300R7</a>: std::execution"
+<td>-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2300#Library-Evolution-2024-01-23">P2300 Minutes</a>
+<td>Inbal Levi
+<td>(Optional Evening Session)<br/>2024-01-23<br> 20:00 to 22:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P0842R10">P0843R10</a>: inplace_vector
