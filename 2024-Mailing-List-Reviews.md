@@ -11,9 +11,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
 |[P2872R2](https://wg21.link/P2872R2): Remove wstring_convert From C++26 |B3| Corentin Jabot |2024-01-08| |[Status](https://wg21.link/P2872/status)|
-|[P2835R1](https://wg21.link/P2835R1): Expose std::atomic_ref's object address |B2| Eddi Nolan |2024-01-15| Electronic Poll |[Status](https://wg21.link/P2835/status)|
+|[P2835R1](https://wg21.link/P2835R1): Expose std::atomic_ref's object address |B2| Eddie Nolan |2024-01-15| Electronic Poll |[Status](https://wg21.link/P2835/status)|
 |[LWG3918](https://cplusplus.github.io/LWG/issue3918): std::uninitialized_move/_n and guaranteed copy elision |B3|Corentin Jabot|2024-01-22| |[Status](https://wg21.link/lwg3918/status)|
-|[P3029R0](https://wg21.link/P3029R0): Better mdspan's CTAD |B2| Eddi Nolan |2024-01-29| Electronic Poll |[Status](https://wg21.link/P3029/status)|
+|[P3029R0](https://wg21.link/P3029R0): Better mdspan's CTAD |B2| Eddie Nolan |2024-01-29| Electronic Poll |[Status](https://wg21.link/P3029/status)|
 
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
