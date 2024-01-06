@@ -77,9 +77,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-02-13<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-20">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
+<br/><a href="https://wg21.link/P3055R0">P3055R0</a>: Relax wording to permit relocation optimizations in the STL
+<td>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
 <td>Nevin Liber
 <td>2024-02-20<br>16:00 to 17:30 UTC
 
