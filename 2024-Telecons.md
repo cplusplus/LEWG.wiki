@@ -12,14 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2988R1">P2988R1</a>: std::optional < T& >
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
-<td>Billy Baker
-<td>2024-01-02<br>16:00 to 17:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-02-13">P1255 Minutes</a>
@@ -221,5 +213,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/P2988R1">P2988R1</a>: std::optional < T& >
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
+<td>Billy Baker
+<td>2024-01-02<br>16:00 to 17:30 UTC
 
 </table>
