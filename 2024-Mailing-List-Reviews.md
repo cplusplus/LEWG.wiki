@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-
+|[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2|  | 2024-02-12 | Feedback round |[Status](https://wg21.link/P3072/status)|
 
 ## Past
 
