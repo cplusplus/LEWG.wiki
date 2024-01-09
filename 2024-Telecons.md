@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P1255R10">P1255R10</a>: A view of 0 or 1 elements: views::maybe
+<td><a href="https://wg21.link/D1255R11">D1255R11</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-02-13">P1255 Minutes</a>
 <td>Inbal Levi
