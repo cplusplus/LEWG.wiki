@@ -4,7 +4,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| |[Status](https://wg21.link/P2827/status)|
+
 
 ## Scheduled
 
@@ -17,6 +17,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-12 | Feedback round |[Status](https://wg21.link/P3072/status)|
 |[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-19| Feedback round |[Status](https://wg21.link/P3056/status)|
 
+
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
@@ -27,3 +28,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+|[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| needs revision, Forwarded to LEWG telecon |[Status](https://wg21.link/P2827/status)|
