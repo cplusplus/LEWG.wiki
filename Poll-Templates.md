@@ -1,3 +1,5 @@
+Polls interpretation recommendations (non-binding): https://github.com/cplusplus/LEWG/wiki/Interpreting-Polls
+ 
 These templates use syntax that is compatible with both TWiki and GitHub Markdown, so you can paste them to both the meeting wiki and the Github for paper tracking:
 
 ```
@@ -21,7 +23,7 @@ __Double underscores denote bold italics text in TWiki and bold text in GitHub M
 ```
 __POLL:__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
@@ -63,7 +65,7 @@ __Comments:__
 ```
 __POLL: We should promise more committee time to pursuing DESCRIPTION, knowing that our time is scarce and this will leave less time for other work.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
@@ -85,7 +87,7 @@ __Comments:__
 ```
 __POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as PRIORITY, to be confirmed with a Library Evolution electronic poll.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
@@ -105,7 +107,7 @@ __Comments:__
 ```
 __POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY, to be confirmed with a Library Evolution electronic poll.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
@@ -125,7 +127,7 @@ __Comments:__
 ```
 __POLL: Modify PNNNNRM (DESCRIPTION) by X, and then send the revised paper to GGG for C++XY classified as PRIORITY.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
@@ -145,7 +147,7 @@ __Comments:__
 ```
 __POLL: Send PNNNNRM (DESCRIPTION) to GGG for C++XY classified as PRIORITY.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|SF|WF|N|WA|SA|
 |-|-|-|-|-|
 | | | | | |
 
