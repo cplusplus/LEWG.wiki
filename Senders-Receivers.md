@@ -217,3 +217,4 @@
 * <a href="https://github.com/ReactiveX/RxCpp">RxCpp</a>
 * <a href="https://github.com/NVIDIA/stdexec">stdexec</a>
 * <a href="https://github.com/victimsnino/ReactivePlusPlus">ReactivePlusPlus</a>
+* <a href="https://github.com/intel/cpp-baremetal-senders-and-receivers">Baremetal S/R</a>
