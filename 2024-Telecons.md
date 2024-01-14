@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/D1255R11">D1255R11</a>: A view of 0 or 1 elements: views::maybe
+<td><a href="https://wg21.link/P1255R11">P1255R11</a>: A view of 0 or 1 elements: views::maybe
 <br/><a href="https://wg21.link/P1928R8">P1928R8</a>: std::simd - Merge data-parallel types from the Parallelism TS 2
 <br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B3
