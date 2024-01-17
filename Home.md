@@ -18,7 +18,7 @@
 #### Policies
 * The process of proposing a policy is described here: [P2267R1](https://wg21.link/p2267r1): Library Evolution Policies
 * **Tentative topics for Tokyo 2024:**
-   * `[[nodiscard]]`
+   * `[[nodiscard]]` policy
    * `explicit` constructors
    * Allocators guidelines
    * `noexcept`
