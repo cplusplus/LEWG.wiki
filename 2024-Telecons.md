@@ -14,13 +14,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1928R8">P1928R8</a>: std::simd - Merge data-parallel types from the Parallelism TS 2
 <br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-<br/><a href="https://wg21.link/D1255R12">D1255R12</a>: A view of 0 or 1 elements: views::maybe (time permits)
 <td>B3
-<br/>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1928#Library-Evolution-2024-01-16">P1928 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-16">P2846 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-16">P1255 Minutes</a>
 <td>Billy Baker
 <br/>Ben Craig
 <td>2024-01-16<br>16:00 to 17:30 UTC
@@ -96,7 +93,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <table>
 
 <tr>
-<td><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
+<td><a href="https://wg21.link/P1255R12">P1255R12</a>: A view of 0 or 1 elements: views::maybe
+<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
 <br/><a href="https://wg21.link/P2855R1">P2855R1</a>: Member customization points for Senders and Receivers
 <br/><a href="https://wg21.link/P2664R4">P2664R4</a>: Proposal to extend std::simd with permutation API
 <br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
@@ -117,7 +115,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
 <br/><a href="https://wg21.link/P2985R0">P1708R0</a>: Simple Statstics functions
 
-<td>B2
+<td>B3
+<br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
@@ -138,7 +137,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-01">P1255</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2855#Library-Evolution-2024-01-01">P2855</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2876#Library-Evolution-2024-01-01">P2876</a>
@@ -160,6 +160,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1708#Library-Evolution-2024-01-01">P1708</a>
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
