@@ -5,12 +5,22 @@
 * [2021](https://github.com/cplusplus/LEWG/wiki/2021-Telecons)
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Telecons)
 
+#### LEWG Incubator Telecons ([latest](https://github.com/cplusplus/LEWG/wiki/2024-LEWGI-Telecons))
+* [2024](https://github.com/cplusplus/LEWG/wiki/2024-LEWGI-Telecons)
+
 #### Mailing List Reviews ([latest](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews))
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Mailing-List-Reviews)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Mailing-List-Reviews)
 * [2021](https://github.com/cplusplus/LEWG/wiki/2021-Mailing-List-Reviews)
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews)
+
+#### Policies
+* The process of proposing a policy is described here: [P2267R1](https://wg21.link/p2267r1): Library Evolution Policies
+* **Tentative topics for Tokyo 2024:**
+   * Allocators guidelines
+   * `noexcept`
+   * `explicit` constructors
 
 #### Chair Guide
 * [Theory](https://github.com/cplusplus/LEWG/wiki/Chair-Theory)
