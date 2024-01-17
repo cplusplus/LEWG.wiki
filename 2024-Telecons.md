@@ -11,7 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
 <tr>
 <td><a href="https://wg21.link/p2875r1">P2875R1</a>: Undeprecate polymorphic_allocator::destroy For C++26
 <br/><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
@@ -81,6 +80,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
 
 <table>
+
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
 
 <tr>
 <td><a href="https://wg21.link/P1255R12">P1255R12</a>: A view of 0 or 1 elements: views::maybe
