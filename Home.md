@@ -1,4 +1,4 @@
-#### Telecons ([latest](https://github.com/cplusplus/LEWG/wiki/2024-Telecons))
+#### LEWG Telecons ([latest](https://github.com/cplusplus/LEWG/wiki/2024-Telecons))
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-Telecons)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Telecons)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Telecons)
