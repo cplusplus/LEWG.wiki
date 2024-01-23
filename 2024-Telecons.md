@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-01-23<br>16:00 to 17:30 UTC
 
 <tr>
-<td>Info & Q&A session on "<a href="https://wg21.link/p2300r7">P2300R7</a>: std::execution"
+<td>Info & Q&A session (<a href="https://github.com/dietmarkuehl/p2300-overview">Presentation</a>) <br/>on "<a href="https://wg21.link/p2300r7">P2300R7</a>: std::execution"
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2300#Library-Evolution-2024-01-23">P2300 Minutes</a>
 <td>Inbal Levi
