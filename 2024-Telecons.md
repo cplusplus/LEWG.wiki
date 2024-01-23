@@ -24,7 +24,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Info & Q&A session:<br/>
 <a href="https://github.com/dietmarkuehl/p2300-overview">Presentation</a> on "<a href="https://wg21.link/p2300r7">P2300R7</a>: std::execution"
-<br/><a href="https://git.qt.io/vivoutil/libunifex-with-qt">Adapting P2300</a> to an existing application framework (tentative)
+<br/>Q&A session<br/>
+<a href="https://git.qt.io/vivoutil/libunifex-with-qt">Adapting P2300</a> to an existing application framework (tentative)
 <td>-
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2300#Library-Evolution-2024-01-23">P2300 Minutes</a>
 <td>Inbal Levi
