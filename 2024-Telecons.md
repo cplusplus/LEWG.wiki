@@ -176,7 +176,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
   * Parallel algorithms integration.
 * Networking.
 * Ranges.
-* Linear algebra and `mdspan`.
+* Linear algebra (merged) and `mdspan` (fixes).
   * `mdarray`.
 * Units.
 * Freestanding.
