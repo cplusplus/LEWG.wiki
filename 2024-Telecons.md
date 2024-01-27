@@ -19,17 +19,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-01-30<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
+<td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-06">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-06">PXXXX Minutes</a>
 <td>Fabio Fracassi
 <td>2024-02-06<br>16:00 to 17:30 UTC
 
 <tr>
 <td> **Last meeting before Feb 2024 electronic poll**
-<br/><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Roadmap for std::execution
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-06">PXXXX Minutes</a>
 <td>Fabio Fracassi
 <td>2024-02-13<br>16:00 to 17:30 UTC
 
