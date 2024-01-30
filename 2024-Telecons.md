@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/D0842R10">D0843R10</a>: inplace_vector
+<td><a href="https://wg21.link/D0843R10">D0843R10</a>: inplace_vector
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0842#Library-Evolution-2024-01-30">P0842 Minutes</a>
 <td>Inbal Levi
