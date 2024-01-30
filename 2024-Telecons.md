@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/D3109R0">D3109R0</a>: Roadmap for std::execution
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-06">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library-Evolution-2024-02-06">P3109 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-02-06<br>16:00 to 17:30 UTC
 
