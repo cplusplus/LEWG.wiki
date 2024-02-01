@@ -11,12 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/D0843R10">D0843R10</a>: inplace_vector
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0843#Library-Evolution-2024-01-30">P0843 Minutes</a>
-<td>Inbal Levi
-<td>2024-01-30<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3019R3">P3019R3</a>: Vocabulary Types for Composite Class Design
@@ -219,5 +213,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2300#Library-Evolution-2024-01-23">P2300 Minutes</a>
 <td>Inbal Levi
 <td>(Optional Evening Session)<br/>2024-01-23<br> 20:00 to 22:00 UTC
+
+<tr>
+<td><a href="https://wg21.link/D0843R10">D0843R10</a>: inplace_vector
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0843#Library-Evolution-2024-01-30">P0843 Minutes</a>
+<td>Inbal Levi
+<td>2024-01-30<br>16:00 to 17:30 UTC
 
 </table>
