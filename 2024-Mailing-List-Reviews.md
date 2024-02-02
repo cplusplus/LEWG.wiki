@@ -28,4 +28,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| R1 was forwarded to an LEWG telecon |[Status](https://wg21.link/P2827/status)|
-|[P2835R2](https://wg21.link/P2835R2): Expose std::atomic_ref's object address |B2| Eddie Nolan |2024-01-22| Deferred to meeting review |[Status](https://wg21.link/P2835/status)|
+|[P2835R2](https://wg21.link/P2835R2): Expose std::atomic_ref's object address |B2| Eddie Nolan |2024-01-22| D3 was deferred to meeting review |[Status](https://wg21.link/P2835/status)|
