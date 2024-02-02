@@ -34,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
-<td>Nevin Liber
+<td>Ben Craig
 <td>2024-02-20<br>16:00 to 17:30 UTC
 
 <tr>
