@@ -49,7 +49,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-02">P1255 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-03-05<br>16:00 to 17:30 UTC
 
 </table>
