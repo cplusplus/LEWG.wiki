@@ -19,6 +19,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-01-30<br>17:30 to 20:00 UTC
 
+<tr>
+<td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy: A Pointer-Semantics-Based 
+Polymorphism Library
+<td>
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
+<tr>
+<td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
+<td>
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+label%3Aready-for-library-evolution-incubator-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
