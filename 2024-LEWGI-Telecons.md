@@ -22,13 +22,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy: A Pointer-Semantics-Based 
 Polymorphism Library
-<td>
+<td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
 <td>Tokyo
 <tr>
 <td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
-<td>
+<td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
 <td>Tokyo
