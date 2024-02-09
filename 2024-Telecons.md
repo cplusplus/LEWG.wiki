@@ -46,11 +46,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td> **Last meeting before Japan 2024**
-<br/><a href="https://wg21.link/P3004R0">P3004R0</a>: principled design for WG21
 <br/><a href="https://wg21.link/P3005R0">P3005R0</a>: Memorializing Principle-design-based policies
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3004#Library-Evolution-2024-01-02">P3004 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library-Evolution-2024-01-02">P3005 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library-Evolution-2024-01-02">P3005 Minutes</a>
 <td>Inbal Levi
 <td>2024-03-05<br>16:00 to 17:30 UTC
 
