@@ -37,12 +37,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2024-02-20<br>16:00 to 17:30 UTC
 
+
+<tr>
+<td> **Last meeting before Japan 2024**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction (Library-focused)
+<br/><a href="https://wg21.link/P3005R0">P3005R0</a>: Memorializing Principle-design-based policies
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-02">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library-Evolution-2024-01-02">P3005 Minutes</a>
+<td>Inbal Levi
+<td>2024-02-27<br>16:00 to 17:30 UTC
+
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-02-27">PXXXX Minutes</a>
 <td>TBD
-<td>2024-02-27<br>16:00 to 17:30 UTC
+<td>2024-03-05<br>16:00 to 17:30 UTC
 
 <tr>
 <td> **Last meeting before Japan 2024**
