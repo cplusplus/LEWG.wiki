@@ -46,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td> **Last meeting before Japan 2024**
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction (Library-focused)
 <br/><a href="https://wg21.link/P3005R0">P3005R0</a>: Memorializing Principle-design-based policies
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-02">PXXXX Minutes</a>
