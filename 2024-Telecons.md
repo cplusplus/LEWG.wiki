@@ -18,7 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library-Evolution-2024-02-06">P3109 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-02-13<br>21:00 to 22:30 UTC
+<td>2024-02-13<br>20:00 to 21:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
