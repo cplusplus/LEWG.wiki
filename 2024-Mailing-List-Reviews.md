@@ -10,10 +10,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-19| Feedback Round |[Status](https://wg21.link/P3056/status)|
-|[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-26 | Feedback Round |[Status](https://wg21.link/P3072/status)|
-| PXXXXRX | | Corentin Jabot | 2024-03-04 | | [Status](https://wg21.link/PXXXX/status)|
-| PXXXXRX | | Steve Downey| 2024-03-11 | | [Status](https://wg21.link/PXXXX/status)|
+|[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Feedback Round |[Status](https://wg21.link/P3056/status)|
+|[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-19 | Feedback Round |[Status](https://wg21.link/P3072/status)|
+| PXXXXRX | | Corentin Jabot | 2024-02-26 | | [Status](https://wg21.link/PXXXX/status)|
+| PXXXXRX | | Steve Downey| 2024-03-04 | | [Status](https://wg21.link/PXXXX/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
