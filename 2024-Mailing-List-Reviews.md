@@ -5,12 +5,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 |[P3029R0](https://wg21.link/P3029R0): Better mdspan's CTAD |B2| Corentin Jabot|2024-02-05| Electronic Poll |[Status](https://wg21.link/P3029/status)|
+|[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Feedback Round |[Status](https://wg21.link/P3056/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-|[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Feedback Round |[Status](https://wg21.link/P3056/status)|
 |[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-19 | Feedback Round |[Status](https://wg21.link/P3072/status)|
 | PXXXXRX | | Corentin Jabot | 2024-02-26 | | [Status](https://wg21.link/PXXXX/status)|
 | PXXXXRX | | Steve Downey| 2024-03-04 | | [Status](https://wg21.link/PXXXX/status)|
