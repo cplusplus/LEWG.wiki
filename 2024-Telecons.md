@@ -220,8 +220,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td> **Last meeting before Feb 2024 electronic poll**
 <br/><a href="https://wg21.link/P3109R0">P3109R0</a>: A plan for std::execution for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library-Evolution-2024-02-13">P3109 Minutes</a>
-<td>Fabio Fracassi
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library_Evolution_Telecon_2024-02-13">P3109 Minutes</a>
+<td>Inbal Levi<br/>(Fabio Fracassi was scheduled)
 <td>2024-02-13<br>20:00 to 21:30 UTC
 
 </table>
