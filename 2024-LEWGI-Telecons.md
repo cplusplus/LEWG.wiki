@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-01-30<br>17:30 to 20:00 UTC
 
 <tr>
-<td>(tentative)<a href="https://wg21.link/P3091R0">P3091R0</a>: Better lookups for map and unordered_map
+<td><a href="https://wg21.link/P3091R0">P3091R0</a>: Better lookups for map and unordered_map
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3091#Library-Evolution-2024-02-27">P3091 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
@@ -29,12 +29,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy: A Pointer-Semantics-Based 
 Polymorphism Library
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
-<tr>
-<td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
@@ -53,11 +47,11 @@ Polymorphism Library
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/pXXXXrX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library-Evolution-2024-01-01">PXXXX</a>
-<td>TBD
-<td>2024-XX-XX<br>16:00 to 17:30 UTC
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
 
 </table>
 
