@@ -13,14 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td> **Last meeting before Feb 2024 electronic poll**
-<br/><a href="https://wg21.link/P3109R0">P3109R0</a>: A plan for std::execution for C++26
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library-Evolution-2024-02-06">P3109 Minutes</a>
-<td>Fabio Fracassi
-<td>2024-02-13<br>20:00 to 21:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
 <br/><a href="https://wg21.link/P3055R0">P3055R0</a>: Relax wording to permit relocation optimizations in the STL
 <td>B2
@@ -223,5 +215,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-02-06<br>16:00 to 17:30 UTC
+
+<tr>
+<td> **Last meeting before Feb 2024 electronic poll**
+<br/><a href="https://wg21.link/P3109R0">P3109R0</a>: A plan for std::execution for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library-Evolution-2024-02-13">P3109 Minutes</a>
+<td>Fabio Fracassi
+<td>2024-02-13<br>20:00 to 21:30 UTC
 
 </table>
