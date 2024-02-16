@@ -72,7 +72,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B2
 <br/>B2
-<br/>B2
 <br/>B3
 <br/>B3
 <br/>B3
@@ -85,7 +84,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2855#Library-Evolution-2024-01-01">P2855</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2997#Library-Evolution-2024-01-01">P2997</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library-Evolution-2024-01-01">P2689</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
@@ -100,7 +98,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2967#Library-Evolution-2024-01-01">P2967</a>
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
