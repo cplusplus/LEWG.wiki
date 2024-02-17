@@ -67,6 +67,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
 <br/><a href="https://wg21.link/P2933R0">P2933R0</a>: std::simd overloads for standard C++ <bit> header
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
+<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
 <br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
@@ -80,6 +81,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B2
 <br/>B2
+<br/>B3
 <br/>B3
 <br/>B3
 <br/>B3
@@ -107,6 +109,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2929#Library-Evolution-2024-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2933#Library-Evolution-2024-01-01">P2933</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2956#Library-Evolution-2024-01-01">P2956</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2964#Library-Evolution-2024-01-01">P2964</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library-Evolution-2024-01-01">P2786</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2959#Library-Evolution-2024-01-01">P2959</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2967#Library-Evolution-2024-01-01">P2967</a>
@@ -119,6 +122,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
