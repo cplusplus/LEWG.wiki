@@ -13,11 +13,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
+<td><a href="https://wg21.link/LWG3988">LWG3988</a>: Should as_const_view and basic_const_iterator provide base()?
+<br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
 <br/><a href="https://wg21.link/P3055R0">P3055R0</a>: Relax wording to permit relocation optimizations in the STL
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/LWG3988#Library-Evolution-2024-02-20">LWG3988 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
 <td>Ben Craig
 <td>2024-02-20<br>16:00 to 17:30 UTC
