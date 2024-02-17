@@ -58,8 +58,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
-<br/><a href="https://wg21.link/P2997R0">P2997R0</a>: Removing the common reference requirement from the indirectly invocable concepts
 <br/><a href="https://wg21.link/P2689R0">P2689R2</a>: atomic_accessor
+<br/><a href="https://wg21.link/P3016R2">P3016R2</a>: Resolve inconsistencies in begin/end for valarray and braced initializer lists
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P2897R1">P2897R1</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
 <br/><a href="https://wg21.link/P2664R4">P2664R4</a>: Proposal to extend std::simd with permutation API
@@ -70,8 +70,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
 <br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
+<br/><a href="https://wg21.link/P1144R10">P1144R10</a>: std::is_trivially_relocatable
+<br/><a href="https://wg21.link/P3055R1">P3055R1</a>: Relax wording to permit relocation optimizations in the STL
+<br/><a href="https://wg21.link/P2047R7">P2047R7</a>: An allocator-aware optional type
+<br/><a href="https://wg21.link/P3153R0">P3153R0</a>: An allocator-aware variant type
+<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constexpr_wrapper
+<br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
-<td>B3
+<td>B2
 <br/>B2
 <br/>B2
 <br/>B3
@@ -84,10 +90,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
+<br/>B3
+<br/>B3
+<br/>B2
+<br/>B2
+<br/>B3
+<br/>B3 (C++29)
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2997#Library-Evolution-2024-01-01">P2997</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library-Evolution-2024-01-01">P2689</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3016#Library-Evolution-2024-01-01">P3016</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2897#Library-Evolution-2024-01-01">P2897</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
@@ -98,8 +110,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library-Evolution-2024-01-01">P2786</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2959#Library-Evolution-2024-01-01">P2959</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2967#Library-Evolution-2024-01-01">P2967</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1144#Library-Evolution-2024-01-01">P1144</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-01-01">P3055</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2047#Library-Evolution-2024-01-01">P2047</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3153#Library-Evolution-2024-01-01">P3153</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library-Evolution-2024-01-01">P2781</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3135#Library-Evolution-2024-01-01">P3135</a>
+
 
 <td>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
