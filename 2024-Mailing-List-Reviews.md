@@ -20,6 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 | [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-02 | Feedback Round | [Status](https://wg21.link/P3112/status)|
 | [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B2 | Eddie Nolan | 2024-04-09 | Forwarding poll | [Status](https://wg21.link/P3044/status)|
+| [P3047R0](https://wg21.link/P3047R0): Remove deprecated namespace relops from C++26 | B2 | Corentin Jabot | 2024-04-16 | Forwarding poll | [Status](https://wg21.link/P3047/status)|
 
 ## Past
 
