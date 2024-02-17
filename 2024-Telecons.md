@@ -27,11 +27,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2389R0">P2389R0</a>: dextents Index Type Parameter
+<td><a href="https://wg21.link/LWG3913">LWG3913</a>: ranges::const_iterator_t<range R> fails to accept arrays of unknown bound
+<br/><a href="https://wg21.link/P2389R0">P2389R0</a>: dextents Index Type Parameter
 <br/><a href="https://wg21.link/P3005R0">P3005R0</a>: Memorializing Principle-design-based policies
 <br/>(please review prior to the meeting: <a href="https://wg21.link/P3004R0">P3004R0</a>: Principled Design for WG21)
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2389#Library_Evolution_Telecon-2024-02-27">P2389 Minutes</a>
+<td>B2
+<br/>B2
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/LWG3913#Library_Evolution_Telecon-2024-02-27">LWG3913 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2389#Library_Evolution_Telecon-2024-02-27">P2389 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library_Evolution_Telecon-2024-02-27">P3005 Minutes</a>
 <td>Inbal Levi
 <td>2024-02-27<br>16:00 to 17:30 UTC
@@ -41,6 +45,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction (Library-focused)
 <td>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-03-05">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-03-05">PXXXX Minutes</a>
 <td>Inbal Levi
