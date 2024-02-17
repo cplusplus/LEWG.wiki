@@ -13,9 +13,7 @@
 [2024-MM-DD Library Evolution Telecon Minutes](https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-MM-DD)
 
 __Champion:__ 
-
 __Chair:__ 
-
 __Minute Taker:__
 
 
@@ -31,11 +29,7 @@ __POLL:__
 |0|0|0|0|0|
 
 __Attendance:__ 
-
-__# of Authors:__ 
-
 __Author's Position:__ 
-
 __Outcome:__ 
 
 ### Next Steps
