@@ -42,11 +42,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td> **Last meeting before Japan 2024**
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print (tentative)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction (Library-focused)
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-03-05">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3107#Library_Evolution_Telecon_2024-03-05">P3107 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-03-05">PXXXX Minutes</a>
 <td>Inbal Levi
 <td>2024-03-05<br>16:00 to 17:30 UTC
