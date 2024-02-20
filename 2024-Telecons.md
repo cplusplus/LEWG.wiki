@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/LWG3988">LWG3988</a>: Should as_const_view and basic_const_iterator provide base()?
 <br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
-<br/><a href="https://wg21.link/P3055R0">P3055R0</a>: Relax wording to permit relocation optimizations in the STL
+<br/><a href="https://wg21.link/P3055R1">P3055R1</a>: Relax wording to permit relocation optimizations in the STL
 <td>B2
 <br/>B3
 <br/>B3
