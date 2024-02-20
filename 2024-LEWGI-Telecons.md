@@ -33,6 +33,13 @@ Polymorphism Library
 <td>
 <td>Nevin Liber<br/>Billy Baker
 <td>Tokyo
+
+<tr>
+<td><a href="https://wg21.link/P3045R0">P3045R0</a>: Quantities and units library
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+label%3Aready-for-library-evolution-incubator-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
