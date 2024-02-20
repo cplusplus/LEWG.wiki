@@ -44,7 +44,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction (Library-focused)
 <br/><a href="https://wg21.link/P3005R0">P3005R0</a>: Memorializing Principle-design-based policies
 <br/>(please review prior to the meeting: <a href="https://wg21.link/P3004R0">P3004R0</a>: Principled Design for WG21)
-<td>B2
+<td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-03-05">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library_Evolution_Telecon-2024-02-27">P3005 Minutes</a>
