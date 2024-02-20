@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3091#Library-Evolution-2024-02-27">P3091 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-02-27<br>18:00 to 20:00 UTC
+<td>2024-02-27<br>18:00 to 19:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy: A Pointer-Semantics-Based 
