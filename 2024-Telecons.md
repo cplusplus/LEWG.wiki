@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/LWG3913">LWG3913</a>: ranges::const_iterator_t<range R> fails to accept arrays of unknown bound
-<br/><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print (tentative)
+<br/><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
 <br/><a href="https://wg21.link/P2389R0">P2389R0</a>: dextents Index Type Parameter
 <td>B2
 <br/>B2
