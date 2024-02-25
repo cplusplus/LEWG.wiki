@@ -13,20 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/LWG3988">LWG3988</a>: Should as_const_view and basic_const_iterator provide base()?
-<br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
-<br/><a href="https://wg21.link/P3055R1">P3055R1</a>: Relax wording to permit relocation optimizations in the STL
-<td>B2
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/LWG3988#Library-Evolution-2024-02-20">LWG3988 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
-<td>Ben Craig
-<td>2024-02-20<br>16:00 to 17:30 UTC
-
-
-<tr>
 <td><a href="https://wg21.link/LWG3913">LWG3913</a>: ranges::const_iterator_t<range R> fails to accept arrays of unknown bound
 <br/><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Contracts Introduction (Library-focused)
@@ -247,5 +233,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library_Evolution_Telecon_2024-02-13">P3109 Minutes</a>
 <td>Inbal Levi<br/>(scheduled for Fabio Fracassi)
 <td>2024-02-13<br>20:00 to 21:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/LWG3988">LWG3988</a>: Should as_const_view and basic_const_iterator provide base()?
+<br/><a href="https://wg21.link/P2985R0">P2985R0</a>: A type trait for detecting virtual base classes
+<br/><a href="https://wg21.link/P3055R1">P3055R1</a>: Relax wording to permit relocation optimizations in the STL
+<td>B2
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/LWG3988#Library-Evolution-2024-02-20">LWG3988 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
+<td>Ben Craig
+<td>2024-02-20<br>16:00 to 17:30 UTC
+
 
 </table>
