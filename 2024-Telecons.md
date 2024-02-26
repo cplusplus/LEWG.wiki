@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
-<br/>Contracts Intro (Library-focused, see <a href="https://wg21.link/D2900R6">D2900R6</a>) (tentative)
+<br/>Plain Language Contracts (see <a href="https://wg21.link/D2900R6">D2900R6</a> as reference) (tentative)
 <td>B2
 <br/>B2
 <br/>B3
