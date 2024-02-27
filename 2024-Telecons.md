@@ -13,16 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
-<br/>Plain Language Contracts (see <a href="https://wg21.link/D2900R6">D2900R6</a> as reference)
-<td>B2
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3107#Library_Evolution_Telecon_2024-03-05">P3107 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2900#Library_Evolution_Telecon_2024-03-05">P2900 Minutes</a>
-<td>Inbal Levi
-<td>2024-02-27<br>16:00 to 17:30 UTC
-
-<tr>
 <td> **Last meeting before Japan 2024**
 <br/><a href="https://wg21.link/P2389R0">P2389R0</a>: dextents Index Type Parameter
 <br/><a href="https://wg21.link/P3005R0">P3005R0</a>: Memorializing Principle-design-based policies
@@ -244,5 +234,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2024-02-20<br>16:00 to 17:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
+<br/>Info: Plain Language Contracts (see <a href="https://wg21.link/D2900R6">D2900R6</a> as reference)
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3107#Library_Evolution_Telecon_2024-03-05">P3107 Minutes</a>
+<td>Inbal Levi
+<td>2024-02-27<br>16:00 to 17:30 UTC
 
 </table>
