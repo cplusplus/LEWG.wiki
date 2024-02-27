@@ -6,12 +6,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Feedback Round |[Status](https://wg21.link/P3056/status)|
 |[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-19 | Feedback Round |[Status](https://wg21.link/P3072/status)|
+| [P3142R0](https://wg21.link/P3142R0): Printing Blank Lines with println | B3 | Corentin Jabot | 2024-02-26 | Forwarding poll | [Status](https://wg21.link/P3142/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3142R0](https://wg21.link/P3142R0): Printing Blank Lines with println | B3 | Corentin Jabot | 2024-02-26 | Forwarding poll | [Status](https://wg21.link/P3142/status)|
 | [P3146R0](https://wg21.link/P3146R0): Clarifying std::variant converting construction | B2 | Inbal Levi | 2024-03-04 | Feedback Round | [Status](https://wg21.link/P3146/status)|
 | [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-02 | Feedback Round | [Status](https://wg21.link/P3112/status)|
 | [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B2 | Eddie Nolan | 2024-04-09 | Forwarding poll | [Status](https://wg21.link/P3044/status)|
