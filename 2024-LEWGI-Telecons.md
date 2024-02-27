@@ -12,12 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-<tr>
-<td><a href="https://wg21.link/P3016R1">P3016R1</a>: Resolve inconsistencies in begin/end for valarray and braced initializer lists
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3016#Library-Evolution-2024-01-23">P3016 Minutes</a>
-<td>Nevin Liber<br/>Billy Baker
-<td>2024-01-30<br>17:30 to 20:00 UTC
+
 
 <tr>
 <td><a href="https://wg21.link/P3091R0">P3091R0</a>: Better lookups for map and unordered_map
@@ -72,5 +67,12 @@ Polymorphism Library
 <th>Minutes
 <th>Chair
 <th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/P3016R1">P3016R1</a>: Resolve inconsistencies in begin/end for valarray and braced initializer lists
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3016#Library-Evolution-2024-01-23">P3016 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-01-30<br>17:30 to 20:00 UTC
 
 </table>
