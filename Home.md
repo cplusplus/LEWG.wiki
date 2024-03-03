@@ -16,14 +16,7 @@
 * [2020](https://github.com/cplusplus/LEWG/wiki/2020-Mailing-List-Reviews)
 
 #### Policies
-* The process of proposing a policy is described in: "[P2267R1](https://wg21.link/p2267r1): Library Evolution Policies"
-* **Final topics for Tokyo 2024:**
-   * `[[nodiscard]]` policy
-   * `explicit` constructors
-   * `noexcept`
-
-* **Final topics for St. Louis 2024:**
-   * Allocators guidelines
+Please see our [LEWG Policies Page](https://github.com/cplusplus/LEWG/wiki/LEWG-Policies)
 
 #### Chair Guide
 * [Theory](https://github.com/cplusplus/LEWG/wiki/Chair-Theory)
