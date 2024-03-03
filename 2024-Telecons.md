@@ -162,7 +162,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/D1255R11">D1255R11</a>: A view of 0 or 1 elements: views::maybe
+<td><a href="https://wg21.link/P1255R11">P1255R11</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-09">P1255 Minutes</a>
 <td>Inbal Levi
@@ -236,7 +236,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
-<br/>Info: Plain Language Contracts (see <a href="https://wg21.link/D2900R6">D2900R6</a> as reference)
+<br/>Info: Plain Language Contracts (see <a href="https://wg21.link/P2900R6">P2900R6</a> as reference)
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3107#Library_Evolution_Telecon_2024-03-05">P3107 Minutes</a>
 <td>Inbal Levi
