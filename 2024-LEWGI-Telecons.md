@@ -48,6 +48,34 @@ Polymorphism Library
 <td>Nevin Liber<br/>Billy Baker
 <td>
 
+<tr>
+<td><a href="https://wg21.link/P3103R0">P3103R0</a>: More bitset operations
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
+
+<tr>
+<td><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
+
+<tr>
+<td><a href="https://wg21.link/P3105R0">P3105R0</a>: constexpr std::uncaught_exceptions()
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
+
+<tr>
+<td><a href="https://wg21.link/P3094R0">P3094R0</a>: std::basic_fixed_string
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
+
 </table>
 
 ## Past
@@ -70,7 +98,7 @@ Polymorphism Library
 
 <tr>
 <td><a href="https://wg21.link/P3091R0">P3091R0</a>: Better lookups for map and unordered_map
-<td>B3
+<td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3091#Library-Evolution-2024-02-27">P3091 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-02-27<br>18:00 to 19:00 UTC
