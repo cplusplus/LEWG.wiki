@@ -40,6 +40,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
 <br/><a href="https://wg21.link/P2689R0">P2689R2</a>: atomic_accessor
+<br/><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
+<br/><a href="https://wg21.link/P3164R0">P3164R0</a>: Improving diagnostics for sender expressions
 <br/><a href="https://wg21.link/P3016R2">P3016R2</a>: Resolve inconsistencies in begin/end for valarray and braced initializer lists
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P2897R1">P2897R1</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
@@ -61,6 +63,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>B2
 <br/>B2
+<br/>B3
+<br/>B3
 <br/>B2
 <br/>B3
 <br/>B3
@@ -82,6 +86,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library-Evolution-2024-01-01">P2689</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library-Evolution-2024-01-01">P3171</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3164#Library-Evolution-2024-01-01">P3164</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3016#Library-Evolution-2024-01-01">P3016</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2897#Library-Evolution-2024-01-01">P2897</a>
@@ -103,6 +109,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
