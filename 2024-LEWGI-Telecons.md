@@ -23,6 +23,27 @@ Polymorphism Library
 <td>Tokyo
 
 <tr>
+<td><a href="https://wg21.link/P3105R0">P3105R0</a>: constexpr std::uncaught_exceptions()
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
+
+<tr>
+<td><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
+
+<tr>
+<td><a href="https://wg21.link/P3103R0">P3103R0</a>: More bitset operations
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
+
+<tr>
 <td><a href="https://wg21.link/P3045R0">P3045R0</a>: Quantities and units library
 <td>B3
 <td>
@@ -43,27 +64,6 @@ Polymorphism Library
 
 <tr>
 <td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>
-
-<tr>
-<td><a href="https://wg21.link/P3103R0">P3103R0</a>: More bitset operations
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>
-
-<tr>
-<td><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>
-
-<tr>
-<td><a href="https://wg21.link/P3105R0">P3105R0</a>: constexpr std::uncaught_exceptions()
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
