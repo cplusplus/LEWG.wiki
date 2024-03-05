@@ -44,6 +44,13 @@ Polymorphism Library
 <td>Tokyo
 
 <tr>
+<td><a href="https://wg21.link/P3094R0">P3094R0</a>: std::basic_fixed_string
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>Tokyo
+
+<tr>
 <td><a href="https://wg21.link/P3045R0">P3045R0</a>: Quantities and units library
 <td>B3
 <td>
@@ -64,13 +71,6 @@ Polymorphism Library
 
 <tr>
 <td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>
-
-<tr>
-<td><a href="https://wg21.link/P3094R0">P3094R0</a>: std::basic_fixed_string
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
