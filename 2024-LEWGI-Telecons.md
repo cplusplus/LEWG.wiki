@@ -20,42 +20,42 @@ Polymorphism Library
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
+<td>2024-03-18<br>Tokyo afternoon
 
 <tr>
 <td><a href="https://wg21.link/P3105R0">P3105R0</a>: constexpr std::uncaught_exceptions()
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
+<td>2024-03-18<br>Tokyo afternoon
 
 <tr>
 <td><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
+<td>2024-03-18<br>Tokyo afternoon
 
 <tr>
 <td><a href="https://wg21.link/P3103R0">P3103R0</a>: More bitset operations
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
+<td>2024-03-18<br>Tokyo afternoon
 
 <tr>
 <td><a href="https://wg21.link/P3094R0">P3094R0</a>: std::basic_fixed_string
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
+<td>2024-03-20<br>Tokyo afternoon
 
 <tr>
 <td><a href="https://wg21.link/P3045R0">P3045R0</a>: Quantities and units library
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>Tokyo
+<td>2024-03-20<br>Tokyo afternoon
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+label%3Aready-for-library-evolution-incubator-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
