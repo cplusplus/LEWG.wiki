@@ -4,7 +4,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-|[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Feedback Round |[Status](https://wg21.link/P3056/status)|
+
 
 ## Scheduled
 
@@ -32,3 +32,4 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P3029R0](https://wg21.link/P3029R0): Better mdspan's CTAD |B2| Corentin Jabot|2024-02-05| [Forwarded](https://lists.isocpp.org/lib-ext/2024/02/26653.php) to Feb 2024 EP |[Status](https://wg21.link/P3029/status)|
 |[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-19 | Deferred to meeting review |[Status](https://wg21.link/P3072/status)|
 | [P3142R0](https://wg21.link/P3142R0): Printing Blank Lines with println | B3 | Corentin Jabot | 2024-02-26 | [Forwarded](https://lists.isocpp.org/lib-ext/2024/03/26879.php) to Apr 2024 EP | [Status](https://wg21.link/P3142/status)|
+|[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Deferred to meeting review |[Status](https://wg21.link/P3056/status)|
