@@ -45,6 +45,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2024-04-23<br>16:00 to 17:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-04-30">PXXXX Minutes</a>
+<td>TBD
+<td>2024-04-30<br>16:00 to 17:30 UTC
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
