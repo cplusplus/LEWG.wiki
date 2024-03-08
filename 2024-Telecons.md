@@ -27,10 +27,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-04-16<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-04-23">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
+<td>Inbal Levi
 <td>2024-04-23<br>16:00 to 17:30 UTC
 
 <tr>
