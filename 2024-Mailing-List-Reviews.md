@@ -27,7 +27,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 |[P2827R0](https://wg21.link/P2827R0): Floating-point overflow and underflow in from_chars (LWG 3081) |B3|Corentin Jabot|2023-10-16| R1 was forwarded to an LEWG telecon |[Status](https://wg21.link/P2827/status)|
 |[P2835R2](https://wg21.link/P2835R2): Expose std::atomic_ref's object address |B2| Eddie Nolan |2024-01-22| D3 was deferred to meeting review |[Status](https://wg21.link/P2835/status)|
-|[LWG3918](https://cplusplus.github.io/LWG/issue3918): std::uninitialized_move/_n and guaranteed copy elision |B3|Corentin Jabot|2024-01-10| Deferred to meeting review |[Status](https://wg21.link/lwg3918/status)|
 |[P2872R2](https://wg21.link/P2872R2): Remove wstring_convert From C++26 |B3| Inbal Levi |2024-01-29| [Forwarded](https://lists.isocpp.org/lib-ext/2024/02/26623.php) to Feb 2024 EP |[Status](https://wg21.link/P2872/status)|
 |[P3029R0](https://wg21.link/P3029R0): Better mdspan's CTAD |B2| Corentin Jabot|2024-02-05| [Forwarded](https://lists.isocpp.org/lib-ext/2024/02/26653.php) to Feb 2024 EP |[Status](https://wg21.link/P3029/status)|
 |[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-19 | Deferred to meeting review |[Status](https://wg21.link/P3072/status)|
