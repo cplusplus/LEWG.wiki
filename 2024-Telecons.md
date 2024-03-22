@@ -16,14 +16,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library_Evolution_Telecon-2024-04-09">P2786 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-04-16<br>16:00 to 17:30 UTC
+<td>2024-04-09<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-04-09">P3175 Minutes</a>
 <td>Inbal Levi
-<td>2024-04-09<br>16:00 to 17:30 UTC
+<td>2024-04-16<br>16:00 to 17:30 UTC
 
 
 <tr>
