@@ -14,32 +14,50 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2786R4">P2786R4</a>: Trivial Relocatability For C++26
 <br/>(Reference "P3055R1: Relax wording to permit relocation optimizations in the STL", which was not forwarded)
-<td>B2
+<td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library_Evolution_Telecon-2024-04-09">P2786 Minutes</a>
-<td>Fabio Fracassi
+<td>Inbal Levi
 <td>2024-04-09<br>16:00 to 18:00 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
+<td>Ben Craig
+<td>2024-04-16<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-04-09">P3175 Minutes</a>
-<td>Inbal Levi
-<td>2024-04-16<br>16:00 to 17:30 UTC
-
-
-<tr>
-<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
-<td>Inbal Levi
+<td>Fabio Fracassi
 <td>2024-04-23<br>16:00 to 17:30 UTC
+
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B2
+<td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-04-30">PXXXX Minutes</a>
 <td>TBD
 <td>2024-04-30<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3074R2">P3074R2</a>: std::uninitialized<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3074#Library_Evolution_Telecon-2024-05-07">P3074 Minutes</a>
+<td>TBD
+<td>2024-05-07<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-14">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-05-14<br>16:00 to 17:30 UTC
+
+
+
+
 
 </table>
 
@@ -58,7 +76,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <a href="https://isocpp.org/files/papers/D3187R0.pdf">P3187R0</a>: remove ensure_started and start_detached from P2300
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
-<br/><a href="https://wg21.link/P2689R0">P2689R2</a>: atomic_accessor
 <br/><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
 <br/><a href="https://wg21.link/P3164R0">P3164R0</a>: Improving diagnostics for sender expressions
 <br/><a href="https://wg21.link/P3016R2">P3016R2</a>: Resolve inconsistencies in begin/end for valarray and braced initializer lists
@@ -84,7 +101,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <br/>B3
-<br/>B3
 <br/>B2
 <br/>B3
 <br/>B3
@@ -106,7 +122,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3187#Library-Evolution-2024-01-01">P3187</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library-Evolution-2024-01-01">P2689</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library-Evolution-2024-01-01">P3171</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3164#Library-Evolution-2024-01-01">P3164</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3016#Library-Evolution-2024-01-01">P3016</a>
@@ -130,7 +145,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
