@@ -19,33 +19,34 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2024-04-09<br>16:00 to 18:00 UTC
 
-<tr>
-<td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
-<td>Ben Craig
-<td>2024-04-16<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-04-09">P3175 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-04-23<br>16:00 to 17:30 UTC
+<td>2024-04-16<br>16:00 to 17:30 UTC
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3149R3">P3149R3</a>: async_scope – Creating scopes for non-sequential concurrency
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-04-30">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-04-30">P3149 Minutes</a>
+<td>Ben Craig
+<td>2024-04-23<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
+<td>Ben Craig
 <td>2024-04-30<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3074R2">P3074R2</a>: std::uninitialized<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3074#Library_Evolution_Telecon-2024-05-07">P3074 Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2024-05-07<br>16:00 to 17:30 UTC
 
 <tr>
