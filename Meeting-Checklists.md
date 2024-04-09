@@ -23,7 +23,7 @@
 0. Show the [meeting intro slide](https://wiki.edg.com/pub/Wg21PersistentInformation/MeetingIntroInformation/ISO-IEC_JTC_1_N16297_Code_of_Conduct_slide_for_use_across_JTC_1.pdf) ([Hosting wiki page](https://wiki.edg.com/bin/view/Wg21PersistentInformation/MeetingIntroInformation)).
 0. Remind everyone about the [ISO Code of Conduct](https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100011.pdf).
 0. Remind everyone about the [patent and IP policies](https://www.iso.org/iso-standards-and-patents.html).
-0. Remind everyone about the [recording policies](https://www.iso.org/sites/directives/current/consolidated/index.xhtml#_idTextAnchor592).
+0. Remind everyone about the [recording policies](https://www.iso.org/sites/directives/current/consolidated/index.html).
 0. Remind everyone about ongoing and upcoming electronic polls; mention the specific topics under consideration.
 0. Remind everyone about upcoming meetings and [telecons](https://github.com/cplusplus/LEWG/wiki/2021-Telecons); mention the specific topics under consideration.
 0. Remind everyone about ongoing and upcoming [mailing list reviews](https://github.com/cplusplus/LEWG/wiki/2021-Mailing-List-Reviews); mention the specific topics under consideration.
