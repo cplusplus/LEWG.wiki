@@ -28,9 +28,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3149R3">P3149R3</a>: async_scope – Creating scopes for non-sequential concurrency
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-04-30">P3149 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-04-30">PXXXX Minutes</a>
 <td>Ben Craig
 <td>2024-04-23<br>16:00 to 17:30 UTC
 
