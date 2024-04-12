@@ -14,16 +14,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-04-09">P3175 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-04-16">P3175 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-04-16<br>16:00 to 17:30 UTC
 
-
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-04-30">PXXXX Minutes</a>
-<td>Ben Craig
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
+<td>Inbal Levi
 <td>2024-04-23<br>16:00 to 17:30 UTC
 
 <tr>
@@ -41,13 +40,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-05-07<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-14">P2996 Minutes</a>
-<td>Inbal Levi
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-05-14">PXXXX Minutes</a>
+<td>Ben Craig
 <td>2024-05-14<br>16:00 to 17:30 UTC
-
-
 
 
 
