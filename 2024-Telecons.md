@@ -282,8 +282,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>(please review prior to the meeting: <a href="https://wg21.link/P3004R0">P3004R0</a>: Principled Design for WG21)
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2389#Library_Evolution_Telecon-2024-02-27">P2389 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library_Evolution_Telecon-2024-02-27">P3005 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2389#Library_Evolution_Telecon-2024-03-05">P2389 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library_Evolution_Telecon-2024-03-05">P3005 Minutes</a>
 <td>Inbal Levi
 <td>2024-03-05<br>16:00 to 17:30 UTC
 
