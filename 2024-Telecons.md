@@ -19,9 +19,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-04-16<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
+<td><a href="https://wg21.link/P3096">P3096R0</a>: Function Parameter Reflection in Reflection for C++26 (Informative intro)
+<br/><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-04-23">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-04-23<br>15:00 to 16:30 UTC
 
