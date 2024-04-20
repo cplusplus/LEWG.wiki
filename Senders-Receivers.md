@@ -178,7 +178,7 @@
 <td>2018-11-25
 </table>
 
-## Networking Papers (related to executors)
+## Networking Papers (relay on the framework)
 
 <table>
 <tr>
