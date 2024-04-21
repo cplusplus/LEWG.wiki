@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3096">P3096R0</a>: Function Parameter Reflection in Reflection for C++26 (recommendation to EWG)
-<br/><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
+<br/><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-04-23">P3096 Minutes</a>
