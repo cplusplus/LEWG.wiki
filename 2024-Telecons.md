@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3096">P3096R0</a>: Function Parameter Reflection in Reflection for C++26 (recommendation to EWG)
+<td><a href="https://wg21.link/P3096R0">P3096R0</a>: Function Parameter Reflection in Reflection for C++26 (recommendation to EWG)
 <br/><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
 <br/>B3
