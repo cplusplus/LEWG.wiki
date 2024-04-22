@@ -43,7 +43,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-05-14">PXXXX Minutes</a>
-<td>Ben Craig
+<td>Inbal Levi
 <td>2024-05-14<br>15:00 to 16:30 UTC
 
 
