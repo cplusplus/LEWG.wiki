@@ -39,7 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-05-07<br>15:00 to 16:30 UTC
 
 <tr>
-<td>Last meeting before electronic poll
+<td>**Last meeting before May 2024 electronic poll**
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3149#Library_Evolution_Telecon-2024-05-14">PXXXX Minutes</a>
@@ -54,7 +54,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2024-05-21<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26 (tentative)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
+<td>TBD
+<td>2024-05-28<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PXXXRX">PXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-06-04">PXXXX Minutes</a>
+<td>TBD
+<td>2024-06-04<br>15:00 to 16:30 UTC
+
+<tr>
+<td>**Last meeting before St. Louis 2024**
+<br/><a href="https://wg21.link/PXXXRX">PXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-06-11">PXXXX Minutes</a>
+<td>TBD
+<td>2024-06-11<br>15:00 to 16:30 UTC
 
 </table>
 
@@ -71,7 +91,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>
-<a href="https://isocpp.org/files/papers/D3187R0.pdf">P3187R0</a>: remove ensure_started and start_detached from P2300
+<a href="https://isocpp.org/files/papers/D3187R0.pdf">P3187R0</a>: remove ensure_started and start_detached from P2300 (waiting for async_scope to land)
+<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
 <br/><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
@@ -93,6 +114,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
 <td>B2
+<br/>B3
 <br/>B2
 <br/>B2
 <br/>B3
@@ -114,6 +136,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3 (C++29)
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3187#Library-Evolution-2024-01-01">P3187</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library-Evolution-2024-01-01">P3171</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
@@ -155,27 +178,33 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>TBD
 <br/>TBD
 <br/>TBD
+<br/>TBD
 
 <td>2024-XX-XX<br>16:00 to 17:30 UTC
 
 </table>
 
-## Major Topics Left for C++26
+## Major Topics On LEWG's Plate
 
-* Customization points.
+### Targeting C++26
+
+* Reflection.
 * Senders and receivers.
   * `async_scope`.
   * Parallel algorithms integration.
-* Networking.
-* Ranges.
 * Linear algebra (merged) and `mdspan` (fixes).
   * `mdarray`.
-* Units.
-* Freestanding.
+* (More) Ranges.
+* (More) Freestanding.
+* (Fixes for) `std::simd`.
+* Customization points.
 * Coroutines.
   * `std::lazy`.
-* Reflection.
-* `std::simd`.
+
+### Targeting C++29
+
+* Networking.
+* Units.
 
 ## Past
 <table>
@@ -293,7 +322,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library_Evolution_Telecon-2024-04-09">P2786 Minutes</a>
 <td>Inbal Levi
 <td>2024-04-09<br>16:00 to 18:00 UTC
-
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
