@@ -14,12 +14,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td>TBD
-<td>TBD
+<td><a href="https://wg21.link/P3103R1">P3103R1</a>: More bitset operations
+<td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-05-07
-
 
 
 <tr>
@@ -43,13 +42,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3018R0">P3018R0</a>: Low-Level Integer Arithmetic
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>
-
-<tr>
-<td><a href="https://wg21.link/P3103R0">P3103R0</a>: More bitset operations
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
