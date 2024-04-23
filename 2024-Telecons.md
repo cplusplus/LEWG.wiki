@@ -21,12 +21,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2024-04-23<br>15:00 to 16:30 UTC
 
+
 <tr>
-<td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
+<td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26 (tentative)
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
-<td>Ben Craig
-<td>2024-04-30<br>15:00 to 16:30 UTC
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
+<td>TBD
+<td>2024-04-30<br>15:00 to 17:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
@@ -46,20 +47,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2024-05-14<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
+<td>Ben Craig
+<td>2024-05-21<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3074R2">P3074R2</a>: std::uninitialized<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3074#Library_Evolution_Telecon-2024-05-21">P3074 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-05-21<br>15:00 to 16:30 UTC
+<td>2024-05-28<br>15:00 to 16:30 UTC
 
-<tr>
-<td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26 (tentative)
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
-<td>TBD
-<td>2024-05-28<br>15:00 to 17:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26 (tentative)
