@@ -10,16 +10,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-23 | Forwarding poll | [Status](https://wg21.link/P3112/status)|
+| [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-23 | Forwarding Poll | [Status](https://wg21.link/P3112/status)|
 | [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B2 | Eddie Nolan | 2024-04-30 | Feedback Round | [Status](https://wg21.link/P3044/status)|
-| [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | TBD | 2024-05-07 | Forwarding poll| [Status](https://wg21.link/P3223/status)|
-| [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | TBD | 2024-05-14 | Feedback round| [Status](https://wg21.link/P3182/status)|
-| [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | TBD | 2024-05-21 | Feedback round| [Status](https://wg21.link/P3049/status)|
+| [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-07 | Forwarding Poll (possibly C++23)| [Status](https://wg21.link/P3223/status)|
+| [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | TBD | 2024-05-14 | Feedback Round| [Status](https://wg21.link/P3182/status)|
+| [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | TBD | 2024-05-21 | Feedback Round| [Status](https://wg21.link/P3049/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
+| [P2830R3](https://wg21.link/P2830R3): Standardized Constexpr Type Ordering | B3 | TBD | 2024-XX-XX | Waiting for EWG design approval<br/>(Naming Feedback Round) | [Status](https://wg21.link/P2830/status)|
+
 
 
 ## Past
