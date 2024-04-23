@@ -59,14 +59,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
 <td>TBD
-<td>2024-05-28<br>15:00 to 16:30 UTC
+<td>2024-05-28<br>15:00 to 17:00 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXRX">PXXXRX</a>: TBD<T>
+<td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26 (tentative)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-06-04">PXXXX Minutes</a>
 <td>TBD
-<td>2024-06-04<br>15:00 to 16:30 UTC
+<td>2024-06-04<br>15:00 to 17:00 UTC
 
 <tr>
 <td>**Last meeting before St. Louis 2024**
