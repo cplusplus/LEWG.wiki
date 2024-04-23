@@ -12,9 +12,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|---------|-------|------|
 | [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-23 | Forwarding poll | [Status](https://wg21.link/P3112/status)|
 | [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B2 | Eddie Nolan | 2024-04-30 | Feedback Round | [Status](https://wg21.link/P3044/status)|
-| [P3047R0](https://wg21.link/P3047R0): Remove deprecated namespace relops from C++26 | B2 | Corentin Jabot | 2024-05-07 | Forwarding poll | [Status](https://wg21.link/P3047/status)|
-| [P3234R0](https://wg21.link/P3234R0): Utility to check if a pointer is in a given range | B2 | Inbal Levi | 2024-05-14 | Forwarding poll | [Status](https://wg21.link/P3234/status)|
-| [P3146R0](https://wg21.link/P3146R0): Clarifying std::variant converting construction | B2 | TBD | 2024-05-21 | Feedback Round | [Status](https://wg21.link/P3146/status)|
+https://github.com/cplusplus/papers/issues/1797
+
+| [P3223R0](https://wg21.link/P3223R0):Making std::basic_istream::ignore less surprising  | B2 | -| 2024-05-07 | Forwarding poll| [Status](https://wg21.link/P3223/status)|
+https://github.com/cplusplus/papers/issues/1871
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
