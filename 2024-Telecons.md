@@ -11,15 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3096R0">P3096R0</a>: Function Parameter Reflection in Reflection for C++26 (recommendation to EWG)
-<br/><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-04-23">P3096 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-04-23<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
@@ -329,5 +320,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2024-04-16<br>16:00 to 17:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P3096R0">P3096R0</a>: Function Parameter Reflection in Reflection for C++26 (recommendation to EWG)
+<br/><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-04-23">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-04-23<br>15:00 to 16:30 UTC
 
 </table>
