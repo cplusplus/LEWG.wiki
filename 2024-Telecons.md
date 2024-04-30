@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2689R2">P2689R2</a>: atomic_accessor
+<td><a href="https://wg21.link/P2689R3">P2689R3</a>: atomic_accessor
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
 <td>Ben Craig
