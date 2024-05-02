@@ -11,14 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-<tr>
-<td><a href="https://wg21.link/P2689R3">P2689R3</a>: atomic_accessor
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
-<td>Ben Craig
-<td>2024-04-30<br>15:00 to 16:30 UTC
-
 <tr>
 <td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
@@ -329,5 +321,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-04-23<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2689R3">P2689R3</a>: atomic_accessor
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
+<td>Ben Craig
+<td>2024-04-30<br>15:00 to 16:30 UTC
+
 
 </table>
