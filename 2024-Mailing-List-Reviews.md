@@ -5,12 +5,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 | [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-29 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/04/27282.php) | [Status](https://wg21.link/P3112/status)|
+| [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B3 | Eddie Nolan | 2024-05-07 | Feedback Round | [Status](https://wg21.link/P3044/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B3 | Eddie Nolan | 2024-05-06 | Feedback Round | [Status](https://wg21.link/P3044/status)|
+
 | [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-13 | Forwarding Poll (possibly C++23)| [Status](https://wg21.link/P3223/status)|
 | [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | TBD | 2024-05-20 | Feedback Round| [Status](https://wg21.link/P3182/status)|
 | [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | TBD | 2024-05-27 | Feedback Round| [Status](https://wg21.link/P3049/status)|
