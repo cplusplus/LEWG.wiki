@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>**Last meeting before May 2024 electronic poll**
 <br/><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
-<br/><a href="https://wg21.link/P3175R0">P3164R0</a>: Improving diagnostics for sender expressions
+<br/><a href="https://wg21.link/P3164R0">P3164R0</a>: Improving diagnostics for sender expressions
 <td>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-05-07">P3175 Minutes</a>
