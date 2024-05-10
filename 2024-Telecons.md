@@ -29,14 +29,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3164#Library_Evolution_Telecon-2024-05-21">P3164 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-21">P2996 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-05-21<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3074R2">P3074R2</a>: std::uninitialized<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3074#Library_Evolution_Telecon-2024-05-21">P3074 Minutes</a>
-<td>Fabio Fracassi
+<td>Ben Craig
 <td>2024-05-28<br>15:00 to 16:30 UTC
 
 <tr>
