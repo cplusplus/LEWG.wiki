@@ -48,10 +48,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before St. Louis 2024**
-<br/><a href="https://wg21.link/PXXXRX">PXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/P2902R0">P2902R0</a>: constexpr ‘Parallel’ Algorithms<T>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-06-11">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
+<td>Inbal Levi
 <td>2024-06-11<br>15:00 to 16:30 UTC
 
 </table>
