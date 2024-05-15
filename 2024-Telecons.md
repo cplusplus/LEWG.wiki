@@ -30,9 +30,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-05-28<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3074R2">P3074R2</a>: std::uninitialized<T>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3074#Library_Evolution_Telecon-2024-05-21">P3074 Minutes</a>
+<td><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
+<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library_Evolution_Telecon-2024-05-21">P3171 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_Telecon-2024-05-21">P1315 Minutes</a>
 <td>Ben Craig
 <td>2024-06-04<br>15:00 to 16:30 UTC
 
@@ -61,8 +64,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <a href="https://isocpp.org/files/papers/D3187R0.pdf">P3187R0</a>: remove ensure_started and start_detached from P2300 (waiting for async_scope to land)
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
-<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
-<br/><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P2897R1">P2897R1</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
 <br/><a href="https://wg21.link/P2664R4">P2664R4</a>: Proposal to extend std::simd with permutation API
@@ -83,8 +84,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>B2
 <br/>B3
-<br/>B2
-<br/>B2
 <br/>B3
 <br/>B2
 <br/>B3
@@ -105,8 +104,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3187#Library-Evolution-2024-01-01">P3187</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library-Evolution-2024-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library-Evolution-2024-01-01">P3171</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2897#Library-Evolution-2024-01-01">P2897</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
@@ -127,8 +124,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
