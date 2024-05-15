@@ -325,7 +325,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175R0#Library_Evolution_Telecon-2024-05-07">P3175 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-07">P3175 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-05-14<br>15:00 to 16:30 UTC
 
