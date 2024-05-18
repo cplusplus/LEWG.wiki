@@ -10,10 +10,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-13 | Forwarding Poll (possibly C++23)| [Status](https://wg21.link/P3223/status)|
-| [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | TBD | 2024-05-20 | Feedback Round| [Status](https://wg21.link/P3182/status)|
-| [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | TBD | 2024-05-27 | Feedback Round| [Status](https://wg21.link/P3049/status)|
-| [PXXXXRX](https://wg21.link/PXXXXRX): TBD  | B3 | TBD | 2024-06-03 | TBD | [Status](https://wg21.link/PXXXX/status)|
+| [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-20 | Forwarding Poll (possibly C++23)| [Status](https://wg21.link/P3223/status)|
+| [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | TBD | 2024-05-27 | Feedback Round| [Status](https://wg21.link/P3182/status)|
+| [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | TBD | 2024-06-03 | Feedback Round| [Status](https://wg21.link/P3049/status)|
+| [PXXXXRX](https://wg21.link/PXXXXRX): TBD  | B3 | TBD | 2024-06-10 | TBD | [Status](https://wg21.link/PXXXX/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
