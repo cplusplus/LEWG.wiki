@@ -4,13 +4,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-
+| [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-20 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/05/27370.php) (C++26/DR)| [Status](https://wg21.link/P3223/status)|
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-20 | Forwarding Poll (possibly C++23)| [Status](https://wg21.link/P3223/status)|
 | [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | TBD | 2024-05-27 | Feedback Round| [Status](https://wg21.link/P3182/status)|
 | [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | TBD | 2024-06-03 | Feedback Round| [Status](https://wg21.link/P3049/status)|
 | [PXXXXRX](https://wg21.link/PXXXXRX): TBD  | B3 | TBD | 2024-06-10 | TBD | [Status](https://wg21.link/PXXXX/status)|
