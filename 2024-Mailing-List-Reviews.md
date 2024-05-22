@@ -33,5 +33,5 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |[P3072R0](https://wg21.link/P3072R0): Hassle-free thread attributes |B2| Eddie Nolan | 2024-02-19 | Deferred to meeting review |[Status](https://wg21.link/P3072/status)|
 | [P3142R0](https://wg21.link/P3142R0): Printing Blank Lines with println | B3 | Corentin Jabot | 2024-02-26 | [Forwarded](https://lists.isocpp.org/lib-ext/2024/03/26879.php) to LWG for C++26 | [Status](https://wg21.link/P3142/status)|
 |[P3056R0](https://wg21.link/P3056R0): what ostream exception |B2| Steve Downey |2024-02-12| Deferred to meeting review |[Status](https://wg21.link/P3056/status)|
-| [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-29 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/04/27282.php) | [Status](https://wg21.link/P3112/status)|
+| [P3112R0](https://wg21.link/P3112R0): Specify Constructor of std::nullopt_t | B2 | Steve Downey | 2024-04-29 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/04/27282.php) (failed, deferred to EWG, CWG, LWG) | [Status](https://wg21.link/P3112/status)|
 | [P3044R0](https://wg21.link/P3044R0): sub-string_view from string | B3 | Eddie Nolan | 2024-05-07 | Deferred to meeting review | [Status](https://wg21.link/P3044/status)|
