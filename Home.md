@@ -22,7 +22,7 @@ Please see our [LEWG Policies Page](https://github.com/cplusplus/LEWG/wiki/LEWG-
 * [Theory](https://github.com/cplusplus/LEWG/wiki/Chair-Theory)
 * Polls
   * [Writing](https://github.com/cplusplus/LEWG/wiki/Writing-Polls)
-  * [Interpreting](https://github.com/cplusplus/LEWG/wiki/Interpreting-Polls)
+  * [Interpreting Polls](https://github.com/cplusplus/LEWG/wiki/Interpreting-Polls)
 * Checklists
   * [Meeting Checklist](https://github.com/cplusplus/LEWG/wiki/Meeting-Checklists)
   * [Paper Forwarding Checklist](https://github.com/cplusplus/LEWG/wiki/Paper-Forwarding-Checklist) (Mandatory!)
