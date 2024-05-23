@@ -12,17 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Last meeting before May 2024 electronic poll**
-<br/><a href="https://wg21.link/P3175R1">P3175R1</a>: Reconsidering the std::execution::on algorithm
-<br/><a href="https://wg21.link/P3164R0">P3164R0</a>: Improving diagnostics for sender expressions
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-21">P3175 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3164#Library_Evolution_Telecon-2024-05-21">P3164 Minutes</a>
-<td>Inbal Levi
-<td>2024-05-21<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-06-04">P2996 Minutes</a>
@@ -331,6 +320,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-07">P3175 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-05-14<br>15:00 to 16:30 UTC
+
+<tr>
+<td>**Last meeting before May 2024 electronic poll**
+<br/><a href="https://wg21.link/P3175R1">P3175R1</a>: Reconsidering the std::execution::on algorithm
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-21">P3175 Minutes</a>
+<td>Inbal Levi
+<td>2024-05-21<br>15:00 to 16:30 UTC
 
 
 </table>
