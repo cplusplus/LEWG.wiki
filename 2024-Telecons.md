@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
+<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-06-04">P2996 Minutes</a>
 <td>Inbal Levi
