@@ -12,13 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-06-04">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-05-28<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit
 <td>B2
@@ -30,10 +23,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before St. Louis 2024**
+<br/>Agenda for St. Louis
 <br/><a href="https://wg21.link/P2902R0">P2902R0</a>: constexpr ‘Parallel’ Algorithms<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
-<td>Inbal Levi
+<td>Inbal Levi<br/>Fabio Fracassi
 <td>2024-06-11<br>15:00 to 16:30 UTC
 
 </table>
@@ -322,12 +316,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-05-14<br>15:00 to 16:30 UTC
 
 <tr>
-<td>**Last meeting before May 2024 electronic poll**
-<br/><a href="https://wg21.link/P3175R1">P3175R1</a>: Reconsidering the std::execution::on algorithm
+<td><a href="https://wg21.link/P3175R1">P3175R1</a>: Reconsidering the std::execution::on algorithm
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-21">P3175 Minutes</a>
 <td>Inbal Levi
 <td>2024-05-21<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-06-04">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-05-28<br>15:00 to 16:30 UTC
+
 
 
 </table>
