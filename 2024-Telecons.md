@@ -45,8 +45,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>
-<a href="https://isocpp.org/files/papers/D3187R0.pdf">P3187R0</a>: remove ensure_started and start_detached from P2300 (waiting for async_scope to land)
-<br/><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
+<a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
 <br/><a href="https://wg21.link/P3284R0">P3284R0<a/>: finally, write_env, and unstoppable Sender Adaptors
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
@@ -70,7 +69,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>B2
 <br/>B2
-<br/>B2
 <br/>B3
 <br/>B3
 <br/>B2
@@ -91,8 +89,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3 (C++29)
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3187#Library-Evolution-2024-01-01">P3187</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
+<td>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library-Evolution-2024-01-01">P3284</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
@@ -116,7 +114,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
