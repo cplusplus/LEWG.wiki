@@ -33,7 +33,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>**Post St. Louis**
 <br/>Relocatability (tentative)
-<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-15">PXXXX Minutes</a>
 <td>TBD
@@ -41,7 +41,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Relocatability (tentative)
-<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
 <td>TBD
@@ -49,7 +49,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Contracts (tentative)
-<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-30">PXXXX Minutes</a>
 <td>TBD
@@ -57,7 +57,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection (tentative)
-<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-06">PXXXX Minutes</a>
 <td>TBD
@@ -65,7 +65,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection (tentative)
-<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-13">PXXXX Minutes</a>
 <td>TBD
