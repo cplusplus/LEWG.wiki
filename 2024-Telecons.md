@@ -30,6 +30,47 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi<br/>Fabio Fracassi
 <td>2024-06-11<br>15:00 to 16:30 UTC
 
+<tr>
+<td>**Post St. Louis**
+<br/>Relocatability (tentative)
+<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-15">PXXXX Minutes</a>
+<td>TBD
+<td>2024-07-16<br>15:00 to 16:30 UTC
+
+<tr>
+<td>Relocatability (tentative)
+<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
+<td>TBD
+<td>2024-07-23<br>15:00 to 16:30 UTC
+
+<tr>
+<td>Contracts (tentative)
+<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-30">PXXXX Minutes</a>
+<td>TBD
+<td>2024-07-30<br>15:00 to 16:30 UTC
+
+<tr>
+<td>Reflection (tentative)
+<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-06">PXXXX Minutes</a>
+<td>TBD
+<td>2024-08-06<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+
+<tr>
+<td>Reflection (tentative)
+<a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-13">PXXXX Minutes</a>
+<td>TBD
+<td>2024-08-13<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
