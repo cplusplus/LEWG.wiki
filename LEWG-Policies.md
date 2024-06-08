@@ -12,10 +12,10 @@ The process of proposing, modifying or removing a policy is described in: "[P226
 
    * `explicit` constructors
 
-### Topics for Policy Discussion in Poland (tentative)
+### Topics for Policy Discussion in Wrocław (tentative)
 
    * Allocators guidelines
 
-### Topics for Policy Discussion in Austria (tentative)
+### Topics for Policy Discussion in Hagenberg (tentative)
 
    * `noexcept`
