@@ -12,5 +12,11 @@ The process of proposing, modifying or removing a policy is described in: "[P226
 ### Topics for Policy Discussion in St. Louis 2024
 
    * `explicit` constructors
-   * `noexcept`
+
+### Topics for Policy Discussion in Poland (tentative)
+
    * Allocators guidelines
+
+### Topics for Policy Discussion in Austria (tentative)
+
+   * `noexcept`
