@@ -6,7 +6,6 @@ The process of proposing, modifying or removing a policy is described in: "[P226
 ### Topics for Policy Discussion in Tokyo 2024
 
    * `[[nodiscard]]` policy
-   * `explicit` constructors
    * `noexcept`
 
 ### Topics for Policy Discussion in St. Louis 2024
