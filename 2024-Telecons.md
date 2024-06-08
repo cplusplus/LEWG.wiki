@@ -77,11 +77,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 <a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
-<br/><a href="https://wg21.link/P3284R0">P3284R0<a/>: finally, write_env, and unstoppable Sender Adaptors
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
-<br/><a href="https://wg21.link/P1028R0">P1028R6</a>: SG14 status_code and standard error object
 <br/><a href="https://wg21.link/P2897R1">P2897R1</a>: aligned_accessor: An mdspan accessor expressing pointer overalignment
 <br/><a href="https://wg21.link/P2664R4">P2664R4</a>: Proposal to extend std::simd with permutation API
 <br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
@@ -101,8 +99,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>B2
 <br/>B2
-<br/>B3
-<br/>B3
 <br/>B3
 <br/>B2
 <br/>B3
@@ -124,11 +120,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>
 <a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library-Evolution-2024-01-01">P3284</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1028#Library-Evolution-2024-01-01">P1028</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2897#Library-Evolution-2024-01-01">P2897</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2876#Library-Evolution-2024-01-01">P2876</a>
@@ -148,8 +142,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
