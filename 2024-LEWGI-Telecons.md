@@ -22,11 +22,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3045R0">P3045R0</a>: Quantities and units library
+<td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>St Louis
+<td>2024-06-27 St Louis
+
+<tr>
+<td><a href="https://wg21.link/P3094R2">P3094R2</a>: std::basic_fixed_string
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-06-27 St Louis
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWGI+-label%3Aneeds-revision+label%3Aready-for-library-evolution-incubator-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
@@ -98,11 +106,5 @@ Polymorphism Library
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-03-18<br>Tokyo afternoon
 
-<tr>
-<td><a href="https://wg21.link/P3094R0">P3094R0</a>: std::basic_fixed_string
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>2024-03-20<br>Tokyo afternoon
 
 </table>
