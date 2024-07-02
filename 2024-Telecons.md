@@ -21,10 +21,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-07-16<br>15:00 to 16:30 UTC
 
 <tr>
-<td>Overflow
+<td>Overflow from St. Louis
+<br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
 <td>TBD
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
