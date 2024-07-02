@@ -12,17 +12,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Post St. Louis**
-<br/>Overflow
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<td>Papers for EP 
+<br/><a href="https://wg21.link/P1732R4">P1732R4</a>: Do not promise support for function syntax of operators (targeting SD-8)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-15">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-15">P1732R4 Minutes</a>
+<td>Ben Craig
 <td>2024-07-16<br>15:00 to 16:30 UTC
 
 <tr>
 <td>Overflow
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
 <td>TBD
@@ -30,7 +30,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Contracts (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-30">PXXXX Minutes</a>
 <td>TBD
@@ -38,7 +38,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-06">PXXXX Minutes</a>
 <td>TBD
@@ -46,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-13">PXXXX Minutes</a>
 <td>TBD
