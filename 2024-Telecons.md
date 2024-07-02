@@ -12,17 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Last meeting before St. Louis 2024**
-<br/>Agenda for St. Louis
-<br/><a href="https://wg21.link/P2902R0">P2902R0</a>: constexpr ‘Parallel’ Algorithms<T>
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
-<td>Inbal Levi<br/>Fabio Fracassi
-<td>2024-06-11<br>15:00 to 16:30 UTC
-
-<tr>
 <td>**Post St. Louis**
-<br/>Relocatability (tentative)
+<br/>Overflow
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-15">PXXXX Minutes</a>
@@ -30,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-07-16<br>15:00 to 16:30 UTC
 
 <tr>
-<td>Relocatability (tentative)
+<td>Overflow
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD<T>
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
@@ -363,5 +354,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library_Evolution_Telecon-2024-05-21">P3171 Minutes</a>
 <td>Ben Craig
 <td>2024-06-04<br>15:00 to 16:30 UTC
+
+<tr>
+<td>**Last meeting before St. Louis 2024**
+<br/>Agenda for St. Louis
+<br/><a href="https://wg21.link/P2902R0">P2902R0</a>: constexpr ‘Parallel’ Algorithms<T>
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
+<td>Inbal Levi<br/>Fabio Fracassi
+<td>2024-06-11<br>15:00 to 16:30 UTC
 
 </table>
