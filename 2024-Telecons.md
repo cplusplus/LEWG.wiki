@@ -31,10 +31,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
 <tr>
-<td>Contracts (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>Rebasing C++26 on C23
+<br/><a href="https://wg21.link/D3348R0">D3348R0</a>: C++26 should refer to C23 not C17
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-30">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
 <td>TBD
 <td>2024-07-30<br>15:00 to 16:30 UTC
 
