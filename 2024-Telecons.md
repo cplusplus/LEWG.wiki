@@ -104,6 +104,42 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2024-10-01<br>15:00 to 16:30 UTC <br/>
 
+<tr>
+<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-08">PXXXX Minutes</a>
+<td>TBD
+<td>2024-10-08<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-15">PXXXX Minutes</a>
+<td>TBD
+<td>2024-10-15<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
+<td>TBD
+<td>2024-10-22<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-29">PXXXX Minutes</a>
+<td>TBD
+<td>2024-10-29<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td>**Last meeting before Wrocław 2024**
+<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-11-05">PXXXX Minutes</a>
+<td>TBD
+<td>2024-11-05<br>15:00 to 16:30 UTC <br/>
+
 </table>
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
