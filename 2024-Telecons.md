@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Papers for EP 
+<td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1732R4">P1732R4</a>: Do not promise support for function syntax of operators (targeting SD-8)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
@@ -39,20 +39,70 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-07-30<br>15:00 to 16:30 UTC
 
 <tr>
-<td>Reflection (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>Overflow from St. Louis (Papers targeting EP)
+<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-06">PXXXX Minutes</a>
 <td>TBD
-<td>2024-08-06<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+<td>2024-08-06<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
+<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-13">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-13">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-13">P2996 Minutes</a>
 <td>TBD
 <td>2024-08-13<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+
+<tr>
+<td>Reflection (tentative)
+<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td>TBD
+<td>2024-08-27<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+
+<tr>
+<td>Papers targeting EP
+<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
+<td>TBD
+<td>2024-09-03<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td>Papers targeting EP
+<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-10">PXXXX Minutes</a>
+<td>TBD
+<td>2024-09-10<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td>Reflection (tentative)
+<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td>TBD
+<td>2024-09-17<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+
+<tr>
+<td>Reflection (tentative)
+<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td>TBD
+<td>2024-09-24<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+
+
+<tr>
+<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-01">PXXXX Minutes</a>
+<td>TBD
+<td>2024-10-01<br>15:00 to 16:30 UTC <br/>
 
 </table>
 
