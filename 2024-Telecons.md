@@ -14,9 +14,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1732R4">P1732R4</a>: Do not promise support for function syntax of operators (targeting SD-8)
+<br/><a href="https://wg21.link/P3325R0">P3325R0</a>: A Utility for Creating Execution Environments
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-15">P1732R4 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-16">P1732 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-16">P3325 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-16">PXXXX Minutes</a>
 <td>Ben Craig
 <td>2024-07-16<br>15:00 to 16:30 UTC
 
