@@ -15,121 +15,131 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1732R4">P1732R4</a>: Do not promise support for function syntax of operators (targeting SD-8)
 <br/><a href="https://wg21.link/P3325R0">P3325R0</a>: A Utility for Creating Execution Environments
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
+<br/><a href="https://wg21.link/P3284R0">P3284R0</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
+<td>B2
+<br/>B1
+<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-16">P1732 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-16">P3325 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-16">PXXXX Minutes</a>
-<td>Ben Craig
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
+<td>Fabio Fracassi
 <td>2024-07-16<br>15:00 to 16:30 UTC
 
 <tr>
 <td>Overflow from St. Louis
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
+<br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
+<td>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-07-23">PXXXX Minutes</a>
-<td>TBD
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
+<td>Ben Craig
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
 <tr>
 <td>Rebasing C++26 on C23
 <br/><a href="https://wg21.link/D3348R0">D3348R0</a>: C++26 should refer to C23 not C17
-<td>B3
+<td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-07-30<br>15:00 to 16:30 UTC
 
 <tr>
 <td>Overflow from St. Louis (Papers targeting EP)
-<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P2727R4">P2727R4</a>: std::iterator_interface
+<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-08-06">PXXXX Minutes</a>
-<td>TBD
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-06">P2727 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-06">P2781 Minutes</a>
+<td>Ben Craig
 <td>2024-08-06<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
-<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
-<td>B3
+<br/><a href="https://wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
+<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B2
+<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-13">P3096 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-13">P2996 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-08-13<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
-<td>B3
+<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2024-08-27<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 <tr>
 <td>Papers targeting EP
-<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
-<td>TBD
+<td>Ben Craig
 <td>2024-09-03<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td>Papers targeting EP
-<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-10">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2024-09-10<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
-<td>B3
+<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-09-17<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 <tr>
 <td>Reflection (tentative)
-<br/><a href="wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
-<td>B3
+<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
 <td>TBD
 <td>2024-09-24<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
-
 <tr>
-<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
+<br/>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-01">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-01<br>15:00 to 16:30 UTC <br/>
 
 <tr>
-<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-08">PXXXX Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-08">P2664 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-08">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-08<br>15:00 to 16:30 UTC <br/>
 
 <tr>
-<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-15">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-15<br>15:00 to 16:30 UTC <br/>
 
 <tr>
-<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-22<br>15:00 to 16:30 UTC <br/>
 
 <tr>
-<td><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-29">PXXXX Minutes</a>
 <td>TBD
@@ -137,7 +147,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Wrocław 2024**
-<br/><a href="wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-11-05">PXXXX Minutes</a>
 <td>TBD
@@ -165,7 +175,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
-<br/><a href="https://wg21.link/P2664R6">P2664R6</a>: Extend std::simd with permutation API
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
 <br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
@@ -196,7 +205,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B3
 <br/>B2
 <br/>B2
 <br/>B3
@@ -209,7 +217,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2876#Library-Evolution-2024-01-01">P2876</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library-Evolution-2024-01-01">P2664</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2929#Library-Evolution-2024-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2956#Library-Evolution-2024-01-01">P2956</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3319#Library-Evolution-2024-01-01">P3319</a>
@@ -226,7 +233,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
