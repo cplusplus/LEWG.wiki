@@ -6,6 +6,7 @@
       * Usage experience?
       * Deployment experience?
    * Performance considerations?
+   * `constexpr`?
    * Discussion of prior art?
    * Changes Library Evolution previously requested?
    * Support for "std::format", "hash", and allocators (if required)?
