@@ -27,14 +27,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Overflow from St. Louis
-<br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <br/><a href="https://wg21.link/P2846R2">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B1
 <br/>B1
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P3050 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P3050 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
 <td>Ben Craig
 <td>2024-07-23<br>15:00 to 16:30 UTC
@@ -49,11 +47,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Overflow from St. Louis (Papers targeting EP)
+<br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <br/><a href="https://wg21.link/P2727R4">P2727R4</a>: std::iterator_interface
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-06">P2727 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-06">P2727 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-06">P2781 Minutes</a>
 <td>Ben Craig
 <td>2024-08-06<br>15:00 to 16:30 UTC <br/>
