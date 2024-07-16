@@ -28,10 +28,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Overflow from St. Louis
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
+<br/><a href="https://wg21.link/P2846R2">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-<td>B2
+<td>B1
+<br/>B1
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P3050 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
 <td>Ben Craig
 <td>2024-07-23<br>15:00 to 16:30 UTC
@@ -76,9 +79,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Papers targeting EP
+<br/><a href="https://wg21.link/P3222R0">P3222R0</a>: Fix C++26 by adding transposed special cases for P2642 layouts
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
+<td>B1
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-09-03">P3222 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
 <td>Ben Craig
 <td>2024-09-03<br>15:00 to 16:30 UTC <br/>
 
@@ -107,16 +113,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-09-24<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 <tr>
-<td><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
+<td><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
+<br/><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
+<td>B1
+<br/>B3
+<br/>B3
 <br/>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-01">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-01">P2664 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-01">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-01<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-08">P2664 Minutes</a>
