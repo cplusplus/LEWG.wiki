@@ -78,7 +78,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-08-27<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+<td>2024-08-20<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 <tr>
 <td>Papers targeting EP
@@ -92,6 +92,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-06">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
 <td>Ben Craig
+<td>2024-08-27<br>15:00 to 16:30 UTC <br/>
+
+<tr>
+<td>Papers targeting EP
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
+<td>TBD
 <td>2024-09-03<br>15:00 to 16:30 UTC <br/>
 
 <tr>
