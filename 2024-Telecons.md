@@ -29,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Overflow from St. Louis
 <br/><a href="https://wg21.link/P3325R2">P3325R2</a>: A Utility for Creating Execution Environments
 <br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-<br/><a href="https://wg21.link/P3284R0">P3284R0</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
+<br/><a href="https://wg21.link/P3284R1">P3284R1</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
 <td>B1
 <br/>B2
 <br/>B1
