@@ -12,20 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Overflow from St. Louis (Papers targeting EP)
-<br/><a href="https://wg21.link/P1732R4">P1732R4</a>: Do not promise support for function syntax of operators (targeting SD-8)
-<br/><a href="https://wg21.link/P3325R1">P3325R1</a>: A Utility for Creating Execution Environments
-<br/><a href="https://wg21.link/P3284R0">P3284R0</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
-<td>B2
-<br/>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-16">P1732 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-16">P3325 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
-<td>Ben Craig
-<td>2024-07-16<br>15:00 to 16:30 UTC
-
-<tr>
 <td>Overflow from St. Louis
 <br/><a href="https://wg21.link/P3325R2">P3325R2</a>: A Utility for Creating Execution Environments
 <br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
@@ -36,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
-<td>Ben Craig
+<td>Fabio Fracassi
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
 <tr>
@@ -489,5 +475,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
 <td>Inbal Levi<br/>Fabio Fracassi
 <td>2024-06-11<br>15:00 to 16:30 UTC
+
+<tr>
+<td>Overflow from St. Louis (Papers targeting EP)
+<br/><a href="https://wg21.link/P1732R4">P1732R4</a>: Do not promise support for function syntax of operators (targeting SD-8)
+<br/><a href="https://wg21.link/P3325R1">P3325R1</a>: A Utility for Creating Execution Environments
+<br/><a href="https://wg21.link/P3284R0">P3284R0</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
+<td>B2
+<br/>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-16">P1732 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-16">P3325 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
+<td>Ben Craig
+<td>2024-07-16<br>15:00 to 16:30 UTC
 
 </table>
