@@ -14,6 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Rebasing C++26 on C23
 <br/><a href="https://wg21.link/D3348R0">D3348R0</a>: C++26 should refer to C23 not C17
+<br/><a href="https://docs.google.com/document/d/1f_ci_I4avhUBr6vAF-_A7KWv3w-Eh6ldeDg07HOBHXc/edit?usp=sharing">Rebasing Work Document</a>
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
 <td>Inbal Levi
