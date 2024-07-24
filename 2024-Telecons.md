@@ -12,20 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Overflow from St. Louis
-<br/><a href="https://wg21.link/P3325R2">P3325R2</a>: A Utility for Creating Execution Environments
-<br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-<br/><a href="https://wg21.link/P3284R1">P3284R1</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
-<td>B1
-<br/>B2
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
-<td>Fabio Fracassi
-<td>2024-07-23<br>15:00 to 16:30 UTC
-
-<tr>
 <td>Rebasing C++26 on C23
 <br/><a href="https://wg21.link/D3348R0">D3348R0</a>: C++26 should refer to C23 not C17
 <td>B2
@@ -489,5 +475,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
 <td>Ben Craig
 <td>2024-07-16<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>Overflow from St. Louis
+<br/><a href="https://wg21.link/P3325R2">P3325R2</a>: A Utility for Creating Execution Environments
+<br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
+<br/><a href="https://wg21.link/P3284R1">P3284R1</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
+<td>B1
+<br/>B2
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
+<td>Fabio Fracassi
+<td>2024-07-23<br>15:00 to 16:30 UTC
 
 </table>
