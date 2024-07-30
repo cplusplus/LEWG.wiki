@@ -69,9 +69,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Papers targeting EP
+<br/><a href="https://wg21.link/P2988R5">P2988R5</a>: std::optional < T& >
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
+<br/>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-10">PXXXX Minutes</a>
 <td>TBD
 <td>2024-09-03<br>15:00 to 16:30 UTC <br/>
 
