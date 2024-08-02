@@ -12,15 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Rebasing C++26 on C23
-<br/><a href="https://wg21.link/D3348R0">P3348R0</a>: C++26 should refer to C23 not C17 (will be updated post the meeting)
-<br/><a href="https://docs.google.com/document/d/1f_ci_I4avhUBr6vAF-_A7KWv3w-Eh6ldeDg07HOBHXc/edit?usp=sharing">Rebasing Work Document</a>
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
-<td>Inbal Levi
-<td>2024-07-30<br>15:00 to 16:30 UTC
-
-<tr>
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <br/><a href="https://wg21.link/P2727R4">P2727R4</a>: std::iterator_interface
@@ -494,5 +485,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-07-23<br>15:00 to 16:30 UTC
+
+<tr>
+<td>Rebasing C++26 on C23
+<br/><a href="https://wg21.link/D3348R0">P3348R0</a>: C++26 should refer to C23 not C17 (will be updated post the meeting)
+<br/><a href="https://docs.google.com/document/d/1f_ci_I4avhUBr6vAF-_A7KWv3w-Eh6ldeDg07HOBHXc/edit?usp=sharing">Rebasing Work Document</a>
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
+<td>Inbal Levi
+<td>2024-07-30<br>15:00 to 16:30 UTC
 
 </table>
