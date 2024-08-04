@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <br/><a href="https://wg21.link/P2727R4">P2727R4</a>: std::iterator_interface
-<br/><a href="https://wg21.link/P2846R2">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
+<br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <td>B2
 <br/>B3
 <br/>B2
