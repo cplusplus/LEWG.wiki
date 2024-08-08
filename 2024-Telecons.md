@@ -14,14 +14,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
-<br/><a href="https://wg21.link/P2727R4">P2727R4</a>: std::iterator_interface
-<br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <td>B2
-<br/>B3
-<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-06">P2727 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P3050 Minutes</a>
 <td>Ben Craig
 <td>2024-08-06<br>15:00 to 16:30 UTC <br/>
 
@@ -48,24 +42,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P3222R0">P3222R0</a>: Fix C++26 by adding transposed special cases for P2642 layouts
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P2727R4">P2727R4</a>: std::iterator_interface
 <td>B1
 <br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-09-03">P3222 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-06">P2781 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-03">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-06">P2727 Minutes</a>
 <td>Ben Craig
 <td>2024-08-27<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P2988R5">P2988R5</a>: std::optional < T& >
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <td>B1
 <br/>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-09-10">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-07-23">P3050 Minutes</a>
 <td>TBD
 <td>2024-09-03<br>15:00 to 16:30 UTC <br/>
 
