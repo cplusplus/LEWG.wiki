@@ -12,14 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Overflow from St. Louis (Papers targeting EP)
-<br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
-<td>Ben Craig
-<td>2024-08-06<br>15:00 to 16:30 UTC <br/>
-
-<tr>
 <td>Reflection (tentative)
 <br/><a href="https://wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
 <br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
@@ -89,24 +81,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
+<br/><a href="https://wg21.link/P3372R0">P3372R0</a>: constexpr containers and adaptors
 <br/><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+
 <td>B1
-<br/>B3
+<br/>B2
 <br/>B3
 <br/>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-01">P2664 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-01">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-01<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
+<td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-08">P2664 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-08">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-08">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-08<br>15:00 to 16:30 UTC <br/>
@@ -488,5 +481,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
 <td>Inbal Levi
 <td>2024-07-30<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>Overflow from St. Louis (Papers targeting EP)
+<br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
+<td>Ben Craig
+<td>2024-08-06<br>15:00 to 16:30 UTC <br/>
+
 
 </table>
