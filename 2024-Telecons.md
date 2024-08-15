@@ -39,7 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Papers targeting EP
-<br/><a href="https://wg21.link/P2835R5">P2835R5</a>: Expose std::atomic_ref's object address
+<br/><a href="https://wg21.link/P2835R5">P2835R5</a>: Expose std::atomic_ref's object address (no need for EP)
 <br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <br/><a href="https://wg21.link/P2988R5">P2988R5</a>: std::optional < T& >
 <td>B2
