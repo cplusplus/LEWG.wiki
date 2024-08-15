@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td>Reflection
-<br/><a href="https://wg21.link/D2996R5">D2996R5</a>: Reflection for C++26
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-13">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-08-13<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 <tr>
 <td>Reflection
@@ -491,5 +484,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Ben Craig
 <td>2024-08-06<br>15:00 to 16:30 UTC <br/>
 
+
+<tr>
+<td>Reflection
+<br/><a href="https://wg21.link/D2996R5">D2996R5</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-13">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-08-13<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
 </table>
