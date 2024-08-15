@@ -18,8 +18,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B2
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-13">P3096 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-20">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-20">P2996 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-08-20<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
@@ -31,20 +31,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <br/>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-09-03">P3222 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-06">P2781 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-06">P2727 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-08-27">P3222 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-27">P2781 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-27">P2727 Minutes</a>
 <td>Ben Craig
 <td>2024-08-27<br>15:00 to 16:30 UTC <br/>
 
 <tr>
 <td>Papers targeting EP
-<br/><a href="https://wg21.link/P2988R5">P2988R5</a>: std::optional < T& >
+<br/><a href="https://wg21.link/P2835R5">P2835R5</a>: Expose std::atomic_ref's object address
 <br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
-<td>B1
+<br/><a href="https://wg21.link/P2988R5">P2988R5</a>: std::optional < T& >
+<td>B2
+<br/>B2
+<br/>B3
 <br/>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-07-23">P3050 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2835#Library_Evolution_Telecon-2024-09-03">P2835 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-09-03">P3050 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
 <td>TBD
 <td>2024-09-03<br>15:00 to 16:30 UTC <br/>
 
@@ -389,21 +393,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2689R3">P2689R3</a>: atomic_accessor
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-16">P2689 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-30">P2689 Minutes</a>
 <td>Ben Craig
 <td>2024-04-30<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-07">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-05-07<br>15:00 to 17:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-07">P3175 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-14">P3175 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-05-14<br>15:00 to 16:30 UTC
 
@@ -417,14 +421,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-06-04">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-05-28<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library_Evolution_Telecon-2024-05-21">P3171 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library_Evolution_Telecon-2024-06-04">P3171 Minutes</a>
 <td>Ben Craig
 <td>2024-06-04<br>15:00 to 16:30 UTC
 
@@ -462,7 +466,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-23">P3284 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
@@ -480,7 +484,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-07-23">P1494 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-08-06">P1494 Minutes</a>
 <td>Ben Craig
 <td>2024-08-06<br>15:00 to 16:30 UTC <br/>
 
