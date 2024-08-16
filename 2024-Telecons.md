@@ -150,7 +150,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <a href="https://wg21.link/P2912R0">P2912R0<a/>: Concurrent queues and sender/receivers
 <br/><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
-<br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
+<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constexpr_wrapper
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
@@ -166,33 +166,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3055R1">P3055R1</a>: Relax wording to permit relocation optimizations in the STL
 <br/><a href="https://wg21.link/P2047R7">P2047R7</a>: An allocator-aware optional type
 <br/><a href="https://wg21.link/P3153R0">P3153R0</a>: An allocator-aware variant type
-<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constexpr_wrapper
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
 <td>B3
-<br/>B2
-<br/>B2
-<br/>B2
-<br/>B3
-<br/>B2
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
 <br/>B3
 <br/>B3
 <br/>B3
 <br/>B2
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
+<br/>B3
 <br/>B2
+<br/>B3
 <br/>B3
 <br/>B3 (C++29)
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2912#Library-Evolution-2024-01-01">P2912</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library-Evolution-2024-01-01">P1494</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library-Evolution-2024-01-01">P2781</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
@@ -208,12 +206,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-01-01">P3055</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2047#Library-Evolution-2024-01-01">P2047</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3153#Library-Evolution-2024-01-01">P3153</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library-Evolution-2024-01-01">P2781</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3135#Library-Evolution-2024-01-01">P3135</a>
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
