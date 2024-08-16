@@ -14,11 +14,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
+<br/><a href="https://wg21.link/P3068R4">P3068R4</a>: Allowing exception throwing in constant-evaluation
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B2
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-20">P3096 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3068#Library_Evolution_Telecon-2024-08-20">P3068 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-20">P2996 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-08-20<br>15:00 to 17:00 UTC <br/>(extra long meeting)
@@ -62,9 +62,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection (tentative)
+<br/><a href="https://wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
 <br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-20">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-09-17<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
