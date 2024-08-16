@@ -127,7 +127,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PrioritizationLWG#Library_Evolution_Telecon-2024-10-22">PrioritizationLWG Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
 <tr>
