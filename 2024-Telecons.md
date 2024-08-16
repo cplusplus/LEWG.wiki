@@ -112,15 +112,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
+<br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-15">P3247 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-15">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
+<td>Papers Prioritization for LWG
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B1
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PrioritizationLWG#Library_Evolution_Telecon-2024-10-22">PrioritizationLWG Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
 <td>TBD
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
