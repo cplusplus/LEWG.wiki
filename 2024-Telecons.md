@@ -49,7 +49,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2835#Library_Evolution_Telecon-2024-09-03">P2835 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-09-03">P3050 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-09-03<br>15:00 to 16:30 UTC<br/>
 
 <tr>
