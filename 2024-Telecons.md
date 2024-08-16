@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3068#Library_Evolution_Telecon-2024-08-20">P3068 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-20">P2996 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-08-20<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+<td>2024-08-20<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
 <td>Papers targeting EP
@@ -35,7 +35,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-27">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2727#Library_Evolution_Telecon-2024-08-27">P2727 Minutes</a>
 <td>Ben Craig
-<td>2024-08-27<br>15:00 to 16:30 UTC <br/>
+<td>2024-08-27<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Papers targeting EP
@@ -50,15 +50,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-09-03">P3050 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
 <td>TBD
-<td>2024-09-03<br>15:00 to 16:30 UTC <br/>
+<td>2024-09-03<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P3373R0">P3373R0</a>: Of Operation States and Their Lifetimes
+<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
+<br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
 <td>B1
+<br/>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3373#Library_Evolution_Telecon-2024-09-10">P3373 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-09-10">P3137 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-09-10">P3138 Minutes</a>
 <td>Fabio Fracassi
-<td>2024-09-10<br>15:00 to 16:30 UTC <br/>
+<td>2024-09-10<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Reflection (tentative)
@@ -69,7 +75,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-20">P3096 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
 <td>Inbal Levi
-<td>2024-09-17<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+<td>2024-09-17<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
 <td>Reflection (tentative)
@@ -77,7 +83,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
 <td>TBD
-<td>2024-09-24<br>15:00 to 17:00 UTC <br/>(extra long meeting)
+<td>2024-09-24<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
 <td><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
@@ -92,7 +98,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-01">P2664 Minutes</a>
 <td>TBD
-<td>2024-10-01<br>15:00 to 16:30 UTC <br/>
+<td>2024-10-01<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td><a href="https://wg21.link/P3348R0">P3348R0</a>: C++26 should refer to C23 not C17
@@ -102,28 +108,28 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
 <td>TBD
-<td>2024-10-08<br>15:00 to 16:30 UTC <br/>
+<td>2024-10-08<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-15">PXXXX Minutes</a>
 <td>TBD
-<td>2024-10-15<br>15:00 to 16:30 UTC <br/>
+<td>2024-10-15<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
 <td>TBD
-<td>2024-10-22<br>15:00 to 16:30 UTC <br/>
+<td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-29">PXXXX Minutes</a>
 <td>TBD
-<td>2024-10-29<br>15:00 to 16:30 UTC <br/>
+<td>2024-10-29<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>**Last meeting before Wrocław 2024**
@@ -131,7 +137,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-11-05">PXXXX Minutes</a>
 <td>TBD
-<td>2024-11-05<br>15:00 to 16:30 UTC <br/>
+<td>2024-11-05<br>15:00 to 16:30 UTC<br/>
 
 </table>
 
