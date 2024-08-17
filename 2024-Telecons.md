@@ -479,13 +479,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Overflow from St. Louis
 <br/><a href="https://wg21.link/P3325R2">P3325R2</a>: A Utility for Creating Execution Environments
 <br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-<br/><a href="https://wg21.link/P3284R1">P3284R1</a>: `finally`, `write_env`, and `unstoppable` Sender Adaptors
 <td>B1
 <br/>B2
-<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-23">P3284 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
