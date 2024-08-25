@@ -47,8 +47,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
 <br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
 <td>B1
-<br/>B3
-<br/>B3
+<br/>B1
+<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3373#Library_Evolution_Telecon-2024-09-10">P3373 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-09-10">P3138 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-09-10">P3137 Minutes</a>
