@@ -19,6 +19,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <td>B1
 <br/>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-08-27">P3222 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-27">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
