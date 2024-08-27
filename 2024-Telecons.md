@@ -16,13 +16,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P3222R0">P3222R0</a>: Fix C++26 by adding transposed special cases for P2642 layouts
 <br/><a href="https://wg21.link/P3050R2">P3050R2</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
-<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <td>B2
 <br/>B2
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-08-27">P3222 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-27">P2781 Minutes</a>
 <td>Ben Craig
 <td>2024-08-27<br>15:00 to 16:30 UTC<br/>
 
@@ -147,6 +144,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 <a href="https://wg21.link/P2912R0">P2912R0<a/>: Concurrent queues and sender/receivers
+<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constexpr_wrapper
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
@@ -174,6 +172,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
+<br/>B3
 <br/>B2
 <br/>B3
 <br/>B3
@@ -195,6 +194,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3 (C++29)
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2912#Library-Evolution-2024-01-01">P2912</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution-2024-01-01">P2781</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library-Evolution-2024-01-01">P2781</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
@@ -220,6 +220,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
