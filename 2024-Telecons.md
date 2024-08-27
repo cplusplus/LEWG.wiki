@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P3222R0">P3222R0</a>: Fix C++26 by adding transposed special cases for P2642 layouts
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
-<br/><a href="https://wg21.link/P3050R1">P3050R1</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
+<br/><a href="https://wg21.link/P3050R2">P3050R2</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <td>B1
 <br/>B2
 <br/>B2
