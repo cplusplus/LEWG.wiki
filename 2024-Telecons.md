@@ -15,14 +15,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P3222R0">P3222R0</a>: Fix C++26 by adding transposed special cases for P2642 layouts
-<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3050R2">P3050R2</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
-<td>B1
+<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
+<td>B2
 <br/>B2
-<br/>B2
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-08-27">P3222 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-27">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution_Telecon-2024-08-27">P2781 Minutes</a>
 <td>Ben Craig
 <td>2024-08-27<br>15:00 to 16:30 UTC<br/>
 
