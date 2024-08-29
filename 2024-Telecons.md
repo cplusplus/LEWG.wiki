@@ -140,7 +140,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constexpr_wrapper
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
-<br/><a href="https://wg21.link/P1030R0">P1030R6</a>: std::filesystem::path_view
+<br/><a href="https://wg21.link/P1030R7">P1030R7</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P1030R0">P1028R6</a>: status_code and standard error object
 <br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
