@@ -61,16 +61,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
+<br/><a href="https://wg21.link/P3136R0">P3136R0</a>: Retiring niebloids
 <br/><a href="https://wg21.link/P3372R0">P3372R0</a>: constexpr containers and adaptors
-<br/><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
-
+<br/>
 <td>B1
 <br/>B2
 <br/>B3
-<br/>TBD
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_Telecon-2024-10-01">P2664 Minutes</a>
 <td>TBD
 <td>2024-10-01<br>15:00 to 16:30 UTC<br/>
 
@@ -86,11 +85,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3094R3">P3094R3</a>: std::basic_fixed_string (should be seen by SG16 first)
 <td>B3
-<br/>BX
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-15">P3247 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-15">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
 <td>TBD
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
 
@@ -142,6 +141,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P1030R7">P1030R7</a>: std::filesystem::path_view
 <br/><a href="https://wg21.link/P1030R0">P1028R6</a>: status_code and standard error object
+<br/><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
 <br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
 <br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
@@ -179,6 +179,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
+<br/>B3
 <br/>B2
 <br/>B3
 <br/>B3
@@ -192,6 +193,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1028#Library-Evolution-2024-01-01">P1028</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_2024-01-01">P2664</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2876#Library-Evolution-2024-01-01">P2876</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2929#Library-Evolution-2024-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2956#Library-Evolution-2024-01-01">P2956</a>
@@ -211,6 +213,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
