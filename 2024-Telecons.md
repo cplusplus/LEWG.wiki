@@ -30,15 +30,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P2988R6">P2988R6</a>: std::optional < T& >
 <br/><a href="https://wg21.link/P3373R0">P3373R0</a>: Of Operation States and Their Lifetimes
-<br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
-<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
-<td>B1
-<br/>B1
+<td>B3
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3373#Library_Evolution_Telecon-2024-09-10">P3373 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-09-10">P3138 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-09-10">P3137 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-10<br>15:00 to 16:30 UTC<br/>
 
@@ -87,10 +82,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
+<br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
+<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
 <br/><a href="https://wg21.link/P3094R3">P3094R3</a>: std::basic_fixed_string (should be seen by SG16 first)
-<td>B3
+<td>B2
+<br/>B1
+<br/>B1
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-15">P3247 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-09-10">P3138 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-09-10">P3137 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
 <td>TBD
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
