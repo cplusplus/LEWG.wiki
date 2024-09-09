@@ -11,6 +11,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
+<tr>
+<td>Papers targeting EP
+<br/><a href="https://wg21.link/P2988R6">P2988R6</a>: std::optional < T& >
+<br/><a href="https://wg21.link/P3373R0">P3373R0</a>: Of Operation States and Their Lifetimes
+<td>B3
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3373#Library_Evolution_Telecon-2024-09-10">P3373 Minutes</a>
+<td>Fabio Fracassi
+<td>2024-09-10<br>15:00 to 16:30 UTC<br/>
+
+
 
 <tr>
 <td>Reflection (tentative)
@@ -517,16 +529,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2024-09-03<br>15:00 to 16:30 UTC<br/>
 
-<tr>
-<td>Papers targeting EP
-<br/><a href="https://wg21.link/P2988R6">P2988R6</a>: std::optional < T& >
-<br/><a href="https://wg21.link/P3373R0">P3373R0</a>: Of Operation States and Their Lifetimes
-<td>B3
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3373#Library_Evolution_Telecon-2024-09-10">P3373 Minutes</a>
-<td>Fabio Fracassi
-<td>2024-09-10<br>15:00 to 16:30 UTC<br/>
 
 
 </table>
