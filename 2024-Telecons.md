@@ -14,33 +14,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P2988R7">P2988R7</a>: std::optional < T& >
-<br/><a href="https://wg21.link/P3373R0">P3373R0</a>: Of Operation States and Their Lifetimes
 <td>B3
-<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3373#Library_Evolution_Telecon-2024-09-10">P3373 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-10<br>15:00 to 16:30 UTC<br/>
-
-
-
-<tr>
-<td>Reflection
-<br/><a href="https://wg21.link/P3096R2">P3096R2</a>: Function Parameter Reflection in Reflection for C++26
-<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
-<td>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-08-20">P3096 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-09-17<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
 <td>Reflection
 <br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
-<td>TBD
+<td>Inbal Levi
+<td>2024-09-17<br>15:00 to 17:00 UTC<br/>(extra long meeting)
+
+<tr>
+<td>Reflection
+<br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td>Fabio Fracassi
 <td>2024-09-24<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
@@ -54,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2024-10-01<br>15:00 to 16:30 UTC<br/>
 
 <tr>
@@ -64,7 +56,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
-<td>TBD
+<td>Ben Craig
 <td>2024-10-08<br>15:00 to 16:30 UTC<br/>
 
 <tr>
@@ -103,8 +95,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Wrocław 2024**
+<br/>Reflection (tentative)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B3
+<td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-11-05">PXXXX Minutes</a>
 <td>TBD
 <td>2024-11-05<br>15:00 to 16:30 UTC<br/>
