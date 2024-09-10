@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Papers targeting EP
-<br/><a href="https://wg21.link/P2988R6">P2988R6</a>: std::optional < T& >
+<br/><a href="https://wg21.link/P2988R7">P2988R7</a>: std::optional < T& >
 <br/><a href="https://wg21.link/P3373R0">P3373R0</a>: Of Operation States and Their Lifetimes
 <td>B3
 <br/>B1
