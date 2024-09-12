@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td>Papers targeting EP
-<br/><a href="https://wg21.link/P2988R7">P2988R7</a>: std::optional < T& >
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
-<td>Fabio Fracassi
-<td>2024-09-10<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Reflection
@@ -524,5 +517,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-09-03<br>15:00 to 16:30 UTC<br/>
 
 
+<tr>
+<td>Papers targeting EP
+<br/><a href="https://wg21.link/P2988R7">P2988R7</a>: std::optional < T& >
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
+<td>Fabio Fracassi
+<td>2024-09-10<br>15:00 to 16:30 UTC<br/>
 
 </table>
