@@ -19,7 +19,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
-<td>Ben Craig
+<td>Fabio Fracassi
 <td>2024-09-17<br>15:00 to 16:30 UTC<br/>
 
 <tr>
