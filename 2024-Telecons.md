@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
-<td>Fabio Fracassi
+<td>Inbal Levi
 <td>2024-09-24<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
 <tr>
@@ -35,7 +35,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
-<td>Inbal Levi
+<td>Fabio Fracassi
 <td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
 <tr>
