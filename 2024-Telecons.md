@@ -53,27 +53,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-10-08<br>15:00 to 16:30 UTC<br/>
 
 <tr>
-<td><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
+<td><a href="https://wg21.link/D3399R0">D3399R0</a>: Adjusting Electronic Polls to a Hybrid Workflow
 <br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
 <br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
-<br/><a href="https://wg21.link/P3094R3">P3094R3</a>: std::basic_fixed_string (should be seen by SG16 first)
 <td>B2
 <br/>B1
 <br/>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-15">P3247 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-09-10">P3138 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-09-10">P3137 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399R0#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
 <td>TBD
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Papers Prioritization for LWG
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
+<br/><a href="https://wg21.link/P3094R3">P3094R3</a>: std::basic_fixed_string (should be seen by SG16 first)
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PrioritizationLWG#Library_Evolution_Telecon-2024-10-22">PrioritizationLWG Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
 <td>Inbal Levi
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
