@@ -39,14 +39,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
 <tr>
-<td><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
+<td><a href="https://wg21.link/P3348R0">P3348R0</a>: C++26 should refer to C23 not C17
+<br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
 <br/><a href="https://wg21.link/P3136R0">P3136R0</a>: Retiring niebloids
 <br/><a href="https://wg21.link/P3372R0">P3372R0</a>: constexpr containers and adaptors
 <br/>
 <td>B1
+<br/>B1
 <br/>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
+<td>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
 <td>Inbal Levi
@@ -54,13 +58,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/D3399R0">D3399R0</a>: Adjusting Electronic Polls to a Hybrid Workflow
+<br/><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
 <br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
 <br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
-<td>B2
+<td>B1
+<br/>B2
 <br/>B1
 <br/>B1
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399R0#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399R0#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
 <td>TBD
