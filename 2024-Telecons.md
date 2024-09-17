@@ -17,8 +17,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-09-17">P3348 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-09-17">P3370 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-17<br>15:00 to 16:30 UTC<br/>
 
@@ -26,7 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Reflection
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-09-24<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
@@ -65,7 +65,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-01">P3355 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-15">P3355 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399R0#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
@@ -79,8 +79,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-10-22">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-22">P3094 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
