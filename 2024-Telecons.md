@@ -13,16 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3348R0">P3348R0</a>: C++26 should refer to C23 not C17
-<br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-09-17">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-09-17">P3370 Minutes</a>
-<td>Fabio Fracassi
-<td>2024-09-17<br>15:00 to 16:30 UTC<br/>
-
-<tr>
 <td>Reflection
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
@@ -529,5 +519,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-10<br>15:00 to 16:30 UTC<br/>
+
+<tr>
+<td><a href="https://wg21.link/P3348R0">P3348R0</a>: C++26 should refer to C23 not C17
+<br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-09-17">P3348 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-09-17">P3370 Minutes</a>
+<td>Fabio Fracassi
+<td>2024-09-17<br>15:00 to 16:30 UTC<br/>
 
 </table>
