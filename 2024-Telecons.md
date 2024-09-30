@@ -13,9 +13,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-01">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
@@ -40,9 +40,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://isocpp.org/files/papers/P2996R5.html">P3096R3</a>: Function Parameter Reflection in Reflection for C++26 (tentative)
+<br/><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26 (tentative)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-10-10">P3096 Minutes</a>
 <td>Inbal Levi
 <td>(extra meeting)<br/>2024-10-10 (Thu)<br>15:00 to 16:30 UTC
 
@@ -65,9 +65,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://isocpp.org/files/papers/P2996R5.html">P2996R5</a>: Reflection for C++26
+<br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-17">P2996 Minutes</a>
 <td>Inbal Levi
 <td>(extra meeting)<br/>2024-10-17 (Thu)<br>15:00 to 16:30 UTC
 
@@ -85,18 +85,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
+<br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-27">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
 <td>TBD
 <td>2024-10-29<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
 <td>**Last meeting before Wrocław 2024**
 <br/>Reflection (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P2996R5">P2996R5</a>: TBD
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-11-05">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
 <td>TBD
 <td>2024-11-05<br>15:00 to 16:30 UTC<br/>
 
