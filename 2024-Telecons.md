@@ -11,15 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-<tr>
-<td>Reflection
-<br/><a href="https://isocpp.org/files/papers/P2996R5.html">P2996R5</a>: Reflection for C++26
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-09-24<br>15:00 to 18:00 UTC<br/>(extra long meeting)
-
 <tr>
 <td>Reflection
 <br/><a href="https://wg21.link/P2996R4">P2996R4</a>: Reflection for C++26
@@ -43,8 +34,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
-<td>Inbal Levi
+<td>Fabio Fracassi
 <td>2024-10-08<br>15:00 to 16:30 UTC<br/>
+
+
+<tr>
+<td>Reflection
+<br/><a href="https://isocpp.org/files/papers/P2996R5.html">P3096R3</a>: Function Parameter Reflection in Reflection for C++26 (tentative)
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
+<td>Inbal Levi
+<td>(extra meeting)<br/>2024-10-10 (Thu)<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/D3399R0">D3399R0</a>: Adjusting Electronic Polls to a Hybrid Workflow
@@ -59,8 +59,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399R0#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
+
+
+<tr>
+<td>Reflection
+<br/><a href="https://isocpp.org/files/papers/P2996R5.html">P2996R5</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
+<td>Inbal Levi
+<td>(extra meeting)<br/>2024-10-17 (Thu)<br>15:00 to 16:30 UTC
+
 
 <tr>
 <td>Papers Prioritization for LWG
@@ -529,5 +539,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-09-17">P3370 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-17<br>15:00 to 16:30 UTC<br/>
+
+<tr>
+<td>Reflection
+<br/><a href="https://isocpp.org/files/papers/P2996R5.html">P2996R5</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-09-24<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
 </table>
