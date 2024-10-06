@@ -32,9 +32,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26 (tentative)
+<br/><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26
+<br/><a href="https://wg21.link/D2996R7">P2996R7</a>: Reflection for C++26
 <td>B1
+<br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-10-10">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-10">P2996 Minutes</a>
 <td>Inbal Levi
 <td>(extra meeting)<br/>2024-10-10 (Thu)<br>15:00 to 16:30 UTC
 
