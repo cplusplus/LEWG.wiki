@@ -12,14 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Reflection
-<br/><a href="https://wg21.link/D2996R7">P2996R7</a>: Reflection for C++26
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-01">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
-
-<tr>
 <td><a href="https://wg21.link/P3348R0">P3348R0</a>: C++26 should refer to C23 not C17
 <br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
 <br/><a href="https://wg21.link/P3136R0">P3136R0</a>: Retiring niebloids
@@ -547,5 +539,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-09-24<br>15:00 to 18:00 UTC<br/>(extra long meeting)
+
+<tr>
+<td>Reflection
+<br/><a href="https://wg21.link/D2996R7">P2996R7</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-01">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
 </table>
