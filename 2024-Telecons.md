@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3348R0">P3348R0</a>: C++26 should refer to C23 not C17
-<br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
+<br/><a href="https://wg21.link/P3370R1">P3370R1</a>: Add new library headers from C23
 <br/><a href="https://wg21.link/P3136R0">P3136R0</a>: Retiring niebloids
 <br/><a href="https://wg21.link/P3372R0">P3372R0</a>: constexpr containers and adaptors
 <br/>
