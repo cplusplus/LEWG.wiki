@@ -12,8 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3152R0](https://isocpp.org/files/papers/P3152R0.html): Add missing constructors and assignment for indirect and polymorphic | B2 | Inbal Levi | 2024-10-01 | Forwarding poll (Oct 2024 EP) | [Status](https://wg21.link/P3152/status)|
-| [PXXXXRX](https://wg21.link/PXXXXRX): TBD  | B3 | TBD | 2024-10-08 | TBD | [Status](https://wg21.link/PXXXX/status)|
+| [P3152R0](https://isocpp.org/files/papers/P3152R0.html): Add missing constructors and assignment for indirect and polymorphic | B2 | Inbal Levi | 2024-10-08 | Forwarding poll (Oct 2024 EP) | [Status](https://wg21.link/P3152/status)|
+| [PXXXXRX](https://wg21.link/PXXXXRX): TBD  | B3 | TBD | 2024-10-15 | TBD | [Status](https://wg21.link/PXXXX/status)|
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-mailing-list-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred+)
 
