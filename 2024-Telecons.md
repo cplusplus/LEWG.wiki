@@ -11,24 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/D3348R1">D3348R1</a>: C++26 should refer to C23 not C17
-<br/><a href="https://wg21.link/P3370R1">P3370R1</a>: Add new library headers from C23
-<br/><a href="https://wg21.link/P3136R0">P3136R0</a>: Retiring niebloids
-<br/><a href="https://wg21.link/P3372R0">P3372R0</a>: constexpr containers and adaptors
-<br/>
-<td>B1
-<br/>B1
-<br/>B2
-<br/>B3
-<td>
-<a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
-<td>Fabio Fracassi
-<td>2024-10-08<br>15:00 to 16:30 UTC<br/>
-
 
 <tr>
 <td>Reflection
@@ -550,5 +532,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-01">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
+
+
+<tr>
+<td><a href="https://wg21.link/D3348R1">D3348R1</a>: C++26 should refer to C23 not C17
+<br/><a href="https://wg21.link/P3370R1">P3370R1</a>: Add new library headers from C23
+<br/><a href="https://wg21.link/P3136R0">P3136R0</a>: Retiring niebloids
+<br/><a href="https://wg21.link/P3372R0">P3372R0</a>: constexpr containers and adaptors
+<br/>
+<td>B1
+<br/>B1
+<br/>B2
+<br/>B3
+<td>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
+<td>Fabio Fracassi
+<td>2024-10-08<br>15:00 to 16:30 UTC<br/>
+
 
 </table>
