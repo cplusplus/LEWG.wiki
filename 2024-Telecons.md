@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>(extra meeting)<br/>2024-10-10 (Thu)<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/D3399R0">D3399R0</a>: Adjusting Electronic Polls to a Hybrid Workflow
+<td><a href="https://wg21.link/P3399R0">P3399R0</a>: Adjusting Electronic Polls to a Hybrid Workflow
 <br/><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
 <br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
 <br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
