@@ -85,7 +85,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <a href="https://wg21.link/P2912R0">P2912R0<a/>: Concurrent queues and sender/receivers
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
-<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constexpr_wrapper
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P1030R7">P1030R7</a>: std::filesystem::path_view
@@ -109,7 +108,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
 <td>B3
-<br/>B3
 <br/>B3
 <br/>B3
 <br/>B3
@@ -137,7 +135,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2912#Library-Evolution-2024-01-01">P2912</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library_Evolution-2024-01-01">P2781</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2781#Library-Evolution-2024-01-01">P2781</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
@@ -162,7 +159,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
