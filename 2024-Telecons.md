@@ -18,8 +18,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
 <td>B1
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-15">P3355 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-15">P3355 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
 
