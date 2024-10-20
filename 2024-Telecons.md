@@ -12,7 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-
 <tr>
 <td>Reflection
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
