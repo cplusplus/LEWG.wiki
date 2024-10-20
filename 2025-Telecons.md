@@ -17,11 +17,46 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1255#Library_Evolution_Telecon-2025-10-17">P1255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-10-17">P2781 Minutes</a>
-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1255#Library_Evolution_Telecon-2025-01-07">P1255 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <td>TBD
 <td>2025-01-07<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3044#Library_Evolution_Telecon-2025-01-14">P3044 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-14">PXXXX Minutes</a>
+<td>TBD
+<td>2025-01-14<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
+<br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2664#Library_Evolution_Telecon-2025-01-21">P2664 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2876#Library_Evolution_Telecon-2025-01-21">P2876 Minutes</a>
+
+<td>TBD
+<td>2025-01-21<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
+<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
+<br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
+<td>B3
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library_Evolution_Telecon-2025-01-28">P2929 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library_Evolution_Telecon-2025-01-28">P2964 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library_Evolution_Telecon-2025-01-28">P3319 Minutes</a>
+
+<td>TBD
+<td>2025-01-28<br>15:00 to 16:30 UTC
 
 
 </table>
@@ -42,19 +77,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 <a href="https://wg21.link/P2912R0">P2912R0<a/>: Concurrent queues and sender/receivers (does this still need to be seen?)
-<br/><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
-<br/><a href="https://wg21.link/P1030R7">P1030R7</a>: std::filesystem::path_view
-<br/><a href="https://wg21.link/P1030R0">P1028R6</a>: status_code and standard error object
-<br/><a href="https://wg21.link/P2664R6">P2664R6</a>: Proposal to extend std::simd with permutation API
-<br/><a href="https://wg21.link/P2876R0">P2876R0</a>: Proposal to extend std::simd with more constructors and accessors
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
-<br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
-<br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
-<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
 <br/><a href="https://wg21.link/P2964R0">P1708R8</a>: Basic Statistics
-<br/><a href="https://wg21.link/P1255R13">P1255R13</a>: A view of 0 or 1 elements: views::nullable And a concept to constrain maybes
 <br/><a href="https://wg21.link/P3234R1">P3234R1</a>: Utility to check if a pointer is in a given range (core issues)
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
@@ -75,34 +101,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
 <br/>B2
 <br/>B3
 <br/>B3
 <br/>B3 (C++29)
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2912#Library-Evolution-2024-01-01">P2912</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3044#Library-Evolution-2024-01-01">P3044</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1030#Library-Evolution-2024-01-01">P1030</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1028#Library-Evolution-2024-01-01">P1028</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2664#Library_Evolution_2024-01-01">P2664</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2876#Library-Evolution-2024-01-01">P2876</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2929#Library-Evolution-2024-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2956#Library-Evolution-2024-01-01">P2956</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3319#Library-Evolution-2024-01-01">P3319</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2964#Library-Evolution-2024-01-01">P2964</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1708#Library-Evolution-2024-01-01">P1708</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-01">P1255</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library-Evolution-2024-01-01">P2786</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2959#Library-Evolution-2024-01-01">P2959</a>
@@ -115,15 +123,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
