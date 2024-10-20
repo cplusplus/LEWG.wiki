@@ -56,21 +56,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2024-11-05<br>15:00 to 16:30 UTC<br/>
 
-<tr>
-<td>TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-12-10">PXXXX Minutes</a>
-<td>TBD
-<td>2024-12-10<br>15:00 to 16:30 UTC
-
-<tr>
-<td>TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon-2024-12-17">PXXXX Minutes</a>
-<td>TBD
-<td>2024-12-17<br>15:00 to 16:30 UTC
 
 </table>
 
