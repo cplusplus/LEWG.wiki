@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>Papers Prioritization for LWG
+<td><a href="https://github.com/orgs/cplusplus/projects/33/views/1">LWG Poland</a> Papers Prioritization for LWG
 <br/><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
 <br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
 <br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
