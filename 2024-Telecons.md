@@ -15,22 +15,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://github.com/cplusplus/LEWG/wiki/LWG-Priorities">LWG Poland</a> Papers Prioritization for LWG
 <br/><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
 <br/><a href="https://wg21.link/P3138R3">P3138R3</a>: views::cache_latest
-<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
 <td>B1
 <br/>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Reflection
+<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input (up to 20 min)
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
+<td>Inbal Levi
 <td>2024-10-29<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 <tr>
@@ -40,7 +40,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
 <td>TBD
-<td>2024-11-05<br>15:00 to 16:30 UTC<br/>
+<td>2024-11-05<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
 
 </table>
