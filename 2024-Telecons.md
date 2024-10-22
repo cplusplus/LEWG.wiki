@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://github.com/cplusplus/LEWG/wiki/LWG-Priorities">LWG Poland</a> Papers Prioritization for LWG
 <br/><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
-<br/><a href="https://wg21.link/P3138R2">P3138R2</a>: views::cache_last
+<br/><a href="https://wg21.link/P3138R3">P3138R3</a>: views::cache_latest
 <br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
 <td>B1
 <br/>B1
