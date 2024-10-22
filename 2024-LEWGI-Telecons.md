@@ -85,19 +85,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-02-27<br>18:00 to 19:00 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy: A Pointer-Semantics-Based 
+<td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy A pointer-Semantics-Based Polymorphism Library
 Polymorphism Library
+<br/><a href="https://wg21.link/P3105R0">P3105R0</a>: constexpr std::uncaught_exceptions
+<br/><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
+<br/><a href="https://wg21.link/P3104R1">P3103R1</a>: More bitset operations
 <td>B3
-<td>
+<br/>B3
+<br/>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21tokyo2024/P3086#Library-Evolution-2024-03-18">P3086 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21tokyo2024/P3105#Library-Evolution-2024-03-18">P3105 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21tokyo2024/P3104#Library-Evolution-2024-03-18">P3104 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21tokyo2024/P3103#Library-Evolution-2024-03-18">P3103 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-03-18<br>Tokyo afternoon
 
 <tr>
-<td><a href="https://wg21.link/P3105R0">P3105R0</a>: constexpr std::uncaught_exceptions()
+<td><a href="https://wg21.link/P3094R1">P3094R1</a>: std::basic_fixed_string
+<br/><a href="https://wg21.link/P3045R0">P3045R0</a>: Quantities and units library
 <td>B3
-<td>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21tokyo2024/P3094#Library-Evolution-2024-03-20">P3094 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21tokyo2024/P3105#Library-Evolution-2024-03-20">P3045 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-03-18<br>Tokyo afternoon
+<td>2024-03-20<br>Tokyo afternoon
 
 <tr>
 <td><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
