@@ -13,27 +13,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 
-<tr>
-<td><a href="https://wg21.link/P3103R1">P3103R1</a>: More bitset operations
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>2024-05-07
-
-
-<tr>
-<td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
-<td>B3
-<td>
-<td>Nevin Liber<br/>Billy Baker
-<td>2024-06-27 St Louis
 
 <tr>
 <td><a href="https://wg21.link/P3094R2">P3094R2</a>: std::basic_fixed_string
+<br/><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3094#Library-Evolution-2024-06-27">P3094 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-2024-06-27">P3045 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-06-27 St Louis
+
+<tr>
+<td>?
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-06-27 St Louis
+<td>2024-06-29 St Louis
 
 </table>
 
@@ -75,14 +70,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3016#Library-Evolution-2024-01-23">P3016 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-01-30<br>17:30 to 20:00 UTC
+<td>2024-01-30<br/>17:30 to 20:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3091R0">P3091R0</a>: Better lookups for map and unordered_map
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3091#Library-Evolution-2024-02-27">P3091 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-02-27<br>18:00 to 19:00 UTC
+<td>2024-02-27<br/>18:00 to 19:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3086R0">P3086R0</a>: Proxy A pointer-Semantics-Based Polymorphism Library
@@ -111,12 +106,13 @@ Polymorphism Library
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-03-20<br>Tokyo afternoon
 
+
 <tr>
-<td><a href="https://wg21.link/P3104R0">P3104R0</a>: Bit permutations
+<td><a href="https://wg21.link/P3103R1">P3103R1</a>: More bitset operations
 <td>B3
-<td>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3103#Library-Evolution-2024-05-07">P3103 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-03-18<br>Tokyo afternoon
+<td>2024-05-07<br/>18:00 to 19:00 UTC
 
 
 </table>
