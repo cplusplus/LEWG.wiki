@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-01-07<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string
+<td><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string )פקמגןמע SG16(
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <br/>B3
