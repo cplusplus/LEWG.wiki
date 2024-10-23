@@ -14,6 +14,7 @@
 
 
 # To be prioritized
+1. B2: [P3247](https://wg21.link/P3247/github) Deprecate the notion of trivial types
 
 ## C++23/C++20/DRs
 
