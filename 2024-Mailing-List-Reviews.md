@@ -7,7 +7,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 | [P3223R0](https://wg21.link/P3223R0): Making std::basic_istream::ignore less surprising  | B2 | Inbal Levi | 2024-05-20 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/05/27370.php) (C++26/DR)| [Status](https://wg21.link/P3223/status)|
 | [P3182R0](https://wg21.link/P3182R0): Add pop_value methods to container adaptors  | B2 | Corentin Jabot | 2024-06-03 | Feedback Round| [Status](https://wg21.link/P3182/status)|
 | [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | Eddie Nolan | 2024-06-10 | Feedback Round| [Status](https://wg21.link/P3049/status)|
+| [LWG4097](https://github.com/cplusplus/papers/issues/1982): views::reverse should be specialized for some view types | B2 | Corentin Jabot | 2024-09-23 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/09/27954.php) | [Status](https://github.com/cplusplus/papers/issues/1982) |
 | [P3152R0](https://isocpp.org/files/papers/P3152R0.html): Add missing constructors and assignment for indirect and polymorphic | B2 | Inbal Levi | 2024-10-08 | Forwarding poll (Oct 2024 EP) | [Status](https://wg21.link/P3152/status)|
+
 
 ## Scheduled
 
