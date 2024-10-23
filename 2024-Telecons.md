@@ -11,17 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://github.com/cplusplus/LEWG/wiki/LWG-Priorities">LWG Poland</a> Papers Prioritization for LWG
-<br/><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
-<br/><a href="https://wg21.link/P3138R3">P3138R3</a>: views::cache_latest
-<td>B1
-<br/>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
-<td>Inbal Levi
-<td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
 <tr>
 <td>Reflection
@@ -426,5 +415,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-17">P2996 Minutes</a>
 <td>Inbal Levi
 <td>(extra meeting)<br/>2024-10-17 (Thu)<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://github.com/cplusplus/LEWG/wiki/LWG-Priorities">LWG Poland</a> Papers Prioritization for LWG
+<br/><a href="https://wg21.link/P3247R1">P3247R1</a>: Deprecate the notion of trivial types
+<br/><a href="https://wg21.link/P3138R3">P3138R3</a>: views::cache_latest
+<td>B1
+<br/>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
+<td>Inbal Levi
+<td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
 </table>
