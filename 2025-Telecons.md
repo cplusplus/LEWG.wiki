@@ -77,6 +77,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 <a href="https://wg21.link/P2912R0">P2912R0<a/>: Concurrent queues and sender/receivers (does this still need to be seen?)
+<br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove locale category facets
+<br/><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path
+<br/><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
+<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (pending SG1)
+<br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
@@ -92,6 +97,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
 <td>B3
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>B2
 <br/>B3
 <br/>B3
 <br/>B2
@@ -106,23 +116,33 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3 (C++29)
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2912#Library-Evolution-2024-01-01">P2912</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1315#Library_Evolution_2024-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2956#Library-Evolution-2024-01-01">P2956</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1708#Library-Evolution-2024-01-01">P1708</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3234#Library-Evolution-2024-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library-Evolution-2024-01-01">P2786</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2959#Library-Evolution-2024-01-01">P2959</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2967#Library-Evolution-2024-01-01">P2967</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1144#Library-Evolution-2024-01-01">P1144</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-01-01">P3055</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2047#Library-Evolution-2024-01-01">P2047</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3153#Library-Evolution-2024-01-01">P3153</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3135#Library-Evolution-2024-01-01">P3135</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2912#Library-Evolution-2025-01-01">P2912</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library-Evolution-2025-01-01">P2873</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library-Evolution-2025-01-01">P3364</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library-Evolution-2025-01-01">P3365</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library-Evolution-2025-01-01">P3366</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library-Evolution-2025-01-01">P3047</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1315#Library_Evolution_2025-01-01">P1315</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library-Evolution-2025-01-01">P2956</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1708#Library-Evolution-2025-01-01">P1708</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library-Evolution-2025-01-01">P2786</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2959#Library-Evolution-2025-01-01">P2959</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2967#Library-Evolution-2025-01-01">P2967</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1144#Library-Evolution-2025-01-01">P1144</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3055#Library-Evolution-2025-01-01">P3055</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2047#Library-Evolution-2025-01-01">P2047</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3153#Library-Evolution-2025-01-01">P3153</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3135#Library-Evolution-2025-01-01">P3135</a>
 
 
 <td>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
