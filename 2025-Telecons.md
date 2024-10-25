@@ -24,13 +24,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string (pending SG16)
+<br/><a href="https://wg21.link/P3348R1">P3348R1</a>: C++26 should refer to C23 not C17 (Pending SG6)
 <br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
+<br/>B2
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library_Evolution_Telecon-2025-01-14">P3094 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-14">P3348 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-21">P3372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-14">PXXXX Minutes</a>
 <td>TBD
 <td>2025-01-14<br>15:00 to 16:30 UTC
 
