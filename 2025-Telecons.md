@@ -23,11 +23,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-01-07<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3044R0">P3044R0<a/>: sub-string_view from string (pending SG16)
+<td><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string (pending SG16)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3044#Library_Evolution_Telecon-2025-01-14">P3044 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library_Evolution_Telecon-2025-01-14">P3094 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-14">PXXXX Minutes</a>
 <td>TBD
 <td>2025-01-14<br>15:00 to 16:30 UTC
