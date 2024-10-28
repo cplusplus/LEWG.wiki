@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Reflection
-<br/><a href="https://wg21.link/P2996R7">P2996R7</a>: Reflection for C++26
+<br/><a href="https://isocpp.org/files/papers/P2996R7.html">P2996R7</a>: Reflection for C++26
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
 <td>Inbal Levi
