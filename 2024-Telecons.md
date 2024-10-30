@@ -22,11 +22,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Wrocław 2024**
+<br/><a href="https://wg21.link/P3094R5">P3094R5</a>: std::basic_fixed_string
 <br/><a href="https://wg21.link/P2996R7">P2996R7</a>: Reflection for C++26
-<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input (pending time left)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3137#Library_Evolution_Telecon-2024-10-15">P3137 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
 <td>TBD
 <td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
