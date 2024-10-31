@@ -39,5 +39,5 @@ Please see our [LEWG Policies Page](https://github.com/cplusplus/LEWG/wiki/LEWG-
 #### Tracking
 * [Paper Queues](https://github.com/cplusplus/LEWG/wiki/Paper-Queues)
 * [Backports](https://github.com/cplusplus/LEWG/wiki/Backports)
-* [Executors](https://github.com/cplusplus/LEWG/wiki/Senders-Receivers)
+* [Sender-Receivers](https://github.com/cplusplus/LEWG/wiki/Senders-Receivers)
 * [LWG Priorities](https://github.com/cplusplus/LEWG/wiki/LWG-Priorities)
