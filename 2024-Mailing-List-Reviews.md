@@ -9,7 +9,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 | [P3049R0](https://wg21.link/P3049R0): node-handles for lists  | B2 | Eddie Nolan | 2024-06-10 | Feedback Round| [Status](https://wg21.link/P3049/status)|
 | [LWG4097](https://github.com/cplusplus/papers/issues/1982): views::reverse should be specialized for some view types | B2 | Corentin Jabot | 2024-09-23 | [Forwarding Poll](https://lists.isocpp.org/lib-ext/2024/09/27954.php) | [Status](https://github.com/cplusplus/papers/issues/1982) |
 | [P3152R0](https://isocpp.org/files/papers/P3152R0.html): Add missing constructors and assignment for indirect and polymorphic | B2 | Inbal Levi | 2024-10-08 | Forwarding poll (Oct 2024 EP) | [Status](https://wg21.link/P3152/status)|
-| [P3416R0](https://wg21.link/p3416): exception_ptr_cast: Add && = delete overload (fixing [P2927R2](https://wg21.link/p2927r2))| B2 | Corentin Jabot | 2024-10-21 | Forwarding poll to LWG | [Status](https://wg21.link/P3416/status)|
+| [P3416R0](https://wg21.link/p3416): exception_ptr_cast: Add && = delete overload (fixing [P2927R2](https://wg21.link/p2927r2))| B2 | Corentin Jabot | 2024-10-21 | [Forwarding poll to LWG](https://lists.isocpp.org/lib-ext/2024/10/28321.php) | [Status](https://wg21.link/P3416/status)|
 
 
 ## Scheduled
