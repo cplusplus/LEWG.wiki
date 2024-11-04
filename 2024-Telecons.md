@@ -12,21 +12,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-<tr>
-<td>Reflection
-<br/><a href="https://isocpp.org/files/papers/P2996R7.html">P2996R7</a>: Reflection for C++26
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
-<td>Inbal Levi
-<td>2024-10-29<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 <tr>
 <td>**Last meeting before Wrocław 2024**
-<br/><a href="https://wg21.link/P3094R5">P3094R5</a>: std::basic_fixed_string
-<br/><a href="https://wg21.link/P2996R7">P2996R7</a>: Reflection for C++26
+<br/><a href="https://brevzin.github.io/cpp_proposals/2996_reflection/p2996r8.html">P2996R8</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3094#Library_Evolution_Telecon-2024-10-15">P3094 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
 <td>TBD
 <td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
@@ -426,5 +417,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
+
+<tr>
+<td>Reflection
+<br/><a href="https://isocpp.org/files/papers/P2996R7.html">P2996R7</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-10-29<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 </table>
