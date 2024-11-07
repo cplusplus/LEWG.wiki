@@ -18,15 +18,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3094R2">P3094R2</a>: std::basic_fixed_string
 <br/><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3094#Library-Evolution-2024-06-27">P3094 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-2024-06-27">P3045 Minutes</a>
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3094#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-27">P3094 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-27">P3045 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-06-27 St Louis
 
 <tr>
-<td>?
+<td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
 <td>B3
-<td>
+<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-29">P3045 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-06-29 St Louis
 
