@@ -15,21 +15,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3094R2">P3094R2</a>: std::basic_fixed_string
-<br/><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
+<td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
 <td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3094#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-27">P3094 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-27">P3045 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21wroclaw2024/P3045#Library-Evolution-Incubator-Wroclaw-Meeting-2024-11-21">P3045 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-06-27 St Louis
+<td>2024-11-21 Wroclaw
 
 <tr>
 <td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-29">P3045 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21wroclaw2024/P3045#Library-Evolution-Incubator-Wroclaw-Meeting-2024-11-22">P3045 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-06-29 St Louis
+<td>2024-11-22 Wroclaw
 
 </table>
 
@@ -115,5 +112,22 @@ Polymorphism Library
 <td>Nevin Liber<br/>Billy Baker
 <td>2024-05-07<br/>18:00 to 19:00 UTC
 
+
+<tr>
+<td><a href="https://wg21.link/P3094R2">P3094R2</a>: std::basic_fixed_string
+<br/><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3094#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-27">P3094 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-27">P3045 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-06-27 St Louis
+
+<tr>
+<td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21stlouis2024/P3045#Library-Evolution-Incubator-St.-Louis-Meeting-2024-06-29">P3045 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-06-29 St Louis
 
 </table>
