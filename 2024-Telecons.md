@@ -11,15 +11,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-
 <tr>
-<td>**Last meeting before Wrocław 2024**
-<br/><a href="https://brevzin.github.io/cpp_proposals/2996_reflection/p2996r8.html">P2996R8</a>: Reflection for C++26
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
-<td>TBD
-<td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
+<td>**No more telecons during 2024**
+<td>
+<td>
+<td>
+<td>
+
+
 
 
 </table>
@@ -425,5 +424,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-29<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
+
+<tr>
+<td>**Last meeting before Wrocław 2024**
+<br/><a href="https://brevzin.github.io/cpp_proposals/2996_reflection/p2996r8.html">P2996R8</a>: Reflection for C++26
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
+<td>Inbal Levi
+<td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 </table>
