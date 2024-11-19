@@ -15,11 +15,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
+<td><a href="https://wg21.link/P2879R0">P2879R0</a>: Proposal for std::dump
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21wroclaw2024/P2879#Library-Evolution-Incubator-Wroclaw-Meeting-2024-11-19">P2879 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-11-19 Wroclaw
+
+<tr>
+<td><a href="https://wg21.link/P3383R0">P3383R0</a>: mdspan.at
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21wroclaw2024/P3383#Library-Evolution-Incubator-Wroclaw-Meeting-2024-11-19">P3383 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2024-11-19 Wroclaw
+
+<tr>
 <td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21wroclaw2024/P3045#Library-Evolution-Incubator-Wroclaw-Meeting-2024-11-21">P3045 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21wroclaw2024/P3045#Library-Evolution-Incubator-Wroclaw-Meeting-2024-11-19">P3045 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
-<td>2024-11-21 Wroclaw
+<td>2024-11-19 Wroclaw
 
 <tr>
 <td><a href="https://wg21.link/P3045R1">P3045R1</a>: Quantities and units library
