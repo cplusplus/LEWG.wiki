@@ -36,9 +36,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-01-14<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3160R2">P3160R2</a>: Allocator-aware inplace_vector
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3160#Library_Evolution_Telecon-2025-01-14">P3160 Minutes</a>
+<td><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
+<br/><a href="https://wg21.link/P3160R2">P3160R2</a>: Allocator-aware inplace_vector
+<td>B1
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-14">P3137 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3160#Library_Evolution_Telecon-2025-01-14">P3160 Minutes</a>
 <td>TBD
 <td>2025-01-21<br>15:00 to 16:30 UTC
 
