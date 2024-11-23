@@ -38,6 +38,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
 <br/><a href="https://wg21.link/P3160R2">P3160R2</a>: Allocator-aware inplace_vector
+<br/><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26
 <td>B1
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-14">P3137 Minutes</a>
