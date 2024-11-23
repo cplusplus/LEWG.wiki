@@ -12,6 +12,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
+<td>**Last meeting for 2024**
+<br/><a href="https://wg21.link/P3179R3">P3179R3</a>: C++ parallel range algorithms
+<br/><a href="https://wg21.link/P0260R1">P0260R1</a>: C++ Concurrent Queues
+<td>B1
+</br>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179R3#Library_Evolution_Telecon-2024-11-10">P3179R3 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260R1#Library_Evolution_Telecon-2024-11-10">P0260R1 Minutes</a>
+<td>Inbal Levi
+<td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
+
+<tr>
 <td>**No more telecons during 2024**
 <td>
 <td>
@@ -54,6 +65,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
+
 
 <tr>
 <td><a href="https://wg21.link/P2988R1">P2988R1</a>: std::optional < T& >
