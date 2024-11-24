@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Last meeting for 2024**
+<td>**Last Telecon for 2024**
 <br/><a href="https://wg21.link/P3179R3">P3179R3</a>: C++ parallel range algorithms
 <br/><a href="https://wg21.link/P0260R1">P0260R1</a>: C++ Concurrent Queues
 <td>B1
