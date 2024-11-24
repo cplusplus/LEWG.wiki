@@ -8,7 +8,8 @@
 #### LEWG Incubator Telecons ([latest](https://github.com/cplusplus/LEWG/wiki/2024-LEWGI-Telecons))
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-LEWGI-Telecons)
 
-#### Mailing List Reviews ([latest](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews))
+#### Mailing List Reviews ([latest](https://github.com/cplusplus/LEWG/wiki/2025-Mailing-List-Reviews))
+* [2025](https://github.com/cplusplus/LEWG/wiki/2025-Mailing-List-Reviews)
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews)
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Mailing-List-Reviews)
 * [2022](https://github.com/cplusplus/LEWG/wiki/2022-Mailing-List-Reviews)
