@@ -13,25 +13,25 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P1255R14">P1255R14</a>: A view of 0 or 1 elements: views::nullable And a concept to constrain maybes
-<br/><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
+<td><a href="https://wg21.link/P2786R8">P2786R8</a>: Trivial Relocatability For C++26
+<br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1255#Library_Evolution_Telecon-2025-01-07">P1255 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-07">P2786 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-21">P3372 Minutes</a>
 <td>TBD
 <td>2025-01-07<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string (pending SG16)
+<td><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3348R1">P3348R1</a>: C++26 should refer to C23 not C17 (Pending SG6)
-<br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
+<br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string
 <td>B3
 <br/>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library_Evolution_Telecon-2025-01-14">P3094 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-14">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-21">P3372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library_Evolution_Telecon-2025-01-14">P3094 Minutes</a>
 <td>TBD
 <td>2025-01-14<br>15:00 to 16:30 UTC
 
