@@ -25,13 +25,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3348R1">P3348R1</a>: C++26 should refer to C23 not C17 (Pending SG6)
-<br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string
 <td>B3
 <br/>B2
-<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-14">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library_Evolution_Telecon-2025-01-14">P3094 Minutes</a>
 <td>TBD
 <td>2025-01-14<br>15:00 to 16:30 UTC
 
@@ -47,16 +44,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-01-21<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
-<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
-<br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
+<td>
 <td>B3
 <br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library_Evolution_Telecon-2025-01-28">P2929 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library_Evolution_Telecon-2025-01-28">P2964 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library_Evolution_Telecon-2025-01-28">P3319 Minutes</a>
-
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-28">PXXXX Minutes</a>
 <td>TBD
 <td>2025-01-28<br>15:00 to 16:30 UTC
 
@@ -84,9 +75,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
 <br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (pending SG1)
 <br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
+<br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
+<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
+<br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P2964R0">P1708R8</a>: Basic Statistics
+<br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string
 <br/><a href="https://wg21.link/P3234R1">P3234R1</a>: Utility to check if a pointer is in a given range (core issues)
 <br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
@@ -98,6 +93,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
 <td>B3
+<br/>B2
+<br/>B2
+<br/>B2
+<br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
@@ -122,9 +121,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library-Evolution-2025-01-01">P3365</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library-Evolution-2025-01-01">P3366</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library-Evolution-2025-01-01">P3047</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library-Evolution-2025-01-01">P3319</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1315#Library_Evolution_2025-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1708#Library-Evolution-2025-01-01">P1708</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library-Evolution-2025-01-01">P3094</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library-Evolution-2025-01-01">P2786</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2959#Library-Evolution-2025-01-01">P2959</a>
@@ -137,6 +140,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
