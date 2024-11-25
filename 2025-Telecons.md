@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-07">P3348 Minutes</a>
 <td>TBD
-<td>2025-01-07<br>15:00 to 16:30 UTC
+<td>2025-01-07<br>16:00 to 17:30 UTC
 
 
 
@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-14">P3372 Minutes</a>
 <td>TBD
-<td>2025-01-14<br>15:00 to 16:30 UTC
+<td>2025-01-14<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
@@ -45,7 +45,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3096#Library_Evolution_Telecon-2025-01-21">P3096 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3160#Library_Evolution_Telecon-2025-01-21">P3160 Minutes</a>
 <td>TBD
-<td>2025-01-21<br>15:00 to 16:30 UTC
+<td>2025-01-21<br>16:00 to 17:30 UTC
 
 <tr>
 <td>
@@ -53,7 +53,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-28">PXXXX Minutes</a>
 <td>TBD
-<td>2025-01-28<br>15:00 to 16:30 UTC
+<td>2025-01-28<br>16:00 to 17:30 UTC
 
 
 </table>
