@@ -48,7 +48,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-01-21<br>16:00 to 17:30 UTC
 
 <tr>
-<td>
+<td>**Last meeting before Hagenberg**
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-28">PXXXX Minutes</a>
