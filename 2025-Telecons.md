@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
+<td><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3348R1">P3348R1</a>: C++26 should refer to C23 not C17 (Pending SG6)
 <td>B3
 <br/>B2
