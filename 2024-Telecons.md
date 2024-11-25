@@ -17,10 +17,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P0260R1">P0260R1</a>: C++ Concurrent Queues
 <td>B1
 </br>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179R3#Library_Evolution_Telecon-2024-11-10">P3179R3 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260R1#Library_Evolution_Telecon-2024-11-10">P0260R1 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179R3#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260R1#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
 <td>Inbal Levi
-<td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
+<td>2024-12-07<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 <tr>
 <td>**No more telecons during 2024**
