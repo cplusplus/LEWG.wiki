@@ -20,7 +20,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179R3#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260R1#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
 <td>Inbal Levi
-<td>2024-12-07<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
+<td>2024-12-10<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 <tr>
 <td>**No more telecons during 2024**
