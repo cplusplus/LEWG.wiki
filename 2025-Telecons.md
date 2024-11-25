@@ -13,22 +13,24 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2786R8">P2786R8</a>: Trivial Relocatability For C++26
-<br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-07">P2786 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-21">P3372 Minutes</a>
-<td>TBD
-<td>2025-01-07<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P2781R4">P2781R4</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3348R1">P3348R1</a>: C++26 should refer to C23 not C17 (Pending SG6)
 <td>B3
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-14">P3348 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-07">P3348 Minutes</a>
+<td>TBD
+<td>2025-01-07<br>15:00 to 16:30 UTC
+
+
+
+<tr>
+<td><a href="https://wg21.link/P2786R8">P2786R8</a>: Trivial Relocatability For C++26
+<br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-14">P3372 Minutes</a>
 <td>TBD
 <td>2025-01-14<br>15:00 to 16:30 UTC
 
@@ -38,8 +40,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-14">P3137 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3160#Library_Evolution_Telecon-2025-01-14">P3160 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-21">P3137 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3160#Library_Evolution_Telecon-2025-01-21">P3160 Minutes</a>
 <td>TBD
 <td>2025-01-21<br>15:00 to 16:30 UTC
 
