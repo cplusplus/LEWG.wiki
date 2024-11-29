@@ -49,7 +49,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Hagenberg**
-<br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional<T&>
+<br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional\<T&\> (Wording review)
 <td>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2988#Library_Evolution_Telecon-2025-01-28">P2988 Minutes</a>
 <td>TBD
