@@ -49,9 +49,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Hagenberg**
+<br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional<T&>
 <td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-01-28">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2988#Library_Evolution_Telecon-2025-01-28">P2988 Minutes</a>
 <td>TBD
 <td>2025-01-28<br>16:00 to 17:30 UTC
 
