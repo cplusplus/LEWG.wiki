@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Last Telecon for 2024**
+<td><b>Last Telecon for 2024</b>
 <br/><a href="https://wg21.link/P3179R3">P3179R3</a>: C++ parallel range algorithms
 <br/><a href="https://wg21.link/P0260R1">P0260R1</a>: C++ Concurrent Queues
 <td>B1
@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2024-12-10<br>16:00 to 18:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 <tr>
-<td>**No more telecons during 2024**
+<td><b>No more telecons during 2024</b>
 <td>
 <td>
 <td>
