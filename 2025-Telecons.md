@@ -19,7 +19,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-07">P3348 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2025-01-07<br>16:00 to 17:30 UTC
 
 
