@@ -31,7 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-14">P3372 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2025-01-14<br>16:00 to 17:30 UTC
 
 <tr>
@@ -50,9 +50,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>**Last meeting before Hagenberg**
 <br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional< T& >  (Wording review)
+<br/><a href="https://wg21.link/P3125R1">P3125R1</a>: constexpr pointer tagging
 <td>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2988#Library_Evolution_Telecon-2025-01-28">P2988 Minutes</a>
-<td>TBD
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library_Evolution_Telecon-2025-01-28">P3125 Minutes</a>
+<td>Inbal Levi
 <td>2025-01-28<br>16:00 to 17:30 UTC
 
 
