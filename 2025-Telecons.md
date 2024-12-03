@@ -78,6 +78,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <a href="https://wg21.link/P2912R0">P2912R0<a/>: Concurrent queues and sender/receivers (does this still need to be seen?)
 <br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove locale category facets
+<br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap (R1 in mailing list review?)
 <br/><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path
 <br/><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
 <br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (pending SG1)
@@ -109,6 +110,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <br/>B2
+<br/>B2
 <br/>B3
 <br/>B2
 <br/>B3
@@ -124,6 +126,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2912#Library-Evolution-2025-01-01">P2912</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library-Evolution-2025-01-01">P2873</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library-Evolution-2025-01-01">P3364</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library-Evolution-2025-01-01">P3365</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library-Evolution-2025-01-01">P3366</a>
@@ -147,6 +150,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
