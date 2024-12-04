@@ -21,7 +21,7 @@
 ## C++26
 1. ~~B2: [P3068](https://wg21.link/P3068/github) Allowing exception throwing in constant-evaluation~~
 1. ~~B1: [P3396](https://wg21.link/P3396/github) std::execution wording fixes~~
-1. B1: [P3325](https://wg21.link/P3325/github) A Utility for Creating Execution Environments
+1. B1: [P3325](https://wg21.link/P3325/github) A Utility for Creating Execution Environments **(started, almost complete)**
 1. ~~B3: [P1928](https://wg21.link/P1928/github) std::simd - Merge data-parallel types from the Parallelism TS 2~~
 1. ~~B2: [P3222](https://wg21.link/P3222/github) Fix C++26 by adding transposed special cases for P2642 layouts~~
 1. ~~B2: [P3050](https://wg21.link/P3050/github) Fix C++26 by optimizing linalg::conjugated for noncomplex value types~~
