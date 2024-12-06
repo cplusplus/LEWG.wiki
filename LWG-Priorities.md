@@ -43,8 +43,7 @@
 1. B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd
 1. ~~B2: [P3323](https://wg21.link/P3323/github) cv-qualified types in atomic and atomic_ref~~
 1. ~~B2: [P3369](https://wg21.link/P3369/github) constexpr for uninitialized_default_construct~~
-1. B3: [P0447](https://wg21.link/P0447/github) Introduction of std::hive to the standard library **(started, almost complete)**
-
+1. ~~B3: [P0447](https://wg21.link/P0447/github) Introduction of std::hive to the standard library~~
 
 
 
