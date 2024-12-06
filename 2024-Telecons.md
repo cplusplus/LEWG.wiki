@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3179R3">P3179R3</a>: C++ parallel range algorithms
 <br/><a href="https://wg21.link/P0260R1">P0260R1</a>: C++ Concurrent Queues
 <td>B1
-</br>B1
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179R3#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260R1#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
 <td>Inbal Levi
