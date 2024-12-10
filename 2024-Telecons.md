@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3179R4">P3179R4</a>: C++ parallel range algorithms
+<td><a href="https://wg21.link/D3179R4">D3179R4</a>: C++ parallel range algorithms
 <br/><a href="https://wg21.link/P0260R13">P0260R13</a>: C++ Concurrent Queues
 <td>B1
 <br/>B3
