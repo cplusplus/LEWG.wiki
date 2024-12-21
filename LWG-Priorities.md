@@ -50,6 +50,8 @@
 1. B3: [P3074](https://wg21.link/P3074/github) trivial unions (was std::uninitialized<T>) (minor wording change)
 1. B3: [P2846](https://wg21.link/P2846/github) reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 1. B3: [P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering
+1. B3: [P3367](https://wg21.link/P3367/github) `constexpr` coroutines
+1. B3: [P3449](https://wg21.link/P3449/github) `constexpr` std::generator
 
 
 
