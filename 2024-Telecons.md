@@ -11,15 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3179R4">P3179R4</a>: C++ parallel range algorithms
-<br/><a href="https://wg21.link/P0260R13">P0260R13</a>: C++ Concurrent Queues
-<td>B1
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
-<td>Inbal Levi
-<td>2024-12-10<br>16:00 to 18:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 <tr>
 <td><b>No more telecons during 2024</b>
@@ -443,5 +434,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
+
+<tr>
+<td><a href="https://wg21.link/P3179R4">P3179R4</a>: C++ parallel range algorithms
+<br/><a href="https://wg21.link/P0260R13">P0260R13</a>: C++ Concurrent Queues
+<td>B1
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
+<td>Inbal Levi
+<td>2024-12-10<br>16:00 to 18:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
 </table>
