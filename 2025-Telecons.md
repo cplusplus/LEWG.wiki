@@ -29,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2786R8">P2786R8</a>: Trivial Relocatability For C++26
-<br/><a href="https://wg21.link/P3348R1">P3348R1</a>: C++26 should refer to C23 not C17 (Pending SG6)
+<br/><a href="https://wg21.link/P3348R2">P3348R2</a>: C++26 should refer to C23 not C17
 <td>B3
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
