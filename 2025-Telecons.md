@@ -15,10 +15,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper
 <br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
+<br/><a href="https://wg21.link/P3378R1">P3378R1</a>: constexpr exception types
 <td>B3
-<br/>B2
+<br/>B3
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-07">P3372 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3378#Library_Evolution_Telecon-2025-01-07">P3378 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-07<br>16:00 to 17:30 UTC
 
