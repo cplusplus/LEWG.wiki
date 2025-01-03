@@ -13,12 +13,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Wording review)
-<br/><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
+<td><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
+<br/><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Wording review)
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-07">P3137 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-07">P3137 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-07<br>16:00 to 17:30 UTC
 
