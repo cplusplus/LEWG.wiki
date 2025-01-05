@@ -36,10 +36,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26
+<br/><a href="https://wg21.link/P2758R3">P2758R3</a>: Emitting messages at compile time
 <br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional< T& > (Wording review)
 <td>B1
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3096#Library_Evolution_Telecon-2025-01-21">P3096 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2758#Library_Evolution_Telecon-2025-01-21">P2758 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2988#Library_Evolution_Telecon-2025-01-21">P2988 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-21<br>16:00 to 17:30 UTC
