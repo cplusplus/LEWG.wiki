@@ -33,6 +33,7 @@
 1. ~~B2: [P3019](https://wg21.link/P3019/github) Vocabulary Types for Composite Class Design~~
 1. ~~B2: [P3379](https://wg21.link/P3379/github) Constrain std::expected equality operators~~
 1. B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors
+1. B1: [P3137](https://wg21.link/P3137/github) views::to_input
 1. B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header **(started, almost complete)**
 1. ~~B3: [P2897](https://wg21.link/P2897/github) aligned_accessor: An mdspan accessor expressing pointer overalignment~~
 1. ~~B3: [P0472](https://wg21.link/P0472/github) Put std::monostate in \<utility\>~~
@@ -49,7 +50,8 @@
 1. ~~B3: [P0447](https://wg21.link/P0447/github) Introduction of std::hive to the standard library~~
 1. B3: [P3074](https://wg21.link/P3074/github) trivial unions (was std::uninitialized<T>) (minor wording change)
 1. B3: [P2846](https://wg21.link/P2846/github) reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-1. B3: [P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering
+1. B3: [P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering (minor wording change)
+1. B3: [P2781](https://wg21.link/P2781/github) std::constexpr_wrapper
 1. B3: [P3367](https://wg21.link/P3367/github) `constexpr` coroutines
 1. B3: [P3449](https://wg21.link/P3449/github) `constexpr` std::generator
 
