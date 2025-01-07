@@ -18,7 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-| [P2830R3](https://wg21.link/P2830R3): Standardized Constexpr Type Ordering | B3 | TBD | 2024-XX-XX | Waiting for EWG design approval<br/>(Naming Feedback Round) | [Status](https://wg21.link/P2830/status)|
+| [PXXXXRX](https://wg21.link/PXXXXRX): TBD | B3 | TBD | 2024-XX-XX | TBD | [Status](https://wg21.link/PXXXX/status)|
 
 
 
