@@ -6,11 +6,11 @@
 * Keeping the summary short will allow attendees to get a brief history of the discussion prior to the meeting. 
 
 ```
-## 2024-MM-DD Library Evolution Telecon <or On-site meeting name>
+## 2025-MM-DD Library Evolution Telecon <or On-site meeting name>
 
 [PNNNNRM](https://wg21.link/PNNNNRM): DESCRIPTION
 
-[2024-MM-DD Library Evolution Telecon Minutes](https://wiki.edg.com/bin/view/Wg21telecons2024/PXXXX#Library_Evolution_Telecon_2024-MM-DD)
+[2025-MM-DD Library Evolution Telecon Minutes](https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon_2025-MM-DD)
 
 __Champion:__ 
 __Chair:__ 
