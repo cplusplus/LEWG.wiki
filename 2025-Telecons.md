@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-<tr>
-<td><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
-<br/><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Wording review)
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-07">P3137 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
-<td>Inbal Levi
-<td>2025-01-07<br>16:00 to 17:30 UTC
-
-
-
 <tr>
 <td><a href="https://wg21.link/P2786R8">P2786R8</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P3348R2">P3348R2</a>: C++26 should refer to C23 not C17
@@ -61,6 +48,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library_Evolution_Telecon-2025-01-28">P3125 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-28<br>16:00 to 17:30 UTC
+
 
 
 </table>
@@ -178,5 +166,29 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>TBD
 
 <td>2024-XX-XX<br>16:00 to 17:30 UTC
+
+</table>
+
+
+## Past
+
+<table>
+
+<tr>
+<th>Subject
+<th>Bucket
+<th>Minutes
+<th>Chair
+<th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/P3137R2">P3137R2</a>: views::to_input
+<br/><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Wording review)
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-07">P3137 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
+<td>Inbal Levi
+<td>2025-01-07<br>16:00 to 17:30 UTC
 
 </table>
