@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2786R8">P2786R8</a>: Trivial Relocatability For C++26
+<td><a href="https://wg21.link/P2786R11">P2786R11</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P3348R2">P3348R2</a>: C++26 should refer to C23 not C17
 <td>B3
 <br/>B3
