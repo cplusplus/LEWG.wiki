@@ -4,7 +4,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
-| [P3503R0](https://wg21.link/P3503R0):Make type-erased allocator use in promise and packaged_task consistent | B3 | Corentin Jabot | 2025-01-06 | Seen in LEWG as an issue, we asked for a paper | [Status](https://wg21.link/P3503/status)|
+| [P3503R0](https://wg21.link/P3503R0): Make type-erased allocator use in promise and packaged_task consistent | B3 | Corentin Jabot | 2025-01-06 | Seen in LEWG as an issue, we asked for a paper | [Status](https://wg21.link/P3503/status)|
+| [P3475R1](https://wg21.link/P3475R1): Defang and deprecate memory_order::consume | B3 | Corentin Jabot | 2025-01-14 |  | [Status](https://wg21.link/P3475/status)|
 
 ## Scheduled
 
