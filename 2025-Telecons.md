@@ -12,16 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2786R11">P2786R11</a>: Trivial Relocatability For C++26
-<br/><a href="https://wg21.link/P3348R2">P3348R2</a>: C++26 should refer to C23 not C17
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3348#Library_Evolution_Telecon-2025-01-14">P3348 Minutes</a>
-<td>Inbal Levi
-<td>2025-01-14<br>16:00 to 17:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P3096R3">P3096R3</a>: Function Parameter Reflection in Reflection for C++26
 <br/><a href="https://wg21.link/P2758R3">P2758R3</a>: Emitting messages at compile time
 <br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional< T& > (Wording review)
@@ -190,5 +180,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-07<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2786R11">P2786R11</a>: Trivial Relocatability For C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
+<td>Inbal Levi
+<td>2025-01-14<br>16:00 to 17:30 UTC
 
 </table>
