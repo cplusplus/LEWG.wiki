@@ -77,7 +77,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2964R0">P1708R8</a>: Basic Statistics
 <br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string
 <br/><a href="https://wg21.link/P3234R1">P3234R1</a>: Utility to check if a pointer is in a given range (core issues)
-<br/><a href="https://wg21.link/P2786R3">P2786R3</a>: Trivial Relocatability For C++26
 <br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
 <br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
 <br/><a href="https://wg21.link/P1144R10">P1144R10</a>: std::is_trivially_relocatable
@@ -87,7 +86,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
 
 <td>B3
-<br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
@@ -125,7 +123,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1708#Library-Evolution-2025-01-01">P1708</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library-Evolution-2025-01-01">P3094</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library-Evolution-2025-01-01">P2786</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2959#Library-Evolution-2025-01-01">P2959</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2967#Library-Evolution-2025-01-01">P2967</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1144#Library-Evolution-2025-01-01">P1144</a>
@@ -136,7 +133,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
