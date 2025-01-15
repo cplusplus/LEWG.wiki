@@ -40,7 +40,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Nevin Liber<br/>Billy Baker
 <td>
 
-
+<tr>
+<td><a href="https://wg21.link/P3103R2">P3103R2</a>: More bitset operations
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
 
 </table>
 
