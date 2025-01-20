@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3096R5">P3096R5</a>: Function Parameter Reflection in Reflection for C++26
-<br/><a href="https://wg21.link/P2758R3">P2758R3</a>: Emitting messages at compile time
+<br/><a href="https://wg21.link/P2758R4">P2758R4</a>: Emitting messages at compile time
 <br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional< T& > (Wording review)
 <td>B1
 <br/>B3
