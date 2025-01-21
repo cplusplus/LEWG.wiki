@@ -12,23 +12,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3096R5">P3096R5</a>: Function Parameter Reflection in Reflection for C++26
-<br/><a href="https://wg21.link/P2758R4">P2758R4</a>: Emitting messages at compile time
-<br/><a href="https://wg21.link/P2988R8">P2988R8</a>: std::optional< T& > (Wording review)
-<td>B1
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3096#Library_Evolution_Telecon-2025-01-21">P3096 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2758#Library_Evolution_Telecon-2025-01-21">P2758 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2988#Library_Evolution_Telecon-2025-01-21">P2988 Minutes</a>
-<td>Inbal Levi
-<td>2025-01-21<br>16:00 to 17:30 UTC
-
-<tr>
 <td>**Last meeting before Hagenberg**
+<br/><a href="https://wg21.link/P2758R4">P2758R4</a>: Emitting messages at compile time
 <br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
 <br/><a href="https://wg21.link/P3378R1">P3378R1</a>: constexpr exception types
-<br/><a href="https://wg21.link/P3545R0">P3545R0</a>: constexpr std::unreachable
 <br/><a href="https://wg21.link/P3125R1">P3125R1</a>: constexpr pointer tagging (overflow)
 <td>
 <br/>B3
@@ -36,9 +23,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2758#Library_Evolution_Telecon-2025-01-21">P2758 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-28">P3372 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3378#Library_Evolution_Telecon-2025-01-28">P3378 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3545#Library_Evolution_Telecon-2025-01-28">P3545 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library_Evolution_Telecon-2025-01-28">P3125 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-28<br>16:00 to 17:30 UTC
@@ -187,5 +174,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-14<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3096R5">P3096R5</a>: Function Parameter Reflection in Reflection for C++26
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3096#Library_Evolution_Telecon-2025-01-21">P3096 Minutes</a>
+<td>Inbal Levi
+<td>2025-01-21<br>16:00 to 17:30 UTC
 
 </table>
