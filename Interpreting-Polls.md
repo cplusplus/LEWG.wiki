@@ -3,7 +3,7 @@
 For a poll to be a meaningful way to determine the consensus of a group, it must have both:
 
 * Attendance Quorum: A sufficiently representative and diverse set of stakeholders must have a chance to participate in the poll.
-* Participation Quorum: A sufficiently proportion of those who had a chance to participate in the poll must choose to do so.
+* Participation Quorum: A sufficient proportion of those who have a chance to participate in the poll must choose to do so.
 
 The acceptable criterion will vary from group to group and topic to topic.
 
