@@ -45,6 +45,7 @@
 1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **(started, feedback given)**
 1. B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd
 1. B2: [P0177](https://wg21.link/P0177/github) Cleaning up allocator_traits
+1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
 1. ~~B2: [P3323](https://wg21.link/P3323/github) cv-qualified types in atomic and atomic_ref~~
 1. ~~B2: [P3369](https://wg21.link/P3369/github) constexpr for uninitialized_default_construct~~
 1. ~~B3: [P0447](https://wg21.link/P0447/github) Introduction of std::hive to the standard library~~
