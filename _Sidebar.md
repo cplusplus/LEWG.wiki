@@ -4,8 +4,8 @@ LEWG Telecons
 * [2023](https://github.com/cplusplus/LEWG/wiki/2023-Telecons)
 
 LEWGI Telecons
-* [2024](https://github.com/cplusplus/LEWG/wiki/2024-LEWGI-Telecons)
 * [2025](https://github.com/cplusplus/LEWG/wiki/2025-LEWGI-Telecons)
+* [2024](https://github.com/cplusplus/LEWG/wiki/2024-LEWGI-Telecons)
 
 Mailing List Reviews
 * [2024](https://github.com/cplusplus/LEWG/wiki/2024-Mailing-List-Reviews)
