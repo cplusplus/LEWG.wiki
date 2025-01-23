@@ -5,14 +5,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 | [P1494R4](https://wg21.link/P1494R4): Partial program correctness | B3 | Corentin Jabot | 2025-01-21 |  | [Status](https://wg21.link/P1494/status)|
+| [P3477R2](https://wg21.link/P3477r2): There are exactly 8 bits in a byte  | B3 | Inbal Levi | 2025-01-23 | | [Status](https://wg21.link/P3477/status)|
 
 
 ## Scheduled
 
 |Subject|Bucket|Review Manager|Starts On|Remarks|Status|
 |-------|------|--------------|---------|-------|------|
-| [P3472R0](https://wg21.link/P3472R0): Make fiber_context::can_resume() const  | B3 | Corentin Jabot | 2025-01-21 | | [Status](https://wg21.link/P3472/status)|
-| [P3016R5](https://wg21.link/p3016r5): Resolve inconsistencies in begin/end for valarray and braced initializer lists | B2 | Inbal Levi | 2025-01-28 | Discuss breakage ([LWG minutes](https://wiki.edg.com/bin/view/Wg21wroclaw2024/LWG20241120-P3016)) | [Status](https://wg21.link/P3016/status)|
+| [P3472R0](https://wg21.link/P3472R0): Make fiber_context::can_resume() const  | B3 | Corentin Jabot | 2025-01-27 | | [Status](https://wg21.link/P3472/status)|
+| [P3016R5](https://wg21.link/p3016r5): Resolve inconsistencies in begin/end for valarray and braced initializer lists | B2 | Inbal Levi | 2025-01-29 | Discuss breakage ([LWG minutes](https://wiki.edg.com/bin/view/Wg21wroclaw2024/LWG20241120-P3016)) | [Status](https://wg21.link/P3016/status)|
 | [P2527R3](https://wg21.link/P2527R3): std::variant_alternative_index and std::tuple_element_index  | B3 | TBD | 2025-02-04 | LWG: consider other tuple-like types | [Status](https://wg21.link/P2527/status)|
 
 
