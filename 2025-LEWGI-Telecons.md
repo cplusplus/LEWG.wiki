@@ -12,13 +12,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3474R0">P3474R0</a>: std::arguments
+<td><a href="https://wg21.link/P3283R0">P3283R0</a>: Adding .first() and .last() to strings
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3474#Library-Evolution-2025-01-21">P3474 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3283#Library-Evolution-2025-01-28">P3283 Minutes</a>
 <td>Nevin Liber<br/>Billy Baker
 <td>2025-01-21<br/>18:00 - 19:00 UTC
-
-
 
 </table>
 
@@ -59,5 +57,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
+
+<tr>
+<td><a href="https://wg21.link/P3474R0">P3474R0</a>: std::arguments
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3474#Library-Evolution-2025-01-21">P3474 Minutes</a>
+<td>Nevin Liber<br/>Billy Baker
+<td>2025-01-21<br/>18:00 - 19:00 UTC
 
 </table>
