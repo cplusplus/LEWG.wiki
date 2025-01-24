@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3378#Library_Evolution_Telecon-2025-01-28">P3378 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library_Evolution_Telecon-2025-01-28">P3125 Minutes</a>
 <td>Inbal Levi
-<td>2025-01-28<br>16:00 to 17:30 UTC
+<td>2025-01-28<br>16:00 to 18:00 UTC
 
 
 
