@@ -5,7 +5,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |Subject|Bucket|Review Manager|Started On|Remarks|Status|
 |-------|------|--------------|----------|-------|------|
 | [P1494R4](https://wg21.link/P1494R4): Partial program correctness | B3 | Corentin Jabot | 2025-01-21 |  | [Status](https://wg21.link/P1494/status)|
-| [P3477R2](https://wg21.link/P3477r2): There are exactly 8 bits in a byte  | B3 | Inbal Levi | 2025-01-23 | | [Status](https://wg21.link/P3477/status)|
 
 
 ## Scheduled
@@ -31,4 +30,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 |-------|------|--------------|----------|-------|------|
 | [P3503R0](https://wg21.link/P3503R0): Make type-erased allocator use in promise and packaged_task consistent | B3 | Corentin Jabot | 2025-01-06 | Forwarded to LWG | [Status](https://wg21.link/P3503/status)|
 | [P3475R1](https://wg21.link/P3475R1): Defang and deprecate memory_order::consume | B3 | Corentin Jabot | 2025-01-14 | Forwarded to LWG | [Status](https://wg21.link/P3475/status)|
+| [P3477R2](https://wg21.link/P3477r2): There are exactly 8 bits in a byte  | B3 | Inbal Levi | 2025-01-23 | Forwarding [Failed](https://lists.isocpp.org/lib-ext/2025/01/29106.php), added to Hagenberg schedule | [Status](https://wg21.link/P3477/status)|
+
 
