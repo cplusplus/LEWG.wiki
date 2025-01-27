@@ -33,7 +33,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>(Meeting or ML review)
-<br/><a href="https://wg21.link/P2863R8">P2863R8</a>: Review Annex D for C++26
 <br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
 <br/><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
 <br/><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
@@ -48,9 +47,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B3
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2863#Library_Evolution_Telecon-2025-01-28">P2863 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library_Evolution_Telecon-2025-01-28">P3047 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-01-28">P3365 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364 Minutes</a>
