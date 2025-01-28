@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2758R4">P2758R4</a>: Emitting messages at compile time
 <br/><a href="https://wg21.link/P3372R2">P3372R2</a>: constexpr containers and adapters
 <br/><a href="https://wg21.link/P3378R1">P3378R1</a>: constexpr exception types
-<br/><a href="https://wg21.link/P3125R2">P3125R2</a>: constexpr pointer tagging (overflow)
+<br/><a href="https://wg21.link/P3125R3">P3125R3</a>: constexpr pointer tagging (overflow)
 <td>
 <br/>B3
 <br/>B3
