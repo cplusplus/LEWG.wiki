@@ -11,12 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3283R0">P3283R0</a>: Adding .first() and .last() to strings
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3283#Library-Evolution-2025-01-28">P3283 Minutes</a>
-<td>Nevin Liber<br/>Billy Baker
-<td>2025-01-21<br/>18:00 - 19:00 UTC
 
 </table>
 
@@ -40,6 +34,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3103R2">P3103R2</a>: More bitset operations
+<td>B3
+<td>
+<td>Nevin Liber<br/>Billy Baker
+<td>
+
+<tr>
+<td><a href="https://wg21.link/P3283R0">P3283R0</a>: Adding .first() and .last() to strings
 <td>B3
 <td>
 <td>Nevin Liber<br/>Billy Baker
