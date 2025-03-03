@@ -37,11 +37,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-03-11<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
+<br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-04">P3395 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-03-04">P3391 Minutes</a>
 <td>TBD
 <td>2025-03-18<br>16:00 to 17:30 UTC
+ 
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
