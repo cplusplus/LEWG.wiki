@@ -13,32 +13,56 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
-<br/><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
-<br/><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
+<td><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
+<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (forwarded from SG1)
 <br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove Deprecated locale category facets for Unicode from C++26 (pending SG16)
-<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (pending SG1)
 
-
-
+<td>B2
+<br/>B2
+<br/>B2
 <td>
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B3
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library_Evolution_Telecon-2025-01-28">P3047 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-01-28">P3365 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library_Evolution_Telecon-2025-01-21">P2873 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library_Evolution_Telecon-2025-01-28">P3366 Minutes</a>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-03-04">P3365 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library_Evolution_Telecon-2025-03-04">P3366 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library_Evolution_Telecon-2025-03-04">P2873 Minutes</a>
 
 <br/>
 <td>Inbal Levi
-<td>2025-03-04<br>16:00 to 18:00 UTC
+<td>2025-03-04<br>16:00 to 17:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-03-11<br>16:00 to 17:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-03-18<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-03-25<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-04-01<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-04-08<br>16:00 to 17:30 UTC
 
 </table>
 
@@ -56,7 +80,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap (R1 in mailing list review?)
+<td><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
+<br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap (R1 in mailing list review?)
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
 <br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
 <br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
@@ -72,8 +97,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2047R7">P2047R7</a>: An allocator-aware optional type
 <br/><a href="https://wg21.link/P3153R0">P3153R0</a>: An allocator-aware variant type
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
+<br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
 
 <td>B2
+<br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
@@ -89,8 +116,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <br/>B3 (C++29)
+<br/>B2 (C++29)
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library-Evolution-2025-01-01">P3319</a>
@@ -106,9 +135,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2047#Library-Evolution-2025-01-01">P2047</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3153#Library-Evolution-2025-01-01">P3153</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3135#Library-Evolution-2025-01-01">P3135</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library_Evolution_Telecon-2025-01-28">P3047</a>
 
 
 <td>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
