@@ -13,26 +13,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
-<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (forwarded from SG1)
-<br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove Deprecated locale category facets for Unicode from C++26 (pending SG16)
-
+<td><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Feedback for LWG)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B2
-<br/>B2
-<br/>B2
-<td>
-<a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-03-04">P3365 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library_Evolution_Telecon-2025-03-04">P3366 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library_Evolution_Telecon-2025-03-04">P2873 Minutes</a>
-
-<br/>
-<td>Inbal Levi
-<td>2025-03-04<br>16:00 to 17:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-11">PXXXX Minutes</a>
 <td>TBD
 <td>2025-03-11<br>16:00 to 17:30 UTC
 
@@ -220,4 +206,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2025-01-28<br>16:00 to 18:00 UTC
 
+<tr>
+<td><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
+<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (forwarded from SG1)
+<br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove Deprecated locale category facets for Unicode from C++26 (pending SG16)
+
+<td>B2
+<br/>B2
+<br/>B2
+<td>
+<a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-03-04">P3365 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library_Evolution_Telecon-2025-03-04">P3366 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library_Evolution_Telecon-2025-03-04">P2873 Minutes</a>
+
+<br/>
+<td>Inbal Levi
+<td>2025-03-04<br>16:00 to 17:30 UTC
 </table>
