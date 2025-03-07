@@ -21,6 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-11">PXXXX Minutes</a>
 <td>TBD
 <td>2025-03-11<br>15:00 to 16:30 UTC
+<br/>**NOTE: Time shift**
 
 <tr>
 <td><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
