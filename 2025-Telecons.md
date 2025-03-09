@@ -14,12 +14,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Feedback for LWG)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types (tentative)
 <td>B2
-<br/>BX
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-11">PXXXX Minutes</a>
-<td>TBD
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3295#Library_Evolution_Telecon-2025-03-11">P3295 Minutes</a>
+<td>Inbal
 <td>2025-03-11<br>15:00 to 16:30 UTC
 <br/>**NOTE: Time shift**
 
