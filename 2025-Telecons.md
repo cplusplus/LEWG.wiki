@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Feedback for LWG)
+<td><a href="https://wg21.link/P2781R7">P2781R7</a>: std::constant_wrapper (Feedback for LWG)
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
 <td>Inbal / Fabio
