@@ -68,7 +68,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap (R1 in mailing list review?)
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
 <br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
-<br/><a href="https://wg21.link/P2956R0">P3319R0</a>: Add an iota object for simd (and more)
+<br/><a href="https://wg21.link/P3319R0">P3319R0</a>: Add an iota object for simd (and more)
+<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
+<br/><a href="https://wg21.link/P3125R3">P3125R3</a>: constexpr pointer tagging
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
 <br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
 <br/><a href="https://wg21.link/P2964R0">P1708R8</a>: Basic Statistics
@@ -89,6 +91,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <br/>B3
+<br/>B3
+<br/>B3
 <br/>B2
 <br/>B3
 <br/>B3
@@ -107,6 +111,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library-Evolution-2025-01-01">P3319</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library-Evolution-2025-01-01">P2956</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library-Evolution-2025-01-01">P3125</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1315#Library_Evolution_2025-01-01">P1315</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1708#Library-Evolution-2025-01-01">P1708</a>
@@ -123,6 +129,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
@@ -202,7 +210,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
-<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove remaining deprecated atomics (forwarded from SG1)
+<br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove Deprecated Atomic Initialization API from C++26 (forwarded from SG1)
 <br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove Deprecated locale category facets for Unicode from C++26 (pending SG16)
 
 <td>B2
