@@ -13,14 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2781R7">P2781R7</a>: std::constant_wrapper (Feedback for LWG)
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
-<td>Fabio
-<td>2025-03-11<br>15:00 to 16:30 UTC
-<br/>**NOTE: Time shift**
-
-<tr>
 <td><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
 <br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
 <td>B3
@@ -29,6 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-03-04">P3391 Minutes</a>
 <td>TBD
 <td>2025-03-18<br>15:00 to 16:30 UTC
+<br/>**NOTE: Time shift**
  
 
 <tr>
@@ -219,8 +212,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-03-04">P3365 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library_Evolution_Telecon-2025-03-04">P3366 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library_Evolution_Telecon-2025-03-04">P2873 Minutes</a>
-
-<br/>
 <td>Inbal Levi
 <td>2025-03-04<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P2781R7">P2781R7</a>: std::constant_wrapper (Feedback for LWG)
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
+<td>Fabio Fracassi
+<td>2025-03-11<br>15:00 to 16:30 UTC
+
 </table>
