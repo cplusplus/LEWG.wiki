@@ -23,14 +23,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-03-18<br>15:00 to 16:30 UTC
 <br/>**NOTE: Time shift**
  
-
 <tr>
 <td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range (tentative)
 <td>B2
-<br/>BX
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3295#Library_Evolution_Telecon-2025-03-11">P3295 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-04">P3480 Minutes</a>
 <td>TBD
 <td>2025-03-25<br>15:00 to 16:30 UTC
 <br/>**NOTE: Time shift**
@@ -49,7 +48,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2025-04-08<br>15:00 to 16:30 UTC
 
-
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
@@ -67,7 +65,49 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>TBD
 <td>2025-04-22<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-04-29<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-05-06<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-05-13<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-05-20<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-05-27<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>**Last meeting before Sofia**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-06-02<br>15:00 to 16:30 UTC
 
 </table>
 
@@ -232,7 +272,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3365R0">P3365R0</a>: Remove deprecated `iterator` template
 <br/><a href="https://wg21.link/P3366R0">P3366R0</a>: Remove Deprecated Atomic Initialization API from C++26 (forwarded from SG1)
-<br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove Deprecated locale category facets for Unicode from C++26 (pending SG16)
+<br/><a href="https://wg21.link/P2873R2">P2873R2</a>: Remove Deprecated locale category facets for Unicode from C++26
 
 <td>B2
 <br/>B2
