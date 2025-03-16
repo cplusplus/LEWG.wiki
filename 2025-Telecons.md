@@ -13,19 +13,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
-<br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
-<td>B3
+<td><a href="https://wg21.link/P3371R3">P3371R3</a>: Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (tentative)
+<br/><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
+<td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-04">P3395 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-03-04">P3391 Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3371#Library_Evolution_Telecon-2025-03-18">P3371 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-18">P3395 Minutes</a>
+<td>Inbal Levi
 <td>2025-03-18<br>15:00 to 16:30 UTC
 <br/>**NOTE: Time shift**
  
 
 <tr>
-<td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types (tentative)
+<td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B2
 <br/>BX
@@ -33,6 +33,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
 <td>TBD
 <td>2025-03-25<br>15:00 to 16:30 UTC
+<br/>**NOTE: Time shift**
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
@@ -47,6 +48,26 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
 <td>TBD
 <td>2025-04-08<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td>TBD
+<td>2025-04-15<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-04-22">P3391 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-04-22">PXXXX Minutes</a>
+<td>TBD
+<td>2025-04-22<br>15:00 to 16:30 UTC
+
+
 
 </table>
 
