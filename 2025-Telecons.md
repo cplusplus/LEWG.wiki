@@ -49,9 +49,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-04-08<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping? (tentative)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B2
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3663#Library_Evolution_Telecon-2025-03-04">P3663 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
 <td>TBD
 <td>2025-04-15<br>15:00 to 16:30 UTC
 
