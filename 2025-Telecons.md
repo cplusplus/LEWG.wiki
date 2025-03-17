@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3371R3">P3371R3</a>: Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (tentative)
+<td><a href="https://wg21.link/P3371R3">P3371R3</a>: Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS
 <br/><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
 <td>B2
 <br/>B3
