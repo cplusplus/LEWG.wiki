@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
 <br/><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
-<br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range (tentative)
+<br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range
 <td>B2
 <br/>B3
 <br/>B3
@@ -35,16 +35,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>**NOTE: Time shift**
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wg21.link/P2996R11">P2996R11</a>: Reflection for C++26 (new functions)
+<br/><a href="https://wg21.link/P3388R1">P3388R1</a>: When Do You Know connect Doesn't Throw?
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2996#Library_Evolution_Telecon-2025-04-01">P2996 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3388#Library_Evolution_Telecon-2025-04-01">P3388 Minutes</a>
+<td>Inbal Levi
 <td>2025-04-01<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-04-08">PXXXX Minutes</a>
 <td>TBD
 <td>2025-04-08<br>15:00 to 16:30 UTC
 
