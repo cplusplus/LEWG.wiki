@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 <tr>
 <td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
-<br/><a href="https://wg21.link/P3395R0">P3395R0</a>: Formatting of std::error_code
+<br/><a href="https://wg21.link/P3395R3">P3395R3</a>: Formatting of std::error_code
 <br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range
 <td>B2
 <br/>B3
