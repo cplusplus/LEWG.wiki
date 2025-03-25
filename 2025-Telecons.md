@@ -11,29 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-<tr>
-<td><a href="https://wg21.link/P3371R3">P3371R3</a>: Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3371#Library_Evolution_Telecon-2025-03-18">P3371 Minutes</a>
-<td>Inbal Levi
-<td>2025-03-18<br>15:00 to 16:30 UTC
-<br/>**NOTE: Time shift**
- 
-<tr>
-<td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
-<br/><a href="https://wg21.link/P3395R3">P3395R3</a>: Formatting of std::error_code
-<br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range
-<td>B2
-<br/>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3295#Library_Evolution_Telecon-2025-03-25">P3295 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-25">P3395 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
-<td>Fabio Fracassi
-<td>2025-03-25<br>15:00 to 16:30 UTC
-<br/>**NOTE: Time shift**
-
 <tr>
 <td><a href="https://wg21.link/P2996R11">P2996R11</a>: Reflection for C++26 (new functions)
 <br/><a href="https://wg21.link/P3388R1">P3388R1</a>: When Do You Know connect Doesn't Throw?
@@ -44,12 +21,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2025-04-01<br>15:00 to 16:30 UTC
 
+
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-04-08">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P3395R3">P3395R3</a>: Formatting of std::error_code
+<br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-25">P3395 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
 <td>TBD
 <td>2025-04-08<br>15:00 to 16:30 UTC
+
 
 <tr>
 <td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping? (tentative)
@@ -300,5 +282,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-03-11<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3371R3">P3371R3</a>: Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3371#Library_Evolution_Telecon-2025-03-18">P3371 Minutes</a>
+<td>Inbal Levi
+<td>2025-03-18<br>15:00 to 16:30 UTC
+ 
+<tr>
+<td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3295#Library_Evolution_Telecon-2025-03-25">P3295 Minutes</a>
+<td>Fabio Fracassi
+<td>2025-03-25<br>15:00 to 16:30 UTC
 
 </table>
