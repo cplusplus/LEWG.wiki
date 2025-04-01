@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D2996R11.html">D2996R11</a>: Reflection for C++26 (new functions)
+<td><a href="https://isocpp.org/files/papers/P2996R11.html">P2996R11</a>: Reflection for C++26 (new functions)
 <br/><a href="https://wg21.link/P3388R1">P3388R1</a>: When Do You Know connect Doesn't Throw?
 <td>B1
 <br/>B1
