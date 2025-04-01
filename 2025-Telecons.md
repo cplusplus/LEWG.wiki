@@ -12,17 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P2996R11.html">P2996R11</a>: Reflection for C++26 (new functions)
-<br/><a href="https://wg21.link/P3388R1">P3388R1</a>: When Do You Know connect Doesn't Throw?
-<td>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2996#Library_Evolution_Telecon-2025-04-01">P2996 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3388#Library_Evolution_Telecon-2025-04-01">P3388 Minutes</a>
-<td>Inbal Levi
-<td>2025-04-01<br>15:00 to 16:30 UTC
-
-
-<tr>
 <td><a href="https://wg21.link/P3395R3">P3395R3</a>: Formatting of std::error_code
 <br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range
 <td>B3
@@ -296,5 +285,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3295#Library_Evolution_Telecon-2025-03-25">P3295 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-03-25<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P2996R11.html">P2996R11</a>: Reflection for C++26 (new functions)
+<br/><a href="https://wg21.link/P3388R1">P3388R1</a>: When Do You Know connect Doesn't Throw?
+<td>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2996#Library_Evolution_Telecon-2025-04-01">P2996 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3388#Library_Evolution_Telecon-2025-04-01">P3388 Minutes</a>
+<td>Inbal Levi
+<td>2025-04-01<br>15:00 to 16:30 UTC
 
 </table>
