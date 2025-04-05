@@ -18,7 +18,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-25">P3395 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2025-04-08<br>15:00 to 16:30 UTC
 
 
