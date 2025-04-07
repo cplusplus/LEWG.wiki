@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3395R3">P3395R3</a>: Formatting of std::error_code
+<td><a href="https://isocpp.org/files/papers/P3395R3.html">P3395R3</a>: Formatting of std::error_code
 <br/><a href="https://wg21.link/P3480R2">P3480R2</a>: std::simd is a range
 <td>B3
 <br/>B2
