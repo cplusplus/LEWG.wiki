@@ -43,10 +43,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-04-22<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
-<td>TBD
+<td>**Skipped due to C++Now**
+<td>
+<td>
+<td>
 <td>2025-04-29<br>15:00 to 16:30 UTC
 
 <tr>
