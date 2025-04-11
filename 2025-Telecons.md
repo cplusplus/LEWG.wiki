@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping? (tentative)
+<td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping?
 <br/><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
 <td>B2
 <br/>BX
