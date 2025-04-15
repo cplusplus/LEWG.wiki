@@ -94,6 +94,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
 <br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
+<br/><a href="https://wg21.link/P2769R3">P2769R3</a>: get_element customization point object (pending revision)
 <br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
 <br/><a href="https://wg21.link/P3319R0">P3319R0</a>: Add an iota object for simd (and more)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index
@@ -119,6 +120,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <br/>B2
+<br/>B2
 <br/>B3
 <br/>B3
 <br/>B3
@@ -138,6 +140,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2769#Library-Evolution-2025-01-01">P2769</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library-Evolution-2025-01-01">P3319</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2527#Library-Evolution-2025-01-01">P2527</a>
@@ -159,6 +162,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
