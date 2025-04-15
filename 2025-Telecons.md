@@ -12,17 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P3395R3.html">P3395R3</a>: Formatting of std::error_code
-<br/><a href="https://wg21.link/P3480R4">P3480R4</a>: std::simd is a range
-<td>B3
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-25">P3395 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
-<td>Fabio Fracassi
-<td>2025-04-08<br>15:00 to 16:30 UTC
-
-
-<tr>
 <td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping?
 <br/><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
 <td>B2
@@ -296,5 +285,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3388#Library_Evolution_Telecon-2025-04-01">P3388 Minutes</a>
 <td>Inbal Levi
 <td>2025-04-01<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P3395R3.html">P3395R3</a>: Formatting of std::error_code
+<br/><a href="https://wg21.link/P3480R4">P3480R4</a>: std::simd is a range
+<td>B3
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-25">P3395 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
+<td>Fabio Fracassi
+<td>2025-04-08<br>15:00 to 16:30 UTC
 
 </table>
