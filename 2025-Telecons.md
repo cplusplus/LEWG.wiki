@@ -12,23 +12,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping?
-<br/><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
-<td>B2
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3663#Library_Evolution_Telecon-2025-03-04">P3663 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-03-04">P3552 Minutes</a>
-<td>Inbal Levi
-<td>2025-04-15<br>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
+<br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
 <td>B3
-<br/>BX
+<br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-04-22">P3391 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-04-22">PXXXX Minutes</a>
-<td>TBD
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-03-04">P3552 Minutes</a>
+<td>Fabio Fracassi
 <td>2025-04-22<br>15:00 to 16:30 UTC
 
 <tr>
@@ -42,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2025-05-06<br>15:00 to 16:30 UTC
 
 <tr>
@@ -299,5 +289,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-04-08<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping?
+<td>B2
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3663#Library_Evolution_Telecon-2025-03-04">P3663 Minutes</a>
+<td>Inbal Levi
+<td>2025-04-15<br>15:00 to 16:30 UTC
 
 </table>
