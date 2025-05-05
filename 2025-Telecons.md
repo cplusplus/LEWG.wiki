@@ -19,7 +19,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-05-06">P3552 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
-<td>Inbal Levi
+<td>Fabio Fracassi
 <td>2025-05-06<br>15:00 to 16:30 UTC
 
 <tr>
@@ -36,7 +36,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
-<td>Fabio Fracassi
+<td>Inbal Levi
 <td>2025-05-20<br>15:00 to 16:30 UTC
 
 <tr>
