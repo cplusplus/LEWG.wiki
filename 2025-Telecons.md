@@ -17,15 +17,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-03-04">P3552 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-04-22">P3391 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-05-06">P3552 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
 <td>Inbal Levi
 <td>2025-05-06<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P3373R1">P3373R1</a>: Of Operation States and Their Lifetimes
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B2
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-05-13">PXXXX Minutes</a>
 <td>Andreas Weis
 <td>2025-05-13<br>15:00 to 16:30 UTC
 
