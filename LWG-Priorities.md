@@ -35,7 +35,7 @@
 1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
 1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject
 1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues
-1. B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection
+1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
 1. B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
 1. B2: [P2988](https://wg21.link/P2988/github) std::optional<T&> (In review)
