@@ -69,8 +69,8 @@
 1. B3: ~~[P2758](https://wg21.link/P2758/github) Emitting messages at compile time~~ (reviewed by Core)
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B3: [P3111](https://wg21.link/P3111/github) Atomic Reduction Operations
-1. B3: [P3394](https://wg21.link/P3394/github) Annotations for Reflection
-1. B3: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array}
+1. B3: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
+1. B3: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
 1. B3: [P3516](https://wg21.link/P3516/github) Uninitialized algorithms for relocation
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
 1. B2: [P3295](https://wg21.link/P3295/github): Freestanding constexpr containers and constexpr exception types (C++26 if possible)
