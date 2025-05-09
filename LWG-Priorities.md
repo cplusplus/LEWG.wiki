@@ -21,8 +21,8 @@
 ## C++26
 [LWG C++26 Papers](https://github.com/cplusplus/papers/issues?q=is%3Aissue%20state%3Aopen%20label%3ALWG%20-label%3Aneeds-revision%20-label%3Alwg-future-plenary%20-label%3Alwg-blocked%20sort%3Acreated-asc%20-label%3Aplenary-approved)
 
-1. B1: [P3348](https://wg21.link/P3348/github) C++26 should refer to C23 not C17
-1. B1: [P2996](https://wg21.link/P2996/github) Reflection for C++26
+1. B1: **[P3348](https://wg21.link/P3348/github) C++26 should refer to C23 not C17**
+1. B1: [P2996](https://wg21.link/P2996/github) Reflection for C++26 (reviewd by Core, waiting for LWG)
 1. B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors
 1. ~~B1: [P3137](https://wg21.link/P3137/github) views::to_input~~
 1. B1: [P2079](https://wg21.link/P2079/github) Parallel Scheduler (Was: System Execution Context)
@@ -65,12 +65,12 @@
 1. B3: ~~[P2846](https://wg21.link/P2846/github) reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges~~
 1. B3: ~~[P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering (minor wording change)~~
 1. B3: [P2781](https://wg21.link/P2781/github) std::constexpr_wrapper (resent from LEWG with design feedback)
+1. B3: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
+1. B3: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
 1. B3: ~~[P2786](https://wg21.link/P2786/github) Trivial Relocatability For C++26~~
 1. B3: ~~[P2758](https://wg21.link/P2758/github) Emitting messages at compile time~~ (reviewed by Core)
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B3: [P3111](https://wg21.link/P3111/github) Atomic Reduction Operations
-1. B3: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
-1. B3: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
 1. B3: [P3516](https://wg21.link/P3516/github) Uninitialized algorithms for relocation
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
 1. B2: [P3295](https://wg21.link/P3295/github): Freestanding constexpr containers and constexpr exception types (C++26 if possible)
