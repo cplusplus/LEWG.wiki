@@ -38,14 +38,14 @@
 1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
 1. B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
-1. B2: [P2988](https://wg21.link/P2988/github) std::optional<T&> (In review)
-1. B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header **(started, almost complete)**
+1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&> (In review)~~
+1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
 1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **complete: awaiting adoption of P3348 (C23 rebase)**
 1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **(started, feedback given)**
-1. B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd
+1. ~~B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd~~
 1. B2: [P0177](https://wg21.link/P0177/github) Cleaning up allocator_traits
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
-1. B2: [P1317](https://wg21.link/P3503/github) Remove return type deduction in std::apply
+1. B2: [P1317](https://wg21.link/P1317/github) Remove return type deduction in std::apply
 1. B2: [P2664](https://wg21.link/P2664/github) Proposal to extend std::simd with permutation API
 1. B2: [P2876](https://wg21.link/P2876/github) Proposal to extend std::simd with more constructors and accessors
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
@@ -54,18 +54,18 @@
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
 1. B2: [P3044](https://wg21.link/P3044/github) sub-string_vew from string
 1. B2: [P3096](https://wg21.link/P3096/github) Function Parameter Reflection in Reflection for C++26
-1. B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms
+1. **B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms**
 1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems
 1. B2: [P3383](https://wg21.link/P3383/github) mdspan.at()
 1. B2: [P3416](https://wg21.link/P3416/github) exception_ptr_cast: Add && = delete overload
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
 1. B2: [P3567](https://wg21.link/P3567/github) flat_meow Fixes
-1. B3: [P3074](https://wg21.link/P3074/github) trivial unions (was std::uninitialized<T>) (minor wording change)
+1. B3: ~~[P3074](https://wg21.link/P3074/github) trivial unions (was std::uninitialized<T>)~~
 1. B3: [P2019](https://wg21.link/P2019/github) Thread attributes (minor wording change)
-1. B3: [P2846](https://wg21.link/P2846/github) reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
-1. B3: [P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering (minor wording change)
+1. B3: ~~[P2846](https://wg21.link/P2846/github) reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges~~
+1. B3: ~~[P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering (minor wording change)~~
 1. B3: [P2781](https://wg21.link/P2781/github) std::constexpr_wrapper (resent from LEWG with design feedback)
-1. B3: [P2786](https://wg21.link/P2786/github) Trivial Relocatability For C++26
+1. B3: ~~[P2786](https://wg21.link/P2786/github) Trivial Relocatability For C++26~~
 1. B3: [P2758](https://wg21.link/P2758/github) Emitting messages at compile time
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B3: [P2758](https://wg21.link/P2758/github) Emitting messages at compile time
