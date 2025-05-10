@@ -29,7 +29,6 @@
 1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
 1. B1: [P3149](https://wg21.link/P3149/github) async_scope -- Creating scopes for non-sequential concurrency
 1. B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions
-1. B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors
 1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
 1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
