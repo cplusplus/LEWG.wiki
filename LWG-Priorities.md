@@ -39,10 +39,10 @@
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
-1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **complete: awaiting adoption of P3348 (C23 rebase)**
+1. ~~B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max~~ -- **complete: awaiting adoption of P3348 (C23 rebase)**
 1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **(started, feedback given)**
 1. ~~B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd~~
-1. `B2: [P0177](https://wg21.link/P0177/github) Cleaning up allocator_traits (needs revision)`
+1. B2: [P0177](https://wg21.link/P0177/github) `Cleaning up allocator_traits (needs revision)`
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
 1. B2: [P1317](https://wg21.link/P1317/github) Remove return type deduction in std::apply
 1. B2: [P2664](https://wg21.link/P2664/github) Proposal to extend std::simd with permutation API
