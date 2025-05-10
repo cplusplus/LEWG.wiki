@@ -21,9 +21,9 @@
 ## C++26
 [LWG C++26 Papers](https://github.com/cplusplus/papers/issues?q=is%3Aissue%20state%3Aopen%20label%3ALWG%20-label%3Aneeds-revision%20-label%3Alwg-future-plenary%20-label%3Alwg-blocked%20sort%3Acreated-asc%20-label%3Aplenary-approved)
 
-1. B1: **[P3348](https://wg21.link/P3348/github) C++26 should refer to C23 not C17**
+1. ~~B1:[P3348](https://wg21.link/P3348/github) C++26 should refer to C23 not C17~~
 1. B1: [P2996](https://wg21.link/P2996/github) Reflection for C++26 (reviewd by Core, waiting for LWG)
-1. B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors
+1. B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors (one pass made)
 1. ~~B1: [P3137](https://wg21.link/P3137/github) views::to_input~~
 1. B1: [P2079](https://wg21.link/P2079/github) Parallel Scheduler (Was: System Execution Context)
 1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
