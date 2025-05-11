@@ -14,7 +14,6 @@
 
 
 # To be prioritized
-1. ~~B2: [P3247](https://wg21.link/P3247/github) Deprecate the notion of trivial types~~
 
 ## C++23/C++20/DRs
 
@@ -37,6 +36,8 @@
 1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
 1. B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
+1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
+1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
 1. ~~B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max~~ -- **complete: awaiting adoption of P3348 (C23 rebase)**
@@ -64,8 +65,6 @@
 1. B3: ~~[P2846](https://wg21.link/P2846/github) reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges~~
 1. B3: ~~[P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering (minor wording change)~~
 1. B3: [P2781](https://wg21.link/P2781/github) std::constexpr_wrapper (resent from LEWG with design feedback)
-1. B3: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
-1. B3: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
 1. B3: ~~[P2786](https://wg21.link/P2786/github) Trivial Relocatability For C++26~~
 1. B3: ~~[P2758](https://wg21.link/P2758/github) Emitting messages at compile time~~ (reviewed by Core)
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
