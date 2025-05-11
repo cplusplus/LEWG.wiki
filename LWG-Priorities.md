@@ -73,14 +73,21 @@
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
 1. B2: [P3295](https://wg21.link/P3295/github): Freestanding constexpr containers and constexpr exception types (C++26 if possible)
 1. B3: [P3319](https://wg21.link/P3319/github) Add an iota object for simd (and more) (C++26 if possible)
+1. B1: [P3552R1](https://wg21.link/P3552R1): Add a Coroutine Task Type (C++26 if possible)
+1. B1: [P3388R1](https://wg21.link/P3388R1): When Do You Know connect Doesn't Throw? (C++26 if possible)
+1. B1: [P3480R4](https://wg21.link/P3480R4): std::simd is a range
+1. B2: [P3395R3](https://isocpp.org/files/papers/P3395R3.html): Formatting of std::error_code (C++26 if possible)
+1. B2: [P3663R0](https://wg21.link/P3663R0): Future-proof submdspan_mapping? (C++26 if possible)
 1. B3: [P3365](https://wg21.link/P3365/github) Remove deprecated `iterator` template (C++26 if possible)
 1. B3: [P3366](https://wg21.link/P3366/github) Remove Deprecated Atomic Initialization API from C++26 (C++26 if possible)
 1. B3: [P2873](https://wg21.link/P2873/github) Remove Deprecated locale category facets for Unicode from C++26 (C++26 if possible) 
 
 
 ## C++29
+1. B2: [P3391R0](https://wg21.link/P3391R0): constexpr std::format
 1. B3: [P3367](https://wg21.link/P3367/github) `constexpr` coroutines (Moved to C++29 due to P3590R0)
 1. B3: [P3449](https://wg21.link/P3449/github) `constexpr` std::generator (Pending P3367, which moved to C++29 due to P3590R0)
+
 
 # Technical reports
 
