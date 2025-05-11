@@ -24,7 +24,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3125R3">P3125R3</a>: constexpr pointer tagging (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: async_scope changes (tentative)
 <td>B3
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library-Evolution-2025-05-20">P3125 Minutes</a>
