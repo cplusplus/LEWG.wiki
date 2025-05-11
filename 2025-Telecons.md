@@ -13,22 +13,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
-<br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
-<td>B3
-<br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-05-06">P3552 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
-<td>Fabio Fracassi
-<td>2025-05-06<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P3373R1">P3373R1</a>: Of Operation States and Their Lifetimes
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
 <td>B2
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-05-13">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3373#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library_Evolution_Telecon-2025-05-13">P2956 Minutes</a>
 <td>Andreas Weis
 <td>2025-05-13<br>15:00 to 16:30 UTC
 
@@ -302,5 +292,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 <td>
 <td>2025-04-29<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
+<br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
+<td>B3
+<br/>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-05-06">P3552 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
+<td>Fabio Fracassi
+<td>2025-05-06<br>15:00 to 16:30 UTC
 
 </table>
