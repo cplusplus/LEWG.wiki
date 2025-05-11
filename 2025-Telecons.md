@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library-Evolution-2025-01-01">P3125</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library-Evolution-2025-05-20">P3125 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-03-04">PXXXX Minutes</a>
 <td>Inbal Levi
 <td>2025-05-20<br>15:00 to 16:30 UTC
