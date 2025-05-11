@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3373R1">P3373R1</a>: Of Operation States and Their Lifetimes
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
 <td>B2
-<br/>BX
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3373#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library_Evolution_Telecon-2025-05-13">P2956 Minutes</a>
 <td>Andreas Weis
