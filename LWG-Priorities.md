@@ -41,7 +41,7 @@
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
 1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **needs re-review**
-1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **(started, feedback given)**
+1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **back from LEWG needs re-review**
 1. ~~B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd~~
 1. B2: [P0177](https://wg21.link/P0177/github) `Cleaning up allocator_traits (needs revision)`
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
