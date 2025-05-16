@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-05-13<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3125R3">P3125R3</a>: constexpr pointer tagging (tentative)
+<td><a href="https://wg21.link/P3125R3">P3125R3</a>: constexpr pointer tagging
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: async_scope changes (tentative)
 <td>B3
 <br/>BX
