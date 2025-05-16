@@ -27,20 +27,20 @@
 1. B1: [P2079](https://wg21.link/P2079/github) Parallel Scheduler (Was: System Execution Context)
 1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
 1. B1: [P3149](https://wg21.link/P3149/github) async_scope -- Creating scopes for non-sequential concurrency
-1. B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions
+1. ~~B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions~~ (subsumed by 3557)
 1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
 1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
 1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject
 1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues
 1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
-1. B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions
+1. **B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions**
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
 1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
 1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
-1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **complete: awaiting adoption of P3348 (C23 rebase)**
+1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **needs re-review**
 1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **(started, feedback given)**
 1. ~~B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd~~
 1. B2: [P0177](https://wg21.link/P0177/github) `Cleaning up allocator_traits (needs revision)`
