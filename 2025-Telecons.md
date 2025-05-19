@@ -25,7 +25,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3125R4">P3125R4</a>: constexpr pointer tagging
 <br/><a href="https://wg21.link/P2996R12">P2996R12</a>: Reflection for C++26 ("constant_of"/"reflect_constant")
-<br/><a href="https://wg21.link/P3617R0">P3617R0</a>: std::meta::reflect_constant_{array,string} (mods for P3491)
+<br/><a href="https://isocpp.org/files/papers/P3617R0.html">P3617R0</a>: std::meta::reflect_constant_{array,string} (mods for P3491)
 <td>B3
 <br/>B1
 <br/>B1
