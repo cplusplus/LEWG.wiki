@@ -30,7 +30,7 @@
 1. ~~B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions~~ (subsumed by 3557)
 1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
-1. B1: [P3570R1](https://wg21.link/P3570/github): optional variants in sender/receiver (simplify P3552 interface)
+1. B1: [P3570](https://wg21.link/P3570/github): optional variants in sender/receiver (simplify interface, among other things support P3552)
 1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
 1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject
 1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues
