@@ -30,6 +30,7 @@
 1. ~~B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions~~ (subsumed by 3557)
 1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
+1. B1: [P3570R1](https://wg21.link/P3570/github): optional variants in sender/receiver (simplify P3552 interface)
 1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
 1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject
 1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues
@@ -74,10 +75,10 @@
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
 1. B2: [P3295](https://wg21.link/P3295/github): Freestanding constexpr containers and constexpr exception types (C++26 if possible)
 1. B3: [P3319](https://wg21.link/P3319/github) Add an iota object for simd (and more) (C++26 if possible)
-1. B1: [P3552R1](https://wg21.link/P3552R1/github): Add a Coroutine Task Type (C++26 if possible)
-1. B1: [P3388R1](https://wg21.link/P3388R1/github): When Do You Know connect Doesn't Throw? (C++26 if possible)
-1. B1: [P3480R4](https://wg21.link/P3480R4/github): std::simd is a range
-1. B2: [P2956R1](https://wg21.link/P2956R1/github): Add saturating library support to std::simd (C++26 if possible)
+1. B1: [P3552R1](https://wg21.link/P3552/github): Add a Coroutine Task Type (C++26 if possible)
+1. B1: [P3388R1](https://wg21.link/P3388/github): When Do You Know connect Doesn't Throw? (C++26 if possible)
+1. B1: [P3480R4](https://wg21.link/P3480/github): std::simd is a range
+1. B2: [P2956R1](https://wg21.link/P2956/github): Add saturating library support to std::simd (C++26 if possible)
 1. B2: [P3395R3](https://wg21.link/P3395/github): Formatting of std::error_code (C++26 if possible)
 1. B2: [P3663R0](https://wg21.link/P3663R0/github): Future-proof submdspan_mapping? (C++26 if possible)
 1. B3: [P3365](https://wg21.link/P3365/github) Remove deprecated `iterator` template (C++26 if possible)
