@@ -13,16 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3373R1">P3373R1</a>: Of Operation States and Their Lifetimes
-<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3373#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library_Evolution_Telecon-2025-05-13">P2956 Minutes</a>
-<td>Andreas Weis
-<td>2025-05-13<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://isocpp.org/files/papers/P3125R4.html">P3125R4</a>: constexpr pointer tagging
 <br/><a href="https://isocpp.org/files/papers/P2996R12.html">P2996R12</a>: Reflection for C++26 ("constant_of"/"reflect_constant")
 <br/><a href="https://isocpp.org/files/papers/P3617R0.html">P3617R0</a>: std::meta::reflect_constant_{array,string} (mods for P3491)
@@ -36,8 +26,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-05-20<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3685R0">P3685R0</a>: Rename async_scope_token (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: async_scope changes (re-introduce async_scope_association) (tentative)
+<td><a href="https://wg21.link/P3685R0">P3685R0</a>: Rename async_scope_token
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: async_scope changes (re-introduce async_scope_association)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>B1
@@ -311,5 +301,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-05-06<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3373R1">P3373R1</a>: Of Operation States and Their Lifetimes
+<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3373#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library_Evolution_Telecon-2025-05-13">P2956 Minutes</a>
+<td>Andreas Weis
+<td>2025-05-13<br>15:00 to 16:30 UTC
+
 
 </table>
