@@ -27,10 +27,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3685R0">P3685R0</a>: Rename async_scope_token
+<br/><a href="https://wg21.link/P3706R0">P3706R0</a>: Rename join and nest in async_scope proposal
 <br/><a href="https://wg21.link/P3149R10">P3149R10</a>: async_scope changes (re-introduce async_scope_association)
-<td>B2
+<td>B1
+<br/>B1
 <br/>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3685#Library-Evolution-2025-05-27">P3685 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3706#Library-Evolution-2025-05-27">P3706 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
 <td>Andreas Weis
 <td>2025-05-27<br>15:00 to 16:30 UTC
