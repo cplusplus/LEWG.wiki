@@ -38,7 +38,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Sofia**
-<br/><a href="https://wg21.link/P3709R0">P3709</a>: Reconsider parallel ranges::rotate_copy and ranges::reverse_copy
+<br/><a href="https://wg21.link/P3709R0">P3709</a>: Reconsider parallel ranges::rotate_copy and ranges::reverse_copy (pending SG9)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXX</a>: TBD
 <td>
 <br/>B2
