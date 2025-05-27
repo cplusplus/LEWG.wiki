@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3685R0">P3685R0</a>: Rename async_scope_token
 <br/><a href="https://wg21.link/P3706R0">P3706R0</a>: Rename join and nest in async_scope proposal
-<br/><a href="https://wg21.link/P3149R10">P3149R10</a>: async_scope changes (re-introduce async_scope_association)
+<br/><a href="https://wg21.link/P3149R10">P3149R10</a>: async_scope – Creating scopes for non-sequential concurrency (re-introduce async_scope_association)
 <td>B1
 <br/>B1
 <br/>B1
