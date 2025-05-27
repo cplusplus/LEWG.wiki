@@ -32,8 +32,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3685#Library-Evolution-2025-05-27">P3685 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3706#Library-Evolution-2025-05-27">P3706 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3685#Library-Evolution_Telecon-2025-05-27">P3685 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3706#Library-Evolution_Telecon-2025-05-27">P3706 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
 <td>Andreas Weis
 <td>2025-05-27<br>15:00 to 16:30 UTC
@@ -41,12 +41,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Sofia**
+<br/><a href="https://wg21.link/P3149R10">P3149R10</a>: async_scope – Creating scopes for non-sequential concurrency (re-introduce async_scope_association)
 <br/><a href="https://wg21.link/P3709R0">P3709</a>: Reconsider parallel ranges::rotate_copy and ranges::reverse_copy (pending SG9)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXX</a>: TBD
 <td>
 <br/>B2
 <br/>BX
 <td>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3709#Library_Evolution_Telecon-2025-06-02">P3709 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-06-02">PXXXX Minutes</a>
 <td>Inbal Levi
