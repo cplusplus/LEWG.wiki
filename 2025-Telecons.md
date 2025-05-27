@@ -52,7 +52,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3709#Library_Evolution_Telecon-2025-06-02">P3709 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-06-02">PXXXX Minutes</a>
 <td>Inbal Levi
-<td>2025-06-02<br>15:00 to 16:30 UTC
+<td>2025-06-03<br>15:00 to 16:30 UTC
 
 
 
