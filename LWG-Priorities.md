@@ -51,7 +51,6 @@
 1. B2: [P2664](https://wg21.link/P2664/github) Proposal to extend std::simd with permutation API
 1. B2: [P2876](https://wg21.link/P2876/github) Proposal to extend std::simd with more constructors and accessors
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
-1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists
 1. ~~B2: [P3037](https://wg21.link/P3037/github) constexpr std::shared_ptr~~
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
 1. B2: [P3044](https://wg21.link/P3044/github) sub-string_vew from string
