@@ -67,7 +67,7 @@
 1. B3: ~~[P2830](https://wg21.link/P2830/github) Standardized Constexpr Type Ordering (minor wording change)~~
 1. B3: [P2781](https://wg21.link/P2781/github) std::constexpr_wrapper (resent from LEWG with design feedback)
 1. B3: ~~[P2786](https://wg21.link/P2786/github) Trivial Relocatability For C++26~~
-1. B3: ~~[P2758](https://wg21.link/P2758/github) Emitting messages at compile time~~ (reviewed by Core)
+1. B3: [P2758](https://wg21.link/P2758/github) Emitting messages at compile time (reviewed by Core)
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B3: [P3111](https://wg21.link/P3111/github) Atomic Reduction Operations
 1. B3: [P3516](https://wg21.link/P3516/github) Uninitialized algorithms for relocation
