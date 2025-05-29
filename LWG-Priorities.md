@@ -55,7 +55,7 @@
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
 1. B2: [P3044](https://wg21.link/P3044/github) sub-string_vew from string
 1. B2: [P3096](https://wg21.link/P3096/github) Function Parameter Reflection in Reflection for C++26
-1. **B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms**
+1. ~~B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms~~
 1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems
 1. B2: [P3383](https://wg21.link/P3383/github) mdspan.at()
 1. B2: [P3416](https://wg21.link/P3416/github) exception_ptr_cast: Add && = delete overload
