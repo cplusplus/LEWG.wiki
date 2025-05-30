@@ -28,7 +28,6 @@
 1. B1: [P3149](https://wg21.link/P3149/github) async_scope -- Creating scopes for non-sequential concurrency
 1. ~~B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions~~ (subsumed by 3557)
 1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
-1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
 1. B1: [P3570](https://wg21.link/P3570/github): optional variants in sender/receiver (simplify interface, among other things support P3552)
 1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
 1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject
@@ -38,7 +37,6 @@
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
 1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
 1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
-1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
 1. ~~B1: [P3617R0](https://wg21.link/P3617/github): std::meta::reflect_constant_{array,string} (mods for P3491, should be applied directly on it)~~
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
@@ -77,13 +75,14 @@
 1. B1: [P3552R1](https://wg21.link/P3552/github): Add a Coroutine Task Type (C++26 if possible)
 1. B1: [P3388R1](https://wg21.link/P3388/github): When Do You Know connect Doesn't Throw? (C++26 if possible)
 1. B1: [P3480R4](https://wg21.link/P3480/github): std::simd is a range
+1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
 1. B2: [P2956R1](https://wg21.link/P2956/github): Add saturating library support to std::simd (C++26 if possible)
 1. B2: [P3395R3](https://wg21.link/P3395/github): Formatting of std::error_code (C++26 if possible)
 1. B2: [P3663R0](https://wg21.link/P3663R0/github): Future-proof submdspan_mapping? (C++26 if possible)
 1. B3: [P3365](https://wg21.link/P3365/github) Remove deprecated `iterator` template (C++26 if possible)
 1. B3: [P3366](https://wg21.link/P3366/github) Remove Deprecated Atomic Initialization API from C++26 (C++26 if possible)
 1. B3: [P2873](https://wg21.link/P2873/github) Remove Deprecated locale category facets for Unicode from C++26 (C++26 if possible) 
-
+1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
 
 ## C++29
 1. B2: [P3391](https://wg21.link/P3391/github): constexpr std::format (pending EP)
