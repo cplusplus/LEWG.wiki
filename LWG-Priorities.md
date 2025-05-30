@@ -25,7 +25,6 @@
 1. ~~B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors~~
 1. ~~B1: [P3137](https://wg21.link/P3137/github) views::to_input~~
 1. B1: [P2079](https://wg21.link/P2079/github) Parallel Scheduler (Was: System Execution Context)
-1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
 1. B1: [P3149](https://wg21.link/P3149/github) async_scope -- Creating scopes for non-sequential concurrency
 1. ~~B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions~~ (subsumed by 3557)
 1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
@@ -39,6 +38,7 @@
 1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
 1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
 1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
+1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
 1. ~~B1: [P3617R0](https://wg21.link/P3617/github): std::meta::reflect_constant_{array,string} (mods for P3491, should be applied directly on it)~~
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
