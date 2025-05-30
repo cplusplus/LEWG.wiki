@@ -34,16 +34,15 @@
 1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues
 1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
 1. **B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions**
-1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection
+1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection (pending P3637)
 1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
 1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
-1. ~~B1: [P3617R0](https://wg21.link/P3617/github): std::meta::reflect_constant_{array,string} (mods for P3491, should be applied directly on it)~~
+1. B1: [P3480](https://wg21.link/P3480/github): std::simd is a range
+1. B1: [P3096](https://wg21.link/P3096/github) Function Parameter Reflection in Reflection for C++26
+1. ~~B1: [P3617](https://wg21.link/P3617/github): std::meta::reflect_constant_{array,string} (mods for P3491, should be applied directly on it)~~
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
-1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **needs re-review**
-1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **back from LEWG needs re-review**
 1. ~~B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd~~
-1. B2: [P0177](https://wg21.link/P0177/github) `Cleaning up allocator_traits (needs revision)`
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
 1. B2: [P1317](https://wg21.link/P1317/github) Remove return type deduction in std::apply
 1. B2: [P2664](https://wg21.link/P2664/github) Proposal to extend std::simd with permutation API
@@ -51,13 +50,15 @@
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
 1. ~~B2: [P3037](https://wg21.link/P3037/github) constexpr std::shared_ptr~~
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
-1. B2: [P3044](https://wg21.link/P3044/github) sub-string_vew from string
-1. B2: [P3096](https://wg21.link/P3096/github) Function Parameter Reflection in Reflection for C++26
+1. B1: [P3552](https://wg21.link/P3552/github): Add a Coroutine Task Type (C++26 if possible)
+1. B2: [P3044](https://wg21.link/P3044/github) sub-string_view from string
 1. ~~B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms~~
 1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems
 1. B2: [P3383](https://wg21.link/P3383/github) mdspan.at()
-1. B2: [P3416](https://wg21.link/P3416/github) exception_ptr_cast: Add && = delete overload
+1. B2: [P3416](https://wg21.link/P3416/github) exception_ptr_cast: Add && = delete overload (tiny)
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
+1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **needs re-review**
+1. B2: [P3016](https://wg21.link/P3016/github) Resolve inconsistencies in begin/end for valarray and braced initializer lists **back from LEWG needs re-review**
 1. B2: [P3567](https://wg21.link/P3567/github) flat_meow Fixes
 1. B3: ~~[P3074](https://wg21.link/P3074/github) trivial unions (was std::uninitialized<T>)~~
 1. B3: [P2019](https://wg21.link/P2019/github) Thread attributes (minor wording change)
@@ -66,23 +67,22 @@
 1. B3: [P2781](https://wg21.link/P2781/github) std::constexpr_wrapper (resent from LEWG with design feedback)
 1. B3: ~~[P2786](https://wg21.link/P2786/github) Trivial Relocatability For C++26~~
 1. B3: [P2758](https://wg21.link/P2758/github) Emitting messages at compile time (reviewed by Core)
-1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B3: [P3111](https://wg21.link/P3111/github) Atomic Reduction Operations
+1. B2: [P3060](https://wg21.link/P3060/github) Add `std::views::upto(n)`
+1. B2: [P0177](https://wg21.link/P0177/github) Cleaning up allocator_traits (needs revision)
 1. B3: [P3516](https://wg21.link/P3516/github) Uninitialized algorithms for relocation
+1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
 1. B2: [P3295](https://wg21.link/P3295/github): Freestanding constexpr containers and constexpr exception types (C++26 if possible)
 1. B3: [P3319](https://wg21.link/P3319/github) Add an iota object for simd (and more) (C++26 if possible)
-1. B1: [P3552R1](https://wg21.link/P3552/github): Add a Coroutine Task Type (C++26 if possible)
-1. B1: [P3388R1](https://wg21.link/P3388/github): When Do You Know connect Doesn't Throw? (C++26 if possible)
-1. B1: [P3480R4](https://wg21.link/P3480/github): std::simd is a range
-1. B1: [P3060](https://wg21.link/P3060/github) Add std::views::upto(n)
-1. B2: [P2956R1](https://wg21.link/P2956/github): Add saturating library support to std::simd (C++26 if possible)
-1. B2: [P3395R3](https://wg21.link/P3395/github): Formatting of std::error_code (C++26 if possible)
-1. B2: [P3663R0](https://wg21.link/P3663R0/github): Future-proof submdspan_mapping? (C++26 if possible)
+1. B1: [P3388](https://wg21.link/P3388/github): When Do You Know connect Doesn't Throw? (C++26 if possible)
+1. B2: [P2956](https://wg21.link/P2956/github): Add saturating library support to std::simd (C++26 if possible)
+1. B2: [P3395](https://wg21.link/P3395/github): Formatting of std::error_code (C++26 if possible)
+1. B2: [P3663](https://wg21.link/P3663/github): Future-proof `submdspan_mapping`? (C++26 if possible)
 1. B3: [P3365](https://wg21.link/P3365/github) Remove deprecated `iterator` template (C++26 if possible)
 1. B3: [P3366](https://wg21.link/P3366/github) Remove Deprecated Atomic Initialization API from C++26 (C++26 if possible)
 1. B3: [P2873](https://wg21.link/P2873/github) Remove Deprecated locale category facets for Unicode from C++26 (C++26 if possible) 
-1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations
+1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations (pending authors)
 
 ## C++29
 1. B2: [P3391](https://wg21.link/P3391/github): constexpr std::format (pending EP)
