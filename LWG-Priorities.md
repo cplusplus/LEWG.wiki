@@ -1,3 +1,7 @@
+**NOTE: This is a "live" work document (updated with status).**
+
+Papers were prioritized during [2024-10-22 LEWG Telecon](https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22) and updated for new papers by LWG group on LWG 2025-05-30 telecon.
+
 # Legend
 
 **Bold** means that the paper has been scheduled for LWG.
