@@ -56,7 +56,7 @@ Papers' scheduling is at LWG chairs discretion.
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
 1. ~~B2: [P3037](https://wg21.link/P3037/github) constexpr std::shared_ptr~~
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
-1. B1: [P3552](https://wg21.link/P3552/github): Add a Coroutine Task Type (C++26 if possible)
+1. B1: [P3552](https://wg21.link/P3552/github) Add a Coroutine Task Type (C++26 if possible) - discussed during LWG meeting, pending LWG chairs discretion
 1. B2: [P3044](https://wg21.link/P3044/github) sub-string_view from string
 1. ~~B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms~~
 1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems
@@ -79,22 +79,22 @@ Papers' scheduling is at LWG chairs discretion.
 1. B3: [P3516](https://wg21.link/P3516/github) Uninitialized algorithms for relocation
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
-1. B2: [P3295](https://wg21.link/P3295/github): Freestanding constexpr containers and constexpr exception types (C++26 if possible)
+1. B2: [P3295](https://wg21.link/P3295/github) Freestanding constexpr containers and constexpr exception types (C++26 if possible)
 1. B3: [P3319](https://wg21.link/P3319/github) Add an iota object for simd (and more) (C++26 if possible)
-1. B1: [P3388](https://wg21.link/P3388/github): When Do You Know connect Doesn't Throw? (C++26 if possible)
-1. B2: [P2956](https://wg21.link/P2956/github): Add saturating library support to std::simd (C++26 if possible)
-1. B2: [P3395](https://wg21.link/P3395/github): Formatting of std::error_code (C++26 if possible)
-1. B2: [P3663](https://wg21.link/P3663/github): Future-proof `submdspan_mapping`? (C++26 if possible)
+1. B1: [P3388](https://wg21.link/P3388/github) When Do You Know connect Doesn't Throw? (C++26 if possible)
+1. B2: [P2956](https://wg21.link/P2956/github) Add saturating library support to std::simd (C++26 if possible)
+1. B2: [P3395](https://wg21.link/P3395/github) Formatting of std::error_code (C++26 if possible)
+1. B2: [P3663](https://wg21.link/P3663/github) Future-proof `submdspan_mapping`? (C++26 if possible)
 1. B3: [P3365](https://wg21.link/P3365/github) Remove deprecated `iterator` template (C++26 if possible)
 1. B3: [P3366](https://wg21.link/P3366/github) Remove Deprecated Atomic Initialization API from C++26 (C++26 if possible)
 1. B3: [P2873](https://wg21.link/P2873/github) Remove Deprecated locale category facets for Unicode from C++26 (C++26 if possible) 
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations (pending authors)
 
 ## C++29
-1. B2: [P3391](https://wg21.link/P3391/github): constexpr std::format (pending EP)
+1. B2: [P3391](https://wg21.link/P3391/github) constexpr std::format (pending EP)
 1. B3: [P3367](https://wg21.link/P3367/github) `constexpr` coroutines (Moved to C++29 due to P3590R0)
 1. B3: [P3449](https://wg21.link/P3449/github) `constexpr` std::generator (Pending P3367, which moved to C++29 due to P3590R0)
-1. B3: [P3125](https://wg21.link/P3125/github): constexpr pointer tagging (pending EP)
+1. B3: [P3125](https://wg21.link/P3125/github) constexpr pointer tagging (pending EP)
 
 
 # Technical reports
