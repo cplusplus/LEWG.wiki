@@ -12,18 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-<tr>
-<td><a href="https://wg21.link/P3685R0">P3685R0</a>: Rename async_scope_token
-<br/><a href="https://wg21.link/P3706R0">P3706R0</a>: Rename join and nest in async_scope proposal
-<br/><a href="https://wg21.link/P3149R10">P3149R10</a>: async_scope – Creating scopes for non-sequential concurrency (re-introduce async_scope_association)
-<td>B1
-<br/>B1
-<br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3685#Library-Evolution_Telecon-2025-05-27">P3685 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3706#Library-Evolution_Telecon-2025-05-27">P3706 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
-<td>Andreas Weis
-<td>2025-05-27<br>15:00 to 16:30 UTC
 
 
 <tr>
@@ -329,5 +317,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3617#Library_Evolution_Telecon-2025-05-04">P3617 Minutes</a>
 <td>Inbal Levi
 <td>2025-05-20<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3685R0">P3685R0</a>: Rename async_scope_token
+<br/><a href="https://wg21.link/P3706R0">P3706R0</a>: Rename join and nest in async_scope proposal
+<br/><a href="https://wg21.link/P3149R10">P3149R10</a>: async_scope – Creating scopes for non-sequential concurrency (re-introduce async_scope_association)
+<td>B1
+<br/>B1
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3685#Library-Evolution_Telecon-2025-05-27">P3685 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3706#Library-Evolution_Telecon-2025-05-27">P3706 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
+<td>Andreas Weis
+<td>2025-05-27<br>15:00 to 16:30 UTC
+
 
 </table>
