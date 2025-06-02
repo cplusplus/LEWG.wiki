@@ -16,17 +16,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Sofia**
-<br/><a href="https://wg21.link/P3698R0">P3698</a>: Cross-capacity comparisons for inplace_vector
-<br/><a href="https://wg21.link/PXXXXRX">PXXXX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXX</a>: TBD
+<br/><a href="https://wg21.link/P3698R0">P3698R0</a>: Cross-capacity comparisons for inplace_vector
+<br/><a href="https://wg21.link/P3146R2">P3146R2</a>: Clarifying std::variant converting construction
 <td>
 <br/>B2
-<br/>BX
-<br/>BX
+<br/>B2
 <td>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3698#Library_Evolution_Telecon-2025-06-03">P3698 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-06-03">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-06-03">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3146#Library_Evolution_Telecon-2025-06-03">P3146 Minutes</a>
 <td>Inbal Levi
 <td>2025-06-03<br>15:00 to 16:30 UTC
 
