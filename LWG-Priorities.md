@@ -56,7 +56,7 @@ Papers' scheduling is at LWG chairs discretion.
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
 1. ~~B2: [P3037](https://wg21.link/P3037/github) constexpr std::shared_ptr~~
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
-1. B1: [P3552](https://wg21.link/P3552/github) Add a Coroutine Task Type (C++26 if possible) - discussed during LWG meeting, pending LWG chairs discretion
+1. B1: [P3552](https://wg21.link/P3552/github) Add a Coroutine Task Type (C++26 if possible) - prioritized during LWG meeting, LWG chairs discretion
 1. B2: [P3044](https://wg21.link/P3044/github) sub-string_view from string
 1. ~~B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms~~
 1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems
