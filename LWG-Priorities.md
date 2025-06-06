@@ -55,12 +55,12 @@ Papers' scheduling is at LWG chairs discretion.
 1. B2: [P2876](https://wg21.link/P2876/github) Proposal to extend std::simd with more constructors and accessors (6/17)
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
 1. ~~B2: [P3037](https://wg21.link/P3037/github) constexpr std::shared_ptr~~
-1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
+1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums (6/17)
 1. B1: [P3552](https://wg21.link/P3552/github) Add a Coroutine Task Type (C++26 if possible) - prioritized during LWG meeting, LWG chairs discretion
-1. B2: [P3044](https://wg21.link/P3044/github) sub-string_view from string
+1. B2: [P3044](https://wg21.link/P3044/github) sub-string_view from string (6/17)
 1. ~~B2: [P3179](https://wg21.link/P3179/github) C++ parallel range algorithms~~
-1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems
-1. B2: [P3383](https://wg21.link/P3383/github) mdspan.at()
+1. B2: [P2319](https://wg21.link/P2319/github) Prevent path presentation problems (6/17)
+1. B2: [P3383](https://wg21.link/P3383/github) mdspan.at() (6/17)
 1. B2: [P3416](https://wg21.link/P3416/github) exception_ptr_cast: Add && = delete overload (tiny)
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
 1. B2: [P3008](https://wg21.link/P3008/github) Atomic floating-point min/max -- **needs re-review**
