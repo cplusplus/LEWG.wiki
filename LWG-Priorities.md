@@ -30,29 +30,29 @@ Papers' scheduling is at LWG chairs discretion.
 1. ~~B1: [P2996](https://wg21.link/P2996/github) Reflection for C++26~~
 1. ~~B1: [P3284](https://wg21.link/P3284/github) write_env and unstoppable Sender Adaptors~~
 1. ~~B1: [P3137](https://wg21.link/P3137/github) views::to_input~~
-1. B1: [P2079](https://wg21.link/P2079/github) Parallel Scheduler (Was: System Execution Context)
-1. B1: [P3149](https://wg21.link/P3149/github) async_scope -- Creating scopes for non-sequential concurrency
+1. B1: [P2079](https://wg21.link/P2079/github) Parallel Scheduler (Was: System Execution Context) 6/16
+1. B1: [P3149](https://wg21.link/P3149/github) async_scope -- Creating scopes for non-sequential concurrency (6/17-6/19)
 1. ~~B1: [P3164](https://wg21.link/P3164/github) Early Diagnostics for Sender Expressions~~ (subsumed by 3557)
-1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope
-1. B1: [P3570](https://wg21.link/P3570/github): optional variants in sender/receiver (simplify interface, among other things support P3552)
-1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States
-1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject
-1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues
+1. B1: [P3296](https://wg21.link/P3296/github) let_async_scope 
+1. B1: [P3570](https://wg21.link/P3570/github): optional variants in sender/receiver (simplify interface, among other things support P3552) (6/16)
+1. B1: [P3433](https://wg21.link/P3433/github) Allocator Support for Operation States (6/16)
+1. B1: [P3293](https://wg21.link/P3293/github) Splicing a base class subobject (6/16)
+1. B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues (6/16)
 1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
-1. **B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions**
-1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection (pending P3637)
-1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page)
-1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page)
-1. B1: [P3480](https://wg21.link/P3480/github): std::simd is a range
-1. B1: [P3096](https://wg21.link/P3096/github) Function Parameter Reflection in Reflection for C++26
+1. **B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions** (6/16)
+1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection (pending P3637) (6/16)
+1. B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page) (6/16)
+1. B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page) (6/16)
+1. B1: [P3480](https://wg21.link/P3480/github): std::simd is a range (6/17)
+1. B1: [P3096](https://wg21.link/P3096/github) Function Parameter Reflection in Reflection for C++26 (6/16)
 1. ~~B1: [P3617](https://wg21.link/P3617/github): std::meta::reflect_constant_{array,string} (mods for P3491, should be applied directly on it)~~
 1. ~~B2: [P2988](https://wg21.link/P2988/github) std::optional<T&>~~
 1. ~~B2: [P2933](https://wg21.link/P2933/github) std::simd overloads for \<bit\> header~~
 1. ~~B2: [P2663](https://wg21.link/P2663/github) Proposal to support interleaved complex values in std::simd~~
 1. B2: [P3503](https://wg21.link/P3503/github) Make type-erased allocator use in promise and packaged_task consistent
 1. B2: [P1317](https://wg21.link/P1317/github) Remove return type deduction in std::apply
-1. B2: [P2664](https://wg21.link/P2664/github) Proposal to extend std::simd with permutation API
-1. B2: [P2876](https://wg21.link/P2876/github) Proposal to extend std::simd with more constructors and accessors
+1. B2: [P2664](https://wg21.link/P2664/github) Proposal to extend std::simd with permutation API (6/17)
+1. B2: [P2876](https://wg21.link/P2876/github) Proposal to extend std::simd with more constructors and accessors (6/17)
 1. B2: [P2927](https://wg21.link/P2927/github) Observing exceptions stored in exception_ptr
 1. ~~B2: [P3037](https://wg21.link/P3037/github) constexpr std::shared_ptr~~
 1. B2: [P3070](https://wg21.link/P3070/github) Formatting enums
