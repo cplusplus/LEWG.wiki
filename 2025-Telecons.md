@@ -57,7 +57,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
 <br/><a href="https://wg21.link/P2769R3">P2769R3</a>: get_element customization point object (pending revision)
 <br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
-<br/><a href="https://wg21.link/P3319R0">P3319R0</a>: Add an iota object for simd (and more)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
 <br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
@@ -75,8 +74,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
 
 <td>B2
-<br/>B2
-<br/>B2
 <br/>B2
 <br/>B2
 <br/>B2
@@ -102,7 +99,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2769#Library-Evolution-2025-01-01">P2769</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3319#Library-Evolution-2025-01-01">P3319</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2527#Library-Evolution-2025-01-01">P2527</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library-Evolution-2025-01-01">P2956</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
@@ -121,7 +117,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
