@@ -13,7 +13,7 @@ Quorum is not strictly numeric. It's not just about having enough people, it's a
 
 | Poll Result (Descriptive) | Poll Result (Formulaic) | Poll Interpretation |
 |---------------------------|-------------------------|---------------------|
-| All votes were in favor. <br> No one voted against or neutral. | `against == 0 && neutral == 0` | Unanimous consensus in favor. |
+| All votes were in favor. <br> No one voted against or neutral. High participation rate. | `against == 0 && neutral == 0` | Unanimous consensus in favor. |
 | All votes were in favor or neutral. <br> Votes in favor outnumber neutral votes by more than 2 to 1. | `against == 0 && favor / neutral > 2` | Strong consensus in favor. |
 | Votes in favor outnumber votes against or neutral by more than 3 to 1. | `favor / (against + neutral) > 3` | Consensus in favor. |
 | Votes in favor outnumber votes against or neutral by more than 2 to 1. | `favor / (against + neutral) > 2` | Weak consensus in favor. |
