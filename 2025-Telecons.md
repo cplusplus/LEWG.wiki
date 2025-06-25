@@ -32,7 +32,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXX</a>: TBD
 <td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-08">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>TBD
 <td>2025-07-08<br>15:00 to 16:30 UTC
 
