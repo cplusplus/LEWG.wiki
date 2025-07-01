@@ -80,7 +80,6 @@ Below the line currently
 1. ~~B2: [P3060](https://wg21.link/P3060/github) Add `std::views::upto(n)`~~
 1. B2: [P0177](https://wg21.link/P0177/github) Cleaning up allocator_traits (needs revision)
 1. B3: [P3516](https://wg21.link/P3516/github) Uninitialized algorithms for relocation
-1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues (C++29)
 1. B2: [P3371](https://wg21.link/P3371/github) Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS (C++26 if possible)
 1. B2: [P3295](https://wg21.link/P3295/github) Freestanding constexpr containers and constexpr exception types (C++26 if possible)
 1. B3: [P3319](https://wg21.link/P3319/github) Add an iota object for simd (and more) (C++26 if possible)
@@ -90,6 +89,7 @@ Below the line currently
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations (pending authors)
 
 ## C++29
+1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues (C++29)
 1. B3: [P3365](https://wg21.link/P3365/github) Remove deprecated `iterator` template (C++26 if possible)
 1. B3: [P3366](https://wg21.link/P3366/github) Remove Deprecated Atomic Initialization API from C++26 (C++26 if possible)
 1. B3: [P2873](https://wg21.link/P2873/github) Remove Deprecated locale category facets for Unicode from C++26 (C++26 if possible)
