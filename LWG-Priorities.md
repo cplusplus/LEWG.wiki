@@ -40,7 +40,7 @@ Papers' scheduling is at LWG chairs discretion.
 1. ~~B1: [P3481](https://wg21.link/P3481/github) std::execution::bulk() issues (6/16)~~
 1. ~~B1: [P3547](https://wg21.link/P3547/github) Modeling Access Control With Reflection~~ (reviewed by Core, leaving for LWG's final approval)
 1. ~~B1: [P3557](https://wg21.link/P3557/github) High-Quality Sender Diagnostics with Constexpr Exceptions (6/16)~~
-1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection (pending P3637) (6/16)
+1. B1: [P3560](https://wg21.link/P3560/github) Error Handling in Reflection (need to include fix from "[P3637R0](https://wg21.link/P3637R0): Inherit std::meta::exception from std::exception") (6/16)
 1. ~~B1: [P3394](https://wg21.link/P3394/github) Annotations for Reflection (1 page) (6/16)~~
 1. ~~B1: [P3491](https://wg21.link/P3491/github) define_static_{string,object,array} (1 page) (6/16)~~
 1. ~~B1: [P3480](https://wg21.link/P3480/github): std::simd is a range (6/17)~~
@@ -87,6 +87,7 @@ Below the line currently
 1. B2: [P2956](https://wg21.link/P2956/github) Add saturating library support to std::simd (C++26 if possible)
 1. B2: [P3663](https://wg21.link/P3663/github) Future-proof `submdspan_mapping`? (C++26 if possible)
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations (pending authors)
+1. B2: [P3146](https://wg21.link/P3146/github) Clarifying std::variant converting construction (wording clerification)
 
 ## C++29
 1. B3: [P0260](https://wg21.link/P0260/github) C++ Concurrent Queues (C++29)
