@@ -85,6 +85,7 @@ Below the line currently
 1. B3: [P3319](https://wg21.link/P3319/github) Add an iota object for simd (and more) (C++26 if possible)
 1. B1: [P3388](https://wg21.link/P3388/github) When Do You Know connect Doesn't Throw? (C++26 if possible)
 1. B2: [P2956](https://wg21.link/P2956/github) Add saturating library support to std::simd (C++26 if possible)
+1. B2: [P3690](https://wg21.link/P3690/github) Consistency fix: Make simd reductions SIMD-generic (C++26 if possible)
 1. B2: [P3663](https://wg21.link/P3663/github) Future-proof `submdspan_mapping`? (C++26 if possible)
 1. B1: [P3425](https://wg21.link/P3425/github) Reducing operation-state sizes for subobject child operations (pending authors)
 1. B2: [P3146](https://wg21.link/P3146/github) Clarifying std::variant converting construction (wording clerification)
