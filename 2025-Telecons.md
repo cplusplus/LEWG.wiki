@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3778R0">P3778R0</a>: Fix for type_order template definition
+<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition
 <br/><a href="https://wg21.link/P3718R1">P3718R1</a>: Fixing Lazy Sender Algorithm Customization, Again
 <td>BX
 <br/>BX
