@@ -97,9 +97,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
-
+ 
 <tr>
-<td><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
+<td>*<a href="https://wg21.link/P3059R1">P3059R1</a>: Making user-defined constructors of view iterators/sentinels private (fix)*
+<br/><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
 <br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
 <br/><a href="https://wg21.link/P2769R3">P2769R3</a>: get_element customization point object (pending revision)
@@ -125,6 +126,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <br/>B2
+<br/>B2
 <br/>B3
 <br/>B3
 <br/>B3
@@ -141,7 +143,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3 (C++29)
 <br/>B2 (C++29)
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3059#Library_Evolution_Telecon-2025-01-21">P3059</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2769#Library-Evolution-2025-01-01">P2769</a>
@@ -164,6 +167,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
