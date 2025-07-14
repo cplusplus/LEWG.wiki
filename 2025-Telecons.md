@@ -15,21 +15,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition
-<br/><a href="https://wg21.link/P3718R1">P3718R1</a>: Fixing Lazy Sender Algorithm Customization, Again
-<td>BX
-<br/>BX
+<td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3718#Library_Evolution_Telecon-2025-07-15">P3718 Minutes</a>
 <td>Inbal Levi
 <td>2025-07-15<br>15:00 to 16:30 UTC
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3718R0">P3718R0</a>: Fixing Lazy Sender Algorithm Customization, Again
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3718#Library_Evolution_Telecon-2025-07-15">P3718 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>TBD
 <td>2025-07-22<br>15:00 to 16:30 UTC
