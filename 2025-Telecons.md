@@ -12,31 +12,12 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-
-<tr>
-<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition
-<td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
-<td>Inbal Levi
-<td>2025-07-15<br>15:00 to 16:30 UTC
-
-
 <tr>
 <td><a href="https://wg21.link/P3718R0">P3718R0</a>: Fixing Lazy Sender Algorithm Customization, Again
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3718#Library_Evolution_Telecon-2025-07-15">P3718 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<td>TBD
-<td>2025-07-22<br>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>TBD
 <td>2025-07-29<br>15:00 to 16:30 UTC
@@ -49,28 +30,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>TBD
-<td>2025-08-05<br>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<td>TBD
 <td>2025-08-12<br>15:00 to 16:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<td>TBD
-<td>2025-08-19<br>15:00 to 16:30 UTC
-
 
 
 <tr>
@@ -82,6 +42,54 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>TBD
 <td>2025-08-26<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td>TBD
+<td>2025-09-02<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td>TBD
+<td>2025-09-09<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>Skipped due to CppCon 2025
+<td>
+<td>
+<td>N/A
+<td>2025-09-16<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td>TBD
+<td>2025-09-23<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td>TBD
+<td>2025-09-30<br>15:00 to 16:30 UTC
 
 </table>
 
@@ -389,5 +397,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2025-06-03<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition **(TODO: Update Github (not exists)**)
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
+<td>Inbal Levi
+<td>2025-07-15<br>15:00 to 16:30 UTC
 
 </table>
