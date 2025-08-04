@@ -11,26 +11,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3707R0">P3707R0</a>: A std::is_always_exhaustive trait
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3707#Library_Evolution_Telecon-2025-07-29">P3707 Minutes</a>
-<td>TBD
-<td>2025-07-29<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3718R0">P3718R0</a>: Fixing Lazy Sender Algorithm Customization, Again (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
+<td><a href="https://wg21.link/P3718R0">P3718R0</a>: Fixing Lazy Sender Algorithm Customization, Again
+<br/><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia) (tentative)
+<td>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3718#Library_Evolution_Telecon-2025-08-12">P3718 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-08-12">PXXXX Minutes</a>
-<td>TBD
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3774#Library_Evolution_Telecon-2025-08-12">P3774 Minutes</a>
+<td>Fabio Fracassi
 <td>2025-08-12<br>15:00 to 16:30 UTC
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Task type (tentative)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
@@ -400,4 +394,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2025-07-15<br>15:00 to 16:30 UTC
 
+
+<tr>
+<td><a href="https://wg21.link/P3707R0">P3707R0</a>: A std::is_always_exhaustive trait
+<td>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3707#Library_Evolution_Telecon-2025-07-29">P3707 Minutes</a>
+<td>Inbal Levi
+<td>2025-07-29<br>15:00 to 16:30 UTC
 </table>
