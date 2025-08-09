@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3718R0">P3718R0</a>: Fixing Lazy Sender Algorithm Customization, Again
-<br/><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia) (tentative)
+<br/><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia)
 <td>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3718#Library_Evolution_Telecon-2025-08-12">P3718 Minutes</a>
@@ -24,14 +24,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Task type (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3796R0">P3796R0</a>: Coroutine Task Issues
+<br/><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
 <td>TBD
-<td>2025-08-26<br>15:00 to 16:30 UTC
+<td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
