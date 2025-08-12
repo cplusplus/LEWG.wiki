@@ -11,7 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-http://wg21.link/
 <tr>
 <td><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia)
 <br/><a href="https://wg21.link/P3794R0">P3794R0</a>: An idea or two on renaming the nontype tag
