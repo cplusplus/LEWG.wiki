@@ -11,20 +11,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia)
-<br/><a href="https://wg21.link/P3794R0">P3794R0</a>: An idea or two on renaming the nontype tag
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3774#Library_Evolution_Telecon-2025-08-12">P3774 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3794#Library_Evolution_Telecon-2025-08-12">P3794 Minutes</a>
-<td>Fabio Fracassi
-<td>2025-08-12<br>15:00 to 16:30 UTC
 
 
 <tr>
 <td><a href="https://wg21.link/P3796R0">P3796R0</a>: Coroutine Task Issues
-<br/><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task
+<br/><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task 
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
@@ -387,7 +378,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-06-03<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition **(TODO: Update Github (not exists)**)
+<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition **(TODO: Update Github)**
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
 <td>Inbal Levi
@@ -400,4 +391,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3707#Library_Evolution_Telecon-2025-07-29">P3707 Minutes</a>
 <td>Inbal Levi
 <td>2025-07-29<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia) **(TODO: Update Github)**
+<br/><a href="https://wg21.link/P3794R0">P3794R0</a>: An idea or two on renaming the nontype tag
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3774#Library_Evolution_Telecon-2025-08-12">P3774 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3794#Library_Evolution_Telecon-2025-08-12">P3794 Minutes</a>
+<td>Fabio Fracassi
+<td>2025-08-12<br>15:00 to 16:30 UTC
+
 </table>
