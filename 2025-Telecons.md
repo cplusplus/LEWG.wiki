@@ -15,11 +15,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3796R0">P3796R0</a>: Coroutine Task Issues
-<br/><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task 
-<td>BX
-<br/>BX
+<br/><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task
+<br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
+<td>B2
+<br/>B2
+<br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
 <td>TBD
 <td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
