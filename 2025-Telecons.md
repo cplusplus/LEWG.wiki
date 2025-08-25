@@ -378,7 +378,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-06-03<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition **(TODO: Update Github)**
+<td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition
 <td>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
 <td>Inbal Levi
@@ -394,7 +394,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia) **(TODO: Update Github)**
+<td><a href="https://wg21.link/P3774R0">P3774R0</a>: Rename std::nontype, and make it broadly useful (follow-up on P3740R0 seen during Sofia)
 <br/><a href="https://wg21.link/P3794R0">P3794R0</a>: An idea or two on renaming the nontype tag
 <td>B2
 <br/>B2
