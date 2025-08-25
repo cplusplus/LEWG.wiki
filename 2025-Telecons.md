@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3796R0">P3796R0</a>: Coroutine Task Issues
+<td><a href="https://wg21.link/P3796R1">P3796R1</a>: Coroutine Task Issues
 <br/><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task
 <br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
 <td>B2
