@@ -27,22 +27,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td><a href="https://wg21.link/P3796R1">P3796R1</a>: Coroutine Task Issues
+<br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-09-02">P3796 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
 <td>TBD
-<td>2025-09-02<br>15:00 to 16:30 UTC
+<td>2025-09-02<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 <tr>
-<td><a href="https://wg21.link/P3718R0">P3718R0</a>: Fixing Lazy Sender Algorithm Customization, Again (tentative)
-<br/><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (tentative, DR for 20)
+<td><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (tentative, DR for 20)
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3718#Library_Evolution_Telecon-2025-09-09">P3718 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-07-15">P3505 Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-09-65">P3505 Minutes</a>
 <td>TBD
 <td>2025-09-09<br>15:00 to 16:30 UTC
 
@@ -59,10 +57,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-09-23">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-09-23">PXXXX Minutes</a>
 <td>TBD
 <td>2025-09-23<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3798R1">P3798R1</a>: The unexpected in std::expected (C++29)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-09-30">PXXXX Minutes</a>
+<td>TBD
+<td>2025-09-30<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
@@ -72,7 +80,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>TBD
-<td>2025-09-30<br>15:00 to 16:30 UTC
+<td>2025-10-07<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
+<td>TBD
+<td>2025-10-14<br>15:00 to 16:30 UTC
 
 </table>
 
