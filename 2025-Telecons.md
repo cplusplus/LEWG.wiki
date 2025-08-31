@@ -11,21 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-
-<tr>
-<td><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task
-<br/><a href="https://wg21.link/P3796R1">P3796R1</a>: Coroutine Task Issues
-<br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
-<td>B2
-<br/>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
-<td>TBD
-<td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
-
 <tr>
 <td><a href="https://wg21.link/P3796R1">P3796R1</a>: Coroutine Task Issues
 <br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
@@ -33,15 +18,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-09-02">P3796 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2025-09-02<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 <tr>
-<td><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (tentative, DR for 20)
+<td><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (DR for 20) (tentative)
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-09-65">P3505 Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2025-09-09<br>15:00 to 16:30 UTC
 
 
@@ -59,17 +44,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-09-23">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-09-23">PXXXX Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2025-09-23<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3798R1">P3798R1</a>: The unexpected in std::expected (C++29)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random (C++29) (tentative)
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-09-30">PXXXX Minutes</a>
-<td>TBD
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3791#Library_Evolution_Telecon-2025-09-30">P3791 Minutes</a>
+<td>Fabio Fracassi
 <td>2025-09-30<br>15:00 to 16:30 UTC
 
 <tr>
@@ -79,17 +64,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2025-10-07<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>**Last meeting before Kona**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
+<td>Inbal Levi
 <td>2025-10-14<br>15:00 to 16:30 UTC
 
 </table>
@@ -423,5 +409,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3794#Library_Evolution_Telecon-2025-08-12">P3794 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-08-12<br>15:00 to 16:30 UTC
+
+
+
+<tr>
+<td><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task
+<br/><a href="https://wg21.link/P3796R1">P3796R1</a>: Coroutine Task Issues
+<br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
+<td>B2
+<br/>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
+<td>TBD
+<td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 </table>
