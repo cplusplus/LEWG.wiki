@@ -22,8 +22,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2025-09-02<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 <tr>
-<td><a href="https://wg21.link/P3818R0">P3818R0</a>: constexpr exception fix for potentially constant initialization (fix for 26)
-<br/><a href="https://wg21.link/P3820R0">P3820R0</a>: Split constexpr uncaught_exceptions into distinct runtime and consteval functions (fix for 26)
+<td><a href="https://isocpp.org/files/papers/P3818R1.html">P3818R1</a>: constexpr exception fix for potentially constant initialization (fix for 26)
+<br/><a href="https://isocpp.org/files/papers/P3820R1.html">P3820R1</a>: Split constexpr uncaught_exceptions into distinct runtime and consteval functions (fix for 26)
 <br/><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (DR for 20) (tentative)
 <td>B2
 <br/>B2
