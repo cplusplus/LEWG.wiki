@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P3818R1.html">P3818R1</a>: constexpr exception fix for potentially constant initialization (fix for 26)
-<br/><a href="https://isocpp.org/files/papers/P3820R1.html">P3820R1</a>: Split constexpr uncaught_exceptions into distinct runtime and consteval functions (fix for 26)
+<br/><a href="https://isocpp.org/files/papers/P3820R1.html">P3820R1</a>: Fix constexpr uncaught_exceptions and current_exception (fix for 26)
 <td>B2
 <br/>B2
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3818#Library_Evolution_Telecon-2025-09-09">P3818 Minutes</a>
