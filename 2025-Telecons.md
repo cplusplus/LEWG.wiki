@@ -426,7 +426,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
 
