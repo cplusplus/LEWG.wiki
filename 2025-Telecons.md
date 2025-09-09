@@ -12,16 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-<tr>
-<td><a href="https://isocpp.org/files/papers/P3818R1.html">P3818R1</a>: constexpr exception fix for potentially constant initialization (fix for 26)
-<br/><a href="https://isocpp.org/files/papers/P3820R1.html">P3820R1</a>: Fix constexpr uncaught_exceptions and current_exception (fix for 26)
-<td>B2
-<br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3818#Library_Evolution_Telecon-2025-09-09">P3818 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3820#Library_Evolution_Telecon-2025-09-09">P3820 Minutes</a>
-<td>Andreas Weis
-<td>2025-09-09<br>15:00 to 16:30 UTC
-
 
 <tr>
 <td>Skipped due to CppCon 2025
@@ -439,5 +429,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
 <td>Fabio Fracassi
 <td>2025-09-02<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
+
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P3818R1.html">P3818R1</a>: constexpr exception fix for potentially constant initialization (fix for 26) (TODO: Update Github when avaliable)
+<br/><a href="https://isocpp.org/files/papers/P3820R1.html">P3820R1</a>: Fix constexpr uncaught_exceptions and current_exception (fix for 26) (TODO: Update Github when avaliable)
+<td>B2
+<br/>B2
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3818#Library_Evolution_Telecon-2025-09-09">P3818 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3820#Library_Evolution_Telecon-2025-09-09">P3820 Minutes</a>
+<td>Andreas Weis
+<td>2025-09-09<br>15:00 to 16:30 UTC
+
 
 </table>
