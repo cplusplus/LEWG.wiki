@@ -13,13 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3798R1">P3798R1</a>: The unexpected in std::expected (C++29)
-<td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
-<td>Fabio Fracassi
-<td>2025-09-30<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (DR for 20) (tentative)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
@@ -430,10 +423,17 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>Skipped due to CppCon 2025
-<td>B2
+<td>
 <td>
 <td>N/A
 <td>2025-09-23<br>15:00 to 16:30 UTC
 
+
+<tr>
+<td><a href="https://wg21.link/P3798R1">P3798R1</a>: The unexpected in std::expected (C++29)
+<td>B3
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
+<td>Fabio Fracassi
+<td>2025-09-30<br>15:00 to 16:30 UTC
 
 </table>
