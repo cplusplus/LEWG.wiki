@@ -21,9 +21,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Kona**
+<br/>A quick review on upcoming NB comments
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
+<td>B1
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
