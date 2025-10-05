@@ -13,12 +13,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (DR for 20) (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3505R0">P3505R0</a>: Fix the default floating-point representation in std::format (DR for 20)
 <td>BX
-<br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-09-30">P3505 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-07-15">PXXXX Minutes</a>
 <td>Andreas Weis
 <td>2025-10-07<br>15:00 to 16:30 UTC
 
