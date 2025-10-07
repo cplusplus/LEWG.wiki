@@ -13,13 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3505R1">P3505R1</a>: Fix the default floating-point representation in std::format (DR for 20)
-<td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-09-30">P3505 Minutes</a>
-<td>Andreas Weis
-<td>2025-10-07<br>15:00 to 16:30 UTC
-
-<tr>
 <td>**Last meeting before Kona**
 <br/>A quick review on upcoming NB comments
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
@@ -429,5 +422,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-09-30<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3505R1">P3505R1</a>: Fix the default floating-point representation in std::format (DR for 20)
+<td>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-09-30">P3505 Minutes</a>
+<td>Andreas Weis
+<td>2025-10-07<br>15:00 to 16:30 UTC
 
 </table>
