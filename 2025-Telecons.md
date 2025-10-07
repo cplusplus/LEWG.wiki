@@ -32,13 +32,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**First 2026 telecon!**
-<br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random (C++29) (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3791#Library_Evolution_Telecon-2025-09-30">P3791 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
-<td>Inbal Levi
+<br/>For schedule, see: <a href="https://github.com/cplusplus/LEWG/wiki/2026-Telecons">2026 Telecons</a>
+<td>
+<td>
+<td>N/A
 <td>2026-01-06<br>15:00 to 16:30 UTC
 
 </table>
