@@ -15,7 +15,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>**Last meeting before Kona**
 <br/><a href="https://wg21.link/P3395R4">P3395R4</a>: Fix encoding issues and add a formatter for std::error_code
-<br/>A quick review on upcoming NB comments
+<br/>A quick review of upcoming NB comments
 <td>
 <br/>B1
 <br/>B1
