@@ -14,14 +14,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Last meeting before Kona**
+<br/><a href="https://wg21.link/P3395R4">P3395R4</a>: Fix encoding issues and add a formatter for std::error_code
 <br/>A quick review on upcoming NB comments
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>
 <br/>B1
-<br/>BX
-<td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
+<br/>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-10-14">P3395 Minutes</a>
+<br/>
 <td>Inbal Levi
 <td>2025-10-14<br>15:00 to 16:30 UTC
 
