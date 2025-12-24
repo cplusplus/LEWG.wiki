@@ -13,13 +13,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**First 2026 telecon!**
-<br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random (C++29) (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
+<br/><a href="https://wg21.link/P3826R2">P3826R2</a>: Fix or Remove Sender Algorithm Customization
+<br/>(Discussing: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
+<td>B1
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3791#Library_Evolution_Telecon-2025-09-30">P3791 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2025-10-14">PXXXX Minutes</a>
-<td>Inbal Levi
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/P3826#Library_Evolution_Telecon-2026-01-06">P3826 Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-06">PXXXX Minutes</a>
+<td>Fabio Fracassi
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
 <tr>
@@ -31,6 +31,98 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
 <td>TBD
 <td>2026-01-13<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
+<td>TBD
+<td>2026-01-13<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
+<td>TBD
+<td>2026-01-20<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
+<td>TBD
+<td>2026-01-27<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
+<td>TBD
+<td>2026-02-03<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-10">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-10">PXXXX Minutes</a>
+<td>TBD
+<td>2026-02-10<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
+<td>TBD
+<td>2026-02-17<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-24">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-24">PXXXX Minutes</a>
+<td>TBD
+<td>2026-02-24<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
+<td>TBD
+<td>2026-03-03<br>16:00 to 17:30 UTC
+
+<tr>
+<td>**Last telecon before UK**
+<br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random (C++29) (tentative)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>BX
+<br/>BX
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
+<td>TBD
+<td>2026-03-10<br>15:00 to 16:30 UTC
 
 </table>
 
