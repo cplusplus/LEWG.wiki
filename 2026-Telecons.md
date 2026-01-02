@@ -14,22 +14,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>**First 2026 telecon!**
 <br/><a href="https://wg21.link/P3826R2">P3826R2</a>: Fix or Remove Sender Algorithm Customization
-<br/>(Discussing: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
+<br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/P3826#Library_Evolution_Telecon-2026-01-06">P3826 Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-06">PXXXX Minutes</a>
-<td>Fabio Fracassi
+<td>Andreas Weis
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>**Reflection (tentative)**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
 <tr>
@@ -39,7 +40,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
 <tr>
@@ -49,7 +50,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
 
 <tr>
@@ -59,7 +60,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
-<td>TBD
+<td>
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
 
