@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**First 2026 telecon!**
-<br/><a href="https://wg21.link/P3826R2">P3826R2</a>: Fix or Remove Sender Algorithm Customization
+<br/><a href="https://isocpp.org/files/papers/D3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
 <br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
 <br/>BX
@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
 <tr>
-<td>**Reflection (tentative)**
+<td>**Reflection**
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
