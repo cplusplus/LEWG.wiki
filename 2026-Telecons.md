@@ -34,7 +34,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
@@ -44,7 +45,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>**Task Type (tentative)**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
