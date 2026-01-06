@@ -33,16 +33,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Fabio Fracassi
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
-<tr>
-<td>
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
-<td>Andreas Weis
-<td>2026-01-13<br>16:00 to 17:30 UTC
 
 <tr>
 <td>**Task Type (tentative)**
@@ -62,7 +52,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
-<td>
+<td>Andreas Weis
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
 
