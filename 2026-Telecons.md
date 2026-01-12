@@ -26,7 +26,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
 <td>Fabio Fracassi
-<td>2026-01-13<br>16:00 to 18:00 UTC
+<td>2026-01-13<br>16:00 to 17:30 UTC
 
 
 <tr>
