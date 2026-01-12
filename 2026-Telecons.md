@@ -11,28 +11,31 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td>**First 2026 telecon!**
-<br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
-<br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
-<td>B1
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/P3826#Library_Evolution_Telecon-2026-01-06">P3826 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-06">PXXXX Minutes</a>
-<td>Andreas Weis
-<td>2026-01-06<br>16:00 to 17:30 UTC
+
 
 <tr>
 <td>**Reflection**
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">PXXXX Minutes</a>
+<br/><a href="https://github.com/cplusplus/nbballot/issues/667">US 49-090</a>: 13.2 [temp.param] Add "is_structural_type" query facility to the library P3856
+<br/><a href="https://github.com/cplusplus/nbballot/issues/724">US 82-145</a>: [meta.const.eval] Extend std::is_within_lifetime (Adopt P3450)
+<br/><a href="https://github.com/cplusplus/nbballot/issues/739">FR-013-159</a>: 21.4.1 [meta.syn] Facilitate the implementations of meta::members_of
+<br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
+<br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
+<br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
+<br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
+<br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
 <td>Fabio Fracassi
-<td>2026-01-13<br>16:00 to 17:30 UTC
+<td>2026-01-13<br>16:00 to 18:00 UTC
 
+
+<tr>
+<td>**Reflection Overflow (tentative)**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
+<td>Andreas Weis
+<td>2026-01-20<br>16:00 to 17:30 UTC
 
 <tr>
 <td>**Task Type (tentative)**
@@ -40,19 +43,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
-<td>Fabio Fracassi
-<td>2026-01-20<br>16:00 to 17:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
-<td>Andreas Weis
+<td>Fabio Fracassi
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
 
@@ -238,6 +231,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
+<tr>
+<td>**First 2026 telecon!**
+<br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
+<br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/P3826#Library_Evolution_Telecon-2026-01-06">P3826 Minutes (pensing new wiki)</a>
+<td>Andreas Weis
+<td>2026-01-06<br>16:00 to 17:30 UTC
 
 
 </table>
