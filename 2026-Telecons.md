@@ -34,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
-<td>Andreas Weis
+<td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
 
 <tr>
@@ -45,7 +45,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
-<td>Fabio Fracassi
+<td>Andreas Weis
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
 
