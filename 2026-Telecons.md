@@ -19,9 +19,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/724">US 82-145</a>: [meta.const.eval] Extend std::is_within_lifetime (Adopt P3450)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/739">FR-013-159</a>: 21.4.1 [meta.syn] Facilitate the implementations of meta::members_of
 <br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
+<br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
 <br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
 <br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
-<br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
 <br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
