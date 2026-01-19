@@ -11,21 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
-
-<tr>
-<td>**Reflection**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/667">US 49-090</a>: 13.2 [temp.param] Add "is_structural_type" query facility to the library P3856
-<br/><a href="https://github.com/cplusplus/nbballot/issues/724">US 82-145</a>: [meta.const.eval] Extend std::is_within_lifetime (Adopt P3450)
-<br/><a href="https://github.com/cplusplus/nbballot/issues/739">FR-013-159</a>: 21.4.1 [meta.syn] Facilitate the implementations of meta::members_of
-<br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
-<br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
-<td>Fabio Fracassi
-<td>2026-01-13<br>16:00 to 17:30 UTC
-
-
 <tr>
 <td>**Reflection Overflow**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
@@ -37,11 +22,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-01-20<br>16:00 to 17:30 UTC
 
 <tr>
-<td>**Task Type (tentative)**
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
+<td>**(non) constexpr uncaught_exceptions and current_exception ; Trivially copyable expected, pair and tuple ; std::atomic_ref::address return type**
+
+<a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
+<br/><a href="https://github.com/cplusplus/nbballot/issues/786">US 135-216</a>: 22.8.6.4p2, 5 [expected.object.assign] expected should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/787">US 136-217</a>: 22.8.7.4p1, 4 [expected.void.assign] expected<void, E> should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/780">US 132-211</a>: 22.3.2p20, 23, 32, 36 [pairs.pair] pair should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
+<td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
 <td>Andreas Weis
@@ -49,7 +38,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>**Task Type (tentative)**
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
@@ -239,5 +229,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Andreas Weis
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
+<tr>
+<td>**Reflection**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/667">US 49-090</a>: 13.2 [temp.param] Add "is_structural_type" query facility to the library P3856
+<br/><a href="https://github.com/cplusplus/nbballot/issues/724">US 82-145</a>: [meta.const.eval] Extend std::is_within_lifetime (Adopt P3450)
+<br/><a href="https://github.com/cplusplus/nbballot/issues/739">FR-013-159</a>: 21.4.1 [meta.syn] Facilitate the implementations of meta::members_of
+<br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
+<br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-01-13<br>16:00 to 17:30 UTC
 
 </table>
