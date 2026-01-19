@@ -27,11 +27,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td>**Reflection Overflow / Task Type (tentative)**
+<td>**Reflection Overflow**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
 <br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
 <br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
 <td>Fabio Fracassi
