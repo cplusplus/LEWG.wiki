@@ -12,16 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Reflection Overflow**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
-<br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
-<br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
-<td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
-<td>Fabio Fracassi
-<td>2026-01-20<br>16:00 to 17:30 UTC
-
-<tr>
 <td>**(non) constexpr uncaught_exceptions and current_exception ; Trivially copyable expected, pair and tuple ; std::atomic_ref::address return type**
 
 <a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
@@ -241,5 +231,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-01-13<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td>**Reflection Overflow**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
+<br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
+<br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
+<td>Fabio Fracassi
+<td>2026-01-20<br>16:00 to 17:30 UTC
 
 </table>
