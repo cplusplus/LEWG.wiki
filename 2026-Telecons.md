@@ -35,7 +35,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2026-02-03<br>16:00 to 17:30 UTC
 
 <tr>
@@ -46,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/797">US 149-226</a>: 23.3.16 [inplace.vector] Do not redesign std::inplace_vector inplace_vector
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-10">PXXXX Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2026-02-10<br>16:00 to 17:30 UTC
 
 <tr>
@@ -56,7 +56,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2026-02-17<br>16:00 to 17:30 UTC
 
 <tr>
@@ -66,7 +66,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-24">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-24">PXXXX Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2026-02-24<br>16:00 to 17:30 UTC
 
 <tr>
@@ -76,7 +76,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
 <br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2026-03-03<br>16:00 to 17:30 UTC
 
 <tr>
