@@ -39,7 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-02-03<br>16:00 to 17:30 UTC
 
 <tr>
-<td>**inplace_vector**
+<td>**inplace_vector (tentative)**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/813">PL-006</a>: 23.3.16.1 [inplace.vector.overview] Change the return type of inplace_vector try_push_back and try_emplace_back functions to optional
 <br/><a href="https://github.com/cplusplus/nbballot/issues/799">US 150-228</a>: 23.3.16.5p8-14 [inplace.vector.modifiers] try_push_back should be revised to use const optional<&>
 <br/><a href="https://github.com/cplusplus/nbballot/issues/796">GB 08-225</a>: 23.3.16 [inplace.vector] try_emplace_back and try_push_back should return optional
