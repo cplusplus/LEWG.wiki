@@ -20,7 +20,7 @@
 0. Record attendance.
 0. Record the agenda, date, time, and minute taker identity.
 0. Ensure you have sufficient quorum (# of attendees + relevant stakeholders).
-0. Show the [meeting intro slide](https://wiki.edg.com/pub/Wg21PersistentInformation/MeetingIntroInformation/ISO-IEC_JTC_1_N16297_Code_of_Conduct_slide_for_use_across_JTC_1.pdf) ([Hosting wiki page](https://wiki.edg.com/bin/view/Wg21PersistentInformation/MeetingIntroInformation)).
+0. Show the [meeting intro slide](https://wiki.isocpp.org/uploads/WG21_Persistent_Information.MeetingIntroInformation.ISO-IEC_JTC_1_N16297_Code_of_Conduct_slide_for_use_across_JTC_1.pdf) ([Hosting wiki page](https://wiki.isocpp.org/WG21_Persistent_Information:MeetingIntroInformation)).
 0. Remind everyone about the [ISO Code of Conduct](https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100011.pdf).
 0. Remind everyone about the [patent and IP policies](https://www.iso.org/iso-standards-and-patents.html).
 0. Remind everyone about the [recording policies](https://www.iso.org/sites/directives/current/consolidated/index.html).
