@@ -17,9 +17,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
 <br/><a href="https://github.com/cplusplus/nbballot/issues/786">US 135-216</a>: 22.8.6.4p2, 5 [expected.object.assign] expected should be trivially copyable as appropriate
 <br/><a href="https://github.com/cplusplus/nbballot/issues/787">US 136-217</a>: 22.8.7.4p1, 4 [expected.void.assign] expected<void, E> should be trivially copyable as appropriate
+<br/><a href="https://wg21.link/p3960">P3960R0</a>: Define copy-constructibility-from-bytes (alternative approach)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/780">US 132-211</a>: 22.3.2p20, 23, 32, 36 [pairs.pair] pair should be trivially copyable as appropriate
 <br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
-<br/><a href="https://wg21.link/p3960">P3960R0</a>: Define copy-constructibility-from-bytes (alternative approach)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
