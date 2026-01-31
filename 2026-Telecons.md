@@ -55,9 +55,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 
-**Ranges (Overflow)**
+**Ranges / reserve_hint / constant_wrapper / other fixes (Overflow)**
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3978R0">P3978R0</a>: constant_wrapper should unwrap on call and subscript
+
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
