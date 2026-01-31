@@ -36,7 +36,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/966">US 261-391</a>: 33.13.6.5p3, 16, 17 [task.promise] Bad specification of parameter type
 <br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336
 <br/><a href="https://github.com/cplusplus/nbballot/issues/960">US 254-385</a>: 33.13.6.5 [task.promise] Constraint allocator_arg argument to be the first argument LWG4334 (boarderline wording fix, see if LEWG objects)
-
+<br/>
+**Make a reminder:** "[US 253-386](https://github.com/cplusplus/nbballot/issues/961): 33.13.6.5 [task.promise] Allow use of arbitrary allocators for coroutine frame LWG4333" (supported by LEWG) needs wording by UK, otherwise rejected.
 
 **Other fixes**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/816">PL-007</a>: 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice ([P3982R0](https://isocpp.org/files/papers/P3982R0.html))
