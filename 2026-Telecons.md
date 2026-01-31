@@ -23,8 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
 <br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-27">PXXXX Minutes</a>
+<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Andreas Weis
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
@@ -47,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
 <br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
+<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Andreas Weis
 <td>2026-02-03<br>16:00 to 17:30 UTC
 
@@ -243,7 +242,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
 <br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/P3826#Library_Evolution_Telecon-2026-01-06">P3826 Minutes (pensing new wiki)</a>
+<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Andreas Weis
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
@@ -257,7 +256,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
 <br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/PXXXX#Library_Evolution_Telecon-2026-01-13">US49 Minutes</a>
+<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Fabio Fracassi
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
@@ -270,7 +269,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
 <br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-01-20">PXXXX Minutes</a>
+<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
 
