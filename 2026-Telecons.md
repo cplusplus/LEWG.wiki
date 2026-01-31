@@ -12,9 +12,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**(non) constexpr uncaught_exceptions and current_exception ; Trivially copyable expected, pair and tuple ; std::atomic_ref::address return type**
+<td>
 
-<a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
+**(non) constexpr uncaught_exceptions and current_exception ; Trivially copyable expected, pair and tuple ; std::atomic_ref::address return type**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
 <br/><a href="https://github.com/cplusplus/nbballot/issues/786">US 135-216</a>: 22.8.6.4p2, 5 [expected.object.assign] expected should be trivially copyable as appropriate
 <br/><a href="https://github.com/cplusplus/nbballot/issues/787">US 136-217</a>: 22.8.7.4p1, 4 [expected.void.assign] expected<void, E> should be trivially copyable as appropriate
 <br/><a href="https://wg21.link/p3960">P3960R0</a>: Define copy-constructibility-from-bytes (alternative approach)
@@ -29,34 +30,52 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td>**Task Type (tentative)**
+
+<td>
+
+**Task Type**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/966">US 261-391</a>: 33.13.6.5p3, 16, 17 [task.promise] Bad specification of parameter type
+<br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336
+<br/><a href="https://github.com/cplusplus/nbballot/issues/960">US 254-385</a>: 33.13.6.5 [task.promise] Constraint allocator_arg argument to be the first argument LWG4334 (boarderline wording fix, see if LEWG objects)
+
+
+**Other fixes**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/816">PL-007</a>: 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice ([P3982R0](https://isocpp.org/files/papers/P3982R0.html))
+<br/>**Ranges / reserve_hint**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/826">DE-251</a>: 25.7.8.2 [range.filter.view] Apply P3725 Filter View Extensions for Input Ranges (DR for 23) (and duplicates: [RU-250](https://github.com/cplusplus/nbballot/issues/825), [AT9-249](https://github.com/cplusplus/nbballot/issues/824))
+<br/><a href="https://github.com/cplusplus/nbballot/issues/822">US-153-247</a>: 25.7.27.1, 25.7.28.1p02.1 Remove the N>0 restriction from adjacent_transform_view
+<br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
+<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes
+<td>B1
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
+<td>Andreas Weis
+<td>2026-02-03<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td>
+
+**Ranges (Overflow)**
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-03">PXXXX Minutes</a>
+<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
+<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
 <td>Fabio Fracassi
-<td>2026-02-03<br>16:00 to 17:30 UTC
+<td>2026-02-10<br>16:00 to 17:30 UTC
+
 
 <tr>
-<td>**inplace_vector (tentative)**
+<td>
+
+**inplace_vector**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/813">PL-006</a>: 23.3.16.1 [inplace.vector.overview] Change the return type of inplace_vector try_push_back and try_emplace_back functions to optional
 <br/><a href="https://github.com/cplusplus/nbballot/issues/799">US 150-228</a>: 23.3.16.5p8-14 [inplace.vector.modifiers] try_push_back should be revised to use const optional<&>
 <br/><a href="https://github.com/cplusplus/nbballot/issues/796">GB 08-225</a>: 23.3.16 [inplace.vector] try_emplace_back and try_push_back should return optional
 <br/><a href="https://github.com/cplusplus/nbballot/issues/797">US 149-226</a>: 23.3.16 [inplace.vector] Do not redesign std::inplace_vector inplace_vector
 <td>B1
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-10">PXXXX Minutes</a>
-<td>Andreas Weis
-<td>2026-02-10<br>16:00 to 17:30 UTC
-
-<tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
 <td>Fabio Fracassi
 <td>2026-02-17<br>16:00 to 17:30 UTC
 
@@ -81,7 +100,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-03-03<br>16:00 to 17:30 UTC
 
 <tr>
-<td>**Last telecon before UK**
+<td>
+
+**Last telecon before UK**
 <br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random (C++29) (tentative)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
@@ -213,7 +234,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**First 2026 telecon!**
+<td>
+
+**First 2026 telecon!**
 <br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
 <br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
@@ -222,7 +245,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
 <tr>
-<td>**Reflection**
+<td>
+
+**Reflection**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/667">US 49-090</a>: 13.2 [temp.param] Add "is_structural_type" query facility to the library P3856
 <br/><a href="https://github.com/cplusplus/nbballot/issues/724">US 82-145</a>: [meta.const.eval] Extend std::is_within_lifetime (Adopt P3450)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/739">FR-013-159</a>: 21.4.1 [meta.syn] Facilitate the implementations of meta::members_of
@@ -235,7 +260,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td>**Reflection Overflow**
+<td>
+
+**Reflection Overflow**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/769">US 93-200</a>: 21.4.6 [meta.reflection.names] Add has_source_location query
 <br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
 <br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
