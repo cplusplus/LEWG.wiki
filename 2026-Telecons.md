@@ -12,23 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>
-
-**(non) constexpr uncaught_exceptions and current_exception ; Trivially copyable expected, pair and tuple ; std::atomic_ref::address return type**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
-<br/><a href="https://github.com/cplusplus/nbballot/issues/786">US 135-216</a>: 22.8.6.4p2, 5 [expected.object.assign] expected should be trivially copyable as appropriate
-<br/><a href="https://github.com/cplusplus/nbballot/issues/787">US 136-217</a>: 22.8.7.4p1, 4 [expected.void.assign] expected<void, E> should be trivially copyable as appropriate
-<br/><a href="https://wg21.link/p3960">P3960R0</a>: Define copy-constructibility-from-bytes (alternative approach)
-<br/><a href="https://github.com/cplusplus/nbballot/issues/780">US 132-211</a>: 22.3.2p20, 23, 32, 36 [pairs.pair] pair should be trivially copyable as appropriate
-<br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
-<br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
-<td>B1
-<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
-<td>Andreas Weis
-<td>2026-01-27<br>16:00 to 17:30 UTC
-
-
-<tr>
 
 <td>
 
@@ -37,14 +20,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336
 <br/><a href="https://github.com/cplusplus/nbballot/issues/960">US 254-385</a>: 33.13.6.5 [task.promise] Constraint allocator_arg argument to be the first argument LWG4334 (boarderline wording fix, see if LEWG objects)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/959">US 255-384</a>: 33.13.6.5 [task.promise] Use allocator from receiver's environment LWG4335 (Paper: [P3980R0](https://isocpp.org/files/papers/D3980R0.html))
-<br/>**A reminder:** "[US 253-386](https://github.com/cplusplus/nbballot/issues/961): 33.13.6.5 [task.promise] Allow use of arbitrary allocators for coroutine frame LWG4333" (supported by LEWG) needs wording by UK, otherwise rejected.
-
-**Other fixes**
+<br/>**Other fixes**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/816">PL-007</a>: 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice (Paper: [P3982R0](https://isocpp.org/files/papers/P3982R0.html))
 <br/>**Ranges**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/826">DE-251</a>: 25.7.8.2 [range.filter.view] Apply P3725 Filter View Extensions for Input Ranges (DR for 23) (and duplicates: [RU-250](https://github.com/cplusplus/nbballot/issues/825), [AT9-249](https://github.com/cplusplus/nbballot/issues/824))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/822">US-153-247</a>: 25.7.27.1, 25.7.28.1p02.1 Remove the N>0 restriction from adjacent_transform_view
 <br/><a href="https://github.com/cplusplus/nbballot/issues/842">FR-027-267</a>: 26.11.7 [uninitialized.fill] Adopt P3787R0 - Adjoints to "Enabling list-initialization for algorithms": uninitialized_fill" (Paper: [P3787R0](http://wg21.link/P3787R0))
+<br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
+<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
 <td>B1
 <td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Andreas Weis
@@ -54,9 +37,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 
-**Ranges / reserve_hint / constant_wrapper / S&R / other fixes (Overflow)**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
-<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
+**Hive (tentative, authors' constraints) / reserve_hint / constant_wrapper (Overflow)**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr accepted has-paper
+<br/><a href="https://github.com/cplusplus/nbballot/issues/809">US 143-238</a>: 23.3.9.3p9 [hive.capacity] Tighten specification for shrink_to_fit and reshape
+<br/><a href="https://github.com/cplusplus/nbballot/issues/808">US 144-237</a>: 23.3.9.3p9 [hive.capacity] shrink_to_fit and reshape should return reallocation indication
+<br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws 
 <br/><a href="https://github.com/cplusplus/nbballot/issues/913">CA-338</a>: 33.9.12.10 [exec.let] Do not extend lifetimes of input operation states for let_value, let_error, let_stopped P3373
 <br/><a href="https://wg21.link/P3978R0">P3978R0</a>: constant_wrapper should unwrap on call and subscript
 <br/><a href="https://github.com/cplusplus/papers/issues/2616">LWG4492</a>: std::generate and std::ranges::generate wording is unclear for parallel algorithms
@@ -273,5 +258,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
+<tr>
+<td>
+
+**(non) constexpr uncaught_exceptions and current_exception / Trivially copyable / std::atomic_ref::address**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/697">US 67-118</a>: 17.9.2, 17.9.6 [support.exception] Do not make uncaught_exceptions() and current_exception() constexpr (and duplicates: [PL-012](https://github.com/cplusplus/nbballot/issues/696),[GB 03-119](https://github.com/cplusplus/nbballot/issues/698), [DE-120](https://github.com/cplusplus/nbballot/issues/699), [FI-121](https://github.com/cplusplus/nbballot/issues/700)) (Paper "[P3842R0](https://isocpp.org/files/papers/P3842R0.html): A conservative fix for constexpr uncaught_exceptions() and current_exception()" express intent).
+<br/><a href="https://github.com/cplusplus/nbballot/issues/786">US 135-216</a>: 22.8.6.4p2, 5 [expected.object.assign] expected should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/787">US 136-217</a>: 22.8.7.4p1, 4 [expected.void.assign] expected<void, E> should be trivially copyable as appropriate
+<br/><a href="https://wg21.link/p3960">P3960R0</a>: Define copy-constructibility-from-bytes (alternative approach)
+<br/><a href="https://github.com/cplusplus/nbballot/issues/780">US 132-211</a>: 22.3.2p20, 23, 32, 36 [pairs.pair] pair should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
+<br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
+<td>B1
+<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
+<td>Andreas Weis
+<td>2026-01-27<br>16:00 to 17:30 UTC
+
+
+<tr>
 
 </table>
