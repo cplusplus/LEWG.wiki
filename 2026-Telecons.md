@@ -228,7 +228,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
 <br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
-<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
+<td><a href="https://wiki.isocpp.org/2026-01-06_LEWG_Telecon">2026-01-06 Minutes</a>
 <td>Andreas Weis
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
@@ -242,7 +242,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
 <br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
 <td>B1
-<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
+<td><a href="https://wiki.isocpp.org/2026-01-13_LEWG_Telecon">2026-01-13 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
@@ -255,7 +255,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
 <br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
 <td>B1
-<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
+<td><a href="https://wiki.isocpp.org/2026-01-20_LEWG_Telecon">2026-01-20 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
 <tr>
@@ -270,7 +270,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
 <br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
 <td>B1
-<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
+<td><a href=https://wiki.isocpp.org/2026-01-27_LEWG_Telecon">2026-01-27 Minutes</a>
 <td>Andreas Weis
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
