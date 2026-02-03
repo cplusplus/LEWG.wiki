@@ -36,7 +36,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws
 <br/>**Other fixes**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/816">PL-007</a>: 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice (Paper: [P3982R0](https://isocpp.org/files/papers/P3982R0.html))
-<br/><a href="https://github.com/cplusplus/nbballot/issues/913">CA-338</a>: 33.9.12.10 [exec.let] Do not extend lifetimes of input operation states for let_value, let_error, let_stopped P3373
 <br/><a href="https://wg21.link/P3978R0">P3978R0</a>: constant_wrapper should unwrap on call and subscript
 <br/><a href="https://github.com/cplusplus/papers/issues/2616">LWG4492</a>: std::generate and std::ranges::generate wording is unclear for parallel algorithms
 <br/>**Ranges**
