@@ -17,7 +17,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 **Task Type**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/966">US 261-391</a>: 33.13.6.5p3, 16, 17 [task.promise] Bad specification of parameter type
-<br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336
+<br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336 (SG1 recommended rejection)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/960">US 254-385</a>: 33.13.6.5 [task.promise] Constraint allocator_arg argument to be the first argument LWG4334 (boarderline wording fix, see if LEWG objects)
 <br/><a href="https://github.com/cplusplus/nbballot/issues/959">US 255-384</a>: 33.13.6.5 [task.promise] Use allocator from receiver's environment LWG4335 (Paper: [P3980R0](https://isocpp.org/files/papers/D3980R0.html))
 <br/>**Other fixes**
@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/822">US-153-247</a>: 25.7.27.1, 25.7.28.1p02.1 Remove the N>0 restriction from adjacent_transform_view
 <br/><a href="https://github.com/cplusplus/nbballot/issues/842">FR-027-267</a>: 26.11.7 [uninitialized.fill] Adopt P3787R0 - Adjoints to "Enabling list-initialization for algorithms": uninitialized_fill" (Paper: [P3787R0](http://wg21.link/P3787R0))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
-<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
+<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1)) **(postponed to next week by request)**
 <td>B1
 <td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
 <td>Andreas Weis
