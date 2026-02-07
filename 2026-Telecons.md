@@ -31,8 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/papers/issues/2616">LWG4492</a>: std::generate and std::ranges::generate wording is unclear for parallel algorithms
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026-02-10_LEWG_Telecon">2026-02-10 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-02-10<br>17:00 to 18:30 UTC
 
