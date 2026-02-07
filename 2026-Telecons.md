@@ -29,21 +29,20 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td>
 
-**Hive / reserve_hint / constant_wrapper (Overflow)**
+**Hive**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr accepted
 <br/><a href="https://github.com/cplusplus/nbballot/issues/809">US 143-238</a>: 23.3.9.3p9 [hive.capacity] Tighten specification for shrink_to_fit and reshape
 <br/><a href="https://github.com/cplusplus/nbballot/issues/808">US 144-237</a>: 23.3.9.3p9 [hive.capacity] shrink_to_fit and reshape should return reallocation indication
 <br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws
-<br/>**Other fixes**
+<br/>**Ranges / reserve_hint / constant_wrapper / Other Fixes**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
+<br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
 <br/><a href="https://github.com/cplusplus/nbballot/issues/816">PL-007</a>: 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice (Paper: [P3982R0](https://isocpp.org/files/papers/P3982R0.html))
-<br/><a href="https://wg21.link/P3978R0">P3978R0</a>: constant_wrapper should unwrap on call and subscript
-<br/><a href="https://github.com/cplusplus/papers/issues/2616">LWG4492</a>: std::generate and std::ranges::generate wording is unclear for parallel algorithms
-<br/>**Ranges**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/826">DE-251</a>: 25.7.8.2 [range.filter.view] Apply P3725 Filter View Extensions for Input Ranges (DR for 23) (and duplicates: [RU-250](https://github.com/cplusplus/nbballot/issues/825), [AT9-249](https://github.com/cplusplus/nbballot/issues/824))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/822">US-153-247</a>: 25.7.27.1, 25.7.28.1p02.1 Remove the N>0 restriction from adjacent_transform_view
 <br/><a href="https://github.com/cplusplus/nbballot/issues/842">FR-027-267</a>: 26.11.7 [uninitialized.fill] Adopt P3787R0 - Adjoints to "Enabling list-initialization for algorithms": uninitialized_fill" (Paper: [P3787R0](http://wg21.link/P3787R0))
-<br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
-<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
+<br/><a href="https://wg21.link/P3978R0">P3978R0</a>: constant_wrapper should unwrap on call and subscript
+<br/><a href="https://github.com/cplusplus/papers/issues/2616">LWG4492</a>: std::generate and std::ranges::generate wording is unclear for parallel algorithms
 <td>BX
 <br/>BX
 <td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-17">PXXXX Minutes</a>
