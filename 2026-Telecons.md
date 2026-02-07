@@ -15,20 +15,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>
 
-**Task Type**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/966">US 261-391</a>: 33.13.6.5p3, 16, 17 [task.promise] Bad specification of parameter type
-<br/><a href="https://github.com/cplusplus/nbballot/issues/960">US 254-385</a>: 33.13.6.5 [task.promise] Constraint allocator_arg argument to be the first argument LWG4334
-<br/><a href="https://github.com/cplusplus/nbballot/issues/959">US 255-384</a>: 33.13.6.5 [task.promise] Use allocator from receiver's environment LWG4335 (Paper: [P3980R0](https://isocpp.org/files/papers/D3980R0.html))
-<br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336 (SG1 recommended rejection, [P3927R0](https://open-std.org/JTC1/SC22/WG21/docs/papers/2026/p3927r0.html) is a later paper contains new information)
-<td>B1
-<td><a href="https://wiki.isocpp.org/2026-02-03_LEWG_Telecon">2026-02-03 Minutes</a>
-<td>Andreas Weis
-<td>2026-02-03<br>16:00 to 17:30 UTC
-
-
-<tr>
-<td>
-
 **Hive**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr accepted
 <br/><a href="https://github.com/cplusplus/nbballot/issues/809">US 143-238</a>: 23.3.9.3p9 [hive.capacity] Tighten specification for shrink_to_fit and reshape
@@ -272,6 +258,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href=https://wiki.isocpp.org/2026-01-27_LEWG_Telecon">2026-01-27 Minutes</a>
 <td>Andreas Weis
 <td>2026-01-27<br>16:00 to 17:30 UTC
+
+
+<tr>
+
+
+<td>
+
+**Task Type**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/966">US 261-391</a>: 33.13.6.5p3, 16, 17 [task.promise] Bad specification of parameter type
+<br/><a href="https://github.com/cplusplus/nbballot/issues/960">US 254-385</a>: 33.13.6.5 [task.promise] Constraint allocator_arg argument to be the first argument LWG4334
+<br/><a href="https://github.com/cplusplus/nbballot/issues/959">US 255-384</a>: 33.13.6.5 [task.promise] Use allocator from receiver's environment LWG4335 (Paper: [P3980R0](https://isocpp.org/files/papers/D3980R0.html))
+<br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336 (SG1 recommended rejection, [P3927R0](https://open-std.org/JTC1/SC22/WG21/docs/papers/2026/p3927r0.html) is a later paper contains new information)
+<td>B1
+<td><a href="https://wiki.isocpp.org/2026-02-03_LEWG_Telecon">2026-02-03 Minutes</a>
+<td>Andreas Weis
+<td>2026-02-03<br>16:00 to 17:30 UTC
 
 
 <tr>
