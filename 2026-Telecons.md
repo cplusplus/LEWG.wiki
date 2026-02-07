@@ -16,10 +16,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 
 **Hive**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr accepted
+<br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr (Paper: [P3933R0](https://wg21.link/p3933r0))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/809">US 143-238</a>: 23.3.9.3p9 [hive.capacity] Tighten specification for shrink_to_fit and reshape
 <br/><a href="https://github.com/cplusplus/nbballot/issues/808">US 144-237</a>: 23.3.9.3p9 [hive.capacity] shrink_to_fit and reshape should return reallocation indication
-<br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws (LWG Issue: https://cplusplus.github.io/LWG/issue4379)
+<br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws (LWG Issue: [LWG4379](https://cplusplus.github.io/LWG/issue4379))
 <br/>**Ranges / reserve_hint / constant_wrapper / Other Fixes**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
