@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/959">US 255-384</a>: 33.13.6.5 [task.promise] Use allocator from receiver's environment LWG4335 (Paper: [P3980R0](https://isocpp.org/files/papers/D3980R0.html))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336 (SG1 recommended rejection, [P3927R0](https://open-std.org/JTC1/SC22/WG21/docs/papers/2026/p3927r0.html) is a later paper contains new information)
 <td>B1
-<td><a href="https://docs.google.com/document/d/1t0_FgxUP6A25PdjGYewJiMB4_06tvrTjMAxU7UrljsI/edit?usp=sharing">Minutes (pending new wiki)</a>
+<td><a href="https://wiki.isocpp.org/2026-02-03_LEWG_Telecon">2026-02-03 Minutes</a>
 <td>Andreas Weis
 <td>2026-02-03<br>16:00 to 17:30 UTC
 
