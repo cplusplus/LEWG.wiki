@@ -29,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/826">DE-251</a>: 25.7.8.2 [range.filter.view] Apply P3725 Filter View Extensions for Input Ranges (DR for 23) (and duplicates: [RU-250](https://github.com/cplusplus/nbballot/issues/825), [AT9-249](https://github.com/cplusplus/nbballot/issues/824))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/822">US-153-247</a>: 25.7.27.1, 25.7.28.1p02.1 Remove the N>0 restriction from adjacent_transform_view
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-02-10">PXXXX Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026-02-17_LEWG_Telecon">2026-02-17 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-02-17<br>16:00 to 17:30 UTC
 
@@ -272,7 +272,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>BX
 <br/>BX
 <td><a href="https://wiki.isocpp.org/2026-02-10_LEWG_Telecon">2026-02-10 Minutes</a>
-<td>Fabio Fracassi
+<td>Inbal Levi
 <td>2026-02-10<br>17:00 to 18:30 UTC
 
 **(NOTE: 1H later!)**
