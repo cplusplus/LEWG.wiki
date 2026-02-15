@@ -15,25 +15,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>
 
-**reserve_hint**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
-<br/>**Hive**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr (Paper: [P3933R0](https://wg21.link/p3933r0), comments from author: [P3945R0](https://wg21.link/p3945r0))
-<br/><a href="https://github.com/cplusplus/nbballot/issues/809">US 143-238</a>: 23.3.9.3p9 [hive.capacity] Tighten specification for shrink_to_fit and reshape
-<br/><a href="https://github.com/cplusplus/nbballot/issues/808">US 144-237</a>: 23.3.9.3p9 [hive.capacity] shrink_to_fit and reshape should return reallocation indication
-<br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws (LWG Issue: [LWG4379](https://cplusplus.github.io/LWG/issue4379))
-<td>BX
-<br/>BX
-<td><a href="https://wiki.isocpp.org/2026-02-10_LEWG_Telecon">2026-02-10 Minutes</a>
-<td>Fabio Fracassi
-<td>2026-02-10<br>17:00 to 18:30 UTC
-
-**(NOTE: 1H later!)**
-
-
-<tr>
-<td>
-
 **inplace_vector**
 <br/><a href="https://github.com/cplusplus/nbballot/issues/813">PL-006</a>: 23.3.16.1 [inplace.vector.overview] Change the return type of inplace_vector try_push_back and try_emplace_back functions to optional
 <br/><a href="https://github.com/cplusplus/nbballot/issues/799">US 150-228</a>: 23.3.16.5p8-14 [inplace.vector.modifiers] try_push_back should be revised to use const optional<&>
@@ -275,6 +256,26 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Andreas Weis
 <td>2026-02-03<br>16:00 to 17:30 UTC
 
+
+<tr>
+
+
+<td>
+
+**reserve_hint**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/819">FR-023-244</a>: 25 [ranges] Adopt P3763 Remove redundant reserve_hint members from view classes (Paper: [P3763R1](http://wg21.link/P3763R1))
+<br/>**Hive**
+<br/><a href="https://github.com/cplusplus/nbballot/issues/802">CZ 1-231</a>: 23.3.8 [hive] make std::hive constexpr (Paper: [P3933R0](https://wg21.link/p3933r0), comments from author: [P3945R0](https://wg21.link/p3945r0))
+<br/><a href="https://github.com/cplusplus/nbballot/issues/809">US 143-238</a>: 23.3.9.3p9 [hive.capacity] Tighten specification for shrink_to_fit and reshape
+<br/><a href="https://github.com/cplusplus/nbballot/issues/808">US 144-237</a>: 23.3.9.3p9 [hive.capacity] shrink_to_fit and reshape should return reallocation indication
+<br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws (LWG Issue: [LWG4379](https://cplusplus.github.io/LWG/issue4379))
+<td>BX
+<br/>BX
+<td><a href="https://wiki.isocpp.org/2026-02-10_LEWG_Telecon">2026-02-10 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-02-10<br>17:00 to 18:30 UTC
+
+**(NOTE: 1H later!)**
 
 <tr>
 
