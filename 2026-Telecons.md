@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>
 
 **inplace_vector**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/813">PL-006</a>: 23.3.16.1 [inplace.vector.overview] Change the return type of inplace_vector try_push_back and try_emplace_back functions to optional
+<br/><a href="https://github.com/cplusplus/nbballot/issues/813">PL-006</a>: 23.3.16.1 [inplace.vector.overview] Change the return type of inplace_vector try_push_back and try_emplace_back functions to optional ([P3981](https://isocpp.org/files/papers/P3981R0.html))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/799">US 150-228</a>: 23.3.16.5p8-14 [inplace.vector.modifiers] try_push_back should be revised to use const optional<&>
 <br/><a href="https://github.com/cplusplus/nbballot/issues/796">GB 08-225</a>: 23.3.16 [inplace.vector] try_emplace_back and try_push_back should return optional
 <br/><a href="https://github.com/cplusplus/nbballot/issues/797">US 149-226</a>: 23.3.16 [inplace.vector] Do not redesign std::inplace_vector inplace_vector
