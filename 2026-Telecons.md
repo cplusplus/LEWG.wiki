@@ -263,15 +263,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/813">PL-006</a>: 23.3.16.1 [inplace.vector.overview] Change the return type of inplace_vector try_push_back and try_emplace_back functions to optional ([P3981](https://isocpp.org/files/papers/P3981R0.html))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/799">US 150-228</a>: 23.3.16.5p8-14 [inplace.vector.modifiers] try_push_back should be revised to use const optional<&>
 <br/><a href="https://github.com/cplusplus/nbballot/issues/796">GB 08-225</a>: 23.3.16 [inplace.vector] try_emplace_back and try_push_back should return optional
+<br/><a href="https://github.com/cplusplus/nbballot/issues/701">US 68-122</a>: 17.9.7p13-15 [propagation] return optional<T&> from exception_ptr_cast (P3739) 
 <br/><a href="https://github.com/cplusplus/nbballot/issues/797">US 149-226</a>: 23.3.16 [inplace.vector] Do not redesign std::inplace_vector inplace_vector
-<br/>**Ranges / constant_wrapper / other fixes**
-<br/><a href="https://github.com/cplusplus/nbballot/issues/816">PL-007</a>: 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice (Paper: [P3982R0](https://isocpp.org/files/papers/P3982R0.html))
-<br/><a href="https://wg21.link/P3978R0">P3978R0</a>: constant_wrapper should unwrap on call and subscript
-<br/><a href="https://github.com/cplusplus/papers/issues/2616">LWG4492</a>: std::generate and std::ranges::generate wording is unclear for parallel algorithms
-<br/><a href="https://github.com/cplusplus/nbballot/issues/842">FR-027-267</a>: 26.11.7 [uninitialized.fill] Adopt P3787R0 - Adjoints to "Enabling list-initialization for algorithms": uninitialized_fill" (Paper: [P3787R0](http://wg21.link/P3787R0))
-<br/><a href="https://github.com/cplusplus/nbballot/issues/821">FR-025-246</a>: 25.7.18.2 [range.concat.view] Add a reserve_hint function to concat_view
-<br/><a href="https://github.com/cplusplus/nbballot/issues/826">DE-251</a>: 25.7.8.2 [range.filter.view] Apply P3725 Filter View Extensions for Input Ranges (DR for 23) (and duplicates: [RU-250](https://github.com/cplusplus/nbballot/issues/825), [AT9-249](https://github.com/cplusplus/nbballot/issues/824))
-<br/><a href="https://github.com/cplusplus/nbballot/issues/822">US-153-247</a>: 25.7.27.1, 25.7.28.1p02.1 Remove the N>0 restriction from adjacent_transform_view
 <td>B1
 <td><a href="https://wiki.isocpp.org/2026-02-17_LEWG_Telecon">2026-02-17 Minutes</a>
 <td>Fabio Fracassi
