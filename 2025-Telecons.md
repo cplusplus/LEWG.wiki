@@ -89,27 +89,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3 (C++29)
 <br/>B2 (C++29)
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3059#Library_Evolution_Telecon-2025-01-21">P3059</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2769#Library-Evolution-2025-01-01">P2769</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2527#Library-Evolution-2025-01-01">P2527</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library-Evolution-2025-01-01">P2956</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1315#Library_Evolution_2025-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1708#Library-Evolution-2025-01-01">P1708</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library-Evolution-2025-01-01">P3094</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2959#Library-Evolution-2025-01-01">P2959</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2967#Library-Evolution-2025-01-01">P2967</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1144#Library-Evolution-2025-01-01">P1144</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3055#Library-Evolution-2025-01-01">P3055</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2047#Library-Evolution-2025-01-01">P2047</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3153#Library-Evolution-2025-01-01">P3153</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3135#Library-Evolution-2025-01-01">P3135</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library_Evolution_Telecon-2025-01-28">P3047</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:P3059#Library_Evolution_Telecon_2026-01-01">P3059</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3364#Library_Evolution_Telecon_2026-01-01">P3364</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P0178#Library-Evolution_2026-01-01">P0178</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2929#Library-Evolution_2026-01-01">P2929</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2769#Library-Evolution_2026-01-01">P2769</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2964#Library-Evolution_2026-01-01">P2964</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2527#Library-Evolution_2026-01-01">P2527</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2956#Library-Evolution_2026-01-01">P2956</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3234#Library-Evolution_2026-01-01">P3234</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1315#Library_Evolution_2026-01-01">P1315</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1708#Library-Evolution_2026-01-01">P1708</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3094#Library-Evolution_2026-01-01">P3094</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3234#Library-Evolution_2026-01-01">P3234</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2959#Library-Evolution_2026-01-01">P2959</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2967#Library-Evolution_2026-01-01">P2967</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1144#Library-Evolution_2026-01-01">P1144</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3055#Library-Evolution_2026-01-01">P3055</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2047#Library-Evolution_2026-01-01">P2047</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3153#Library-Evolution_2026-01-01">P3153</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3135#Library-Evolution_2026-01-01">P3135</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3047#Library_Evolution_Telecon_2026-01-01">P3047</a>
 
 
 <td>TBD
@@ -155,22 +155,23 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2781R5">P2781R5</a>: std::constant_wrapper (Wording review)
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3137#Library_Evolution_Telecon-2025-01-07">P3137 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3137#Library_Evolution_Telecon_2025-01-07">P3137 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P2781#Library_Evolution_Telecon-2025-01-07">P2781 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-07<br>16:00 to 17:30 UTC
+
 
 <tr>
 <td><a href="https://wg21.link/P2786R11">P2786R11</a>: Trivial Relocatability For C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P2786#Library_Evolution_Telecon-2025-01-14">P2786 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-14<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3096R5">P3096R5</a>: Function Parameter Reflection in Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3096#Library_Evolution_Telecon-2025-01-21">P3096 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3096#Library_Evolution_Telecon-2025-01-21">P3096 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-21<br>16:00 to 17:30 UTC
 
@@ -186,10 +187,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3
 <br/>B3
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2758#Library_Evolution_Telecon-2025-01-21">P2758 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3372#Library_Evolution_Telecon-2025-01-28">P3372 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3378#Library_Evolution_Telecon-2025-01-28">P3378 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library_Evolution_Telecon-2025-01-28">P3125 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P2758#Library_Evolution_Telecon-2025-01-21">P2758 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3372#Library_Evolution_Telecon-2025-01-28">P3372 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3378#Library_Evolution_Telecon-2025-01-28">P3378 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3125#Library_Evolution_Telecon-2025-01-28">P3125 Minutes</a>
 <td>Inbal Levi
 <td>2025-01-28<br>16:00 to 18:00 UTC
 
@@ -202,30 +203,30 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <td>
-<a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3365#Library_Evolution_Telecon-2025-03-04">P3365 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3366#Library_Evolution_Telecon-2025-03-04">P3366 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2873#Library_Evolution_Telecon-2025-03-04">P2873 Minutes</a>
+<a href="https://wiki.isocpp.org/2025_Telecons:P3365#Library_Evolution_Telecon-2025-03-04">P3365 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3366#Library_Evolution_Telecon-2025-03-04">P3366 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P2873#Library_Evolution_Telecon-2025-03-04">P2873 Minutes</a>
 <td>Inbal Levi
 <td>2025-03-04<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2781R7">P2781R7</a>: std::constant_wrapper (Feedback for LWG)
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P2781#Library_Evolution_Telecon-2025-03-11">P2781 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-03-11<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3371R3">P3371R3</a>: Fix C++26 by making the rank-1, rank-2, rank-k, and rank-2k updates consistent with the BLAS
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3371#Library_Evolution_Telecon-2025-03-18">P3371 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3371#Library_Evolution_Telecon-2025-03-18">P3371 Minutes</a>
 <td>Inbal Levi
 <td>2025-03-18<br>15:00 to 16:30 UTC
  
 <tr>
 <td><a href="https://wg21.link/P3295R2">P3295R2</a>: Freestanding constexpr containers and constexpr exception types
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3295#Library_Evolution_Telecon-2025-03-25">P3295 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3295#Library_Evolution_Telecon-2025-03-25">P3295 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-03-25<br>15:00 to 16:30 UTC
 
@@ -235,8 +236,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3388R1">P3388R1</a>: When Do You Know connect Doesn't Throw?
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2996#Library_Evolution_Telecon-2025-04-01">P2996 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3388#Library_Evolution_Telecon-2025-04-01">P3388 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P2996#Library_Evolution_Telecon-2025-04-01">P2996 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3388#Library_Evolution_Telecon-2025-04-01">P3388 Minutes</a>
 <td>Inbal Levi
 <td>2025-04-01<br>15:00 to 16:30 UTC
 
@@ -245,8 +246,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3480R4">P3480R4</a>: std::simd is a range
 <td>B3
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3395#Library_Evolution_Telecon-2025-03-25">P3395 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3480#Library_Evolution_Telecon-2025-03-25">P3480 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3395#Library_Evolution_Telecon-2025-04-08">P3395 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3480#Library_Evolution_Telecon-2025-04-08">P3480 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-04-08<br>15:00 to 16:30 UTC
 
@@ -254,7 +255,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3663R0">P3663R0</a>: Future-proof submdspan_mapping?
 <td>B2
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3663#Library_Evolution_Telecon-2025-03-04">P3663 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3663#Library_Evolution_Telecon-2025-04-15">P3663 Minutes</a>
 <td>Inbal Levi
 <td>2025-04-15<br>15:00 to 16:30 UTC
 
@@ -262,7 +263,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3552R1">P3552R1</a>: Add a Coroutine Task Type
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-03-04">P3552 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3552#Library_Evolution_Telecon-2025-04-22">P3552 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-04-22<br>15:00 to 16:30 UTC
 
@@ -278,8 +279,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3391R0">P3391R0</a>: constexpr std::format
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3552#Library_Evolution_Telecon-2025-05-06">P3552 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3552#Library_Evolution_Telecon-2025-05-06">P3552 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3391#Library_Evolution_Telecon-2025-05-06">P3391 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-05-06<br>15:00 to 16:30 UTC
 
@@ -289,8 +290,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3373#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library_Evolution_Telecon-2025-05-13">P2956 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3373#Library_Evolution_Telecon-2025-05-13">P3373 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P2956#Library_Evolution_Telecon-2025-05-13">P2956 Minutes</a>
 <td>Andreas Weis
 <td>2025-05-13<br>15:00 to 16:30 UTC
 
@@ -301,9 +302,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3125#Library_Evolution_Telecon-2025-05-20">P3125 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2996#Library_Evolution_Telecon-2025-05-20">P2996 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3617#Library_Evolution_Telecon-2025-05-04">P3617 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3125#Library_Evolution_Telecon-2025-05-20">P3125 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P2996#Library_Evolution_Telecon-2025-05-20">P2996 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3617#Library_Evolution_Telecon-2025-05-20">P3617 Minutes</a>
 <td>Inbal Levi
 <td>2025-05-20<br>15:00 to 16:30 UTC
 
@@ -314,9 +315,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3685#Library-Evolution_Telecon-2025-05-27">P3685 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3706#Library-Evolution_Telecon-2025-05-27">P3706 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3685#Library-Evolution_Telecon-2025-05-27">P3685 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3706#Library-Evolution_Telecon-2025-05-27">P3706 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3149#Library_Evolution_Telecon-2025-05-27">P3149 Minutes</a>
 <td>Andreas Weis
 <td>2025-05-27<br>15:00 to 16:30 UTC
 
@@ -330,15 +331,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B2
 <td>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3698#Library_Evolution_Telecon-2025-06-03">P3698 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3146#Library_Evolution_Telecon-2025-06-03">P3146 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3698#Library_Evolution_Telecon-2025-06-03">P3698 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3146#Library_Evolution_Telecon-2025-06-03">P3146 Minutes</a>
 <td>Inbal Levi
 <td>2025-06-03<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P3778R0.html">P3778R0</a>: Fix for type_order template definition
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3778#Library_Evolution_Telecon-2025-07-15">P3778 Minutes</a>
 <td>Inbal Levi
 <td>2025-07-15<br>15:00 to 16:30 UTC
 
@@ -346,7 +347,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3707R0">P3707R0</a>: A std::is_always_exhaustive trait
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3707#Library_Evolution_Telecon-2025-07-29">P3707 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3707#Library_Evolution_Telecon-2025-07-29">P3707 Minutes</a>
 <td>Inbal Levi
 <td>2025-07-29<br>15:00 to 16:30 UTC
 
@@ -356,8 +357,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3794R0">P3794R0</a>: An idea or two on renaming the nontype tag
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3774#Library_Evolution_Telecon-2025-08-12">P3774 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3794#Library_Evolution_Telecon-2025-08-12">P3794 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3774#Library_Evolution_Telecon-2025-08-12">P3774 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3794#Library_Evolution_Telecon-2025-08-12">P3794 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-08-12<br>15:00 to 16:30 UTC
 
@@ -370,9 +371,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3801#Library_Evolution_Telecon-2025-08-26">P3801 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3796#Library_Evolution_Telecon-2025-08-26">P3796 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
 <td>Inbal Levi
 <td>2025-08-26<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
@@ -382,8 +383,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/lewissbaker/papers/blob/master/isocpp/task-issues.org">Issues Repo</a>
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-09-02">P3796 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3796#Library_Evolution_Telecon-2025-09-02">P3796 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3796#Library_Evolution_Telecon-2025-08-26">Repo Minutes</a>
 <td>Fabio Fracassi
 <td>2025-09-02<br>14:00 to 16:00 UTC <br/>(1H earlier, longer meeting)
 
@@ -393,8 +394,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P3820R1.html">P3820R1</a>: Fix constexpr uncaught_exceptions and current_exception (fix for 26)
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3818#Library_Evolution_Telecon-2025-09-09">P3818 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3820#Library_Evolution_Telecon-2025-09-09">P3820 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3818#Library_Evolution_Telecon-2025-09-09">P3818 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2025_Telecons:P3820#Library_Evolution_Telecon-2025-09-09">P3820 Minutes</a>
 <td>Andreas Weis
 <td>2025-09-09<br>15:00 to 16:30 UTC
 
@@ -417,7 +418,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3798R1">P3798R1</a>: The unexpected in std::expected (C++29)
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3798#Library_Evolution_Telecon-2025-09-30">P3798 Minutes</a>
 <td>Fabio Fracassi
 <td>2025-09-30<br>15:00 to 16:30 UTC
 
@@ -425,7 +426,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P3505R1">P3505R1</a>: Fix the default floating-point representation in std::format (DR for 20)
 <td>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3505#Library_Evolution_Telecon-2025-09-30">P3505 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2025_Telecons:P3505#Library_Evolution_Telecon-2025-10-07">P3505 Minutes</a>
 <td>Andreas Weis
 <td>2025-10-07<br>15:00 to 16:30 UTC
 
