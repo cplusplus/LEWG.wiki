@@ -56,19 +56,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
 <tr>
 <td><a href="https://wg21.link/P2988R1">P2988R1</a>: std::optional < T& >
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2988#Library-Evolution-2024-01-02">P2988 Minutes</a>
 <td>Billy Baker
 <td>2024-01-02<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P1255R11">P1255R11</a>: A view of 0 or 1 elements: views::maybe
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1255#Library-Evolution-2024-01-09">P1255 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P1255#Library-Evolution-2024-01-09">P1255 Minutes</a>
 <td>Inbal Levi
 <td>2024-01-09<br>16:00 to 17:30 UTC
 
@@ -77,8 +76,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2846R1">P2846R1</a>: size_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1928#Library-Evolution-2024-01-16">P1928 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library-Evolution-2024-01-16">P2846 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P1928#Library-Evolution-2024-01-16">P1928 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2846#Library-Evolution-2024-01-16">P2846 Minutes</a>
 <td>Billy Baker
 <br/>Ben Craig
 <td>2024-01-16<br>16:00 to 17:30 UTC
@@ -88,8 +87,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2769R1">P2769R1</a>: get_element customization point object
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2875#Library-Evolution-2024-01-23">P2875 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2875#Library-Evolution-2024-01-23">P2875 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2769#Library-Evolution-2024-01-23">P2769 Minutes</a>
 <td>Ben Craig
 <td>2024-01-23<br>16:00 to 17:30 UTC
 
@@ -99,21 +98,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>Q&A session<br/>
 <a href="https://git.qt.io/vivoutil/libunifex-with-qt">Adapting P2300</a> to an existing application framework (tentative)
 <td>-
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2300#Library-Evolution-2024-01-23">P2300 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2300#Library-Evolution-2024-01-23">P2300 Minutes</a>
 <td>Inbal Levi
 <td>(Optional Evening Session)<br/>2024-01-23<br> 20:00 to 22:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/D0843R10">D0843R10</a>: inplace_vector
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0843#Library-Evolution-2024-01-30">P0843 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P0843#Library-Evolution-2024-01-30">P0843 Minutes</a>
 <td>Inbal Levi
 <td>2024-01-30<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3019R4">P3019R4</a>: Vocabulary Types for Composite Class Design
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3019#Library-Evolution-2024-01-09">P3019 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3019#Library-Evolution-2024-02-06">P3019 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-02-06<br>16:00 to 17:30 UTC
 
@@ -121,7 +120,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td> **Last meeting before Feb 2024 electronic poll**
 <br/><a href="https://wg21.link/P3109R0">P3109R0</a>: A plan for std::execution for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3109#Library_Evolution_Telecon_2024-02-13">P3109 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3109#Library_Evolution_Telecon_2024-02-13">P3109 Minutes</a>
 <td>Inbal Levi<br/>(scheduled for Fabio Fracassi)
 <td>2024-02-13<br>20:00 to 21:30 UTC
 
@@ -132,9 +131,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/LWG3988#Library-Evolution-2024-02-20">LWG3988 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:LWG3988#Library-Evolution-2024-02-20">LWG3988 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2985#Library-Evolution-2024-02-20">P2985 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3055#Library-Evolution-2024-02-20">P3055 Minutes</a>
 <td>Ben Craig
 <td>2024-02-20<br>16:00 to 17:30 UTC
 
@@ -142,7 +141,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3107R1">P3107R1</a>: Permit an efficient implementation of std::print
 <br/>Info: Plain Language Contracts (see <a href="https://wg21.link/P2900R6">P2900R6</a> as reference)
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3107#Library_Evolution_Telecon_2024-03-05">P3107 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3107#Library_Evolution_Telecon_2024-02-27">P3107 Minutes</a>
 <td>Inbal Levi
 <td>2024-02-27<br>16:00 to 17:30 UTC
 
@@ -153,22 +152,22 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>(please review prior to the meeting: <a href="https://wg21.link/P3004R0">P3004R0</a>: Principled Design for WG21)
 <td>B2
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2389#Library_Evolution_Telecon-2024-03-05">P2389 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3005#Library_Evolution_Telecon-2024-03-05">P3005 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2389#Library_Evolution_Telecon-2024-03-05">P2389 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3005#Library_Evolution_Telecon-2024-03-05">P3005 Minutes</a>
 <td>Inbal Levi
 <td>2024-03-05<br>16:00 to 17:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2786R4">P2786R4</a>: Trivial Relocatability For C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2786#Library_Evolution_Telecon-2024-04-09">P2786 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2786#Library_Evolution_Telecon-2024-04-09">P2786 Minutes</a>
 <td>Inbal Levi
 <td>2024-04-09<br>16:00 to 18:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-04-16">P3175 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3175#Library_Evolution_Telecon-2024-04-16">P3175 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-04-16<br>16:00 to 17:30 UTC
 
@@ -177,50 +176,50 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-04-23">P3096 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3096#Library_Evolution_Telecon-2024-04-23">P3096 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-04-23">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-04-23<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2689R3">P2689R3</a>: atomic_accessor
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2689#Library_Evolution_Telecon-2024-04-30">P2689 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2689#Library_Evolution_Telecon-2024-04-30">P2689 Minutes</a>
 <td>Ben Craig
 <td>2024-04-30<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2996R2">P2996R2</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-07">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-05-07">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-05-07<br>15:00 to 17:00 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R0">P3175R0</a>: Reconsidering the std::execution::on algorithm
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-14">P3175 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3175#Library_Evolution_Telecon-2024-05-14">P3175 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-05-14<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3175R1">P3175R1</a>: Reconsidering the std::execution::on algorithm
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3175#Library_Evolution_Telecon-2024-05-21">P3175 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3175#Library_Evolution_Telecon-2024-05-21">P3175 Minutes</a>
 <td>Inbal Levi
 <td>2024-05-21<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P2996R3">P2996R3</a>: Reflection for C++26
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-05-28">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-05-28<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3171R0">P3171R0</a>: Adding functionality to placeholder types
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3171#Library_Evolution_Telecon-2024-06-04">P3171 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3171#Library_Evolution_Telecon-2024-06-04">P3171 Minutes</a>
 <td>Ben Craig
 <td>2024-06-04<br>15:00 to 16:30 UTC
 
@@ -229,7 +228,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>Agenda for St. Louis
 <br/><a href="https://wg21.link/P2902R0">P2902R0</a>: constexpr ‘Parallel’ Algorithms<T>
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2902#Library_Evolution_Telecon-2024-06-11">P2902 Minutes</a>
 <td>Inbal Levi<br/>Fabio Fracassi
 <td>2024-06-11<br>15:00 to 16:30 UTC
 
@@ -241,9 +240,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1732R4#Library_Evolution_Telecon-2024-07-16">P1732 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-16">P3325 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P1732R4#Library_Evolution_Telecon-2024-07-16">P1732 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3325#Library_Evolution_Telecon-2024-07-16">P3325 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3284#Library_Evolution_Telecon-2024-07-16">P3284 Minutes</a>
 <td>Ben Craig
 <td>2024-07-16<br>15:00 to 16:30 UTC
 
@@ -254,8 +253,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2846R2">P2846R2</a>: reserve_hint: Eagerly reserving memory for not-quite-sized lazy ranges
 <td>B1
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3325#Library_Evolution_Telecon-2024-07-23">P3325 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2846#Library_Evolution_Telecon-2024-07-23">P2846 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-07-23<br>15:00 to 16:30 UTC
 
@@ -264,7 +263,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/D3348R0">P3348R0</a>: C++26 should refer to C23 not C17 (will be updated post the meeting)
 <br/><a href="https://docs.google.com/document/d/1f_ci_I4avhUBr6vAF-_A7KWv3w-Eh6ldeDg07HOBHXc/edit?usp=sharing">Rebasing Work Document</a>
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3348#Library_Evolution_Telecon-2024-07-30">P3348 Minutes</a>
 <td>Inbal Levi
 <td>2024-07-30<br>15:00 to 16:30 UTC
 
@@ -273,7 +272,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Overflow from St. Louis (Papers targeting EP)
 <br/><a href="https://wg21.link/P1494R3">P1494R3</a>: Partial program correctness (R2 was approved, R3 sent back to approve mods)
 <td>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P1494#Library_Evolution_Telecon-2024-08-06">P1494 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P1494#Library_Evolution_Telecon-2024-08-06">P1494 Minutes</a>
 <td>Ben Craig
 <td>2024-08-06<br>15:00 to 16:30 UTC <br/>
 
@@ -282,7 +281,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Reflection
 <br/><a href="https://wg21.link/D2996R5">D2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-13">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-08-13">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-08-13<br>15:00 to 17:00 UTC <br/>(extra long meeting)
 
@@ -292,8 +291,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B2
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3068#Library_Evolution_Telecon-2024-08-20">P3068 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-08-20">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3068#Library_Evolution_Telecon-2024-08-20">P3068 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-08-20">P2996 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-08-20<br>15:00 to 17:00 UTC<br/>(extra long meeting)
 
@@ -303,8 +302,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3050R2">P3050R2</a>: Fix C++26 by optimizing linalg::conjugated for noncomplex value types
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3222#Library_Evolution_Telecon-2024-08-27">P3222 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3222#Library_Evolution_Telecon-2024-08-27">P3222 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
 <td>Ben Craig
 <td>2024-08-27<br>15:00 to 16:30 UTC<br/>
 
@@ -317,9 +316,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B2
 <br/>B3
 <br/>TBD
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2835#Library_Evolution_Telecon-2024-09-03">P2835 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3050#Library_Evolution_Telecon-2024-08-27">P3050 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2835#Library_Evolution_Telecon-2024-09-03">P2835 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
 <td>Inbal Levi
 <td>2024-09-03<br>15:00 to 16:30 UTC<br/>
 
@@ -328,7 +327,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Papers targeting EP
 <br/><a href="https://wg21.link/P2988R7">P2988R7</a>: std::optional < T& >
 <td>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2988#Library_Evolution_Telecon-2024-09-03">P2988 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2988#Library_Evolution_Telecon_2024-09-10">P2988 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-10<br>15:00 to 16:30 UTC<br/>
 
@@ -337,8 +336,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3370R0">P3370R0</a>: Add new library headers from C23
 <td>B2
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-09-17">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-09-17">P3370 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3348#Library_Evolution_Telecon-2024-09-17">P3348 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3370#Library_Evolution_Telecon-2024-09-17">P3370 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-09-17<br>15:00 to 16:30 UTC<br/>
 
@@ -346,7 +345,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Reflection
 <br/><a href="https://isocpp.org/files/papers/P2996R5.html">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-09-24">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-09-24<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
@@ -354,7 +353,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Reflection
 <br/><a href="https://wg21.link/D2996R7">P2996R7</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-01">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-10-01">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-01<br>15:00 to 18:00 UTC<br/>(extra long meeting)
 
@@ -370,10 +369,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B2
 <br/>B3
 <td>
-<a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
+<a href="https://wiki.isocpp.org/2024_Telecons:P3348#Library_Evolution_Telecon-2024-10-08">P3348 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3370#Library_Evolution_Telecon-2024-10-08">P3370 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3136#Library_Evolution_Telecon-2024-10-08">P3136 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3372#Library_Evolution_Telecon-2024-10-08">P3372 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-10-08<br>15:00 to 16:30 UTC<br/>
 
@@ -384,8 +383,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/D2996R7">P2996R7</a>: Reflection for C++26
 <td>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3096#Library_Evolution_Telecon-2024-10-10">P3096 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-10">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3096#Library_Evolution_Telecon-2024-10-10">P3096 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-10-10">P2996 Minutes</a>
 <td>Inbal Levi
 <td>(extra meeting)<br/>2024-10-10 (Thu)<br>15:00 to 16:30 UTC
 
@@ -394,8 +393,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3355R0">P3355R0</a>: Fix submdspan for C++26
 <td>B1
 <br/>B2
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3399#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3355#Library_Evolution_Telecon-2024-10-15">P3355 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3399#Library_Evolution_Telecon-2024-10-15">P3399 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3355#Library_Evolution_Telecon-2024-10-15">P3355 Minutes</a>
 <td>Fabio Fracassi
 <td>2024-10-15<br>15:00 to 16:30 UTC<br/>
 
@@ -403,7 +402,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Reflection
 <br/><a href="https://wg21.link/P2996R5">P2996R5</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-17">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-10-17">P2996 Minutes</a>
 <td>Inbal Levi
 <td>(extra meeting)<br/>2024-10-17 (Thu)<br>15:00 to 16:30 UTC
 
@@ -414,8 +413,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B1
 <br/>B1
 <br/>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3247#Library_Evolution_Telecon-2024-10-22">P3247 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P3138#Library_Evolution_Telecon-2024-10-15">P3138 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-22<br>15:00 to 16:30 UTC<br/>
 
@@ -423,7 +422,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Reflection
 <br/><a href="https://isocpp.org/files/papers/P2996R7.html">P2996R7</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-10-29">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-10-29<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
@@ -431,7 +430,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>**Last meeting before Wrocław 2024**
 <br/><a href="https://brevzin.github.io/cpp_proposals/2996_reflection/p2996r8.html">P2996R8</a>: Reflection for C++26
 <td>B1
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P2996#Library_Evolution_Telecon-2024-11-05">P2996 Minutes</a>
 <td>Inbal Levi
 <td>2024-11-05<br>15:00 to 17:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
@@ -440,8 +439,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P0260R13">P0260R13</a>: C++ Concurrent Queues
 <td>B1
 <br/>B3
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P3179#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2024/P0260#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2024_Telecons:P3179#Library_Evolution_Telecon-2024-12-10">P3179R3 Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2024_Telecons:P0260#Library_Evolution_Telecon-2024-12-10">P0260R1 Minutes</a>
 <td>Inbal Levi
 <td>2024-12-10<br>16:00 to 18:00 UTC<br/>(Note time shifts,<br/>extra long meeting)
 
