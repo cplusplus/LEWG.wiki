@@ -25,8 +25,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
 <td>Fabio Fracassi
 <td>2026-03-03<br>16:00 to 17:30 UTC
 
@@ -38,8 +38,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>BX
 <br/>BX
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2026/PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
 <td>TBD
 <td>2026-03-10<br>15:00 to 16:30 UTC
 
@@ -103,27 +103,27 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>B3 (C++29)
 <br/>B2 (C++29)
 
-<td><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3059#Library_Evolution_Telecon-2025-01-21">P3059</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3364#Library_Evolution_Telecon-2025-01-21">P3364</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P0178#Library-Evolution-2025-01-01">P0178</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2929#Library-Evolution-2025-01-01">P2929</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2769#Library-Evolution-2025-01-01">P2769</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2964#Library-Evolution-2025-01-01">P2964</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2527#Library-Evolution-2025-01-01">P2527</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2956#Library-Evolution-2025-01-01">P2956</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1315#Library_Evolution_2025-01-01">P1315</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1708#Library-Evolution-2025-01-01">P1708</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3094#Library-Evolution-2025-01-01">P3094</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3234#Library-Evolution-2025-01-01">P3234</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2959#Library-Evolution-2025-01-01">P2959</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2967#Library-Evolution-2025-01-01">P2967</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P1144#Library-Evolution-2025-01-01">P1144</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3055#Library-Evolution-2025-01-01">P3055</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P2047#Library-Evolution-2025-01-01">P2047</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3153#Library-Evolution-2025-01-01">P3153</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3135#Library-Evolution-2025-01-01">P3135</a>
-<br/><a href="https://wiki.edg.com/bin/view/Wg21telecons2025/P3047#Library_Evolution_Telecon-2025-01-28">P3047</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:P3059#Library_Evolution_Telecon-2026-01-01">P3059</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3364#Library_Evolution_Telecon-2026-01-01">P3364</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P0178#Library-Evolution-2026-01-01">P0178</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2929#Library-Evolution-2026-01-01">P2929</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2769#Library-Evolution-2026-01-01">P2769</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2964#Library-Evolution-2026-01-01">P2964</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2527#Library-Evolution-2026-01-01">P2527</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2956#Library-Evolution-2026-01-01">P2956</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3234#Library-Evolution-2026-01-01">P3234</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1315#Library_Evolution_2026-01-01">P1315</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1708#Library-Evolution-2026-01-01">P1708</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3094#Library-Evolution-2026-01-01">P3094</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3234#Library-Evolution-2026-01-01">P3234</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2959#Library-Evolution-2026-01-01">P2959</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2967#Library-Evolution-2026-01-01">P2967</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1144#Library-Evolution-2026-01-01">P1144</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3055#Library-Evolution-2026-01-01">P3055</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2047#Library-Evolution-2026-01-01">P2047</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3153#Library-Evolution-2026-01-01">P3153</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3135#Library-Evolution-2026-01-01">P3135</a>
+<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3047#Library_Evolution_Telecon-2026-01-01">P3047</a>
 
 
 <td>TBD
@@ -169,7 +169,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 **First 2026 telecon!**
 <br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
-<br/>(Discuss: <a href="https://wiki.edg.com/bin/view/Wg21kona2025/US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
+<br/>(Discuss: <a href="https://wiki.isocpp.org/2025-11_Kona:US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
 <td><a href="https://wiki.isocpp.org/2026-01-06_LEWG_Telecon">2026-01-06 Minutes</a>
 <td>Andreas Weis
