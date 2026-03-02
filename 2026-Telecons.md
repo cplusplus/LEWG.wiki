@@ -16,7 +16,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>
 
-**C++29**
+**C++26 (feedback only, no binding decisions)**
+<br/><a href="https://wg21.link/P3982R0">P3982R0</a>: Fix meaning of strided_slice::extent for C++26 (related to [PL-007](https://github.com/cplusplus/nbballot/issues/816): 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice)
+<br/>**C++29**
 <br/><a href="https://wg21.link/p3724r3">P3724R3</a>: Integer division (Seen by SG6)
 <br/><a href="https://wg21.link/p3969r0">P3969R0</a>: Fixing std::bit_cast of types with padding bits 
 <br/><a href="https://wg21.link/p3642r4">P3642R4</a>: Carry-less product: std::clmul (Seen by SG6)
