@@ -11,22 +11,19 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
+
 <tr>
 
-<td><a href="https://wg21.link/P3655R3">P3655R3</a>: cstring_view (C++29)
+<td>
+
+**C++29**
+<br/><a href="https://wg21.link/p3724r3">P3724R3</a>: Integer division (Seen by SG6)
+<br/><a href="https://wg21.link/p3969r0">P3969R0</a>: Fixing std::bit_cast of types with padding bits 
+<br/><a href="https://wg21.link/p3642r4">P3642R4</a>: Carry-less product: std::clmul (Seen by SG6)
+<br/><a href="https://wg21.link/p3793r1">P3793R1</a>: Better shifting (Seen by SG6)
+<br/><a href="https://wg21.link/p3772r1">P3772R1</a>: std::simd overloads for bit permutations (Seen by SG6)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026-02-24_LEWG_Telecon">P3655 Minutes</a>
-<td>Andreas Weis
-<td>2026-02-24<br>16:00 to 17:30 UTC
-
-<tr>
-
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-03">PXXXX Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026-03-03_LEWG_Telecon">2026-03-03 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-03-03<br>16:00 to 17:30 UTC
 
@@ -272,5 +269,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 
+<td><a href="https://wg21.link/P3655R3">P3655R3</a>: cstring_view (C++29)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026-02-24_LEWG_Telecon">P3655 Minutes</a>
+<td>Andreas Weis
+<td>2026-02-24<br>16:00 to 17:30 UTC
 
+<tr>
 </table>
