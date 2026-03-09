@@ -16,30 +16,15 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td>
 
-**C++26 (feedback only, no binding decisions)**
-<br/><a href="https://wg21.link/P3982R0">P3982R0</a>: Fix meaning of strided_slice::extent for C++26 (related to [PL-007](https://github.com/cplusplus/nbballot/issues/816): 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice)
-<br/>**C++29**
-<br/><a href="https://wg21.link/p3724r3">P3724R3</a>: Integer division (Seen by SG6)
+**Last telecon before UK (C++29)**
+<br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random
 <br/><a href="https://wg21.link/p3969r0">P3969R0</a>: Fixing std::bit_cast of types with padding bits 
 <br/><a href="https://wg21.link/p3642r4">P3642R4</a>: Carry-less product: std::clmul (Seen by SG6)
 <br/><a href="https://wg21.link/p3793r1">P3793R1</a>: Better shifting (Seen by SG6)
 <br/><a href="https://wg21.link/p3772r1">P3772R1</a>: std::simd overloads for bit permutations (Seen by SG6)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026-03-03_LEWG_Telecon">2026-03-03 Minutes</a>
-<td>Fabio Fracassi
-<td>2026-03-03<br>16:00 to 17:30 UTC
-
-<tr>
-<td>
-
-**Last telecon before UK**
-<br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random (C++29) (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
-<td>BX
-<br/>BX
-<td><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:PXXXX#Library_Evolution_Telecon-2026-03-10">PXXXX Minutes</a>
-<td>TBD
+<td><a href="https://wiki.isocpp.org/2026-03-10_LEWG_Telecon">2026-03-10 Minutes</a>
+<td>Adreas
 <td>2026-03-10<br>15:00 to 16:30 UTC
 
 </table>
@@ -276,6 +261,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.isocpp.org/2026-02-24_LEWG_Telecon">P3655 Minutes</a>
 <td>Andreas Weis
 <td>2026-02-24<br>16:00 to 17:30 UTC
+
+<tr>
+<td>
+
+**C++26 (feedback only, no binding decisions)**
+<br/><a href="https://wg21.link/P3982R0">P3982R0</a>: Fix meaning of strided_slice::extent for C++26 (related to [PL-007](https://github.com/cplusplus/nbballot/issues/816): 23.7.3.7 [mdspan.sub] [mdspan.sub] Define the extent member of the strided_slice)
+<br/>**C++29**
+<br/><a href="https://wg21.link/p3724r3">P3724R3</a>: Integer division (Seen by SG6)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026-03-03_LEWG_Telecon">2026-03-03 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-03-03<br>16:00 to 17:30 UTC
 
 <tr>
 </table>
