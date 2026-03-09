@@ -27,7 +27,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026-03-10_LEWG_Telecon">2026-03-10 Minutes</a>
 <td>Adreas
-<td>2026-03-10<br>15:00 to 16:30 UTC
+<td>2026-03-10<br>16:00 to 17:30 UTC
 
 </table>
 
