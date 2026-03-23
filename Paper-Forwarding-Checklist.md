@@ -4,6 +4,8 @@
    * Examples?
    * Field experience?
       * Implementation experience?
+         * Was implemented in a major lib distribution?
+         *  Were the tests run?
       * Usage experience?
       * Deployment experience?
    * Performance considerations?
