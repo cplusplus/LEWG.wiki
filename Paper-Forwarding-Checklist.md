@@ -1,11 +1,12 @@
 **The following should be reviewed before taking a forwarding poll:**
    * Why this facility should go into the standard library?
    * Discussion of prior art?
-   * Examples?
+   * Examples showing the limitations solved
    * Field experience?
       * Implementation experience?
          * Was implemented in a major lib distribution?
-         *  Were the tests run?
+         * Were the tests run?
+         * Is there's an avaliable link to experiment with?
       * Usage experience?
       * Deployment experience?
    * Performance considerations?
