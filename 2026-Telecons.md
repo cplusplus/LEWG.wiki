@@ -25,7 +25,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/p3793r1">P3793R1</a>: Better shifting (Seen by SG6)
 <br/><a href="https://wg21.link/p3772r1">P3772R1</a>: std::simd overloads for bit permutations (Seen by SG6)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026-03-10_LEWG_Telecon">2026-03-10 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-03-10_Telecon">2026-03-10 Minutes</a>
 <td>Andreas Weis
 <td>2026-03-10<br>16:00 to 17:30 UTC
 
@@ -157,7 +157,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://isocpp.org/files/papers/P3826R3.html">P3826R3</a>: Fix or Remove Sender Algorithm Customization
 <br/>(Discuss: <a href="https://wiki.isocpp.org/2025-11_Kona:US207">US-207</a>, FI-331, CA-358, FR-031, US 202)
 <td>B1
-<td><a href="https://wiki.isocpp.org/2026-01-06_LEWG_Telecon">2026-01-06 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-01-06_Telecon">2026-01-06 Minutes</a>
 <td>Andreas Weis
 <td>2026-01-06<br>16:00 to 17:30 UTC
 
@@ -171,7 +171,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/752">AT 5-183 </a>: 21.4.15p11 [meta.reflection.array] Consistently use std::array return type for reflect_constant_array
 <br/><a href="https://github.com/cplusplus/nbballot/issues/766">US 90-197</a>: 21.4.3p4-5 [meta.define.static] Return reference (not pointer) from define_static_object P3739
 <td>B1
-<td><a href="https://wiki.isocpp.org/2026-01-13_LEWG_Telecon">2026-01-13 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-01-13_Telecon">2026-01-13 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-01-13<br>16:00 to 17:30 UTC
 
@@ -184,7 +184,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/773">US 98-204</a>: 21.4.7p26 [meta.reflection.queries] Replace is_complete_type with throwing assert_is_complete
 <br/><a href="https://github.com/cplusplus/nbballot/issues/740">FR-014-160</a>: 21.4.1 [meta.syn] string_view, span, string, and vector should be structural types
 <td>B1
-<td><a href="https://wiki.isocpp.org/2026-01-20_LEWG_Telecon">2026-01-20 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-01-20_Telecon">2026-01-20 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
 <tr>
@@ -199,7 +199,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/781">US 133-212</a>: 22.4.4.3p2, 5, 8, 12 [tuple.assign] tuple should be trivially copyable as appropriate
 <br/><a href="https://github.com/cplusplus/nbballot/issues/885">FR-030-310</a>: 32.5.7.2 [atomics.ref.ops] std::atomic_ref::address should return uintptr_t ([P3936](https://wg21.link/p3936))
 <td>B1
-<td><a href=https://wiki.isocpp.org/2026-01-27_LEWG_Telecon">2026-01-27 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-01-27_Telecon">2026-01-27 Minutes</a>
 <td>Andreas Weis
 <td>2026-01-27<br>16:00 to 17:30 UTC
 
@@ -215,7 +215,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/959">US 255-384</a>: 33.13.6.5 [task.promise] Use allocator from receiver's environment LWG4335 (Paper: [P3980R0](https://isocpp.org/files/papers/D3980R0.html))
 <br/><a href="https://github.com/cplusplus/nbballot/issues/943">US 238-368</a>: 33.13.5 [exec.task.scheduler] Allow customizations when using task_scheduler LWG4336 (SG1 recommended rejection, [P3927R0](https://open-std.org/JTC1/SC22/WG21/docs/papers/2026/p3927r0.html) is a later paper contains new information)
 <td>B1
-<td><a href="https://wiki.isocpp.org/2026-02-03_LEWG_Telecon">2026-02-03 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-02-03_Telecon">2026-02-03 Minutes</a>
 <td>Andreas Weis
 <td>2026-02-03<br>16:00 to 17:30 UTC
 
@@ -234,7 +234,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/807">US 142-236</a>: 23.3.9.3p4 [hive.capacity] reserve(n) gap between postconditions and throws (LWG Issue: [LWG4379](https://cplusplus.github.io/LWG/issue4379))
 <td>BX
 <br/>BX
-<td><a href="https://wiki.isocpp.org/2026-02-10_LEWG_Telecon">2026-02-10 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-02-10_Telecon">2026-02-10 Minutes</a>
 <td>Inbal Levi
 <td>2026-02-10<br>17:00 to 18:30 UTC
 
@@ -252,7 +252,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://github.com/cplusplus/nbballot/issues/701">US 68-122</a>: 17.9.7p13-15 [propagation] return optional<T&> from exception_ptr_cast (P3739) 
 <br/><a href="https://github.com/cplusplus/nbballot/issues/797">US 149-226</a>: 23.3.16 [inplace.vector] Do not redesign std::inplace_vector inplace_vector
 <td>B1
-<td><a href="https://wiki.isocpp.org/2026-02-17_LEWG_Telecon">2026-02-17 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-02-17_Telecon">2026-02-17 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-02-17<br>16:00 to 17:30 UTC
 
@@ -260,7 +260,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <td><a href="https://wg21.link/P3655R3">P3655R3</a>: cstring_view (C++29)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026-02-24_LEWG_Telecon">P3655 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-02-24_Telecon">P3655 Minutes</a>
 <td>Andreas Weis
 <td>2026-02-24<br>16:00 to 17:30 UTC
 
@@ -272,7 +272,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>**C++29**
 <br/><a href="https://wg21.link/p3724r3">P3724R3</a>: Integer division (Seen by SG6)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026-03-03_LEWG_Telecon">2026-03-03 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-03-03_Telecon">2026-03-03 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-03-03<br>16:00 to 17:30 UTC
 
