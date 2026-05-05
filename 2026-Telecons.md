@@ -269,9 +269,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 **Last telecon before UK (C++29)**
 <br/><a href="https://wg21.link/P3791R0">P3791R0</a>: constexpr (deterministic) random
 <br/><a href="https://wg21.link/p3969r0">P3969R0</a>: Fixing std::bit_cast of types with padding bits
-<br/><a href="https://wg21.link/p3642r4">P3642R4</a>: Carry-less product: std::clmul (Seen by SG6)
 
 **(Overflow)**
+<br/><a href="https://wg21.link/p3642r4">P3642R4</a>: Carry-less product: std::clmul (Seen by SG6)
 <br/><a href="https://wg21.link/p3793r1">P3793R1</a>: Better shifting (Seen by SG6)
 <br/><a href="https://wg21.link/p3772r1">P3772R1</a>: std::simd overloads for bit permutations (Seen by SG6)
 <td>B3
