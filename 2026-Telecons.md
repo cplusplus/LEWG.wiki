@@ -11,7 +11,13 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
+<tr>
+<td><a href="https://wg21.link/P3067R0">P3067R0</a>: Provide predefined simd permute generator functions for common operations (feedback on desirability, no wording)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
+<td>TBD
+<td>2026-07-07<br>16:00 to 17:30 UTC
 </table>
 
 
@@ -28,85 +34,40 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
  
 <tr>
-<td>*<a href="https://wg21.link/P3059R1">P3059R1</a>: Making user-defined constructors of view iterators/sentinels private (fix)*
-<br/><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
-<br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap
-<br/><a href="https://wg21.link/P2929R0">P2929R0</a>: simd_invoke
-<br/><a href="https://wg21.link/P2769R3">P2769R3</a>: get_element customization point object (pending revision)
-<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd
-<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index
-<br/><a href="https://wg21.link/P2956R0">P2956R0</a>: Add saturating library support to std::simd
-<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (related to core discussion)
-<br/><a href="https://wg21.link/P1315R7">P1315R7</a>: secure_clear / memset_explicit (waiting for resolution in LWG/Core)
-<br/><a href="https://wg21.link/P2964R0">P1708R8</a>: Basic Statistics
-<br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string
-<br/><a href="https://wg21.link/P3234R1">P3234R1</a>: Utility to check if a pointer is in a given range (core issues)
-<br/><a href="https://wg21.link/P2959R0">P2959R0</a>: Container Relocation
-<br/><a href="https://wg21.link/P2967R0">P2967R0</a>: Relocation Is A Library Interface
-<br/><a href="https://wg21.link/P1144R10">P1144R10</a>: std::is_trivially_relocatable
-<br/><a href="https://wg21.link/P3055R1">P3055R1</a>: Relax wording to permit relocation optimizations in the STL
-<br/><a href="https://wg21.link/P2047R7">P2047R7</a>: An allocator-aware optional type
-<br/><a href="https://wg21.link/P3153R0">P3153R0</a>: An allocator-aware variant type
-<br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions
-<br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26
+<td><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
+<br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap (Brno)
+<br/><a href="https://wg21.link/P2929R0">P2929R0</a>: chunked_invoke (Brno)
+<br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd (Brno)
+<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (Brno)
+<br/><a href="https://wg21.link/P3234R1">P3234R1</a>: Utility to check if a pointer is in a given range (core issue, unclear if language supports)
+<br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string (Brno)
+<br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions (pending SG1)
+<br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26 (C++29)
+<br/><a href="https://wg21.link/P2769R3">P2769R3</a>: get_element customization point object (needs-revision)
 
 <td>B2
-<br/>B2
-<br/>B2
-<br/>B2
-<br/>B2
-<br/>B2
-<br/>B3
-<br/>B3
-<br/>B3
-<br/>B2
 <br/>B3
 <br/>B3
 <br/>B3
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B2
 <br/>B3
 <br/>B3
-<br/>B3 (C++29)
-<br/>B2 (C++29)
+<br/>B3
 
-<td><a href="https://wiki.isocpp.org/2026_Telecons:P3059#Library_Evolution_Telecon-2026-01-01">P3059</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3364#Library_Evolution_Telecon-2026-01-01">P3364</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P0178#Library-Evolution-2026-01-01">P0178</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2929#Library-Evolution-2026-01-01">P2929</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2769#Library-Evolution-2026-01-01">P2769</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2964#Library-Evolution-2026-01-01">P2964</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2527#Library-Evolution-2026-01-01">P2527</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2956#Library-Evolution-2026-01-01">P2956</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3234#Library-Evolution-2026-01-01">P3234</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1315#Library_Evolution_2026-01-01">P1315</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1708#Library-Evolution-2026-01-01">P1708</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3094#Library-Evolution-2026-01-01">P3094</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3234#Library-Evolution-2026-01-01">P3234</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2959#Library-Evolution-2026-01-01">P2959</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2967#Library-Evolution-2026-01-01">P2967</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P1144#Library-Evolution-2026-01-01">P1144</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3055#Library-Evolution-2026-01-01">P3055</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P2047#Library-Evolution-2026-01-01">P2047</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3153#Library-Evolution-2026-01-01">P3153</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3135#Library-Evolution-2026-01-01">P3135</a>
-<br/><a href="https://wiki.isocpp.org/2026_Telecons:P3047#Library_Evolution_Telecon-2026-01-01">P3047</a>
-
+<td><a href="">P3364 Minutes</a>
+<br/><a href="">P0178 Minutes</a>
+<br/><a href="">P2929 Minutes</a>
+<br/><a href="">P2964 Minutes</a>
+<br/><a href="">P2527 Minutes</a>
+<br/><a href="">P3234 Minutes</a>
+<br/><a href="">P3094 Minutes</a>
+<br/><a href="">P3135 Minutes</a>
+<br/><a href="">P3047 Minutes</a>
+<br/><a href="">P2769 Minutes</a>
 
 <td>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
@@ -170,6 +131,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-01-20_Telecon">2026-01-20 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-01-20<br>16:00 to 17:30 UTC
+
 <tr>
 <td>
 
