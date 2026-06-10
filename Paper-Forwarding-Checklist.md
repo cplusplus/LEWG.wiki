@@ -7,7 +7,7 @@
       * Implementation experience?
          * Was implemented in a major lib distribution?
          * Were the tests run?
-         * Is there's an avaliable link to experiment with?
+         * Is there's an available link to experiment with?
       * Usage experience?
       * Deployment experience?
    * Performance considerations?
