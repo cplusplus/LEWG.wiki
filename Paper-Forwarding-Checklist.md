@@ -1,6 +1,6 @@
 **The following should be reviewed before taking a forwarding poll:**
 
-   * Why this facility should go into the standard library?
+   * Why this facility should go into the standard library, and under which header?
    * Discussion of prior art?
    * Examples showing the limitations solved
    * Field experience?
