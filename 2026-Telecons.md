@@ -13,11 +13,36 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3067R0">P3067R0</a>: Provide predefined simd permute generator functions for common operations (feedback on desirability, no wording)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
 <td>TBD
 <td>2026-07-07<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-14_Telecon">2026-07-14 Minutes</a>
+<td>TBD
+<td>2026-07-14<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-21_Telecon">2026-07-21 Minutes</a>
+<td>TBD
+<td>2026-07-21<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-28_Telecon">2026-07-28 Minutes</a>
+<td>TBD
+<td>2026-07-28<br>16:00 to 17:30 UTC
+
 </table>
 
 
