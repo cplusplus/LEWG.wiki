@@ -20,18 +20,18 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P2249R6">P2249R6</a>: Mixed comparisons for smart pointers (tentative)
-<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required)
-<br/><a href="https://wg21.link/P0870R7">P0870R7</a>: A proposal for a type trait to detect narrowing conversions (metafunction) (tentative)
+<td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors (tentative)
+<br/><a href="https://wg21.link/P2848R1">P2848R1</a>: std::is_uniqued (forwarded by SG9) (tentative)
+<br/><a href="https://wg21.link/P3216R2">P3216R2</a>: views::slice (forwarded by SG9) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-14_Telecon">2026-07-14 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-07-14<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors
-<br/><a href="https://wg21.link/P2848R1">P2848R1</a>: std::is_uniqued (forwarded by SG9)
-<br/><a href="https://wg21.link/P3216R2">P3216R2</a>: views::slice (forwarded by SG9)
+<td><a href="https://wg21.link/P2249R6">P2249R6</a>: Mixed comparisons for smart pointers (tentative)
+<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
+<br/><a href="https://wg21.link/P0870R7">P0870R7</a>: A proposal for a type trait to detect narrowing conversions (metafunction) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-21_Telecon">2026-07-21 Minutes</a>
 <td>Andreas Weis
