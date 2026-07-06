@@ -56,7 +56,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3928R0">P3928R0</a>: static_sized_range (tentative, pending R1) (addresses [LWG4108](https://github.com/cplusplus/papers/issues/2017))
+<td><a href="https://wg21.link/P3928R0">P3928R0</a>: static_sized_range (tentative, pending R1) (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
