@@ -38,8 +38,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-07-21<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3230R2">P3230R2</a>: views::unchecked_(take|drop) (forwarded by SG9)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3230R2">P3230R2</a>: views::unchecked_(take|drop) (forwarded by SG9) (tentative)
+<br/><a href="https://wg21.link/P3139R1">P3139R1</a>: Pointer cast for unique_ptr (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-28_Telecon">2026-07-28 Minutes</a>
 <td>Inbal Levi
@@ -47,8 +47,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
+<br/><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
 <td>Fabio Fracassi
@@ -56,7 +56,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3928R0">P3928R0</a>: static_sized_range (tentative, pending R1)
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
