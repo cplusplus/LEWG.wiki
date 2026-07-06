@@ -15,33 +15,79 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P3067R0">P3067R0</a>: Provide predefined simd permute generator functions for common operations (feedback on desirability, no wording)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
-<td>TBD
+<td>Inbal Levi
 <td>2026-07-07<br>16:00 to 17:30 UTC
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P2249R6">P2249R6</a>: Mixed comparisons for smart pointers (tentative)
+<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required)
+<br/><a href="https://wg21.link/P0870R7">P0870R7</a>: A proposal for a type trait to detect narrowing conversions (metafunction) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-14_Telecon">2026-07-14 Minutes</a>
-<td>TBD
+<td>Fabio Fracassi
 <td>2026-07-14<br>16:00 to 17:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors
+<br/><a href="https://wg21.link/P2848R1">P2848R1</a>: std::is_uniqued (forwarded by SG9)
+<br/><a href="https://wg21.link/P3216R2">P3216R2</a>: views::slice (forwarded by SG9)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-21_Telecon">2026-07-21 Minutes</a>
-<td>TBD
+<td>Andreas Weis
 <td>2026-07-21<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/P3230R2">P3230R2</a>: views::unchecked_(take|drop) (forwarded by SG9)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-28_Telecon">2026-07-28 Minutes</a>
+<td>Inbal Levi
+<td>2026-07-28<br>16:00 to 17:30 UTC
+
 
 <tr>
 <td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-28_Telecon">2026-07-28 Minutes</a>
-<td>TBD
-<td>2026-07-28<br>16:00 to 17:30 UTC
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-08-04<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
+<td>Andreas Weis
+<td>2026-08-11<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P0260R20">P0260R20</a>: Concurrent Queues (public concepts)
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Concurrent Queues Interface Usage
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-18_Telecon">2026-08-18 Minutes</a>
+<td>Inbal Levi
+<td>2026-08-18<br>16:00 to 17:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-25_Telecon">2026-08-25 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-08-25<br>16:00 to 17:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-09-01<br>16:00 to 17:30 UTC
 
 </table>
 
