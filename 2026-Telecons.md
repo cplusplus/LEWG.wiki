@@ -13,6 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3067R0">P3067R0</a>: Provide predefined simd permute generator functions for common operations (feedback on desirability, no wording)
+<br/><a href="https://wg21.link/P2964R4">P2964R4</a>: Allowing user-defined types in std::simd (update only)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
 <td>Inbal Levi
