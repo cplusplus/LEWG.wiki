@@ -96,6 +96,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 ## [Unscheduled](https://github.com/cplusplus/papers/issues?q=is%3Aissue+is%3Aopen+label%3ALEWG+-label%3Aneeds-revision+label%3Aready-for-library-evolution-meeting-review+-label%3Ascheduled-for-library-evolution+-label%3Alibrary-evolution-deferred)
 
+NOTE: This is partial list only, papers are added from github.
+
 <table>
 
 <tr>
