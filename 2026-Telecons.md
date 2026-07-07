@@ -87,7 +87,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
-<td>Fabio Fracassi
+<td>Andreas Weis
 <td>2026-09-01<br>15:00 to 16:30 UTC
 
 </table>
