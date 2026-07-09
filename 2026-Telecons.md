@@ -11,14 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3067R0">P3067R0</a>: Provide predefined simd permute generator functions for common operations (feedback on desirability, no wording)
-<br/><a href="https://wg21.link/P2964R4">P2964R4</a>: Allowing user-defined types in std::simd (update only)
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
-<td>Inbal Levi
-<td>2026-07-07<br>15:00 to 16:30 UTC
-
 
 <tr>
 <td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors (tentative)
@@ -315,4 +307,14 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td>Andreas Weis
 <td>2026-03-10<br>16:00 to 17:30 UTC
 <tr>
+
+
+<tr>
+<td><a href="https://wg21.link/P3067R0">P3067R0</a>: Provide predefined simd permute generator functions for common operations (feedback on desirability, no wording)
+<br/><a href="https://wg21.link/P2964R4">P2964R4</a>: Allowing user-defined types in std::simd (update only)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
+<td>Inbal Levi
+<td>2026-07-07<br>15:00 to 16:30 UTC
+
 </table>
