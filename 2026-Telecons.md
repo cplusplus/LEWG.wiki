@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2848R1">P2848R1</a>: std::is_uniqued (forwarded by SG9)
-<br/><a href="https://wg21.link/P3216R2">P3216R2</a>: views::slice (forwarded by SG9) (tentative)
+<br/><a href="https://wg21.link/P3216R2">P3216R2</a>: views::slice (forwarded by SG9)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-14_Telecon">2026-07-14 Minutes</a>
 <td>Fabio Fracassi
