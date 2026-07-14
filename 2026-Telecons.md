@@ -23,7 +23,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <tr>
 <td><a href="https://wg21.link/P2249R6">P2249R6</a>: Mixed comparisons for smart pointers (tentative)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
-<br/><a href="https://wg21.link/P0870R7">P0870R7</a>: A proposal for a type trait to detect narrowing conversions (metafunction) (tentative)
+<br/><a href="https://wg21.link/P0870R8">P0870R8</a>: A proposal for a type trait to detect narrowing conversions (metafunction)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-21_Telecon">2026-07-21 Minutes</a>
 <td>Andreas Weis
