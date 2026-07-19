@@ -12,18 +12,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-<tr>
-<td><a href="https://wg21.link/P2848R1">P2848R1</a>: std::is_uniqued (forwarded by SG9)
-<br/><a href="https://isocpp.org/files/papers/P3216R3.html">P3216R3</a>: views::slice (forwarded by SG9)
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-14_Telecon">2026-07-14 Minutes</a>
-<td>Fabio Fracassi
-<td>2026-07-14<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P0870R8">P0870R8</a>: A proposal for a type trait to detect narrowing conversions (add reflection metafunction?)
 <br/><a href="https://wg21.link/P2249R6">P2249R6</a>: Mixed comparisons for smart pointers
-<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-21_Telecon">2026-07-21 Minutes</a>
 <td>Andreas Weis
@@ -42,6 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors
 <br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
 <br/><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9) (tentative)
+<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
 <td>Fabio Fracassi
@@ -316,5 +309,14 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-07_Telecon">2026-07-07 Minutes</a>
 <td>Inbal Levi
 <td>2026-07-07<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P2848R1">P2848R1</a>: std::is_uniqued (forwarded by SG9)
+<br/><a href="https://isocpp.org/files/papers/P3216R3.html">P3216R3</a>: views::slice (forwarded by SG9)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-14_Telecon">2026-07-14 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-07-14<br>15:00 to 16:30 UTC
 
 </table>
