@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-07-21<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3230R2">P3230R2</a>: views::unchecked_(take|drop) (forwarded by SG9) (tentative)
+<td><a href="https://wg21.link/P3230R3">P3230R3</a>: views::unchecked_(take|drop) (forwarded by SG9)
 <br/><a href="https://wg21.link/P3139R1">P3139R1</a>: Pointer cast for unique_ptr (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-28_Telecon">2026-07-28 Minutes</a>
