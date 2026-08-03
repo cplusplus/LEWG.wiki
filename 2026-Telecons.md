@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors
-<br/><a href="https://wg21.link/P3139R1">P3139R1</a>: Pointer cast for unique_ptr (tentative)
+<br/><a href="https://wg21.link/P3139R1">P3139R1</a>: Pointer cast for unique_ptr
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
 <td>Fabio Fracassi
