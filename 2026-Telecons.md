@@ -21,7 +21,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3928R0">P3928R0</a>: static_sized_range (tentative, pending R1) (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>)
+<td><a href="https://wg21.link/P3928R1">P3928R1</a>: static_sized_range (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>) (tentative)
 <br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
 <td>B3
