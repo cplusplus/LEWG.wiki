@@ -12,17 +12,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors
-<br/><a href="https://wg21.link/P3139R1">P3139R1</a>: Pointer cast for unique_ptr
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
-<td>Fabio Fracassi
-<td>2026-08-04<br>15:00 to 16:30 UTC
-
-
-<tr>
-<td><a href="https://wg21.link/P3928R1">P3928R1</a>: static_sized_range (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>) (tentative)
-<br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
+<td><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9)
+<br/><a href="https://wg21.link/P3928R1">P3928R1</a>: static_sized_range (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>) (tentative)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
@@ -40,8 +31,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9) (tentative)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-25_Telecon">2026-08-25 Minutes</a>
 <td>Fabio Fracassi
@@ -49,7 +39,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<br/><br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
 <td>Andreas Weis
@@ -313,5 +303,14 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-07-28_Telecon">2026-07-28 Minutes</a>
 <td>Inbal Levi
 <td>2026-07-28<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P2689R3">P2689R3</a>: Atomic Refs Bound to Memory Orderings & Atomic Accessors
+<br/><a href="https://wg21.link/P3139R1">P3139R1</a>: Pointer cast for unique_ptr
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-08-04<br>15:00 to 16:30 UTC
 
 </table>
