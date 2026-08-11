@@ -13,7 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9)
-<br/><a href="https://wg21.link/P3928R1">P3928R1</a>: static_sized_range (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
 <td>Andreas Weis
@@ -21,8 +20,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P0260R20">P0260R20</a>: Concurrent Queues (public concepts)
-<br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: Concurrent Queues Interface Usage
+<td><a href="https://wg21.link/P0260R20">P0260R20</a>: Concurrent Queues (make concepts non expo-only)
+<br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-18_Telecon">2026-08-18 Minutes</a>
 <td>Inbal Levi
@@ -30,7 +29,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3928R1">P3928R1</a>: static_sized_range (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-25_Telecon">2026-08-25 Minutes</a>
