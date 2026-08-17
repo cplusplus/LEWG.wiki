@@ -11,13 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9)
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
-<td>Andreas Weis
-<td>2026-08-11<br>15:00 to 16:30 UTC
-
 
 <tr>
 <td><a href="https://wg21.link/P0260R20">P0260R20</a>: Concurrent Queues (make concepts non expo-only)
@@ -311,5 +304,13 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-04_Telecon">2026-08-04 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-08-04<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3351R4">P3351R4</a>: views::scan (forwarded by SG9)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
+<td>Andreas Weis
+<td>2026-08-11<br>15:00 to 16:30 UTC
 
 </table>
