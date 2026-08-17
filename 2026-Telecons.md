@@ -30,8 +30,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-08-25<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
+<td><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (forwarded by SG1) (tentative)
+<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul (tentaive)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
 <td>Andreas Weis
