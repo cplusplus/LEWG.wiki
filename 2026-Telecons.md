@@ -31,11 +31,84 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
+<br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
 <td>Andreas Weis
 <td>2026-09-01<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
+<td>Inbal Levi
+<td>2026-09-08<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-15 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-09-15<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-22 Minutes</a>
+<td>Andreas Weis
+<td>2026-09-22<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-29 Minutes</a>
+<td>Inbal Levi
+<td>2026-09-29<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-06 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-10-06<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-13 Minutes</a>
+<td>Andreas Weis
+<td>2026-10-13<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-09-29 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-10-20<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>**(Last telecon before Rio!)**
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-06 Minutes</a>
+<td>Inbal Levi
+<td>2026-10-27<br>15:00 to 16:30 UTC
 
 </table>
 
