@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P0260R20">P0260R20</a>: Concurrent Queues (make concepts non expo-only)
+<td><a href="https://isocpp.org/files/papers/P0260R21.html">P0260R21</a>: Concurrent Queues (make concepts non expo-only (<a href="https://isocpp.org/files/papers/P4350R0.pdf">P4350R0</a>: presentation))
 <br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-18_Telecon">2026-08-18 Minutes</a>
