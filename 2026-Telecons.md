@@ -14,7 +14,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://isocpp.org/files/papers/P0260R21.html">P0260R21</a>: Concurrent Queues (make concepts non expo-only (<a href="https://isocpp.org/files/papers/P4350R0.pdf">P4350R0</a>: presentation))
-<br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-18_Telecon">2026-08-18 Minutes</a>
 <td>Inbal Levi
@@ -76,7 +75,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue (pending SG1)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-06 Minutes</a>
 <td>Fabio Fracassi
