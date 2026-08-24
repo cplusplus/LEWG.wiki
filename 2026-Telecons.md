@@ -12,17 +12,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-<tr>
-<td><a href="https://isocpp.org/files/papers/P0260R21.html">P0260R21</a>: Concurrent Queues (make concepts non expo-only (<a href="https://isocpp.org/files/papers/P4350R0.pdf">P4350R0</a>: presentation))
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-18_Telecon">2026-08-18 Minutes</a>
-<td>Inbal Levi
-<td>2026-08-18<br>15:00 to 16:30 UTC
-
 
 <tr>
 <td><a href="https://wg21.link/P3928R1">P3928R1</a>: static_sized_range (addresses <a href="https://github.com/cplusplus/papers/issues/2017">LWG4108</a>)
-<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required) (tentative)
+<br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (is required)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-25_Telecon">2026-08-25 Minutes</a>
 <td>Fabio Fracassi
@@ -384,5 +377,14 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-11_Telecon">2026-08-11 Minutes</a>
 <td>Andreas Weis
 <td>2026-08-11<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/P0260R21.html">P0260R21</a>: Concurrent Queues (make concepts non expo-only (<a href="https://isocpp.org/files/papers/P4350R0.pdf">P4350R0</a>: presentation))
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-18_Telecon">2026-08-18 Minutes</a>
+<td>Inbal Levi
+<td>2026-08-18<br>15:00 to 16:30 UTC
+
 
 </table>
