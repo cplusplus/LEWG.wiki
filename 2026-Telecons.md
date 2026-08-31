@@ -14,8 +14,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul
-<br/><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (forwarded by SG1) (tentative)
+<td><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (forwarded by SG1)
+<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
 <td>Andreas Weis
@@ -30,23 +30,21 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-09-08<br>15:00 to 16:30 UTC
 
 
+ 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3385R8">P3385R8</a>: Attributes reflection (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-15 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-09-15<br>15:00 to 16:30 UTC
 
-
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan (tentative)
+<br/><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-22 Minutes</a>
 <td>Andreas Weis
 <td>2026-09-22<br>15:00 to 16:30 UTC
-
  
 <tr>
 <td><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (tentative)
@@ -57,9 +55,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2026-09-29<br>15:00 to 16:30 UTC
 
-
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3440R3">P3440R3</a>: Add n_elements named constructor to std::simd (tentative)
 <br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue (pending SG1)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-06 Minutes</a>
