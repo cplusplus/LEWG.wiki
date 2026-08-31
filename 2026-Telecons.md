@@ -12,7 +12,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 
-
 <tr>
 <td><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (wording approved by SG1)
 <br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul
@@ -23,6 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for discard) (tentative)
+<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (changes applied) (tentative)
 <br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
@@ -55,8 +55,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2026-09-29<br>15:00 to 16:30 UTC
 
+
 <tr>
 <td><a href="https://wg21.link/P3440R3">P3440R3</a>: Add n_elements named constructor to std::simd (tentative)
+<br/><a href="https://wg21.link/P3643R2">P3643R2</a>: std::to_signed and std::to_unsigned
 <br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue (pending SG1)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-06 Minutes</a>
