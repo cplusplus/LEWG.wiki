@@ -11,9 +11,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3290R0">P3290R0</a>: Integrating Existing Assertions With Contracts (tentative)
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-05_Telecon">2027-01-05 Minutes</a>
