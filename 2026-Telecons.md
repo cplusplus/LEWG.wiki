@@ -21,10 +21,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Andreas Weis
 <td>2026-09-01<br>15:00 to 16:30 UTC
 
-
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for discard) (tentative)
+<br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
 <td>Inbal Levi
@@ -48,10 +47,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Andreas Weis
 <td>2026-09-22<br>15:00 to 16:30 UTC
 
-
+ 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (tentative)
+<br/><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area (tentative)
+<br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-29 Minutes</a>
 <td>Inbal Levi
