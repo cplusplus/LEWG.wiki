@@ -99,6 +99,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/>See: <a href="https://github.com/cplusplus/LEWG/wiki/2027-Telecons">2027 Telecons</a>: TBD
 <td>B3
 <td>
+<td>
 <td>2027-01-05<br>15:00 to 16:30 UTC
 
 </table>
