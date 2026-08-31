@@ -94,6 +94,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Inbal Levi
 <td>2026-10-27<br>15:00 to 16:30 UTC
 
+
+<tr>
+<td>**First meeting of 2027**
+<br/>See: <a href="https://github.com/cplusplus/LEWG/wiki/2027-Telecons">2027 Telecons</a>: TBD
+<td>B3
+<td>
+<td>2027-01-05<br>15:00 to 16:30 UTC
+
 </table>
 
 
