@@ -88,7 +88,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**First meeting of 2027**
-<br/>See: <a href="https://github.com/cplusplus/LEWG/wiki/2027-Telecons">2027 Telecons</a>: TBD
+<br/>See: <a href="https://github.com/cplusplus/LEWG/wiki/2027-Telecons">2027 Telecons</a>
 <td>B3
 <td>
 <td>
