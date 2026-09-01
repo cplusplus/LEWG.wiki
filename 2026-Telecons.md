@@ -13,14 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (wording approved by SG1)
-<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
-<td>Andreas Weis
-<td>2026-09-01<br>15:00 to 16:30 UTC
-
-<tr>
 <td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for discard) (tentative)
 <br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (changes applied)
 <br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map (tentative)
@@ -394,6 +386,15 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-08-25_Telecon">2026-08-25 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-08-25<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3255R2">P3255R2</a>: Expose whether atomic notifying operations are lock-free (wording approved by SG1)
+<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
+<td>Andreas Weis
+<td>2026-09-01<br>15:00 to 16:30 UTC
 
 
 </table>
