@@ -13,14 +13,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for discard) (tentative)
-<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (changes applied)
-<br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map (tentative)
+<td>
+<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul (continue)
+<br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map
+<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (time permits)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
 <td>Inbal Levi
 <td>2026-09-08<br>15:00 to 16:30 UTC
-
 
  
 <tr>
@@ -31,7 +31,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-09-15<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan (tentative)
+<td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for closing) (tentative)
+<br/><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan (tentative)
 <br/><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-22 Minutes</a>
