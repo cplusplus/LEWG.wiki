@@ -21,10 +21,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
  
 <tr>
-<td><a href="https://wg21.link/P3385R8">P3385R8</a>: Attributes reflection (tentative)
-<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (tentative)
+<td><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-15 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-22_Telecon">2026-09-22 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-09-22<br>15:00 to 16:30 UTC
 
@@ -33,7 +33,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan (tentative)
 <br/><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals (tentative)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-22 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-29_Telecon">2026-09-29 Minutes</a>
 <td>Andreas Weis
 <td>2026-09-29<br>15:00 to 16:30 UTC
  
@@ -42,7 +42,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area (tentative)
 <br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range (tentative)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-29 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-06_Telecon">2026-10-06 Minutes</a>
 <td>Inbal Levi
 <td>2026-10-06<br>15:00 to 16:30 UTC
 
@@ -52,7 +52,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P3643R2">P3643R2</a>: std::to_signed and std::to_unsigned
 <br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue (pending SG1)
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-06 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-13_Telecon">2026-10-13 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-10-13<br>15:00 to 16:30 UTC
 
@@ -61,10 +61,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-13 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-10-20 Minutes</a>
 <td>Andreas Weis
 <td>2026-10-20<br>15:00 to 16:30 UTC
-
 
 
 <tr>
@@ -72,7 +71,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-06 Minutes</a>
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-27 Minutes</a>
 <td>Inbal Levi
 <td>2026-10-27<br>16:00 to 17:30 UTC <br/>**NOTE: Time shift**
 
