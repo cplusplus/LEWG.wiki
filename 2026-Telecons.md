@@ -73,7 +73,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-06 Minutes</a>
 <td>Inbal Levi
-<td>2026-10-27<br>15:00 to 16:30 UTC
+<td>2026-10-27<br>16:00 to 17:30 UTC <br/>**NOTE: Time shift**
 
 
 <tr>
@@ -82,7 +82,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td>
 <td>
-<td>2027-01-05<br>15:00 to 16:30 UTC
+<td>2027-01-05<br>16:00 to 17:30 UTC
 
 </table>
 
