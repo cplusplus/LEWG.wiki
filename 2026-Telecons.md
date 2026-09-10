@@ -22,6 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 <tr>
 <td><a href="https://wg21.link/P3385R8">P3385R8</a>: Attributes reflection (tentative)
+<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-15 Minutes</a>
 <td>Fabio Fracassi
@@ -391,7 +392,6 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td>
 <br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul (continue)
 <br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map
-<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (time permits)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
 <td>Inbal Levi
