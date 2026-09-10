@@ -13,14 +13,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td>
-<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul (continue)
-<br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map
-<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (time permits)
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
-<td>Inbal Levi
-<td>2026-09-08<br>15:00 to 16:30 UTC
+<td>Skipped due to CppCon 2026
+<td>-
+<td>-
+<td>-
+<td>2026-09-15<br>15:00 to 16:30 UTC
 
  
 <tr>
@@ -28,7 +25,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-15 Minutes</a>
 <td>Fabio Fracassi
-<td>2026-09-15<br>15:00 to 16:30 UTC
+<td>2026-09-22<br>15:00 to 16:30 UTC
 
 <tr>
 <td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for closing) (tentative)
@@ -37,7 +34,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-09-22 Minutes</a>
 <td>Andreas Weis
-<td>2026-09-22<br>15:00 to 16:30 UTC
+<td>2026-09-29<br>15:00 to 16:30 UTC
  
 <tr>
 <td><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (tentative)
@@ -46,7 +43,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-29 Minutes</a>
 <td>Inbal Levi
-<td>2026-09-29<br>15:00 to 16:30 UTC
+<td>2026-10-06<br>15:00 to 16:30 UTC
 
 
 <tr>
@@ -56,7 +53,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-06 Minutes</a>
 <td>Fabio Fracassi
-<td>2026-10-06<br>15:00 to 16:30 UTC
+<td>2026-10-13<br>15:00 to 16:30 UTC
 
 
 <tr>
@@ -65,16 +62,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-15_Telecon">2026-10-13 Minutes</a>
 <td>Andreas Weis
-<td>2026-10-13<br>15:00 to 16:30 UTC
-
-
-<tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-09-29 Minutes</a>
-<td>Fabio Fracassi
 <td>2026-10-20<br>15:00 to 16:30 UTC
+
 
 
 <tr>
@@ -396,6 +385,17 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-01_Telecon">2026-09-01 Minutes</a>
 <td>Andreas Weis
 <td>2026-09-01<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>
+<br/><a href="https://wg21.link/P3642R6">P3642R6</a>: Carry-less product: std::clmul (continue)
+<br/><a href="https://wg21.link/P3211R2">P3211R2</a>: views::flat_map
+<br/><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits (time permits)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-08_Telecon">2026-09-08 Minutes</a>
+<td>Inbal Levi
+<td>2026-09-08<br>15:00 to 16:30 UTC
 
 
 </table>
