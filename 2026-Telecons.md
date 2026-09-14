@@ -22,15 +22,14 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 <tr>
 <td><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for closing) (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-22_Telecon">2026-09-22 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-09-22<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for closing) (tentative)
-<br/><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan (tentative)
+<td><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan (tentative)
 <br/><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals (tentative)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-29_Telecon">2026-09-29 Minutes</a>
