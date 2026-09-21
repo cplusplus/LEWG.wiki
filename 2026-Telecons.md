@@ -22,7 +22,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 <tr>
 <td><a href="https://wg21.link/P3969R2">P3969R2</a>: Fixing std::bit_cast of types with padding bits
-<br/><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for closing) (tentative)
+<br/><a href="https://wg21.link/P3216R4">P3216R4</a>: views::slice (author advocate for closing)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-22_Telecon">2026-09-22 Minutes</a>
 <td>Fabio Fracassi
