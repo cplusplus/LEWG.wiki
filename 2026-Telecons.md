@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals
+<td><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals ([R2](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p0085r2.html) contains relevant impact)
 <br/><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-29_Telecon">2026-09-29 Minutes</a>
