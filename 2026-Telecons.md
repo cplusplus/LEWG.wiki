@@ -21,9 +21,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2026-09-29<br>15:00 to 16:30 UTC
  
 <tr>
-<td><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (tentative)
-<br/><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area (tentative)
+<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area (tentative)
 <br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range (tentative)
+<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (tentative) (info)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-06_Telecon">2026-10-06 Minutes</a>
 <td>Inbal Levi
