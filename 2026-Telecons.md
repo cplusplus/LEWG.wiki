@@ -10,20 +10,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Minutes
 <th>Chair
 <th>Date & Time
-
-
-<tr>
-<td><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals (See <a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p0085r2.html">R2</a> as well)
-<br/><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-29_Telecon">2026-09-29 Minutes</a>
-<td>Andreas Weis
-<td>2026-09-29<br>15:00 to 16:30 UTC
  
 <tr>
-<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area (tentative)
-<br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range (tentative)
-<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (tentative) (info)
+<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area
+<br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range
+<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (info)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-06_Telecon">2026-10-06 Minutes</a>
 <td>Inbal Levi
@@ -395,5 +386,14 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-22_Telecon">2026-09-22 Minutes</a>
 <td>Fabio Fracassi
 <td>2026-09-22<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P0085R3">P0085R3</a>: Oo... adding a coherent character sequence to begin octal-literals (See <a href="https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2025/p0085r2.html">R2</a> as well)
+<br/><a href="https://wg21.link/P3351R5">P3351R5</a>: views::scan
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-29_Telecon">2026-09-29 Minutes</a>
+<td>Andreas Weis
+<td>2026-09-29<br>15:00 to 16:30 UTC
 
 </table>
