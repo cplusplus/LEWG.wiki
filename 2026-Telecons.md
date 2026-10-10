@@ -11,20 +11,10 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
  
-<tr>
-<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area
-<br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range
-<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (info)
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-06_Telecon">2026-10-06 Minutes</a>
-<td>Inbal Levi
-<td>2026-10-06<br>15:00 to 16:30 UTC
-
 
 <tr>
 <td><a href="https://wg21.link/P3440R3">P3440R3</a>: Add n_elements named constructor to std::simd (tentative)
 <br/><a href="https://wg21.link/P3643R2">P3643R2</a>: std::to_signed and std::to_unsigned
-<br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue (pending SG1)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-13_Telecon">2026-10-13 Minutes</a>
 <td>Fabio Fracassi
@@ -76,6 +66,7 @@ NOTE: This is partial list only and may not be up to date, papers are added from
  
 <tr>
 <td><a href="https://wg21.link/P3364R0">P3364R0</a>: Remove deprecated function u8path (pending SG16)
+<br/><a href="https://wg21.link/P4295R0">P4295R0</a>: Single Ends for C++ Concurrent Queue (pending SG1)
 <br/><a href="https://wg21.link/P0178R0">P0178R0</a>: Allocators and swap (Brno)
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: chunked_invoke (Brno)
 <br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd (Brno)
@@ -87,6 +78,7 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <br/><a href="https://wg21.link/P2769R3">P2769R3</a>: get_element customization point object (needs-revision)
 
 <td>B2
+<br/>B2
 <br/>B3
 <br/>B3
 <br/>B3
@@ -98,6 +90,7 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <br/>B3
 
 <td><a href="">P3364 Minutes</a>
+<br/><a href="">P4295 Minutes</a>
 <br/><a href="">P0178 Minutes</a>
 <br/><a href="">P2929 Minutes</a>
 <br/><a href="">P2964 Minutes</a>
@@ -109,6 +102,7 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <br/><a href="">P2769 Minutes</a>
 
 <td>TBD
+<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
@@ -394,5 +388,15 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-09-29_Telecon">2026-09-29 Minutes</a>
 <td>Andreas Weis
 <td>2026-09-29<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area
+<br/><a href="https://wg21.link/P3952R0">P3952R0</a>: is_pointer_in_range
+<br/><a href="https://wg21.link/P3234R0">P3234R0</a>: Utility to check if a pointer is in a given range (info)
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-06_Telecon">2026-10-06 Minutes</a>
+<td>Inbal Levi
+<td>2026-10-06<br>15:00 to 16:30 UTC
 
 </table>
