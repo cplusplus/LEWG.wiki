@@ -71,7 +71,6 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <br/><a href="https://wg21.link/P2929R0">P2929R0</a>: chunked_invoke (Brno)
 <br/><a href="https://wg21.link/P2964R0">P2964R0</a>: Allowing user-defined types in std::simd (Brno)
 <br/><a href="https://wg21.link/P2527R3">P2527R3</a>: std::variant_alternative_index and std::tuple_element_index (Brno)
-<br/><a href="https://wg21.link/P3234R1">P3234R1</a>: Utility to check if a pointer is in a given range (core issue, unclear if language supports)
 <br/><a href="https://wg21.link/P3094R5">P3094R5<a/>: std::basic_fixed_string (Brno)
 <br/><a href="https://wg21.link/P2781R4">P3135R0</a>: Hazard Pointer Extensions (pending SG1)
 <br/><a href="https://wg21.link/P3047R0">P3047R0</a>: Remove deprecated namespace `relops` from C++26 (C++29)
@@ -87,7 +86,6 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <br/>B3
 <br/>B3
 <br/>B3
-<br/>B3
 
 <td><a href="">P3364 Minutes</a>
 <br/><a href="">P4295 Minutes</a>
@@ -95,14 +93,12 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <br/><a href="">P2929 Minutes</a>
 <br/><a href="">P2964 Minutes</a>
 <br/><a href="">P2527 Minutes</a>
-<br/><a href="">P3234 Minutes</a>
 <br/><a href="">P3094 Minutes</a>
 <br/><a href="">P3135 Minutes</a>
 <br/><a href="">P3047 Minutes</a>
 <br/><a href="">P2769 Minutes</a>
 
 <td>TBD
-<br/>TBD
 <br/>TBD
 <br/>TBD
 <br/>TBD
