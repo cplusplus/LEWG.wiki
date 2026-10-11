@@ -14,7 +14,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td><a href="https://wg21.link/P3440R3">P3440R3</a>: Add n_elements named constructor to std::simd
-<br/><a href="https://wg21.link/P3643R2">P3643R2</a>: std::to_signed and std::to_unsigned
+<br/><a href="https://isocpp.org/files/papers/P3643R4.html">P3643R4</a>: std::to_signed and std::to_unsigned
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-13_Telecon">2026-10-13 Minutes</a>
 <td>Fabio Fracassi
