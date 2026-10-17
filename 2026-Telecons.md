@@ -13,15 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 
 <tr>
-<td><a href="https://wg21.link/P3440R3">P3440R3</a>: Add mask_from_count function to std::simd
-<br/><a href="https://isocpp.org/files/papers/P3643R4.html">P3643R4</a>: std::to_signed and std::to_unsigned
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-13_Telecon">2026-10-13 Minutes</a>
-<td>Fabio Fracassi
-<td>2026-10-13<br>15:00 to 16:30 UTC
-
-
-<tr>
 <td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-10-20 Minutes</a>
@@ -394,5 +385,15 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-06_Telecon">2026-10-06 Minutes</a>
 <td>Inbal Levi
 <td>2026-10-06<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td><a href="https://wg21.link/P3440R3">P3440R3</a>: Add mask_from_count function to std::simd
+<br/><a href="https://isocpp.org/files/papers/P3643R4.html">P3643R4</a>: std::to_signed and std::to_unsigned
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-13_Telecon">2026-10-13 Minutes</a>
+<td>Fabio Fracassi
+<td>2026-10-13<br>15:00 to 16:30 UTC
+
 
 </table>
