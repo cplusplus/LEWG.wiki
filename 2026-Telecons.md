@@ -13,7 +13,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 
 <tr>
-<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area
+<td><a href="https://wg21.link/P3852R1">P3852R1</a>: constexpr is_pointer_within memory area (P3852R3 will be updated)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-10-20 Minutes</a>
 <td>Andreas Weis
