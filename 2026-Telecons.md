@@ -13,14 +13,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
  
 
 <tr>
-<td><a href="https://isocpp.org/files/papers/D3852R4.html">D3852R4</a>: constexpr is_pointer_within memory area
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-10-20 Minutes</a>
-<td>Andreas Weis
-<td>2026-10-20<br>15:00 to 16:30 UTC
-
-
-<tr>
 <td>**(Last telecon before Rio!)**
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
@@ -395,5 +387,13 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td>Fabio Fracassi
 <td>2026-10-13<br>15:00 to 16:30 UTC
 
+
+
+<tr>
+<td><a href="https://isocpp.org/files/papers/D3852R4.html">D3852R4</a>: constexpr is_pointer_within memory area
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-10-20 Minutes</a>
+<td>Andreas Weis
+<td>2026-10-20<br>15:00 to 16:30 UTC
 
 </table>
