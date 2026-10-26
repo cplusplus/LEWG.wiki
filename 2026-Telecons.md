@@ -12,7 +12,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Date & Time
 
 <tr>
-<td>**Rio schedule & Policies (Last telecon before Rio!)**
+<td>**Rio schedule & Policies**
 <br/>Rio (Tentative) Schedule
 <br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers
 <br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning
