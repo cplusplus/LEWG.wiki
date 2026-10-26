@@ -13,8 +13,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 <tr>
 <td>**Rio schedule & Policies**
-<br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers
-<br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning
+<br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers (survey paper)
+<br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning (survey paper)
 <br/>Rio (Tentative) Schedule
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-27 Minutes</a>
