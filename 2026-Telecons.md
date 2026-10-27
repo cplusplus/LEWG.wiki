@@ -16,7 +16,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers (survey paper)
 <br/><a href="https://wg21.link/P4385R0">P4385R0</a>: TBD (Link waiting for author)
 <br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning (survey paper)
-<br/><a href="https://docs.google.com/document/d/1H1rXdleRuR7GL2_ELQB_h0ES2ixgsz4Ht_5r7YyWYds/edit?tab=t.0#heading=h.ooaqwmgl033p">P3807R0</a>: A method for finding consensus
+<br/><a href="https://isocpp.org/files/papers/D3807R0.pdf">P3807R0</a>: A method for finding consensus
 on technical design questions
 <br/><a href="https://github.com/orgs/cplusplus/projects/56/views/3">Rio (Tentative) Schedule</a>
 <td>B3
