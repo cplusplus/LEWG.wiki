@@ -11,19 +11,6 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <th>Chair
 <th>Date & Time
 
-<tr>
-<td>**Rio pre-telecon (schedule & Policies)**
-<br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers (survey paper)
-<br/><a href="https://wg21.link/P4385R0">P4385R0</a>: (presentation only, no paper sent prior to the meeting)
-<br/><a href="https://isocpp.org/files/papers/D3807R0.pdf">P3807R0</a>: A method for finding consensus
-on technical design questions
-<br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning (survey paper)
-<br/><a href="https://github.com/orgs/cplusplus/projects/56/views/3">Rio (Tentative) Schedule</a>
-<td>B3
-<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-27 Minutes</a>
-<td>Inbal Levi
-<td>2026-10-27<br>16:00 to 17:30 UTC <br/>**NOTE: Time shift**
-
 
 <tr>
 <td>**First meeting of 2027**
@@ -398,5 +385,20 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-20_Telecon">2026-10-20 Minutes</a>
 <td>Andreas Weis
 <td>2026-10-20<br>15:00 to 16:30 UTC
+
+
+<tr>
+<td>**Rio pre-telecon (schedule & Policies)**
+<br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers (survey paper)
+<br/><a href="https://wg21.link/P4385R0">P4385R0</a>: (presentation only, no paper sent prior to the meeting)
+<br/><a href="https://isocpp.org/files/papers/D3807R0.pdf">P3807R0</a>: A method for finding consensus
+on technical design questions
+<br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning (survey paper)
+<br/><a href="https://github.com/orgs/cplusplus/projects/56/views/3">Rio (Tentative) Schedule</a>
+<td>B3
+<td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-27 Minutes</a>
+<td>Inbal Levi
+<td>2026-10-27<br>16:00 to 17:30 UTC <br/>**NOTE: Time shift**
+
 
 </table>
