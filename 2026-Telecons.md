@@ -15,9 +15,9 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>**Rio pre-telecon (schedule & Policies)**
 <br/><a href="https://wg21.link/P4403R0">P4403R0</a>: Survey of noexcept Policy Papers (survey paper)
 <br/><a href="https://wg21.link/P4385R0">P4385R0</a>: TBD (Link waiting for author)
-<br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning (survey paper)
 <br/><a href="https://isocpp.org/files/papers/D3807R0.pdf">P3807R0</a>: A method for finding consensus
 on technical design questions
+<br/><a href="https://wg21.link/P4404R0">P4404R0</a>: C++ Standard Library Versioning (survey paper)
 <br/><a href="https://github.com/orgs/cplusplus/projects/56/views/3">Rio (Tentative) Schedule</a>
 <td>B3
 <td><a href="https://wiki.isocpp.org/2026_Telecons:LibraryEvolutionWorkingGroup:2026-10-27_Telecon">2026-10-27 Minutes</a>
