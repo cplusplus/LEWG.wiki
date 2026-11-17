@@ -20,16 +20,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2027-01-05<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3781R0">P3781R0</a>: is_*_type should imply is_type
+<br/><a href="https://wg21.link/P3790R2">P3790R2</a>: Pointer lifetime-end zap proposed solutions: Bag-of-bits pointer class (re-review of the class requested by LWG)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-12_Telecon">2027-01-12 Minutes</a>
 <td>Fabio Fracassi
 <td>2027-01-12<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3801R0">P3801R0</a>: Concerns about the design of std::execution::task (changes targeting 29)
+<br/><a href="https://wg21.link/P3779R1">P3779R1</a>: reserve() and capacity() for flat containers
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-19_Telecon">2027-01-19 Minutes</a>
 <td>Andreas Weis
@@ -37,8 +37,8 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3809R0">P3809R0</a>: Should we make std::linalg reductions deduce return types like fold algorithms?
+<br/><a href="https://wg21.link/P3786R2">P3786R2</a>: Tuple protocol for fixed-size spans
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-26_Telecon">2027-01-26 Minutes</a>
 <td>Inbal Levi
@@ -46,7 +46,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3813R0">P3813R0</a>: execution::task::valueless()
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-02-02_Telecon">2027-02-02 Minutes</a>
@@ -54,9 +54,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2027-02-02<br>15:00 to 16:30 UTC
 
 
+
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
-<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3818R2">P3818R2</a>: constexpr exception library which is unsurprising in potentially constant initialization
+<br/><a href="https://wg21.link/P3820R1">P3820R1</a>: Fix constexpr uncaught_exceptions and current_exception
+<br/><a href="https://wg21.link/P3842R0">P3842R0</a>: A conservative fix for constexpr uncaught_exceptions() and current_exception() (**info only**, related, was applied as a fix for 26)
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-02-09_Telecon">2027-02-09 Minutes</a>
 <td>Andreas Weis
@@ -67,15 +69,16 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-02-16_Telecon">2027-02-16 Minutes</a>
-<td>Inbal Levi
+<td>Fabio Fracassi
 <td>2027-02-16<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>**Last telecon before Turkey**
+<br/<a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-02-23_Telecon">2027-02-23 Minutes</a>
-<td>Fabio Fracassi
+<td>Inbal Levi
 <td>2027-02-23<br>15:00 to 16:30 UTC
 
 
