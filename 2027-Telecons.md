@@ -28,7 +28,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>2027-01-12<br>15:00 to 16:30 UTC
 
 <tr>
-<td><a href="https://wg21.link/P3290R0">P3290R0</a>: Integrating Existing Assertions With Contracts (tentative)
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-19_Telecon">2027-01-19 Minutes</a>
@@ -37,7 +37,7 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 
 
 <tr>
-<td><a href="https://wg21.link/P3290R0">P3290R0</a>: Integrating Existing Assertions With Contracts (tentative)
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-26_Telecon">2027-01-26 Minutes</a>
@@ -62,7 +62,28 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td>Andreas Weis
 <td>2027-02-09<br>15:00 to 16:30 UTC
 
+<tr>
+<td><a href="https://wg21.link/P4358R0">P4358R0</a>: Pointer tagging for custom pointer types
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-02-16_Telecon">2027-02-16 Minutes</a>
+<td>Inbal Levi
+<td>2027-02-16<br>15:00 to 16:30 UTC
+
+<tr>
+<td><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<br/><a href="https://wg21.link/PXXXXR0">PXXXXRX</a>: TBD
+<td>B3
+<td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-02-23_Telecon">2027-02-23 Minutes</a>
+<td>Fabio Fracassi
+<td>2027-02-23<br>15:00 to 16:30 UTC
+
+
 </table>
+
+
+
+
 
 
 
@@ -80,13 +101,13 @@ NOTE: This is partial list only and may not be up to date, papers are added from
 <th>Date & Time
  
 <tr>
-<td><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
+<td><a href="https://wg21.link/P3290R0">P3290R0</a>: Integrating Existing Assertions With Contracts
 <br/><a href="https://wg21.link/PXXXXRX">PXXXXRX</a>: TBD
 
 <td>B2
 <br/>B3
 
-<td><a href="">PXXXXRX Minutes</a>
+<td><a href="">P3290R0 Minutes</a>
 <br/><a href="">PXXXXRX Minutes</a>
 
 <td>TBD
