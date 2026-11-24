@@ -1,6 +1,6 @@
 History, status, and review outcomes can be found by visiting the GitHub Issue for the paper: `wg21.link/PNNNN/github`.
 
-## Scheduled
+## Scheduled (Tentative - will be changed due to Buzios schedule shifts)
 
 <table>
 
@@ -18,10 +18,11 @@ History, status, and review outcomes can be found by visiting the GitHub Issue f
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-05_Telecon">2027-01-05 Minutes</a>
 <td>Inbal Levi
 <td>2027-01-05<br>15:00 to 16:30 UTC
-
+[](https://wg21.link/p3117r1)
 <tr>
-<td><a href="https://wg21.link/P3781R0">P3781R0</a>: is_*_type should imply is_type
+<td><a href="https://wg21.link/P3117R2">P3117R2</a>: Extending Conditionally Borrowed (approved)
 <br/><a href="https://wg21.link/P3790R2">P3790R2</a>: Pointer lifetime-end zap proposed solutions: Bag-of-bits pointer class (re-review of the class requested by LWG)
+<br/><a href="https://wg21.link/P3781R0">P3781R0</a>: is_*_type should imply is_type
 <td>B3
 <td><a href="https://wiki.isocpp.org/2027_Telecons:LibraryEvolutionWorkingGroup:2027-01-12_Telecon">2027-01-12 Minutes</a>
 <td>Fabio Fracassi
